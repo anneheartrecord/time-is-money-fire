@@ -1,0 +1,133 @@
+{
+  "lang": "en",
+  "book": {
+    "title": "Time is Money: A Japanese Salaryman's 15-Year Semi-Retirement Chronicle",
+    "subtitle": "From Extreme Frugality & Walking Away at 33 with 41.89M Yen to 85.67M Yen and Dying With Zero",
+    "tagline": "January 2012 – December 2026 · 180 Consecutive Months of Unfiltered Financial Logs & Reflections",
+    "author_name": "Keisuke Kanamura (Kim)",
+    "compiler_name": "Anneheartrecord",
+    "source_blog_name": "Time is money キムのセミリタイア日記",
+    "source_blog_url": "https://kimyonggyu.blog.fc2.com/",
+    "repo_url": "https://github.com/anneheartrecord/time-is-money-fire",
+    "permission_notice": "All original Japanese articles remain the copyright of Keisuke Kanamura (Kim). This trilingual web edition and PDF compilation are published strictly as a free, non-commercial open-source educational archive with the author's explicit permission. Commercial distribution or removal of author attribution and source links is prohibited.",
+    "permission_quote": "“Thank you, I am honored by this proposal! Please feel free to proceed as you wish.” — Author Keisuke Kanamura granting permission"
+  },
+  "category_map": {
+    "Q＆A": "Reader Q&A",
+    "お金についての考え方": "Money Philosophy",
+    "仕事": "Work & Career",
+    "仙台": "Sendai Living",
+    "個別株": "Individual Stocks",
+    "副業": "Side Gigs",
+    "収支": "Monthly Budget",
+    "大阪": "Osaka Living",
+    "恋愛": "Relationships",
+    "投資": "Investing",
+    "料理": "Cooking",
+    "日記": "Daily Diary",
+    "早期セミリタイア": "Semi-Retirement",
+    "札幌": "Sapporo Living",
+    "目標": "Annual Goals",
+    "社労士": "Sharoushi Exam",
+    "神戸": "Kobe Living",
+    "節約": "Frugality",
+    "給与": "Salary",
+    "読書感想文": "Book Notes",
+    "資産状況": "Asset Updates",
+    "資産管理": "Asset Management",
+    "趣味": "Hobbies"
+  },
+  "ui": {
+    "nav_home": "Home & Prologue",
+    "nav_archive": "Full 5,383-Post Index",
+    "nav_pdf": "Download PDF",
+    "nav_search_placeholder": "Search curated chapters & text…",
+    "btn_start_reading": "Start Reading",
+    "btn_download_pdf": "Download PDF Book",
+    "btn_preview_pdf": "Open PDF Online",
+    "btn_original_post": "View Original FC2 Post",
+    "btn_prev_chapter": "Previous",
+    "btn_next_chapter": "Next",
+    "btn_back_volume": "Back to Volume",
+    "toc_title": "On This Page",
+    "sidebar_title": "Book Contents",
+    "chart_title": "15-Year Wealth Evolution & Compounding Flip (2012–2026)",
+    "chart_subtitle": "Extracted directly from 180 monthly asset reports. Hover for monthly details or click any point to open the original post",
+    "chart_legend_total": "Total Assets (10k JPY)",
+    "chart_legend_after_tax": "After-Tax Net Worth (10k JPY)",
+    "chart_legend_return": "Cumulative Risk-Asset Return",
+    "chart_milestone_y8": "Year 8 · 35.69M JPY",
+    "chart_milestone_retire": "Mar 2018 · Age 33 Semi-Retire · 41.89M JPY",
+    "chart_milestone_latest": "Nov 2026 · 85.67M JPY",
+    "ledger_title": "15-Year Annual Financial Snapshots",
+    "col_year": "Year",
+    "col_month": "Snapshot",
+    "col_total": "Total Assets (10k JPY)",
+    "col_after_tax": "After-Tax (10k JPY)",
+    "col_return": "Cum. Return",
+    "col_source": "Source",
+    "archive_title": "Complete 15-Year Blog Index (5,383 Posts)",
+    "archive_desc": "Every public post published by Keisuke Kanamura between January 2012 and December 2026. Entries marked In Book can be read in Chinese, Japanese, or English right here; all others link directly to the FC2 original.",
+    "archive_filter_year": "All Years",
+    "archive_filter_cat": "All Categories",
+    "archive_filter_book_only": "Curated in Book Only",
+    "archive_search_placeholder": "Filter 5,383 posts by title, ID, or category…",
+    "badge_in_book": "In Book",
+    "meta_date": "Published",
+    "meta_category": "Category",
+    "meta_comments": "Comments",
+    "footer_attribution": "Original Author: Keisuke Kanamura (Kim) · Source: Time is money キムのセミリタイア日記 · Non-Commercial Open-Source Edition"
+  },
+  "prologue_md": "### TL;DR\n\n- **A Replicable Ordinary-Salary Blueprint**: Without an executive salary or speculative windfalls, strict cost control and steady index investing enabled the author to save roughly 26M JPY from wages plus 9M JPY in investment gains by Year 8, reaching 35.69M JPY.\n\n- **The 41.89M JPY + 10.90M JPY Cash Cushion Architecture**: When leaving his corporate job in March 2018 at age 33, he held 41.89M JPY in total assets backed by a 10.90M JPY risk-free cash buffer to neutralize sequence-of-returns risk alongside light, low-stress part-time gigs.\n\n- **The Second-Half Flip to Dying With Zero**: By November 2026, total assets snowballed to 85.67M JPY (80.02M JPY after tax; +257.7% cumulative risk-asset return). His focus has flipped from accumulating capital to deferring National Pension to age 75 and intentionally spending down his principal.\n\n---\n\nMost FIRE narratives online live at two extremes: hyper-compensated tech workers retiring on multi-million-dollar windfalls, or abstract manifestos detached from real monthly balance sheets.\n\nJapanese blogger **Keisuke Kanamura (Kim)** offers something far rarer. Starting in January 2012 while still a dissatisfied salaryman, walking out of corporate life in March 2018 at age 33, and continuing without missing a single month through December 2026, he has documented **15 years, 180 consecutive months, and 5,383 posts** of unfiltered financial and psychological reality.\n\nThis trilingual open-source volume curates **106 high-signal chapters** from that 5,383-post archive into a Prologue, five thematic Volumes, and a 15-Year Financial Ledger Appendix, letting readers trace both the exact yen math and the inner mindset shifts across an entire market and life cycle.",
+  "volumes": [
+    {
+      "id": "vol-0",
+      "number": "Prologue",
+      "title": "Introduction & 15-Year Wealth Panorama",
+      "period": "2012–2026",
+      "intro_md": "Opening manifestos from 2012 alongside Kim's mature semi-retirement philosophy, paired with the 15-year net-worth trajectory from his very first month of tracking."
+    },
+    {
+      "id": "vol-1",
+      "number": "Volume I",
+      "title": "Awakening & Asceticism: Salaried Capital Accumulation",
+      "period": "2012–2017",
+      "intro_md": "Six years of grinding inside corporate Japan while studying for the Sharoushi exam, stripping away unnecessary insurance and housing costs, and turning ordinary wages into 35.69M JPY by Year 8."
+    },
+    {
+      "id": "vol-2",
+      "number": "Volume II",
+      "title": "The Tipping Point: Walking Away at Age 33",
+      "period": "2017–2018.04",
+      "intro_md": "The tense months leading up to March 2018: locking in 41.89M JPY with a 10.90M JPY risk-free cash buffer, negotiating paid leave, delivering his farewell speech, and navigating apartment rentals as an unemployed freelancer."
+    },
+    {
+      "id": "vol-3",
+      "number": "Volume III",
+      "title": "Money Philosophy & The Compounding Engine",
+      "period": "2012–2026",
+      "intro_md": "Essays on valuing purchases in hours of freedom, sticking to global index funds through market drawdowns, and watching investment compounding overtake lifetime wage savings as assets climbed past 85M JPY."
+    },
+    {
+      "id": "vol-4",
+      "number": "Volume IV",
+      "title": "Life After Leaving: Light Gigs, Low Desires & Multi-City Living",
+      "period": "2018–2026",
+      "intro_md": "Semi-retirement in practice: election exit polls, call centers, film-extra gigs, relocating across Sapporo, Sendai, Osaka, and Kobe, and candid Q&As with readers on loneliness and social expectations."
+    },
+    {
+      "id": "vol-5",
+      "number": "Volume V",
+      "title": "The Second Half: Die With Zero & The Courage to Spend",
+      "period": "2022–2026",
+      "intro_md": "When assets keep compounding past 80M JPY, the fear flips from running out of money to dying with tens of millions unspent. Covers his 75-year-old deferred pension plan, intentional annual deficits, and welcoming a 2.22M JPY dip in November 2026."
+    },
+    {
+      "id": "vol-6",
+      "number": "Appendix",
+      "title": "15-Year Primary Financial Ledger Archive",
+      "period": "2012–2026",
+      "intro_md": "Annual and milestone balance-sheet snapshots from 2012 to 2026, each hyperlinked to its original FC2 blog entry for transparent verification."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "book_title": {
+    "zh": "Time is Money：一位日本普通上班族的十五年半退休实录",
+    "ja": "Time is Money：ある会社員の15年セミリタイア実録",
+    "en": "Time is Money: A Japanese Salaryman's 15-Year Semi-Retirement Chronicle"
+  },
+  "author": {
+    "ja": "金村 圭介（キム）",
+    "zh": "金村圭介（キム / Kim）",
+    "en": "Keisuke Kanamura (Kim)"
+  },
+  "source_blog": {
+    "name": "Time is money キムのセミリタイア日記",
+    "url": "https://kimyonggyu.blog.fc2.com/"
+  },
+  "terms": [
+    {"ja": "セミリタイア", "zh": "半退休", "en": "semi-retirement"},
+    {"ja": "完全リタイア", "zh": "完全退休", "en": "full retirement"},
+    {"ja": "アーリーリタイア", "zh": "提前退休", "en": "early retirement"},
+    {"ja": "社畜", "zh": "社畜", "en": "corporate drone / overworked salaryman"},
+    {"ja": "社労士 / 社会保険労務士", "zh": "社会保险劳务士（简称社劳士，日本负责劳动法规与社保事务的国家级资格）", "en": "Labor and Social Security Attorney (Sharoushi)"},
+    {"ja": "リスク資産", "zh": "风险资产", "en": "risk assets"},
+    {"ja": "無リスク資産 / 安全資産", "zh": "无风险现金资产", "en": "risk-free cash buffer"},
+    {"ja": "総資産", "zh": "总资产", "en": "total assets"},
+    {"ja": "税引き後", "zh": "税后净资产", "en": "after-tax net worth"},
+    {"ja": "基礎支出", "zh": "基础生活支出", "en": "baseline living expenses"},
+    {"ja": "国民年金", "zh": "国民年金（日本基础养老金）", "en": "National Pension"},
+    {"ja": "厚生年金", "zh": "厚生年金（日本企业雇员养老金）", "en": "Employees' Pension"},
+    {"ja": "繰り下げ受給", "zh": "延迟领取年金", "en": "deferred pension claiming"},
+    {"ja": "確定拠出年金 / iDeCo", "zh": "个人型确定缴款养老金（iDeCo）", "en": "individual defined-contribution pension (iDeCo)"},
+    {"ja": "NISA", "zh": "NISA（日本小额投资免税制度）", "en": "NISA (Nippon Individual Savings Account)"},
+    {"ja": "インデックス投資", "zh": "指数投资", "en": "index investing"},
+    {"ja": "個別株", "zh": "个股", "en": "individual stocks"},
+    {"ja": "万円", "zh": "万日元", "en": "10,000 yen (man-yen)"},
+    {"ja": "ゼロで死ぬ / DIE WITH ZERO", "zh": "归零哲学（Die With Zero）", "en": "Die With Zero"},
+    {"ja": "エキストラバイト", "zh": "群众演员兼职", "en": "film extra part-time gig"},
+    {"ja": "短期レギュラーバイト", "zh": "短期固定兼职", "en": "short-term regular part-time job"},
+    {"ja": "移住", "zh": "移居", "en": "relocation / living move"}
+  ]
+}

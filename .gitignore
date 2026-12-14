@@ -1,0 +1,9 @@
+# Local full raw archive (too large for git; reproducible via scripts/scrape_fc2.py)
+data/raw/posts/
+data/batches/*.log
+data/batches/*.out.txt
+build/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

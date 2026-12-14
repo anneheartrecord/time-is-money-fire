@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time is Money</title>
+<link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body class="language-landing">
+<main>
+<h1>Time is Money</h1>
+<nav aria-label="Language">
+<a href="./zh/index.html" lang="zh-Hans">简体中文</a>
+<a href="./ja/index.html" lang="ja">日本語</a>
+<a href="./en/index.html" lang="en">English</a>
+</nav>
+</main>
+<script>
+  const supported = ["zh", "ja", "en"];
+  let preferred;
+  try { preferred = localStorage.getItem("reader-language"); } catch {}
+  const browser = (navigator.language || "").toLowerCase().split("-")[0];
+  const language = supported.includes(preferred) ? preferred : supported.includes(browser) ? browser : "zh";
+  location.replace("./" + language + "/index.html");
+</script>
+</body>
+</html>

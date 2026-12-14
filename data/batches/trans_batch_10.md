@@ -1,0 +1,33 @@
+# Translation Batch 10 (Entries: 837, 2495, 2580, 840, 3904, 2808, 3957, 5782, 5031, 1285)
+
+Working directory: `/Users/abc/Anneheartrecord/sideProjects/time-is-money-fire`
+CRITICAL: Do NOT make any network requests. Translate ONLY your assigned 10 entries listed below.
+
+## Instructions
+1. Read `data/book/glossary.json` for canonical Japanese -> Chinese / English terminology.
+2. Read each assigned Japanese entry JSON in `content/ja/entries/<id>.json`:
+- content/ja/entries/837.json -> content/zh/entries/837.json AND content/en/entries/837.json
+- content/ja/entries/2495.json -> content/zh/entries/2495.json AND content/en/entries/2495.json
+- content/ja/entries/2580.json -> content/zh/entries/2580.json AND content/en/entries/2580.json
+- content/ja/entries/840.json -> content/zh/entries/840.json AND content/en/entries/840.json
+- content/ja/entries/3904.json -> content/zh/entries/3904.json AND content/en/entries/3904.json
+- content/ja/entries/2808.json -> content/zh/entries/2808.json AND content/en/entries/2808.json
+- content/ja/entries/3957.json -> content/zh/entries/3957.json AND content/en/entries/3957.json
+- content/ja/entries/5782.json -> content/zh/entries/5782.json AND content/en/entries/5782.json
+- content/ja/entries/5031.json -> content/zh/entries/5031.json AND content/en/entries/5031.json
+- content/ja/entries/1285.json -> content/zh/entries/1285.json AND content/en/entries/1285.json
+3. For each ID, write:
+   - `content/zh/entries/<id>.json`
+   - `content/en/entries/<id>.json`
+   Each JSON must preserve keys `id`, `date`, `year_month`, `category`, `url` verbatim, and provide translated `title`, `summary` (1-2 concise sentences), and `body_md`.
+4. **Faithfulness & Completeness**:
+   - Translate the **ENTIRE** `body_md` completely without summarizing, skipping, or truncating paragraphs!
+   - If `body_md` ends with `### 著者コメント返信`, translate that section too as `### 作者评论区答疑` (in `zh`) and `### Author's Comment Replies` (in `en`).
+   - Preserve every single number, yen figure (e.g. `万日元` in ZH; `万円` or `10,000 yen` / `million yen` in EN), percentage, and date accurately.
+5. **Chinese (`zh`) Style & Formatting Rules (Mandatory)**:
+   - Natural, authentic first-person Chinese prose (retaining the author's candid, practical, self-deprecating salaryman/FIRE tone, never stiff translationese).
+   - Full-width Chinese punctuation ONLY (`，。：；！？《》“”` — never half-width `, . : ; ! ? " ' ( )` outside URLs, code, or numbers).
+   - NEVER use `「」` corner brackets (use plain text or `**加粗**` or `“”` for strict speech quotes) and NEVER use `——` em-dashes.
+   - Any sentence ending with `：` that introduces a list MUST have a blank line before the first list item, and a blank line between list items.
+   - Leave a half-width space outside `**bold**` when adjacent to Chinese text/punctuation, and NEVER put spaces inside `**...**`.
+6. When done, run `python3 -c "import json; [json.load(open(f'content/{l}/entries/{i}.json')) for l in ('zh','en') for i in [837, 2495, 2580, 840, 3904, 2808, 3957, 5782, 5031, 1285]]"` to confirm all 20 JSON files are valid.
