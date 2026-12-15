@@ -6,43 +6,1094 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>半退休后的真实日常：轻劳动、低欲望与多城游牧</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">跳到正文</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">目录</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">首页与序卷</a><a href="./archive.html">全站 5,383 篇总目录</a><a href="./index.html#pdf">下载 PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">书内搜索</label>
-      <input type="search" id="search-input" placeholder="搜索书内章节标题与正文…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="书内搜索" title="书内搜索">⌘K</button>
+      <a href="../pdf/time-is-money-zh.pdf" title="下载 PDF">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star 仓库" title="★ Star 仓库">★ Star</a>
+      <nav class="languages" aria-label="语言"><a href="./vol-4.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh" aria-current="page">中</a><a href="../ja/vol-4.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="../en/vol-4.html" lang="en" hreflang="en" data-lang="en">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" title="切换主题" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" title="切换主题" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="语言"><a href="./vol-4.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh" aria-current="page">简体中文</a><a href="../ja/vol-4.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="../en/vol-4.html" lang="en" hreflang="en" data-lang="en">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>全书七卷目录</summary><nav aria-label="全书七卷目录"><ul><li><a href="./vol-0.html">序卷 · 导读与十五年财富全景图</a></li><li><a href="./vol-1.html">第一卷 · 觉醒与苦行：普通上班族的原始积累</a></li><li><a href="./vol-2.html">第二卷 · 临界点与纵身一跃：33 岁的半退休决断</a></li><li><a href="./vol-3.html">第三卷 · 金钱哲学与复利引擎：从人力储蓄到资本驱动</a></li><li><a href="./vol-4.html" aria-current="page">第四卷 · 半退休后的真实日常：轻劳动、低欲望与多城游牧</a></li><li><a href="./vol-5.html">第五卷 · 下半场新命题：Die With Zero 与把钱花完的勇气</a></li><li><a href="./vol-6.html">附录卷 · 十五年原始财务档案汇编</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">全书七卷目录</p><nav aria-label="全书七卷目录"><ul><li><a href="./index.html">封面与序卷</a></li><li><a href="./vol-1.html">第一卷</a></li><li><a href="./vol-2.html">第二卷</a></li><li><a href="./vol-3.html">第三卷</a></li><li><a href="./vol-4.html" aria-current="page">第四卷</a><ul class="spine-parts"><li><a href="#part-4-1">第一章 · 脱下西装之后：孤独感、世俗眼光与消极半退休</a></li><li><a href="#part-4-2">第二章 · 轻劳动实验：不背责任的零工与意外上电视</a></li><li><a href="#part-4-3">第三章 · 候鸟式旅居：札幌、仙台、大阪与神户的居住实测</a></li></ul></li><li><a href="./vol-5.html">第五卷</a></li><li><a href="./vol-6.html">附录</a></li></ul><a href="./archive.html" class=archive-link>全站 5,383 篇总目录</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">第四卷 · 2018–2026</p>
   <h1>半退休后的真实日常：轻劳动、低欲望与多城游牧</h1>
 </header>
-<div class="prose volume-intro"><p>半退休不是每天躺在床上刷手机，而是一种把劳动变成可选项的生活主权。离职后的八年里，金村先生干过选举出口调查、电话客服、临时剧组群演和短期兼职，同时拎着行李先后旅居札幌、仙台、大阪与神户。本卷不仅记录了这些鲜活的轻劳动实验与多城生活成本对比，还收录了他与读者围绕孤独感、婚姻观念和父母期待的尖锐交锋。</p></div>
+<div class="lead prose"><p>半退休不是每天躺在床上刷手机，而是一种把劳动变成可选项的生活主权。离职后的八年里，金村先生干过选举出口调查、电话客服、临时剧组群演和短期兼职，同时拎着行李先后旅居札幌、仙台、大阪与神户。本卷不仅记录了这些鲜活的轻劳动实验与多城生活成本对比，还收录了他与读者围绕孤独感、婚姻观念和父母期待的尖锐交锋。</p></div>
+<nav class="volume-outline" aria-label="本卷主题与篇章"><div><a href="#part-4-1">第一章 · 脱下西装之后：孤独感、世俗眼光与消极半退休</a><ul><li><a href="#entry-2808" title="读者答疑（2018 年 9 月 20 日至 30 日）">§ 4.1</a></li><li><a href="#entry-2796" title="无聊的小事也能玩得很开心">§ 4.2</a></li><li><a href="#entry-2812" title="为什么别人的建议很难当参考">§ 4.3</a></li><li><a href="#entry-2826" title="一把年纪的大叔还到处玩，很丢人吗？">§ 4.4</a></li><li><a href="#entry-2830" title="连我这种废柴都能过得挺开心，能让你知道这点我就很荣幸">§ 4.5</a></li><li><a href="#entry-3017" title="半退休后，我为什么还能和爸妈相处得这么好">§ 4.6</a></li><li><a href="#entry-3013" title="半退休满 1 年，我现在的感受">§ 4.7</a></li><li><a href="#entry-3243" title="半退休后过得孤独又懒散，会有什么坏处吗？">§ 4.8</a></li><li><a href="#entry-3264" title="上班说我不行，不上班也不行，稍微干一点还是不行……">§ 4.9</a></li><li><a href="#entry-3537" title="为什么聊到半退休，我们总聊不到一块儿？">§ 4.10</a></li><li><a href="#entry-4187" title="两种幸福，我都想要">§ 4.11</a></li><li><a href="#entry-4347" title="问答：我怎么看低资产 FIRE？">§ 4.12</a></li><li><a href="#entry-4556" title="半退休5周年，我现在的感受">§ 4.13</a></li><li><a href="#entry-4600" title="为什么主动半退休这么难">§ 4.14</a></li><li><a href="#entry-4936" title="迫不得已选半退休，还有别的路吗？">§ 4.15</a></li><li><a href="#entry-5260" title="看来大家还是没明白什么叫消极半退休">§ 4.16</a></li><li><a href="#entry-5682" title="半退休8周年，我现在的感受">§ 4.17</a></li><li><a href="#entry-5884" title="没有朋友，日子会过成什么样？">§ 4.18</a></li></ul></div><div><a href="#part-4-2">第二章 · 轻劳动实验：不背责任的零工与意外上电视</a><ul><li><a href="#entry-2719" title="我去参加了劳务派遣公司的说明会和登记">§ 4.19</a></li><li><a href="#entry-2874" title="我去做了一天手游测试兼职">§ 4.20</a></li><li><a href="#entry-3188" title="日雇零工的时薪，其实给得很公道">§ 4.21</a></li><li><a href="#entry-3383" title="呼叫中心固定兼职进展⑤：苦日子来了……还有互加 LINE 的女生后来怎样了">§ 4.22</a></li><li><a href="#entry-3838" title="今晚我要上电视了">§ 4.23</a></li><li><a href="#entry-3856" title="2021年黄金周阿寒湖度假区打工记，第2天晚上到第5天中午">§ 4.24</a></li><li><a href="#entry-4188" title="打零工除了挣钱，还有什么好处">§ 4.25</a></li><li><a href="#entry-5155" title="兼职可能也该告一段落了">§ 4.26</a></li><li><a href="#entry-5366" title="我回大阪了">§ 4.27</a></li></ul></div><div><a href="#part-4-3">第三章 · 候鸟式旅居：札幌、仙台、大阪与神户的居住实测</a><ul><li><a href="#entry-3310" title="我给自己排了一份余生的移居计划">§ 4.28</a></li><li><a href="#entry-3884" title="在札幌住满 3 年，每 3 年移居一次最合适吗？">§ 4.29</a></li><li><a href="#entry-3927" title="三件式整体卫浴住起来到底怎么样？">§ 4.30</a></li><li><a href="#entry-3957" title="只看气候，哪里最宜居？">§ 4.31</a></li><li><a href="#entry-3991" title="离开北海道②">§ 4.32</a></li><li><a href="#entry-3993" title="我在仙台住下了">§ 4.33</a></li><li><a href="#entry-4000" title="我对仙台的3个不满">§ 4.34</a></li><li><a href="#entry-4009" title="大阪的房租也太贵了">§ 4.35</a></li><li><a href="#entry-4723" title="有一件事，东日本明显比西日本强">§ 4.36</a></li><li><a href="#entry-5112" title="大阪生活开始了①">§ 4.37</a></li><li><a href="#entry-5136" title="大阪探访记③">§ 4.38</a></li><li><a href="#entry-5774" title="移居神户看房记②">§ 4.39</a></li><li><a href="#entry-5782" title="神户公寓的租房审核结果">§ 4.40</a></li><li><a href="#entry-5802" title="想半退休，就去大阪">§ 4.41</a></li><li><a href="#entry-5830" title="神户生活开始了">§ 4.42</a></li></ul></div></nav>
 
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">章节</h2><ol class="chapter-list"><li><h3><a href="./entry-2808.html">读者答疑（2018 年 9 月 20 日至 30 日）</a></h3><p class="metadata"><span>发布日期 <time datetime="2018-10-04">2018-10-04</time></span> · <span>分类 读者问答</span> · <span>原帖评论 34</span></p><p>这次集中回答 5 个问题，从我一周怎么过、当初怎么请病假，到读者送的礼物、婚育和完全退休。</p></li><li><h3><a href="./entry-2796.html">无聊的小事也能玩得很开心</a></h3><p class="metadata"><span>发布日期 <time datetime="2018-10-06">2018-10-06</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 60</span></p><p>有人说我半退休后的生活太无聊，可我光是去旁听庭审、回家写上 2 小时，就乐得想一直这么过下去。</p></li><li><h3><a href="./entry-2812.html">为什么别人的建议很难当参考</a></h3><p class="metadata"><span>发布日期 <time datetime="2018-10-13">2018-10-13</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 28</span></p><p>离职前，很多人劝我把带薪假全部休完。道理我都懂，可真到了要把活交给同事的时候，有几个人能像给建议时那么硬气？</p></li><li><h3><a href="./entry-2826.html">一把年纪的大叔还到处玩，很丢人吗？</a></h3><p class="metadata"><span>发布日期 <time datetime="2018-10-20">2018-10-20</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 33</span></p><p>半退休以后，我每周休 6 天，7 个月里去了不少地方。我觉得，到了我这个年纪，要是日子里连一点玩的余地都没有，才该好好想想。</p></li><li><h3><a href="./entry-2830.html">连我这种废柴都能过得挺开心，能让你知道这点我就很荣幸</a></h3><p class="metadata"><span>发布日期 <time datetime="2018-10-23">2018-10-23</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 30</span></p><p>博客上的骂声没少过，可半退休后，我确实过得比上班时开心多了。要是连我这种人都能过得还行，也许正犯愁的人也会对自己多一点信心。</p></li><li><h3><a href="./entry-3243.html">半退休后过得孤独又懒散，会有什么坏处吗？</a></h3><p class="metadata"><span>发布日期 <time datetime="2019-10-04">2019-10-04</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 33</span></p><p>半退休一年半，我没觉得自己更不会聊天了，脑子也还够用。最让我担心的是，离开职场太久，有些想法会越走越偏，身边又没人能提醒我。</p></li><li><h3><a href="./entry-3264.html">上班说我不行，不上班也不行，稍微干一点还是不行……</a></h3><p class="metadata"><span>发布日期 <time datetime="2019-10-24">2019-10-24</time></span> · <span>分类 工作与职场</span> · <span>原帖评论 30</span></p><p>全职上班、辞职不干、每周只干 1 天，哪一种都有人数落我。既然怎么做都有人说，我还是按自己的步调来。</p></li><li><h3><a href="./entry-3383.html">呼叫中心固定兼职进展⑤：苦日子来了……还有互加 LINE 的女生后来怎样了</a></h3><p class="metadata"><span>发布日期 <time datetime="2020-02-12">2020-02-12</time></span> · <span>分类 副业与轻劳动</span> · <span>原帖评论 27</span></p><p>在呼叫中心，原先 9 小时的班只用打半小时电话，现在要打 7 小时以上。我也说说跟那位互加 LINE 的女生后来怎么样了。</p></li><li><h3><a href="./entry-3838.html">【紧急通知】我今晚要上电视了</a></h3><p class="metadata"><span>发布日期 <time datetime="2021-04-14">2021-04-14</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 27</span></p><p>今晚 9 点半左右，我会远程参加 ABEMA Prime 的提前退休专题，预计出场 20 到 25 分钟。</p></li><li><h3><a href="./entry-3927.html">三件式整体卫浴住起来到底怎么样？</a></h3><p class="metadata"><span>发布日期 <time datetime="2021-07-05">2021-07-05</time></span> · <span>分类 仙台旅居</span> · <span>原帖评论 25</span></p><p>我下周初要去仙台看房。有套房的位置、景观和租金都合心意，唯一让我犹豫的是浴缸、马桶和洗手台挤在一间。</p></li><li><h3><a href="./entry-3957.html">只看气候，哪里最宜居？</a></h3><p class="metadata"><span>发布日期 <time datetime="2021-08-05">2021-08-05</time></span> · <span>分类 札幌旅居</span> · <span>原帖评论 21</span></p><p>札幌连续两周多出现 30℃ 以上的高温。我拿北海道太平洋沿岸、东京一带和即将搬去的仙台比了比。</p></li><li><h3><a href="./entry-3991.html">离开北海道②</a></h3><p class="metadata"><span>发布日期 <time datetime="2021-09-06">2021-09-06</time></span> · <span>分类 札幌旅居</span> · <span>原帖评论 18</span></p><p>离开札幌前，我沿着以前跑步的河岸走了一遍，又去吃了最喜欢的汤咖喱。住了 3 年零 3 个月，最后在渡轮上和北海道道别。</p></li><li><h3><a href="./entry-4000.html">我对仙台的3个不满</a></h3><p class="metadata"><span>发布日期 <time datetime="2021-09-16">2021-09-16</time></span> · <span>分类 仙台旅居</span> · <span>原帖评论 21</span></p><p>搬到仙台10天，我买到了爱吃的8片装吐司，也找出了3件不顺心的事。这里没有东京电视台的地方台，扔废纸太费劲，姓佐藤的人也多得离谱。</p></li><li><h3><a href="./entry-4009.html">大阪的房租也太贵了</a></h3><p class="metadata"><span>发布日期 <time datetime="2021-09-24">2021-09-24</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 31</span></p><p>我原本打算 2024 年搬去大阪，找房时才发现，不少便宜房源连双头灶或洗衣机位都没有。我还是想搬，只是得重新考虑地段、预算和住得舒不舒服。</p></li><li><h3><a href="./entry-4347.html">问答：我怎么看低资产 FIRE？</a></h3><p class="metadata"><span>发布日期 <time datetime="2022-08-17">2022-08-17</time></span> · <span>分类 读者问答</span> · <span>原帖评论 26</span></p><p>手里只有几百万日元，当然也可以管自己的生活叫 FIRE。我更在意的是，这样过日子稳不稳，极度节俭能不能坚持下去。</p></li><li><h3><a href="./entry-4936.html">迫不得已选半退休，还有别的路吗？</a></h3><p class="metadata"><span>发布日期 <time datetime="2024-03-08">2024-03-08</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 30</span></p><p>我问过读者，实在干不好一份正经工作的人，还有什么办法能代替半退休。没收到可行的建议，我还是觉得半退休对自己和身边的人都更好。</p></li><li><h3><a href="./entry-5136.html">大阪探访记③</a></h3><p class="metadata"><span>发布日期 <time datetime="2024-09-17">2024-09-17</time></span> · <span>分类 大阪旅居</span> · <span>原帖评论 16</span></p><p>搬来大阪还不到 1 个月，我已经写到第 3 篇探访记了。这回逛了 Grand Green 大阪和难波，又去京桥吃了大阪烧。</p></li><li><h3><a href="./entry-5260.html">看来大家还是没明白什么叫消极半退休</a></h3><p class="metadata"><span>发布日期 <time datetime="2025-01-19">2025-01-19</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 32</span></p><p>有人看了我移居大阪后的日常，觉得为了到处吃东西而辞职不值。我想说的是，我当初辞职只是为了彻底摆脱工作压力。</p></li><li><h3><a href="./entry-5366.html">我回大阪了</a></h3><p class="metadata"><span>发布日期 <time datetime="2025-05-01">2025-05-01</time></span> · <span>分类 副业与轻劳动</span> · <span>原帖评论 21</span></p><p>我原本在外地做度假村兼职，昨天因为一些事回到了大阪。接下来我想先把日子重新过顺。</p></li><li><h3><a href="./entry-5774.html">移居神户看房记②</a></h3><p class="metadata"><span>发布日期 <time datetime="2026-06-12">2026-06-12</time></span> · <span>分类 神户旅居</span> · <span>原帖评论 20</span></p><p>看了一圈，最后只剩排第 7 的那套，性价比也不怎么样。我还是提交了租房申请，打算按原计划移居神户。</p></li><li><h3><a href="./entry-5782.html">神户公寓的租房审核结果</a></h3><p class="metadata"><span>发布日期 <time datetime="2026-06-20">2026-06-20</time></span> · <span>分类 神户旅居</span> · <span>原帖评论 25</span></p><p>我申请了神户一套不太满意的公寓，房东拒绝了。大阪的租约也快到期了，我打算再去神户找一轮。</p></li><li><h3><a href="./entry-5802.html">想半退休，就去大阪</a></h3><p class="metadata"><span>发布日期 <time datetime="2026-07-09">2026-07-09</time></span> · <span>分类 大阪旅居</span> · <span>原帖评论 16</span></p><p>在大阪住了 2 年，我最喜欢这里兼职好找、消遣多，离市中心不远的房租也还负担得起。</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>本页目录</summary><nav aria-label="本页目录"><ul><li><a href="#chapters">章节</a></li></ul></nav></details></aside>
+<section class="thematic-part" id="part-4-1"><h2>第一章 · 脱下西装之后：孤独感、世俗眼光与消极半退休</h2><div class="part-bridge prose"><p>离开职场后，外部评价与孤独感会以另一种方式找上门。本组文章直面大众对“大叔游手好闲”“不工作太懒散”的质疑，讲清他为何坚持低欲望的消极半退休。</p></div>
+<article class="book-section" id="entry-2808">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.1</span> · <time datetime="2018-10-04">2018-10-04</time> · 读者问答</p>
+    <h3>读者答疑（2018 年 9 月 20 日至 30 日）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2808.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>攒了 5 个问题，我来集中回答。 谢谢大家一直以来提了这么多问题。</p>
+<blockquote><p>9 月 20 日，ほくと</p>
+<p>想知道你一周是怎么过的，能说说时间是怎么安排的吗？</p>
+<p>原文：<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2791.html">水菜真好吃</a></p></blockquote>
+<p>我的日程大体就是轮着做自己喜欢的事，写博客、上网、看电视、去健身房、慢跑、逛札幌、去图书馆、读书等等，具体看当天的心情和安排。</p>
+<p>举个例子，我把 9 月最后一周怎么过的写一下。</p>
+<p>9 月 23 日，周日 上午　做完家务，上网查东西。 下午　去图书馆写博客、随便逛逛网页。 晚上　看体育名场面特辑，放松一下。</p>
+<p>9 月 24 日，周一，节假日 上午　去健身房练力量。 下午　做旅行计划，快到傍晚开始看视频，然后钻进被窝里窸窸窣窣。 晚上　<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2655.html">以前一起吃过饭的前女同事</a>在 LINE 上问了句类似“最近还好吗？”，我俩你一句我一句，一直聊到睡觉。</p>
+<p>9 月 25 日，周二 上午　慢跑、读书。 下午　在薄野的麦当劳<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2798.html">和 snufkin 吃午饭、聊天</a>，然后买东西。 晚上　看电视，写博客之类的。</p>
+<p>9 月 26 日，周三 上午　去健身房练力量。 下午　在家写博客，傍晚开始看视频，然后钻进被窝里窸窸窣窣。 晚上　读书，广岛队夺冠，就来回换台看新闻。</p>
+<p>9 月 27 日，周四 上午　去稍远一点的超市和菜店买便宜食材。 下午到晚上　派遣公司突然打电话，说有人临时取消，问我能不能去顶班。 工资挺高，我就答应了，坐派遣公司的人开的车去了旭川。 工作是搭活动会场，搬了点东西，基本就没别的活了。 算上来回大概是 14:00 到 21:00，工作时间 2 小时，实际干活大概 30 分钟。 自己花了约 2,000 日元交通费，到手 15,000 日元工资！</p>
+<p>9 月 28 日，周五 上午　去法院旁听庭审。 下午　去健身房练力量，写旁听庭审的博客。 晚上　写博客、读书。</p>
+<p>9 月 29 日，周六 上午　去健身房练力量。 下午　去札幌巨蛋看足球，睡午觉。 晚上　写博客之类的。</p>
+<blockquote><p>9 月 21 日，路过的人</p>
+<p>我很想知道你是怎么请到病假的，有哪些好处和坏处。 方便的话，能详细说说吗？</p>
+<p>原文：<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2766.html">钱是我一生的恩人</a></p></blockquote>
+<p>我因为工作压力患上适应障碍，休了大约 1 个半月的病假。 病情和当时的情况，请看下面两篇。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1916.html">什么是适应障碍？①</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1917.html">什么是适应障碍？②</a></p>
+<p class="subhead"><strong>请病假的经过</strong></p>
+<p>4 月调到新部门后，那里的工作把我逼得快撑不住了，6 月开始去看精神科。 后来好转了一点，可到了 9 月，同组一个人突然被调走。 10 月起那个人的活儿也归我，我就越来越撑不住。 我觉得实在不行了，10 月下半月请精神科医生开了诊断证明，交给上司。 于是 10 月剩下的日子和整个 11 月，我都休了病假。</p>
+<p class="subhead"><strong>好处</strong></p>
+<ul><li>摆脱了工作压力，找回了自己。</li></ul>
+<ul><li>休假时练力量、旁听庭审，还学了簿记，每天过得挺充实。</li></ul>
+<ul><li>走的是病假制度，所以即使没工作，工资和奖金也照全额发，只是没有交通补贴。</li></ul>
+<ul><li>提前体验了一下半退休生活。</li></ul>
+<ul><li>回去上班后，工作负担轻了。</li></ul>
+<ul><li>单位也看出这份工作我实在做不来，干了 1 年后，就把我调到了负担轻一点的部门。</li></ul>
+<ul><li>后来再调岗，我也能拿休过病假当挡箭牌，申请去轻松一点的部门。</li></ul>
+<p class="subhead"><strong>坏处</strong></p>
+<ul><li>工作甩给身边的人，心里过意不去。</li></ul>
+<ul><li>回去上班时挺尴尬。</li></ul>
+<ul><li>升职晚了很多。</li></ul>
+<ul><li>后来换了上司，要提起休过病假的事，还是很尴尬。</li></ul>
+<p>有过因为心理问题休病假的经历，提起来确实很尴尬。 不过能从那么难熬的处境里逃出来，好处明显更大。</p>
+<p>幸好我休得早，离开造成压力的工作后，很快就找回了自己。 可一想到当时要是硬撑着继续上班，我就后怕…… 大概真会病得很严重，哪怕离开工作也迟迟缓不过来，被迫长期休职。 最坏的情况下，命可能都没了。</p>
+<p>精神疾病一旦严重起来，光离开压力源也好不了。 这一点真的让我害怕。</p>
+<p>当然，遇到难熬的处境，忍一忍、想办法熬过去，也很重要。 什么事都逃也不行，能熬过来的话，人应该也会成长。</p>
+<p>不过，也希望大家能充分认识到精神疾病有多可怕。</p>
+<blockquote><p>9 月 24 日，匿名</p>
+<p>真有人给你寄东西？有没有可能是你自导自演的？希望你也拿出确实有人寄给你的证据。</p>
+<p>原文：<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2790.html">又又又收到了 Amazon 心愿单上的礼物</a></p></blockquote>
+<p>被怀疑自导自演，我也觉得受了冒犯，就按你的要求把随包裹寄来的单子贴出来。 我写博客一向讲究诚实，在这里发誓，我不会撒这种无聊的谎。</p>
+<blockquote><p>9 月 29 日，匿名</p>
+<p>结婚要花钱，这先不说，难道你也从没想过要一个自己的孩子？</p>
+<p>原文：<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2795.html">制订半退休计划时要留意的事</a></p></blockquote>
+<p>我的看法是，理由和结论都刚好反过来。</p>
+<p>我有 99.9% 的把握，根本没人愿意跟我结婚生孩子，不过我接下来还是要摆出一副挑人的架势。 对不住了。</p>
+<p>结婚基本没风险，我觉得可以结，但孩子我不要。</p>
+<p>我现在有 4,000 万日元以上的资产，月收入却只有 10 万日元以下。 大多数人的收入应该都比我高，这种情况下，结婚对我没有任何风险。</p>
+<p>婚后两个人拿各自的收入一起付生活费就行。 开销反倒可能比一个人过更低。 就算后来分居，我也不用给对方钱。 分居期间的夫妻生活费按当前收入来算，跟婚前攒的资产无关，所以反倒是我收钱。 当然，离了婚就彻底没关系了。</p>
+<p>从钱上看，甚至可以说只有好处。 所以，要是有个可爱的姑娘愿意嫁给我，我也觉得住在一起没那么大压力，那我会毫不犹豫地结婚。</p>
+<p>可要是生了孩子，事情就不一样了。 我本来就嫌小孩吵，又任性，所以不喜欢。 养孩子也要花钱，而且离了婚也还是自己的孩子，责任一辈子都甩不掉。 对我来说全是负担，所以我绝对不要孩子。</p>
+<p>不过说实话，我确实有过让一堆女人怀孕、之后就装作什么都不知道的念头。</p>
+<p>关于结婚和钱，下面这本书给了我很大帮助。</p>
+<p><br></p>
+<blockquote><p>9 月 30 日，匿名</p>
+<p>既然讨厌工作，完全退休怎么样？</p>
+<p>原文：<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2795.html">制订半退休计划时要留意的事</a></p></blockquote>
+<p>说到底，日结工作确实也挺烦，完全退休当然是理想状态。 不过我没想过再做 1 到 2 年全职，然后直接完全退休。</p>
+<p>我想拿砷来打个比方，说说工作压力。</p>
+<p>一说到砷，大家会想到剧毒，可大自然和食物里也有微量的砷。 摄入那一点点砷，对健康没有影响。 大量摄入才会出健康问题。</p>
+<p>以我的感受，工作压力就有点像这样。</p>
+<p>现在，我做日结工作的频率大概是每周不到 1 次。 这点工作还不至于对我的精神状态有多大影响。 可工时一多，尤其是到全职的程度，我的精神状态就会受到不小的打击，这我已经亲身领教过了。 做全职除了工时长，应该还会有很多得持续负责的活儿，这方面也会很辛苦。</p>
+<p>工作压力和砷一样，量小的时候没事，一旦过了某个量，情况一下子就会变得很糟。</p>
+<p>所以，就算能换来完全退休，我也不想一口气把钱挣够。</p></div>
+</article>
+<article class="book-section" id="entry-2796">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.2</span> · <time datetime="2018-10-06">2018-10-06</time> · 提前半退休</p>
+    <h3>无聊的小事也能玩得很开心</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2796.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>前几天我发了一篇<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2794.html">截至 2018 年 9 月 23 日的恶意评论应对进展</a>。读者前公务员留了条评论，我摘一段给大家看看。</p>
+<blockquote><p>为什么批评你的人这么多？ 你大概以为是因为大家不理解半退休，其实不是。 你怎么走到半退休这一步，我能理解。问题是你半退休之后的日子实在太无聊了。 所以我看着来气，就想说你几句。</p></blockquote>
+<p>自己明明过得挺开心，却被人一句太无聊全盘否定，当然会有点火大。 可我又有点得意。</p>
+<p>别人觉得没意思的事，我却能从中找到乐子。我觉得这多少说明我有点品味，有好奇心，也有本事、技巧、感受力和见识。</p>
+<p>比如我从上初中那会儿起，就对动画完全提不起兴趣了。 我很爱看真人演的电视剧，可二次元动画就是看不出有什么趣。 现在喜欢动画的大人也不少。说实话，我以前还有点瞧不起他们，心想，“那么幼稚、那么无聊的东西，居然也有人喜欢……”</p>
+<p>可跟小学时爱看动画的我相比，我实打实地少了 1 个爱好。 一边嫌人家喜欢的东西无聊，一边觉得其实是自己可惜，已经没法从里面找到乐子了。 说到底，是我少了那份感受力。</p>
+<p>我的半退休生活，也就是去旁听庭审，然后窝在家里闷头写上 2 小时左右，把听到的东西记下来。 照你说的，这东西太无聊，挨批也正常，基本也没人会羡慕。</p>
+<p>这种日子，一般人过 3 天就烦了，我却已经过了整整半年。 我是真觉得太好玩了，也很认真地想一辈子这么过下去。</p>
+<p>自己觉得很棒的事，得不到多少人的共鸣，确实有点遗憾。 不过，我和大家对这件事的兴致差得越远，也越可以说，我挺有本事从看似没什么可玩的东西里找出乐子。</p>
+<p>我这半退休生活肯定拍不出什么能在 Instagram 上吸引人的照片，也挺无聊的。有兴趣的朋友就接着看吧。</p></div>
+</article>
+<article class="book-section" id="entry-2812">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.3</span> · <time datetime="2018-10-13">2018-10-13</time> · 提前半退休</p>
+    <h3>为什么别人的建议很难当参考</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2812.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>离职前，我写过这么一篇博客。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2472.html">带薪假该怎么休？</a></p>
+<p>当时我写，要是把带薪假全用完，就能提前大约6周开始事实上的半退休，不过我大概只会休1到3周。 很多人的反应是，“你应该全休完。”</p>
+<p>带薪假是你的权利、反正都要走了不用管、态度强硬一点，等等。 一条条都很有道理。</p>
+<p>可我当时就在想。 真换成你自己，你能这么硬气地坚持到底吗？</p>
+<p>我又没被谁刻意刁难。 跟周围的人关系也还不错。 工作很辛苦，可我也没病重到不能上班的程度。 我要是早早开始休假，少一个人的活儿，自然得摊到别人头上。 领导和同事当然也希望我能多干一天是一天。 就算是到了退休年龄的人，也很少会在离职前把带薪假一次休光。</p>
+<p>这种情况下，有多少人能说“我会把带薪假全部休完”，对方一为难，还能坚持说“这是我的权利”？ 给我出主意的人里，恐怕也未必人人都能说得那么干脆。</p>
+<p>所以别人的建议，我还真提不起劲拿来做参考……</p>
+<p>也不知道为什么，事情一落到别人身上，大家就冷静得很，开口就是硬邦邦的大道理，逻辑还特别严密。</p>
+<ul><li>碰上黑心公司，立刻辞职。</li></ul>
+<ul><li>聚餐喝酒一概不去。</li></ul>
+<ul><li>不管别人怎么说，带薪假全部休完。</li></ul>
+<ul><li>一分钟都别加班，到点立刻走。</li></ul>
+<p>道理是这么个道理。 可话又说回来…… 真能这么干吗？</p>
+<p>是不是只顾着给别人讲理想，轮到自己就另说了？ 再说，你自己遇上同样的情况，真这么做过吗？</p>
+<p>至少在现实里，我没怎么见过有人那么强硬地坚持自己的意见。 说到底，大家都是让一步、找个双方能接受的办法，再多少配合一下，日子就这么过。</p>
+<p>尤其是网上那些硬气过头的建议，我觉得不能全盘照收。 我自己大概也写过一些有点偏激的话，这点得反省。</p></div>
+</article>
+<article class="book-section" id="entry-2826">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.4</span> · <time datetime="2018-10-20">2018-10-20</time> · 提前半退休</p>
+    <h3>一把年纪的大叔还到处玩，很丢人吗？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2826.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>半退休以来，我一直在痛痛快快地玩。</p>
+<p>一周休 6 天，喜欢做什么就做什么。我还到处跑，慢慢逛札幌。 这 7 个月也出门旅行了不少次，去了札幌、德山、萩、首尔、大阪、名古屋、小樽和浦河。 这阵子我在推特上连发了好多条，正在东京玩得开心。</p>
+<p>一个 33 岁的男人，没怎么正经上班，整天在玩。 也许有人会皱着眉头说：“都一把年纪的大叔了，还到处玩，多丢人。”</p>
+<p>说实话，我完全听不懂这话，也想不明白他们怎么会这么想。 脑子到底是怎么转的，才能得出丢人这个结论？</p>
+<p>我的想法正好相反。 一把年纪了还不会玩，那才丢人。</p>
+<p>都一把年纪了，走上社会也已经有些年头。</p>
+<p>多少有时间攒钱吧。 也有机会跟人建立关系吧。 该长见识的事，也经历过不少吧。 自己擅长什么、不擅长什么，平时喜欢什么，也该渐渐摸清楚了吧。 也有机会问问自己，到底看重什么。</p>
+<p>有这些积累，本来有的是机会去试去改，让自己活得好一点。</p>
+<p>可要是到了今天，你还是不情不愿地去上班，日子全靠忍，生活里连一点玩的余地都没有…… 那说明你一直没认真想过自己这辈子要怎么过，也没为此行动。</p>
+<p>一把年纪还没得玩，是自己一直懒懒散散过日子的结果，这才丢人。</p></div>
+</article>
+<article class="book-section" id="entry-2830">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.5</span> · <time datetime="2018-10-23">2018-10-23</time> · 提前半退休</p>
+    <h3>连我这种废柴都能过得挺开心，能让你知道这点我就很荣幸</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2830.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>正如前几天在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2817.html">关于回复评论</a>里说的，看着有恶意的评论，我就看过不回。结果一点消停的迹象都没有，哈哈。 甚至觉得比之前更厉害了。</p>
+<p>比起其他写半退休博客的人，我这儿的攻击性评论明显更多，评论区也更乱。 我觉得是我自己有做得不好的地方。</p>
+<p>博客写得无聊，前后矛盾，逻辑也乱七八糟。 半退休的日子过得也没劲，看着一点都不好玩。 工作干不好，没朋友，连一次都没跟女生约会过，整个人也没什么魅力。 就这些事，人家给我提建议，我还死犟，一句也听不进去。</p>
+<p>心里虽然想着，至于说成这样吗…… 可我也懂为什么会被骂成废柴。 不甘心也得认。</p>
+<p>现实里倒没骂得这么狠，不过我也经常听到别人说：“你要是那样做就好了。”我常觉得，我做的事果然没人理解啊……</p>
+<p>很遗憾，我大概确实是个废柴，这事八九不离十了。 估计很多人都没意见。</p>
+<p>不过有一句话，我得实打实地说出来。 半退休以后，至少和上班那阵子比，我每天确实开心太多了。</p>
+<p>也许就像别人说的，我潜意识里确实有逞强、替自己找理由的成分。 可就算把这些全扣掉，半退休也实实在在地让我的生活好了很多。</p>
+<p>如果你也有各种事情不顺，正为此烦恼，我想对你说几句。</p>
+<p>像我这种废柴，自己觉得满意，也能把日子过得挺开心。 那家伙都行，我是不是也能行？你会不会有一点这样的感觉？</p>
+<p>怎么过才开心，是不是非得半退休，我也不知道。 每个人的能力、想法和性格都不同，得自己琢磨怎么走。 但看看我，会不会觉得门槛低了一点？</p>
+<p>这和我写博客的初衷有点偏了，不过要是你从这个角度读出了点什么，我会很荣幸。</p></div>
+</article>
+<article class="book-section" id="entry-3017">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.6</span> · <time datetime="2019-03-06">2019-03-06</time> · 提前半退休</p>
+    <h3>半退休后，我为什么还能和爸妈相处得这么好</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3017.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>上周六回了老家，这几天一直跟爸妈待在一起。说实话，住得特别自在。 我没怎么一个人闷在房间里看电视、玩电脑。 平时就在客厅跟爸妈聊聊天，或者一起出去买东西。</p>
+<p>他们也没念叨我，没表现出什么担心。 跟我还在上班时差不多，该怎么相处还怎么相处。 刚半退休那会儿，我有时还觉得有点别扭，现在已经处得很好了。</p>
+<p>我琢磨了一下原因。</p>
+<p class="subhead"><strong>■ 爸妈没那么看重工作</strong></p>
+<p>这一点我挺走运，我爸妈都不是满脑子只有工作的人。 我爸60岁到龄退休，我妈50岁就辞职了，现在的日子看起来过得挺开心。 他俩有时一起出去散步，有时各忙各的爱好。 他们好像一点也不觉得继续上班会更好。 所以，他们从不教训我说，你就该去找个班上。</p>
+<p class="subhead"><strong>■ 他们本来就没对我抱太高的期望</strong></p>
+<p>我从小就是个爱由着性子来的混账儿子，爸妈本来就没对我抱太高的期望。 去横滨上大学还算正常，到了找工作的时候，我也不知道怎么想的，突然就跑福冈去了，别人根本摸不着头脑。 后来辞职、半退休，在他们看来不过是我又干了一件让人摸不着头脑的事。 他们大概就想，“他非想这么干，那也没辙啊。”</p>
+<p class="subhead"><strong>■ 我早就说过自己想半退休</strong></p>
+<p>辞职这事，我并不是突然跟他们说的。 我干不好工作、难受得不得不停职休养、以后想半退休，这些事每次回老家时都会聊上几句。 所以他们也没太意外。我在 LINE 上告诉他们我要辞职，聊了大概3个来回，他们就回了句“行吧，自己过得开心就好”，没多说什么。</p>
+<p class="subhead"><strong>■ 我跟他们说清楚了，钱的事不用太担心</strong></p>
+<p>孩子再怎么不喜欢上班，按一般人的想法，30岁出头就几乎不工作了，父母总归会担心他靠什么过日子。 这事我跟爸妈交代过，把手头有多少资产、收入从哪儿来都告诉了他们，也解释了为什么没什么大问题。 他们知道我做事一向有板有眼，所以看起来没怎么为我的钱操心。</p>
+<p class="subhead"><strong>■ 别看我这样，其实还挺孝顺的</strong></p>
+<p>别看我这样，我也会用自己的方式孝顺爸妈。 他们不大懂网络，便宜的 SIM 卡从设置到后续有问题，都是我来帮忙。 有弄不懂的地方，我会给他们写一份操作说明，网上拍卖也帮他们代办。 尤其是拍卖，他们一星期会找我2到3次。我都马上帮他们办，自己都觉得挺尽心的。</p>
+<p>能碰上这样性格的爸妈，我确实走运。 我想，现在能相处得这么好，也是因为我早早就跟他们说了自己想半退休，也让他们明白钱的事没多少可担心的。</p>
+<p>当然，他们也没高兴到举双手赞成。对我这事，他们肯定也有不少失望和不满意的地方。 我还是想在力所能及的范围内继续孝顺他们，也继续过这种家人能理解的半退休生活。</p></div>
+</article>
+<article class="book-section" id="entry-3013">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.7</span> · <time datetime="2019-03-12">2019-03-12</time> · 提前半退休</p>
+    <h3>半退休满 1 年，我现在的感受</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3013.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今天是 3 月 12 日。 整整 1 年前的今天，我开始休剩下的带薪假，实际上已经过上了半退休生活。这一天我忘不了。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2583.html">最后一天班上完，半退休生活开始了</a></p>
+<p>一晃 1 年过去了。 我想把现在的真实感受记下来。</p>
+<p>感触最深的是，工作带来的压力终于能由自己控制了，光是这一点就让我很幸福。</p>
+<p>上班那 10 年，我最受不了的就是那种压力，陷进去像掉进泥潭，根本看不见出口。</p>
+<p>碰上有什么大事悬而未决，下班了还在担心，别的事都干不进去。 这种事也不一定熬一熬就能解决，像掉进了蚁狮挖的坑，怎么都爬不出来。 即使眼下没陷进去，也说不准什么时候又来一次。 心里总有个角落在害怕。</p>
+<p>现在我可以自己挑按天接的零工，那些一看就要命的活带来的压力，我可以彻底挡在外头。</p>
+<p>现在的压力，大半就是从前一天晚上到下班，一直觉得“啊，好烦，真不想去啊”。 最糟也不过是打零工时出了点岔子，或者挨了骂，慌那么一小会儿。 怎么着 1.5 天就结束了，陷不进那个坑。</p>
+<p>这种笃定的安心感，实在太难得了。</p>
+<p>半退休 1 年，好的坏的姑且不论，日子是慢慢稳定下来了。 刚半退休时的成就感、移居札幌的兴奋劲儿，还有对社畜的优越感，都在一点点消退。</p>
+<p>不过，“啊，不用上班真是太爽了”这种感觉，基本没褪色。 早上刚醒、晚上睡前，再加上在健身俱乐部悠闲待着的时候，一天大概要这么想上 10 回。 有了这种心情，连普普通通的日子都好过了 5 成左右。</p>
+<p>所以真要排个先后，有压力但有得玩，远远比不上没压力地过日常。</p>
+<p>怎么说都好，最重要的是先让自己处在一个绝对安全的位置。 站稳了，乐子以后多得是。</p>
+<p>半退休满 1 年，我丝毫没有闲到想去上班的意思，还在慢慢享受这份幸福。</p></div>
+</article>
+<article class="book-section" id="entry-3243">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.8</span> · <time datetime="2019-10-04">2019-10-04</time> · 提前半退休</p>
+    <h3>半退休后过得孤独又懒散，会有什么坏处吗？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3243.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>半退休以后，跟上班时比，我过得更孤独，也更懒散了。</p>
+<p>跟人面对面说话，也就是在健身俱乐部或打工时随口聊两句。除此之外，大概一周跟女朋友打 1 次电话，偶尔通过博客约人见一面。一整天没跟任何人说过一句话，这种日子也很常见。</p>
+<p>我的作息倒没昼夜颠倒，也有运动的习惯，不过日子明显过得懒散多了。动脑子的机会少了一大截，也几乎不用想什么难事。有时早上在被窝里赖很久，有时白天漫无目的地上网，发着呆就过去了。</p>
+<p>这样孤独又懒散的日子过了 1 年半，有没有带来什么坏处，或者已经冒出了什么苗头？下面只是我对自己的观察，想试着捋一捋。</p>
+<p>我首先想到的是，会不会越来越不会聊天、不会跟人打交道。但这方面我没什么感觉。</p>
+<p>可能是我本来就在最底层，已经没地方可往下掉了。偶尔有机会跟人说话，我也能正常聊，没觉得比以前更不会沟通。</p>
+<p>再说认知能力。日子过得又孤独又懒散，脑子好像会慢慢退化，人也会变傻。不过我毕竟才 30 多岁，刚到这个年纪的中段，目前好像没什么明显变化。</p>
+<p>大概也就是觉得注意力差了一点。重要的事没忘过，也没遇到过想不起来或理解不了什么事的情况。</p>
+<p>不过，这么一直过下去，感觉可能要糟。写写博客、看看书、琢磨怎么省钱、学学韩语，能多一点动脑子的机会，我还是想有意识地往生活里加一点。</p>
+<p>前面这 2 项我都不太担心。我最担心的是，自己的想法会跟现实生活脱节。</p>
+<p>比如以前上班时，我也会看气氛，陪大家一起加班，忍着不请带薪假，或者硬着头皮去参加不想去的酒局。我已经算是比较随性的人了，可还是会遇到觉得“这回最好还是配合一下”的时候，也能理解处境跟我差不多的人。</p>
+<p>半退休以后，这种场合一个都没了。我就渐渐忘了当初是什么感觉，开始想：“自己的活儿干完了就赶紧走啊。真有人说你，你反驳回去不就行了？”想法就这么慢慢偏了。上班时也会想偏，但有时自己真碰到不好意思先走的场面，或者看到、听到别人遇上类似的事，想法还能拉回来。说得太极端，周围的人也会躲着你，这也给了我反省的机会。可现在就很难有这种纠偏的机会。</p>
+<p>光是理解不了为什么要陪着别人加班，还算小事。可想法走偏了，又没机会拉回来，最后认死理，跟现实脱节得太厉害，我觉得就有点危险了。上网想说什么就说什么，把反对意见屏蔽掉，再找些想法一样的人来往，这些想法就会越变越极端。再说，人就算变得有点怪，日子也照样过得下去。</p>
+<p>跟现实越走越远，到头来可能就成了网络右翼那样想法极端的人，或者成了在路上恶意别车的人。1 年半当然还不至于到这一步，可这样的环境要是持续 20 年、30 年，足够把一个人变得不太正常了。</p>
+<p>像前面说的，我已经碰到过觉得自己想法有点偏的时候。我得记住自己待在一个容易出问题的环境里，多留意周围的人是怎么想的，发现自己偏了，就及时往回拉一拉。</p></div>
+</article>
+<article class="book-section" id="entry-3264">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.9</span> · <time datetime="2019-10-24">2019-10-24</time> · 工作与职场</p>
+    <h3>上班说我不行，不上班也不行，稍微干一点还是不行……</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3264.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我还在职的时候，活干得一塌糊涂，收到过这样的批评。</p>
+<blockquote><p>赶紧辞职吧。 还说什么“这个月又把工资给抢到手了”，你个卑鄙小人。</p></blockquote>
+<p>后来我辞职没了工作，又收到这样的批评。</p>
+<blockquote><p>连你爸妈大概都在叹气，怎么就 Kim 一个养成了失败品。 再这样下去，你对这个社会毫无用处。 赶紧去上班吧。</p></blockquote>
+<p>再后来，我开始每周干 1 天左右，收到的批评又变了。</p>
+<blockquote><p>现在说也晚了，可你当初还是不辞职比较好吧，苦笑。 都有这么多资产了，辞职还没满半年就出来干活？ 再多玩一阵子再干也不迟啊～</p></blockquote>
+<p>全职干不好，说我是偷工资的。 辞职不当工资小偷了，又说社会不需要我。 在我做得到的范围内，稍微给社会出点力，又说我挣那么低的时薪，真是个傻子。</p>
+<p>那我到底该怎么办啊？？？</p>
+<p>我常听人说：“四处讨好别人，自己又不开心，何必呢。” 说得好像讨好所有人很容易似的…… 可我照别人说的做，到头来还是挨批，看来我连讨好人都做不到。</p>
+<p>大概像我这种工作都做不好的废物，做什么都不行吧。</p>
+<p>以后我就按自己想的去做，有什么话想说就说！</p></div>
+</article>
+<article class="book-section" id="entry-3537">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.10</span> · <time datetime="2020-07-15">2020-07-15</time> · 提前半退休</p>
+    <h3>为什么聊到半退休，我们总聊不到一块儿？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3537.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我以前写过，有次回老家见了几个老朋友，聊天时总觉得有点对不上话，彼此也不太能理解对方。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3433.html">和渐渐疏远的老朋友时隔 5 年再见</a></p>
+<p>现在回过头琢磨，我想，会不会是因为我们想把日子过得更好的办法，正好差了 180 度？</p>
+<p>互相聊起近况时，他们问我：“这样过有意思吗？”还有：“你到底有什么目标？”</p>
+<p>我听他们说起工作和带孩子，心想：“哇……听着就够辛苦的……”所以我问得更多的是：“你不累吗？”“这不难受吗？”</p>
+<p>我们会这么问，是因为路数从根上就不一样。老朋友们看重进攻，我看重防守。</p>
+<p>最终目标倒是一样，都是想把日子过好。 不过老朋友们摆的阵型是冲着进球去的。为了多遇到些开心的事，哪怕丢几分、吃点苦，也有心理准备。 我这边就把防线扎得严严实实，头一件事就是别丢球。</p>
+<p>我觉得，只要不丢球，就肯定输不了，踢着踢着总能进 1 到 2 个。 回头看以前踢成什么样，防线一崩，准没好事。 所以我先稳住防守，把比赛踢起来，等到没有丢球风险的时候，再转守为攻。</p>
+<p>基本战术就这么不一样。 这种时候，想把话聊到一块儿，得先把各自的立场说清楚：“你看重进攻，我看重防守。” 这话不说开，很难聊出什么来。</p>
+<p>当然，也可以问，有必要这么认真地聊吗？ 可难得大家都腾出了时间，聊半天都不在一个频道上，也没什么意思。</p>
+<p>下次要是还有机会，遇上过日子路数和我不一样的人，我想先说说自己的基本战术。</p></div>
+</article>
+<article class="book-section" id="entry-4187">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.11</span> · <time datetime="2022-03-14">2022-03-14</time> · 提前半退休</p>
+    <h3>两种幸福，我都想要</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4187.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>半退休之后，我觉得幸福的时候比以前多了。</p>
+<p>不过半退休带给我的幸福，大多是 <strong>慢慢涌上来的那种</strong> 。</p>
+<p>比如，早上想睡到几点就睡到几点。 工作日白天去健身房出一身汗，然后泡个澡、蒸个桑拿，浑身舒坦。 以前一想到明天要上班，晚上就发愁。现在心里一点顾虑都没有，躺下就能睡。</p>
+<p>我会由衷地感叹一句，“啊，不用上班真好。” 幸福就这么一点一点浸到身体里。</p>
+<p>还有一种幸福，是 <strong>猛地冲上来的那种</strong> 。</p>
+<p>比起半退休，这种幸福或许更容易在上班时碰到。</p>
+<p>我自己倒没体会过多少…… 可要是费了老大劲的工作终于成了，心里也会喊一声“太好了！”</p>
+<p>这种感觉来得特别快，一下子就冲到顶。 这就是猛地冲上来的幸福。</p>
+<p>一种慢慢涌上来，一种猛地冲上来。 回头看看自己的日子，明显是前一种多。 看体育比赛的时候也会有后一种，就是感觉少了点。</p>
+<p>能有多少幸福当然重要，不过我觉得，两种幸福怎么搭配也很要紧。 我想要的是两种都有的 <strong>混合型幸福</strong> 。</p>
+<p>慢慢涌上来的那种，半退休最拿手，我这边已经够好了。 眼下要琢磨的，是怎么多来几次一下子高兴坏了的时刻。</p>
+<p>我想，还是得多找几件能让自己真正投入的事。 认认真真去做，要是真做成了，那股高兴劲儿一下就上来了。</p>
+<p>眼下，我想一边准备夏天的社会保险劳务士考试，一边好好练力量。</p></div>
+</article>
+<article class="book-section" id="entry-4347">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.12</span> · <time datetime="2022-08-17">2022-08-17</time> · 读者问答</p>
+    <h3>问答：我怎么看低资产 FIRE？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4347.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>收到这样一个问题。</p>
+<blockquote><p>你怎么看最近流行的低资产 FIRE，就是手里只有几百万日元那种？ 我个人觉得，就算只是半退休，也想有个 3,000 万日元左右。可现实中攒到 3,000 万日元挺难的，他们是不是实在熬不住，就下决心辞了？ 看到宣称自己低资产 FIRE 的人几乎天天发推说“FIRE 生活太棒了”，我总感觉他们在拼命说服自己。 即使真撑不下去，他们本来过的就是生活救助标准的日子，好像也没什么问题。不过既然还有劳动能力，我想他们也靠不了生活救助。我挺想看看他们以后会怎么样。</p></blockquote>
+<p>说到手里只有几百万日元的低资产 FIRE，FIRE 和半退休都没有明确的定义，自己说是 FIRE，那就是 FIRE。 非要说一句“你这不算 FIRE”，也太没意思了。叫什么随意。</p>
+<p>DeNA 的山崎康晃那颗拿手球，看着像指叉球或伸卡球。他自己说是二缝线速球，那就是二缝线。 可真让我站上打击区和他对上，我脑子里会想着指叉球或伸卡球的轨迹。</p>
+<p>同样的道理，他们说自己是 FIRE，我没意见。我自己会把他们看成打零工的、劳务派遣员工、无业的人，或者自由职业者。</p>
+<p>如果是靠打零工过日子，那我也会和大多数人一样想：以后怎么办呢？</p>
+<p>就像我以前在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-3642.html">看着上了年纪的人，我想到的事</a>里写的，享受当下很重要。不过，我觉得得先假定自己往后感受快乐的能力不会变，把时间、钱和精力也好好分一些给人生下半场。</p>
+<p>我还有个疑问：这种日子到底稳不稳？</p>
+<p>比如，一个人高中或大学毕业后一直正常上班，到 30 岁时有 500 万日元资产。 从工作年数和资产来看，他应该不是天生特别能省的人，真正狠下心省钱的日子多半也没过多久。 他到底有多能忍，还是个未知数。真能长期把日子过得那么省吗？</p>
+<p>评论里提到的那些人为什么辞职、当时是什么心态，我也不清楚。我自己是这么看的。</p></div>
+</article>
+<article class="book-section" id="entry-4556">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.13</span> · <time datetime="2023-03-12">2023-03-12</time> · 提前半退休</p>
+    <h3>半退休5周年，我现在的感受</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4556.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p class="subhead"><strong>3月12日</strong></p>
+<p>这是我实现半退休的日子，忘不了。 今天满5周年了。</p>
+<p>每年的这一天，我都会写下当时的感受，算是给自己做个定点观察。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3013.html">半退休1周年，我那时的感受</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3414.html">半退休2周年，我那时的感受</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3801.html">半退休3周年，我那时的感受</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4185.html">半退休4周年，我那时的感受</a></p>
+<p>到了5周年，我现在的感受是 <strong>维持现状</strong> 。</p>
+<p>维持现状听起来可能不怎么样。 可我慢慢发现，半退休能维持现状其实挺不容易，甚至可以说是一种进步。</p>
+<p>去年出现了从 FIRE 毕业的说法，据说有人因为心态或者经济上的原因，结束了自己的 FIRE 生活。 过了几个月、几年的 FIRE 或半退休生活之后，有的人闲得发慌，有的人原定的收支计划开始乱了，慢慢怀疑自己要不要继续这样过。这种事好像还挺常见。</p>
+<p>不过，这5年我一直这么过，也没觉得哪里不对劲。 我大概确实适合半退休，当初的资金计划也没做得太勉强。</p>
+<p>而且，这几年也不是光靠我适应没工作的日子、手里有点钱就撑下来的。 过去5年，我经历了这些事。</p>
+<ul><li>第1年，移居札幌。</li></ul>
+<ul><li>第2年，交了女朋友。</li></ul>
+<ul><li>第3年，定了一个让支出超过收入的计划，开始多花一点钱。</li></ul>
+<ul><li>第4年，移居仙台。</li></ul>
+<ul><li>第5年，通过社会保险劳务士考试。</li></ul>
+<p>我按自己的方式给生活找点事做，想着让日子有些变化，也过得好一点。 要是一直留在福冈，日子照旧过，我想自己大概也维持不了现状。</p>
+<p>第6年，我还是奔着维持现状这个大目标去。光靠能适应没工作的日子和手头那点钱还不够，我也会继续主动给生活找些事做。</p></div>
+</article>
+<article class="book-section" id="entry-4600">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.14</span> · <time datetime="2023-04-24">2023-04-24</time> · 提前半退休</p>
+    <h3>为什么主动半退休这么难</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4600.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>前几天，我写了一篇<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4598.html">聊被动半退休的文章</a>。 这回聊聊另一头，主动半退休。</p>
+<p>所谓主动半退休，就是现在的工作其实没那么糟，可还是想把日子过得更有意思，所以选择半退休。 被动半退休的出发点就不一样，是想躲开一份讨厌得要死的工作。</p>
+<p>我觉得半退休老挨批评，是因为大家一提半退休，想到的就是主动半退休，而且觉得这事很难办成。 以前确实有不少人试过，结果没过好，难免会有人说这条路走不通。 这种批评倒也不全错。</p>
+<p>那主动半退休为什么这么难？</p>
+<p>我觉得，如果你没那么讨厌上班，光是上班族的生活，就已经可以过得挺开心了。</p>
+<p>上班是占了大把时间，可自由时间也没少到哪儿去。 傍晚 6 点左右下班，离睡觉大概还有 6 个小时。 看 1 部电影、看 1 场球，都绰绰有余。 也能约人吃饭，去健身房，逛街，或者看场现场演出。</p>
+<p>一周有 2 天休息，能腾出整块时间做自己喜欢的事。 黄金周、盂兰盆节、新年，有时能放 1 周左右的假，出国都行。 还有带薪假，花在爱好上的时间也能给足。</p>
+<p>手上有这么多空闲时间，还是找不到足够的乐趣，问题恐怕得从自己身上找吧？ 要是自己就不太会找乐子，缺点好奇心、感受力或者行动力，没了工作，多出再多空闲时间，怕也就那么回事…… 手头能花的钱还少了，没准比上班时更没意思。</p>
+<p>话虽如此，正常上班确实有些事不容易做。 比如想拿出几个月专门做一件事，或者搬到自己喜欢的地方住。</p>
+<p>可乐趣没法像存款那样攒起来。</p>
+<p>比如花半年环游世界，玩得再开心，旅程一结束，还是得再找点别的事做。 光是回味“那趟环球旅行可真开心啊”，也没法让接下来 1 年一直过得开心。</p>
+<p>非得半退休才能做的事，意外地少。就算有，很多也只需要 1 年左右就能做完。</p>
+<p>要是觉得得一直有乐子，主动半退休才算值，那这门槛还真不低。</p></div>
+</article>
+<article class="book-section" id="entry-4936">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.15</span> · <time datetime="2024-03-08">2024-03-08</time> · 提前半退休</p>
+    <h3>迫不得已选半退休，还有别的路吗？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4936.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4933.html">前几天的文章</a>里公开征集过意见，想看看迫不得已选择半退休的人还有没有别的路。</p>
+<p>我问了，觉得自己实在干不好一份正经工作的人，除了半退休，还有没有什么好办法。结果没收到有用的建议。</p>
+<p>所以我的结论是，迫不得已选半退休，没别的办法能替代。</p>
+<p>要是不半退休，干不好工作的人还能怎么办？批评倒是有，具体办法却没人拿出来。这话说得太不负责任了。</p>
+<p>你单位要是有个干不好工作的人，你也嫌麻烦吧？话说了他听不懂，他又没弄明白就动手，当然会出问题。到头来，包括你在内，周围的人都得给他擦屁股。</p>
+<p>同事和客户都被拖累。当事人心里清楚得很，知道自己在给人添麻烦，也一样难受得要命。谁都没好日子过。</p>
+<p>我就是这样一次次搞砸，才想到半退休是个现实又稳妥的选择。说到底，我也就这一条路。对我自己、对身边的人，这都是最凑合得过去的办法。</p>
+<p>我能过下去，也靠收入再分配，听几句冷嘲热讽，我可以接受。可连个别的办法都拿不出来，就说迫不得已选半退休也不行，这合适吗？</p></div>
+</article>
+<article class="book-section" id="entry-5260">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.16</span> · <time datetime="2025-01-19">2025-01-19</time> · 提前半退休</p>
+    <h3>看来大家还是没明白什么叫消极半退休</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5260.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-5258.html">大阪探访记⑬</a>里写了移居大阪后的日常，有人这么批评我。</p>
+<blockquote><p>特地辞职搬过去，搞了半天就是到处吃东西？ 你这人生可真没意思。</p></blockquote>
+<p>看来还是有人没明白什么是消极半退休，我也深感自己没把这事讲清楚。</p>
+<p>我的半退休生活确实没什么吸引力。 我自己也知道，离过得有意思还差得远。 要是博客读起来像在炫耀日子过得多充实，那是我没说清楚。</p>
+<p>我过的，本来就是消极半退休。</p>
+<p>辞掉那份我一直在最底层摸爬滚打的工作。 目标就是彻底摆脱工作给我带来压力的可能，而且不再回到那种处境。 我就是出于这么消极的理由才半退休的。</p>
+<p>我哪是特地辞职，我是想从最底层逃出去，除了辞职没别的办法。 辞职后的日子没什么刺激的，这确实，不过我的目的已经达到了。</p>
+<p>如果有人说，你好不容易辞了职，压力却比上班时还大，那我接受。这才批评到了消极半退休本身。 至于日子有没有吸引力，跟这事没关系。 拿这个来批评消极半退休，批不到点上。</p>
+<p>打个比方，一所离岛高中靠 21 世纪名额第一次打进春季甲子园，有人却在场边起哄，笑他们被大阪桐荫打得落花流水。 能赢当然最好，可对他们来说，最重要的是能在甲子园放开手脚打一场。 也用不着非要求他们打赢大阪桐荫吧……</p>
+<p>对能正常上班的人来说，这大概是个无聊又没什么意义的话题。 要是你能明白，我说的消极半退休，目标低得多，那就好了。</p></div>
+</article>
+<article class="book-section" id="entry-5682">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.17</span> · <time datetime="2026-03-12">2026-03-12</time> · 提前半退休</p>
+    <h3>半退休8周年，我现在的感受</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5682.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p class="subhead"><strong>3 月 12 日</strong></p>
+<p>这是我实现半退休的日子，我一直记得。 到今天，满8年了。</p>
+<p>每年到了这一天，我都会记下当时的感受，算是给自己做个定点观察。</p>
+<p>这8年，我最大的收获是彻底想清楚了，半退休以后究竟该怎么过。</p>
+<p>可以说，我摸索出了一套金村方法。</p>
+<p>我的半退休生活，最主要的一件事就是移居。 每隔2到4年，就换个地方住，在日本各地转一转。 到了哪儿就去逛名胜、吃好吃的，感受当地的文化。半退休很容易过成一成不变的日子，这么过就总有点新鲜感。</p>
+<p>日常生活里，我会尽量把日程排满。 现在尽量用神秘顾客调查 MS 和兼职把时间填上。 除此之外，我也会去健身、读书、在城里到处走走，尽量少些无所事事的时间。 这样就不会每天稀里糊涂地过，到头来觉得什么也没留下。 我尽量让自己积累的经历，别比上班的时候少。</p>
+<p>钱这方面，我会好好赚，也好好花。 当然，还是在半退休这个框架里，做的事也以不给自己添压力为限，不过赚多了，我也会多花一点。 这几年我有意把省钱的习惯放松了些。收入比预算多，我就愿意主动把多赚的钱拿出来花，慢慢成了个良性循环。 能这么做，前提是有投资在底下托着。</p>
+<p>有了这套金村方法，我用不着再看理财书，也有底气听完反对意见就让它过去。</p>
+<p>照这个办法，我知道自己能过上什么样的日子。 10年后、20年后是什么样，也看得清清楚楚，应该过得不赖。</p>
+<p>当然还得做些小调整，不过摸索了8年，我总算有了一套自己能一直坚持的过法。</p></div>
+</article>
+<article class="book-section" id="entry-5884">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.18</span> · <time datetime="2026-09-28">2026-09-28</time> · 日常日记</p>
+    <h3>没有朋友，日子会过成什么样？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5884.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我经常说，我没有朋友。</p>
+<p>有一阵子，我还以为写博客让我多认识了几个人。 结果这点来往也基本没了。</p>
+<p>这都跟我这个人有没有吸引力、脾气怎么样、会不会跟人打交道有关。也算是自作自受吧。</p>
+<p class="subhead"><strong>跟人的来往少到这个地步，会怎么样呢？</strong></p>
+<p>好事也好，坏事也罢，出人意料的事基本都不会发生。</p>
+<p>我看小说什么的，经常看到人与人来往就会生出各种各样的事。</p>
+<p>有了新经历，听到新消息，找到新爱好，有了工作的机会，或者又认识了别的人。</p>
+<p>我没有那样的小圈子，事情也不会在圈子里这样一桩接一桩地发生。 不管是消息还是工作机会，只有对外公开的那些才会传到我这儿。</p>
+<p>这也有好处。传销、宗教拉人、不靠谱的投资之类的事，都不会自己找上门来。 我不用担心被骗，也不用担心白耗时间和精力。</p>
+<p>可机会也少得可怜。 我也得承认，自己能遇到的可能性少了很多。</p>
+<p>只要我不主动去做，基本就别指望天上掉馅饼。 我每年都会列一张 <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5612.html">今年要做的100件事</a> 清单。大概这就是我的上限吧，再往外也没什么了。</p>
+<p>我得记住，没朋友有没朋友的坏处。我要是不比别人更主动些，到最后可能什么都没了。</p></div>
+</article></section><section class="thematic-part" id="part-4-2"><h2>第二章 · 轻劳动实验：不背责任的零工与意外上电视</h2><div class="part-bridge prose"><p>半退休的精髓在于把劳动变成随时可退出的可选项。呼叫中心短期工、活动日结与意外登上电视节目，构成了他离职后最鲜活的社会连接。</p></div>
+<article class="book-section" id="entry-2719">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.19</span> · <time datetime="2018-07-18">2018-07-18</time> · 副业与轻劳动</p>
+    <h3>我去参加了劳务派遣公司的说明会和登记</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2719.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>前几天，我接了个按天算的兼职，去拆活动场地。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2713.html">干完那次日结兼职的感想</a></p>
+<p>能挑自己方便的日子，也没被什么凶巴巴的人骂，干下来倒还行…… 可一去就要被拴很久，还可能受伤，我觉得算不上什么好活。</p>
+<p>于是我又去找下一份活了。 这回打算找一家有日结单子的劳务派遣公司登记。</p>
+<p>从招聘网站报了名，就收到一封通知我去参加说明会和登记的邮件。 第二天上午还有空位，我就约了那个时间过去。</p>
+<p>会场在一栋商住混用楼的一个房间里。 来的人大概是这么些：</p>
+<ul><li>1个45岁上下、染着浅棕色头发的大叔</li></ul>
+<ul><li>3个看着像男大学生、打扮有点浮夸的小伙子</li></ul>
+<ul><li>3个40岁左右的大姐</li></ul>
+<p>先看说明 DVD，然后填登记表，最后面试。</p>
+<p>DVD 从头讲了一遍怎么登记、干活时得注意什么，以及怎么在专用网站上报名、完工、申请发工资等等。</p>
+<p>活分两种，干一次的临时活和长期接着干的固定活。 我当然是冲着临时活来的，不过看了 DVD 才知道，能接这种活的只有下面几类人：</p>
+<p>1．60岁及以上的人</p>
+<p>2．不适用雇用保险的学生</p>
+<p>3．靠本职工作每年收入达到500 万日元的人</p>
+<p>4．靠共同生活的配偶等家庭成员的收入维持生计，且家庭年收入达到500 万日元的人</p>
+<p>说白了，我不符合条件。 不过我爸妈的收入加起来有500 万日元以上，还会把股票的股东福利给我，某种意义上也算家里有接济。 虽然有点牵强，我还是把自己算进第4条，决定登记。</p>
+<p>接活的流程是，最晚前一天在专用网站上报名，派遣公司协调好、确定由你去干之后，就会联系你。 当天直接去用工单位，按负责人说的干，最后请对方签个字就算完工。 活好像什么都有，从办公室事务到体力活都能接到。</p>
+<p>工资可以选日结或者月结。 选日结的话，用的银行不在指定名单上就要扣转账手续费，所以我先选了月结。</p>
+<p>看完 DVD 就填登记表。 除了姓名、地址、联系方式、紧急联系人、银行账户这些信息，还要勾选确认注意事项，选一项前面说的临时工作资格。</p>
+<p>填完以后，按顺序叫名字去面试。 负责面试的是个稍胖的女士，看起来跟我差不多大。</p>
+<p>一听面试，我还有点紧张。结果她看了看材料有没有缺漏，复印了一下身份证件，大约5分钟就结束了。 连简历都没要，也没追问我符不符合接临时活的条件。</p>
+<p>整场下来，不到1小时就结束了。 接下来大概就是一句，去专用网站上报名吧。</p>
+<p>到家后，我马上上网站搜了搜有什么活。 每天都有好几个单子。</p>
+<p>我先搜了下周前半段。 搜到了搬家、分拣、垃圾清运，还有做盒饭，盒饭那边还有夜班。 我本来想试试办公室的数据录入之类的活，哪有那么巧。</p>
+<p>分拣或做盒饭我倒挺想去，可有的地方太远，有的工时太短，估计挣不到多少。 我就报名试试日薪7000日元的垃圾清运。</p>
+<p>到底能不能捞到这个活？ 真接到了，我又干不干得下来？</p>
+<p>回头再跟大家汇报。</p></div>
+</article>
+<article class="book-section" id="entry-2874">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.20</span> · <time datetime="2018-11-28">2018-11-28</time> · 副业与轻劳动</p>
+    <h3>我去做了一天手游测试兼职</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2874.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我在之前登记过的派遣公司接了一单手游测试兼职，回来跟大家说说。</p>
+<p>我已经 10 多年没玩过游戏了，手游更是一次都没碰过，不过我倒不讨厌游戏。 当时想的是，能打游戏还有钱拿，这不是挺好吗？ 心里也有点犯嘀咕，毕竟是工作，哪会那么轻松。</p>
+<p class="subhead"><strong>■基本情况</strong></p>
+<p>从 10 点干到 18 点。 时薪 1050 日元。 休息 1 小时，1050 日元 × 实干 7 小时＝日薪 7350 日元。</p>
+<p class="subhead"><strong>■来的人</strong></p>
+<p>到了集合地点，除了我还有 3 个人。</p>
+<p>一位大概 50 多岁的男士，瘦瘦高高的，戴眼镜，皮肤挺白。 另外 2 位是 20 多岁的一男一女，看着像是喜欢亚文化的。也不知道是不是一对。</p>
+<p>不过这几位只是和我同一家派遣公司、第一次来干这活儿的人。 到了现场才发现人多得很，有干过的，有别家派遣公司来的，还有些看着像是那家公司雇来做一段时间的。 我估摸着得有 200 人。</p>
+<p>男女比例是 8 比 2，男的多。 大半是 20 多岁和 30 多岁的人。 一眼望过去，不少人一看就是游戏宅，我大概跟他们聊不到一块儿去。</p>
+<p class="subhead"><strong>■从开工到下班</strong></p>
+<p>10 点有人带我们进会议室，花了大约 30 分钟讲场地怎么用，还有些注意事项。</p>
+<p>讲完就进了工作区。 里面摆着电脑和一大堆手机，几百个人都在玩游戏，时不时互相商量几句。</p>
+<p>有人先带我到座位上，旁边的人递给我一部手机。</p>
+<p>我看了下说明，工作就是确认游戏在某种特定情形下运行得有没有问题。 好像每人都有各自负责的部分。</p>
+<p>我头一回来，他们就让我先玩一会儿，熟悉一下游戏。 一上手发现还挺复杂，没那么容易搞清楚整个游戏是怎么玩的。 也可能因为我以前压根没玩过手游。</p>
+<p>玩了 30 到 40 分钟，组长过来了。 正常玩没那么巧碰上要测的情形，得动一动设置才行。 组长一边给我看屏幕，一边教我怎么弄。</p>
+<p>“按这个按钮啊。” “咦……这是什么？哦，对了。” “然后这样，再这样。” “行，剩下的你顺着往下设置，自己试试。” “有什么不懂的就叫我。”</p>
+<p>我照着他刚才的样子调设置。 可怎么也弄不出要测的情形。 他交代的操作，我也只记住了大概一半。</p>
+<p>组长正跟别人说话，我一直找不到机会问。 再说我完全没搞懂，也有点不好意思开口。</p>
+<p>结果一直到 13 点半午休，我连一项都没测成。</p>
+<p>休息的时候，我真后悔把这活儿想得那么简单。 旁边那些游戏宅一边吃午饭，一边拿自己的手机打游戏。 我这才切身体会到，这活儿得让那些懂游戏、也爱玩游戏的人来干，我这种门外汉跑来干嘛呢……</p>
+<p>别人说的我听不懂，自然也记不住。 手头偏偏有活儿，一点不知道该怎么做，只能干着急。 一直折磨我到 3 月的那些糟心工作回忆，一下子全涌了回来。</p>
+<p>说真的，我开始想干脆就这么溜了。 怪自己以为这活儿轻松，居然还报了 1 天。</p>
+<p>估计我再问也听不懂，把人家问烦了，活儿又一点做不完，到头来还得被问：“哈？你刚才都干什么了？” 到时就一个劲儿说“实在对不起”，想办法混过去吧。 然后把另 1 天的活儿取消掉。 好歹是按天雇人的活儿，这算是唯一的安慰。带着这种心情，我迎来了下午的班。</p>
+<p>午休完再试，还是不行。 我一咬牙，去问组长到底哪里出了问题。</p>
+<p>“啊？哦，原来如此。这么弄不行啊。” “我想想，碰上这种情况的话……” “你稍等一下……” “啊，不对，还是不行……” “哦，那用这个，麻烦你这样，再这样，行吗？” “一开始就该这么弄。” “然后按顺序试试看。”</p>
+<p>原来组长一开始给的设置就不对，照着做当然跑不起来。 我按他新教的办法试了一遍，总算弄出了要测的情形，终于能开工了。</p>
+<p>真做起来倒挺顺。 老实说，有些地方我也不清楚要查多细才算过关，不过没发现什么故障，就算 OK 吧。</p>
+<p>中途有 1 处没弄懂，我问了一下，做得大致像那么回事，手头的活儿也就做完了。 真正做测试花了大概 2 个半小时。</p>
+<p>接着，坐我旁边的大叔教我怎么填测试记录表。 表是 Excel 文件，只要告诉我填什么就行，怎么输入我自己会，但人家连复制粘贴都耐心教了。 我当然没有打断他，就在那儿嗯嗯地听着。 填完记录表，一开始分给我的活儿就全做完了。 离下班还剩大约 1 小时。</p>
+<p>我问组长接下来做什么，他说：“那你也摸摸别的地方，熟悉一下。” 我理解成：“没什么要你干的，随便耗到下班吧。” 有的人最不擅长熬这种时间，我倒正好擅长。 游戏我还没搞懂到能玩出乐趣的地步，就假装在操作，脑子放空，熬完最后 1 小时下班。</p>
+<p class="subhead"><strong>■干完的感想</strong></p>
+<p>中间有一阵真把我吓得不轻，不过干完回头看，这活儿其实还行。</p>
+<p>一干得入神，时间就过得特别快。做过的兼职里，体感上这次下班最快。 这点很加分。</p>
+<p>活儿上了手，量其实不大，我最后 1 小时什么都没做。 可能是游戏宅习惯了专注吧，大家都埋头做自己的，谁也不管旁人。只要干完自己那份活儿就行，这也是个好处。</p>
+<p>这样一天能拿 7000 多日元，挺香的。</p>
+<p>不知道能不能选上，不过我已经报了另 1 天的班，还是想把那天也干完。</p>
+<p>只是这回组长教了我不少，下回说不定就把我当熟手了。 估计直接把我要做的活儿一丢，再来一句“行，交给你了”。 能不能撑过去，我还真有点慌。</p>
+<p>下回要是能撑住，我就认定这是个好活儿，以后有招人的消息就主动报名。 要是不行，我就老老实实赔不是，稀里糊涂把那天混完，这辈子再也不去了。</p></div>
+</article>
+<article class="book-section" id="entry-3188">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.21</span> · <time datetime="2019-08-15">2019-08-15</time> · 副业与轻劳动</p>
+    <h3>日雇零工的时薪，其实给得很公道</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3188.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>大概是我上高中那会儿吧，开始常听到“差距社会”这个说法。</p>
+<p>其中最底层的，就是打日雇零工的人。 我印象里，这些活又累、时薪又低，说是被压榨也不为过。 为了不落到那个地步，我决定多少还是用点功读书。</p>
+<p>哪想得到 15 年后，打日雇零工的居然是我自己，哈哈。</p>
+<p>可真干过才知道，觉得自己会被压榨，完全是误会。 日雇零工的时薪，给得相当公道。</p>
+<p>同样干那么久，拿到的钱确实只有 1/3。 可把难度、自由度、责任这些一起算进去，给这个价挺合适的。</p>
+<p>尤其是责任，差得太远了，两种活都叫工作，我都觉得有点奇怪。</p>
+<p>一般的工作，交到你手上的事就得负责到底。哪怕干不好，也得想办法有个交代。 上班当然有规定时间，但那是说你至少得待到那个点。 手头的活没完，到了点也不能说走就走。</p>
+<p>日雇零工的上班时间，就是字面上的意思。 干到那个点，能做多少做多少。 没干完也不用放在心上，后面的活会有人接。</p>
+<p>有时候现场的活也要加班，不过最多也就 1 小时左右。 更不可能不管你愿不愿意，就叫你明天接着来。</p>
+<p>可以少担这么多责任，活还给你拆得简单了，哪天想干就挑那天，想做什么就挑什么。 那时薪只有 1/3，也挺正常啊。</p>
+<p>当然，也有人是没办法，才勉强做日雇零工。 就业冰河期、黑心企业、职场霸凌，背后可能有各种各样的问题。 有能力、有意愿的人，应该得到支持。</p>
+<p>可对我这种既没本事又没干劲的人来说，日雇零工可是难得的社会基础设施。</p>
+<p>就像我之前在博客里写的那篇 <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2986.html">真不至于禁止日雇派遣吧……</a>，希望别管得太死了。</p></div>
+</article>
+<article class="book-section" id="entry-3383">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.22</span> · <time datetime="2020-02-12">2020-02-12</time> · 副业与轻劳动</p>
+    <h3>呼叫中心固定兼职进展⑤：苦日子来了……还有互加 LINE 的女生后来怎样了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3383.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>呼叫中心的固定兼职有了点变化，跟大家汇报一下。</p>
+<p>前几次说过，打电话的时间连一半都不到，轻松得离谱。 后来这份活儿更好混了。 最夸张的时候，主管说：“名单真的快用完了，今天只在最后 1 小时打电话。”</p>
+<p>实际上连 1 小时都没打满，真打电话也就 30 分钟左右。 上班 9 小时，待命 8 个半小时。 除了听通知和参加名为培训的闲聊，其他时间随便聊天，也没人说你。</p>
+<p>前几天，我跟坐旁边的大姐聊起来，发现都爱看高中棒球。 两个人聊甲子园的往事，一聊就是 3 个小时以上。</p>
+<p>派遣我过去的那家用工单位大概也觉得这么下去不像话。 主管说：“让大家等这么久，真不好意思。现在人手比较宽裕，排了班又想休息或者想晚点来的，跟我说一声，都能调。”委婉的裁员就这么开始了。 可哪有人会主动放弃到手的好处。 大家照常上班，聊得热火朝天。</p>
+<p>到了昨天，星期二。 我去上班时还想着：“好嘞，今天也聊到 19 点！不知道旁边坐谁呢？” 结果主管一开口就是：“之前让大家等那么久，实在抱歉。新名单到了，今天开始有电话打了。” 那天从早到晚都在打电话。 中间有休息，也聊了几句，但 9 小时里有 7 小时以上都在打电话。</p>
+<p>我已经堕落到把只打 30 分钟电话、剩下时间待命当成理所当然了。这下简直是高强度苦役。 时间过得奇慢，下班时嗓子疼，脑袋也疼。 累得够呛。</p>
+<p>我居然还冒出个很不像话的念头：“9 小时的班居然让人干足足 7 小时，也太使唤人了吧。什么黑心公司啊？” 这 1 个月，我跟普通人的标准已经差得太远。剩下 1 个月就当复健，重新习惯正常上班吧。其实这么干也相当轻松。</p>
+<p>再说另一件事。 就是那个问我要 LINE 的女生。</p>
+<p>之后的 3 次班里，有 2 次没排到一起，剩下 1 次又坐得远，也就打了个招呼。 她倒是跟坐在旁边的年轻男生聊得挺亲热。 我们在 LINE 上也一条消息都没发过。</p>
+<p>万一有人想多了，我先说一声。</p>
+<p>我 34 岁，她现在 18 岁，3 月满 19 岁。这是我刚知道的，跟主管聊天时听来的。 我有女朋友，对她也没什么想法。</p>
+<ul><li>我可没盼着她发 LINE 消息，也没时不时点开她的头像看。</li></ul>
+<ul><li>她在 LINE 上设了一首喜欢的歌，我也没因为没听过就跑去搜。</li></ul>
+<ul><li>我可没一上班就先确认她来没来，也没因为她没来就失望。</li></ul>
+<ul><li>她来了但没坐我旁边，我也没因此扫兴。</li></ul>
+<ul><li>我可没琢磨，虽然坐得远，既然都互加 LINE 了，是不是该去说句话？可太主动的话，会不会又被嫌烦？</li></ul>
+<ul><li>我可没因为在意就偷偷瞄她。</li></ul>
+<ul><li>她跟别的男的聊得开心，我也一点没吃醋。</li></ul>
+<p>就这些，以防万一，先说清楚。</p></div>
+</article>
+<article class="book-section" id="entry-3838">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.23</span> · <time datetime="2021-04-14">2021-04-14</time> · 提前半退休</p>
+    <h3>今晚我要上电视了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3838.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今天比平时早更新，是因为临时定下来，我今晚要上电视了。</p>
+<p>AbemaTV 晚上 9 点有档节目，叫<a href="https://abema.tv/channels/abema-news/slots/EUPCbfzGLBapGP">《ABEMA Prime：不断变化的新闻节目》</a>，话题标签是 ＃アベプラ。 听说这期要做提前退休专题，我预计 9 点半左右远程连线，出场大概 20 到 25 分钟。</p>
+<p>我跟节目组说不太想露脸，他们很爽快地答应了，会调整电脑屏幕的角度，让画面拍不到我的脸。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3790.html">2 月份上过一次广播</a>，多少有点经验。 可这回是连我平时都知道名字的电视节目。</p>
+<p>上广播那次，流程和提问基本都照着事先的台本走。 听说这档节目是临场发挥，聊着聊着就往下走了。 待会儿倒是还会碰个头，可真播起来会是什么样？我完全没概念。</p>
+<p>唯一能让我松口气的是今天的主持人。 有些人要是来主持，我估计会紧张得够呛。今天是中田花奈，前乃木坂成员，现在是职业麻将选手。 再看看其他嘉宾，今天应该不会太难应付吧？</p>
+<p>紧张归紧张，半退休这点事，我这些年写博客时已经反反复复想过很多遍了。 问题大概会落在我想过的某一点上，到时候把自己的想法说出来就行。</p>
+<p>这种经历可能再也不会有第 2 次了。 我想趁这个机会聊聊半退休，也给自己留个好回忆。</p>
+<p>AbemaTV 是网络电视，不管在哪个地区，日本全国都能看。 以前播过的节目好像也能回看，有兴趣的话可以看看。</p></div>
+</article>
+<article class="book-section" id="entry-3856">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.24</span> · <time datetime="2021-05-03">2021-05-03</time> · 副业与轻劳动</p>
+    <h3>2021年黄金周阿寒湖度假区打工记，第2天晚上到第5天中午</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3856.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我还在阿寒湖温泉的度假区打工。 接着<a href="https://kimyonggyu.blog.fc2.com/blog-entry-3852.html">上一篇打工记</a>，这回写写第2天晚上到第5天中午的事。</p>
+<p>工作大体顺利。 刚开始我连被子该朝哪个方向收、床单先铺哪边都不知道。多做几回，慢慢就顺手了。</p>
+<p>跟我搭档的人说：“你已经熟练不少了。我觉得你学得挺快的。3月来的那个大学生，到最后都还在手忙脚乱呢。” 当然，我的速度还是慢得很，不过作为只干1周的兼职，好像也算及格了。</p>
+<p>打工的空当，我会出去散步。 前几天下了雪，披着雪的雄阿寒岳很漂亮。</p>
+<p>路上就能碰到鹿，我也去看了阿寒湖有名的绿球藻和陆封型红鲑。</p>
+<p>员工食堂的饭菜还是挺丰富。 饺子、咖喱，还有北海道炸鸡。</p>
+<p>虽说不是什么地方名菜，我也去了搭档推荐的中餐馆，吃了份浇汁炒面。</p>
+<p>本来想说，这度假区的打工日子过得真充实！不过…… 也冒出了3个问题。</p>
+<p class="subhead"><strong>①老被做兼职的大学生压一头</strong></p>
+<p>平时我和正式员工搭档。有一回工作安排变了，换了个人跟我一起干。 对方是个男大学生，也跟我一样，趁黄金周来打工。</p>
+<p>好像每组的做法都有点不一样。我刚要照平时的做法来，他就说：“啊，我们这么弄吧。” 我回了声“好”，就照他说的做，可能从这儿开始就被他压了一头。 “哎，你不觉得这样更好吗？”“不好意思，你能先把那个装进袋子吗？”接下来一直都是他在指挥。</p>
+<p>被小自己一轮还多的人小瞧，心里还真有点难受……</p>
+<p class="subhead"><strong>②支援的活儿太多</strong></p>
+<p>来之前说的是，基本就是收被褥、铺被褥。 不过早上预计要去餐厅帮忙。</p>
+<p>结果真干起来，晚上也得过去帮一大通。 去支援就是哪里缺人补哪里，每次干的都不一样，挺难上手。</p>
+<p>还有一项活儿，是给推车里撤下来的餐具和杂物做分类。 把剩饭剩菜、筷子套和湿毛巾的包装之类分开，好让后面洗碗的人方便些。 处理剩饭时，我突然冒出一个奇怪的疑问：“咦？我手上有5,000 万日元，怎么还在干这个？” 偏偏番茄酱又一下溅到西裤上，真是倒霉透了。</p>
+<p class="subhead"><strong>③开始觉得相当吃力</strong></p>
+<p>收铺被褥尤其耗体力。大概到第4天，身体就有点顶不住了。 平时我是练力量，也跑步，可干活用的体力完全是另一回事。 动作和平时不一样，肌肉酸，腰也开始疼了。 我这把半退休的老骨头，连上6天班真受不了……</p>
+<p>来度假区之前，我就把兼职和旅行排得满满当当，可能是疲劳攒多了。 身体也开始不舒服。 倒是没发烧，但嗓子疼，身上沉，还有点头疼。 要是单日兼职，到了这个程度，我一般就请假了。</p>
+<p>牢骚发了不少，不过只剩1天半了。我打算咬咬牙撑过去，好让自己回头能说，这趟总的来讲还是一次挺好的经历。</p></div>
+</article>
+<article class="book-section" id="entry-4188">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.25</span> · <time datetime="2022-03-15">2022-03-15</time> · 副业与轻劳动</p>
+    <h3>打零工除了挣钱，还有什么好处</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4188.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>之前写过，我在仙台找到了按天接活的兼职。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4170.html">想什么时候上班就什么时候上？我可能找了家很不错的派遣公司</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4177.html">去做了一次新找的临时兼职</a></p>
+<p>上次只写到干了 2 天，现在大致摸清了情况。</p>
+<p>就拿 3 月剩下的日子来说。 同一个活儿又招人，我报了 3 天，只选上 1 天。 别的活儿我报了 2 个，都没选上。 同一个活儿的另一个班次是白班，我报了 1 个，选上了。</p>
+<p>可能是刚来，排在后头吧？还没到想上哪个班就上哪个班的地步。 不过几乎天天都在招人，时不时还会加招，看来相当能配合自己的时间。</p>
+<p>昨天是第 3 次上班，分到的活儿跟第 1 次一样。 干上几回就完全熟了，做起来一点问题也没有。</p>
+<p>我盼着的盒饭，午餐也很丰盛。</p>
+<p>休息时间太多算是个缺点，不过带上社会保险劳务士考试的教材，就能把这段时间用起来。</p>
+<p>白班能挣 7000 日元左右，晚班能挣 5000 日元左右。 这回找到的兼职确实不错。</p>
+<p>找到一份好兼职之后，我还发现了挣钱以外的好处。</p>
+<p>常听人说，打零工能跟人打交道，不至于老窝在家里，也能防止脑子变迟钝，顺便活动活动身体吧？ 我本来就不爱把自己关在家里，平时也学习、去健身房，不太担心脑子变钝或缺乏运动，所以这些好处我没多大感觉。</p>
+<p>我真正感觉到的，是它能给我一点压力，提醒我别把时间白白混过去。</p>
+<p>班次挺自由的，干点简单得要命的活儿，1 天就能挣 7000 日元。 这钱都快赶上我<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4175.html">前几天去松岛玩的花费</a>了，那趟花了 8700 日元。 这么一想，要是在家闲耗，还不如去上个班，拿挣来的钱出去玩或者买点东西。</p>
+<p>我也没紧绷到那个地步，只是做什么的时候，心里会大概掂量一下，值不值得腾出原本可以去打零工的时间？ 我当初半退休，更多是因为工作干不下去了，还真算不上完全出于自己的选择，所以这个想法对我挺新鲜。</p>
+<p>找到一份好兼职，确实还有挣钱以外的好处。</p></div>
+</article>
+<article class="book-section" id="entry-5155">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.26</span> · <time datetime="2024-10-07">2024-10-07</time> · 副业与轻劳动</p>
+    <h3>兼职可能也该告一段落了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5155.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>大概从 1 年前开始，我申请日结兼职时，经常被刷下来。</p>
+<p>住在札幌的时候，我算是周末呼叫中心的半个固定班底，只要想去就能排上班。 搬到仙台以后，疫情相关的用工需求很多，我也一直有活儿干。</p>
+<p>可疫情一结束，被刷下来的次数就多了。 一个活儿有好几天班，如果只挑自己方便的 1 天报名，感觉就很难被选上。 到现在我已经连着 4 次没选上了。</p>
+<p>就算最后选上了，也常常要等到临开工才收到消息，难道是把我留到最后当备选？ 我把派遣登记从仙台转到大阪时，也有 1 次被晾着没回音。去度假村打工那会儿，也被晾了好久。</p>
+<p>老这样下去，我有时也会想，差不多该收手了吧……</p>
+<p>按<a href="https://kimyonggyu.blog.fc2.com/blog-entry-5150.html">最新的资产状况</a>，我的税后净资产也有约 6500 万日元。 就算劳动收入变成 0，也还有别的收入。拉长到中长期看，投资也有望赚点钱。 再说，我骨子里就是个爱省钱的人。 细账就不算了，反正到死大概都不会为钱发愁。</p>
+<p>即便如此，之前我还是会去打零工。反正有空闲时间，能拿到钱却不去，好像吃了亏…… 但人家明摆着用不上我，我还这么一次次报名，到底图什么呢？</p>
+<p>待在一个不需要自己的地方，基本没什么好事。</p>
+<p>收到录不录用的消息之前，日程得一直空着。要是被刷了，连 1 日元也挣不到。 接连被拒，心情当然也好不了。 派遣公司说不定也犯愁，觉得这人怎么回回都来报名，烦不烦啊……</p>
+<p>要我现在就下决心彻底不干了，我还做不到。 毕竟打零工来钱挺有效率，也有我喜欢的活儿，比如偶尔出个小差。</p>
+<p>不过，一边考虑彻底收手，一边也得习惯被拒。不能每次没选上，就又失落又着急。</p></div>
+</article>
+<article class="book-section" id="entry-5366">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.27</span> · <time datetime="2025-05-01">2025-05-01</time> · 副业与轻劳动</p>
+    <h3>我回大阪了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5366.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我本来在外地做度假村兼职，因为一些事，昨天回大阪了。</p>
+<p>具体经过我就先不说了。 还请理解。</p>
+<p>先把生活重新理顺，从今天起好好过。</p></div>
+</article></section><section class="thematic-part" id="part-4-3"><h2>第三章 · 候鸟式旅居：札幌、仙台、大阪与神户的居住实测</h2><div class="part-bridge prose"><p>没有通勤绑定之后，日本列岛的四季与房租物价都成了可以自由选择的变量。他在札幌避暑、去仙台试住、回大阪考察租房并在 2026 年搬进神户。</p></div>
+<article class="book-section" id="entry-3310">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.28</span> · <time datetime="2019-12-06">2019-12-06</time> · 提前半退休</p>
+    <h3>我给自己排了一份余生的移居计划</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3310.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我已经说过好几次了，移居札幌这个决定太对了。</p>
+<p>从计划移居、去当地看看，到签租约、搬家、把日子安顿下来，再到四处逛逛、慢慢融入这座城市。 每一步都有一种在别处体会不到的兴奋劲儿。 这整套体验花20到30 万日元就能买到。我想，移居肯定会是我今后半退休生活的重头戏。</p>
+<p>平时我总盯着下一个要搬去的地方，这次干脆想远一点，给自己做一份一直排到死的移居计划。</p>
+<p class="subhead"><strong>■33岁到36岁（3.5年） 札幌市</strong></p>
+<p>移居札幌是我多年的梦想。 我33岁过来，还想再待将近2年，加起来在札幌住3.5年。 到后年6月，就是原先打算住满的3年了。不过夏天还是想在北海道过。 我打算等到10月左右，趁天冷之前再搬去下一站。</p>
+<p>剩下这段时间，得把北海道想去的地方都跑一遍。 知床、登别、摩周湖，一个都不能少！</p>
+<p class="subhead"><strong>■37岁到39岁（3年） 仙台市</strong></p>
+<p>札幌之后，下一站是有森林之都之称的仙台。 城市很漂亮，气候看起来也适合生活。 从札幌直接搬去日本西部，夏天恐怕有点难熬。我想，最好先在仙台一带过渡一下。</p>
+<p>去东北各地走走，我现在也对那边有了兴趣。还可以和女朋友一起出去玩。 城市规模稍小一点，不过我想在那里过上实实在在的充实日子。</p>
+<p class="subhead"><strong>■40岁到43岁（4年） 大阪市</strong></p>
+<p>原本我想从札幌直接搬去大阪，现在想赶着2025年大阪世博会再搬过去。</p>
+<p>世博会，还有IR综合度假区。 大阪这座城市正在变样、热闹起来，我想亲身感受那个时刻。</p>
+<p>大阪房租还算合适，工作多，时薪也高，挣钱应该挺有效率。 说不定我还能更早完全退休。</p>
+<p>关西机场又是廉航的大本营，我也想多出几趟国。 在日本国内，去我之前没怎么玩过的北陆、山阴和四国也方便，想去看看。</p>
+<p>大阪就住4年吧。 这么大的城市，待上这么久应该也还有得玩。</p>
+<p class="subhead"><strong>■44岁到46岁（3年） 那霸市</strong></p>
+<p>冲绳这地方，我一辈子怎么也得住上一次。</p>
+<p>那霸市里就能看到漂亮的海，我想用3年好好体会一下南国生活。 宫古、石垣这些海更漂亮的离岛，也想在这段时间里都跑一遍。</p>
+<p>冲绳特有的文化，我也想慢慢了解。</p>
+<p>那霸离台湾、香港和东南亚都近，我想接着在大阪时的劲头，继续出国玩。</p>
+<p class="subhead"><strong>■47岁到50岁（4年） 东京立川市</strong></p>
+<p>上学时我在横滨住过4年，所以首都圈在我心里的优先级没那么高。 不过东京这种城市，半退休住过去才真能发挥它的好处。 工作机会多到足以抵消高房租，还有富余。 偶尔看看东京的招聘，时薪和岗位数量都高出一大截，真让人羡慕。</p>
+<p>我打算在50岁之前完全退休，所以这4年要尽量提高挣钱效率，把半退休这段日子过完。</p>
+<p>具体住在哪里还有点纠结，眼下立川市是首选。 既然是大城市，也安排4年。</p>
+<p class="subhead"><strong>■51岁到53岁（3年） 广岛市</strong></p>
+<p>北海道、东北、关东、东海、关西、九州都住过了，剩下的就是中国地方和四国地方。 那当然得选广岛了吧。</p>
+<p>以前我觉得广岛有点粗野，印象不怎么好。去了才发现河很多，城市也挺漂亮，印象一下就变好了。 怎么也得住一次！</p>
+<p class="subhead"><strong>■54岁到57岁（4年） 神户市或京都市</strong></p>
+<p>这是第2次住关西。 关东和关西的市场规模大得多，移居这些年里，各住2回也挺好。</p>
+<p>既然已经住过大阪，下一个就选神户吧？ 或者京都也行。</p>
+<p class="subhead"><strong>■58岁到60岁（3年） 新潟、松山、长野、熊本、鹿儿岛、静冈、金泽一带</strong></p>
+<p>之前除了那霸，我基本都在大城市之间搬来搬去。 北陆、四国一带，也想至少找个地方住一次。</p>
+<p>不过那是20年以后的事。 人口在减少，到那时候这些城市还能有多热闹，谁也说不好。 我毕竟是一个人住，要待在一座冷冷清清的城市，还是有点不乐意。</p>
+<p>到时候再看情况，挑一座没住过、还有活力的城市。</p>
+<p class="subhead"><strong>■61岁到64岁（4年） 关东的千叶或埼玉</strong></p>
+<p>然后第3次去关东。 我想选千叶或埼玉一带，都是之前没住过的地方。</p>
+<p class="subhead"><strong>■65岁以后 名古屋市、三重、福冈市</strong></p>
+<p>到了这个岁数，还能健健康康过多久就不好说了，搬来搬去的生活也差不多该结束了。 我想找个能安稳住下来的地方。</p>
+<p>如果想有亲戚在附近，自己一个人过又方便，名古屋市大概是头一个选项。 要么最后那段日子回三重待着，也不错。</p>
+<p>再不然，来个出人意料的选择，去我特别喜欢的福冈市，一个人走到生命的尽头，好像也行。</p>
+<p>这就是我目前的超长期移居计划。</p>
+<p>札幌 → 仙台 → 大阪 → 那霸 → 东京 → 广岛 → 神户 → 新潟？ → 千叶？ → 名古屋？</p>
+<p>半退休后，住10座城市。 基本都选城市，不过我特意试着把大都市和规模稍小的城市交替排开。</p>
+<p>以后会怎样，当然谁也不知道。 好在没什么牵绊，到时候想怎么改就怎么改。 人生有些事顺其自然一点也挺重要。</p>
+<p>想享受这种到处住的生活，得有点钱，身体得好，也得一直对新地方有好奇心。 我想努力把移居当成生活的重头戏，一直过到65岁！</p></div>
+</article>
+<article class="book-section" id="entry-3884">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.29</span> · <time datetime="2021-05-30">2021-05-30</time> · 札幌旅居</p>
+    <h3>在札幌住满 3 年，每 3 年移居一次最合适吗？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3884.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>2018 年 5 月 31 日，我到了札幌。 今天是 2021 年 5 月 30 日，算起来已经过了整整 3 年。</p>
+<p>这 3 年，我以札幌为中心，看了北海道的风景，吃了当地的东西，也体验了这里的四季。 要是当初还留在福冈，这些事我都体验不到。比起旅行，我更喜欢搬到一个地方住下来。所以往后半退休生活的一大支柱，肯定还是在日本各地移居。</p>
+<p>在以前定下的<a href="https://kimyonggyu.blog.fc2.com/blog-entry-3310.html">人生长期计划</a>里，我想在半退休后的 30 多年里住遍 10 座城市。 每座城市计划住 3～4 年。</p>
+<p>不过真在札幌住了 3 年，我也开始想， <strong>每 2 年移居一次是不是也行？</strong></p>
+<p>按以前的经验，我觉得摸熟一座城要 3 年。可半退休以后，时间宽裕了，心里也松快了，人就更愿意出门。 结果说实话，过了 1～2 年，对这座城的了解就没什么长进了。</p>
+<p>手头也比当初预计的宽裕。 既然搬去新地方是我人生中最喜欢的时刻，那就搬得勤一点呗？ 这样一来，原本要在新潟、松山、静冈里选一个，现在三个地方都能住住，想想就挺有意思。</p>
+<p>不过，我有时又觉得，在札幌住 3 年还是挺好的。</p>
+<p>一个原因是，就算札幌的新鲜劲只能管 2 年，整个北海道也远不止够玩这么久。</p>
+<p>用了 3 年，我觉得自己逛北海道的节奏刚刚好。 出去玩太频繁也没意思，隔一阵再去，反而更能玩得尽兴。 何况四季各有各的看头，也没法一口气全看完。</p>
+<p>如果移居的乐趣在于摸熟一整片地方，连周边也一起了解，那我又觉得，住 3 年可能比住 2 年合适。</p>
+<p>另一个原因是，到了第 3 年，日子过得更舒服了。</p>
+<p>主要是兼职这块。我慢慢摸清了哪些活儿轻松，也因为有了经验，人家愿意优先把活儿派给我。 感觉就是第 1 年播种，第 2 年收一点，第 3 年才迎来大丰收。 好不容易撒了种，才 2 年，还没怎么收成就搬去下一站，总觉得早了点。</p>
+<p>差不多就是这么回事。头 1～2 年确实好玩，住满 3 年也有实实在在的好处。</p>
+<p>不过，非得花 3 年才能摸熟一大片地方，等到自己播的种结出果子，也可能是我之前太悠哉了。</p>
+<p>为了看看以后能不能每 2 年搬一次，到了仙台，我倒可以把日子过得再紧凑一点。</p></div>
+</article>
+<article class="book-section" id="entry-3927">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.30</span> · <time datetime="2021-07-05">2021-07-05</time> · 仙台旅居</p>
+    <h3>三件式整体卫浴住起来到底怎么样？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3927.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>下周初我要去<a href="https://kimyonggyu.blog.fc2.com/blog-entry-3867.html">仙台看房并提交租房申请</a>。 我打算这周先把看房时间约好，现在正抓紧挑房子。</p>
+<p>其中有一套让我挺心动。 地段和窗外的景色，都是候选里最好的。 月租不超过 4 万日元，很便宜。 收纳和房间格局也都没问题。</p>
+<p>唯一的缺点是三件式整体卫浴，浴缸、马桶和洗手台全在一间。</p>
+<p>大学时我住过这种公寓，没留下什么好印象。 隔开的帘子会发霉，卫生纸也会被水汽弄潮……</p>
+<p>后来我找的房子，浴室和厕所一直是分开的。 这次预算是 4.5 万日元，实在不行出到 5 万日元左右也可以，本来压根儿没打算考虑这种卫浴。</p>
+<p>可前面也说了，除了这一点，那套房看着确实不错。 我也开始想，没准还真能住？</p>
+<p>首先，健身房离得近，就 500 米，洗澡可以在那儿解决。 真要在家洗，规矩点，基本也能在浴缸里搞定。 浴帘太难打理，我就不用了。 反正在家即使浴室和厕所分开，我也只冲淋浴，差别没说的那么大。</p>
+<p>顺利的话，用这种整体卫浴也没什么大不便。 再加上位置好、景色好、租金低，综合下来，说不定在仙台能住得挺舒服。</p>
+<p>话是这么说……</p>
+<p>健身房有固定休息日，所以每周肯定有 1 次得在家洗。 再说就算只有 500 米，大夏天、大冬天也懒得出门，下雨我就更不会去了。 要是看体育直播，可能赶不上晚上 10 点关门前过去，周六周日关得还更早。 东算西算，家里的浴室恐怕还真得用上不少回。</p>
+<p>再想想，我都有 5,500 万日元了，还得缩手缩脚地冲那点水，这日子过得算怎么回事？</p>
+<p>这一住大概要住 3 年。要是到时心里来一句“啊……这回选错了……”往后的日子就有点难说了。</p>
+<p>唉。 眼下也没找到十全十美的房子，确实纠结。</p>
+<p>总之，这套房还是有潜力，我先把它列进候选，去现场看一眼。 同时也再具体想想，天天用这种卫浴会是什么样。</p></div>
+</article>
+<article class="book-section" id="entry-3957">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.31</span> · <time datetime="2021-08-05">2021-08-05</time> · 札幌旅居</p>
+    <h3>只看气候，哪里最宜居？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3957.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>太热了。 难怪，连札幌都连续 2 周多出现了最高气温达到 30℃ 的日子，据说是近 100 年来头一回。</p>
+<p>过去我觉得，札幌冬天吃的苦，夏天凉快就能补回来。 可热成这样，冬天吃的苦一点也补不回来。 这下只能说，札幌的气候就是难熬。</p>
+<p>那么，只看气候的话，哪里住起来最舒服？</p>
+<p>先把西日本全部排除。 入秋了还热得厉害，碰上台风的概率也高。</p>
+<p>剩下的，我想了 3 种可能。</p>
+<p class="subhead"><strong>①北海道太平洋沿岸（钏路、苫小牧、室兰）</strong></p>
+<p>住在札幌，我挺羡慕北海道太平洋沿岸那些城市。</p>
+<p>比如钏路。 现在越来越多人知道，北海道一样会热，可钏路是个例外。 有气象记录以来，达到 30℃ 的日子也就 10 天左右。</p>
+<p>同在太平洋沿岸的苫小牧和室兰会稍微热一点，但也很少到 30℃。 比札幌明显凉快。 大概更接近大家印象里的北海道夏天。</p>
+<p>而且靠太平洋，雪下得也没那么多。 雪还是会积下来，留一阵才化，不过积雪期短，应该比札幌好住。</p>
+<p>当然，冷起来也够呛。可对我来说，−5℃ 显然比 35℃ 好受。</p>
+<p>缺点是听说雾天和阴天比较多。 这种气候放在全日本也很特别，应该有一些人会挺喜欢。</p>
+<p class="subhead"><strong>②东京（横滨、千叶）</strong></p>
+<p>很多事绕了一圈，最后总有人说还是东京好。我在想，气候上会不会也一样。</p>
+<p>暑气没有西日本拖得那么久，也没有东北和北海道那么冷、下那么多雪。</p>
+<p>如今日本哪儿都有气候难熬的时候，东京各方面比较均衡，说不定是最好过的。</p>
+<p class="subhead"><strong>③仙台</strong></p>
+<p>仙台是我接下来要住的地方，我觉得它的气候很有潜力。</p>
+<p>雪下得不多，气温整体感觉比东京低 3℃ 左右。 15 年前可能说来说去还是东京，现在把全球变暖考虑进去，仙台说不定才是最强的。</p>
+<p>同样在东北，日本海一侧和内陆的雪就多。 宫城再往北，冬天也更冷。</p>
+<p>我想搬过去亲身感受一下。</p>
+<p>以上就是①到③这 3 种想法。</p>
+<p>北海道、首都圈、仙台，都是我住过或者正打算住的地方，眼界可能有点窄。 再加上现在是夏天，我又讨厌热，想法难免往这边偏。</p>
+<p>我不会只凭气候选住处，真住下了，多少也会习惯。 不过这个话题挺有意思，以后出去旅行之类的，我也想留意各地的气候。</p></div>
+</article>
+<article class="book-section" id="entry-3991">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.32</span> · <time datetime="2021-09-06">2021-09-06</time> · 札幌旅居</p>
+    <h3>离开北海道②</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3991.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>9 月 4 日，星期六，我又在札幌的 Super Hotel 醒来。 自助早餐换了些菜，好在汤咖喱还在。</p>
+<p>吃完早饭，泡个早澡，然后读书。</p>
+<p><br></p>
+<p>就是这本小说。 情节挺抓人，从昨天到今天，两天就读完了。 之前备考社会保险劳务士，好久没怎么读书，以后想多读些。</p>
+<p>过了中午，我决定出去散散步。 从薄野走到丰平川，沿着河滩走。 以前我就在这一带慢跑。 绿意好看，感受着河水流过，心里也舒坦。 想到这可能是最后一次，我每一步都走得格外踏实。</p>
+<p>接着去了趟神社，祈愿在仙台的日子能过得有滋有味。</p>
+<p>我穿过中岛公园，回到薄野。 很难想象，离薄野只有 1 站，竟有这么一座满眼绿意的公园。 丰平馆也特别上镜，我很喜欢。</p>
+<p>总算有点饿了，我赶在下午 3 点前去吃最后一碗味噌拉面。 店叫雪风，是家名店。以前在呼叫中心兼职，下班路上总能见到门口排着长队。 我点了普通款味噌拉面，居然有 2 片叉烧，还有一颗卤蛋，挺豪华。 浓浓的汤汁裹得住面条。 这就是我嘴巴想吃的那种味噌拉面。</p>
+<p>回到酒店，泡澡、看电视，然后睡觉。 9 月 5 日，星期日，在札幌的最后一天终究还是到了。</p>
+<p>早饭是酒店的自助餐。 有卷心菜卷，还有麻婆豆腐，够丰盛的。</p>
+<p>我踩着上午 10 点的退房时间出了酒店，但去苫小牧坐渡轮的巴士要下午 4 点才发车。 时间还多得很。</p>
+<p>想着上了渡轮也能看，我在 BOOKOFF 花 980 日元买了本书。 现在这点钱能顺手就花了，我觉得自己有进步。</p>
+<p><br></p>
+<p>我去了大通公园、北海道大学这些以前喜欢的地方散步，不时找个地方坐下来看书。</p>
+<p>午后，我去吃了顿最后的晚餐。 我一直给自己定了个规矩，同一家店不去第 2 次。临走前就破例一回。 我去吃了自己觉得最好吃的奥芝商店汤咖喱。 虾汤浓郁有层次，汉堡肉饼也好吃得不得了。 已经是第 2 次吃了，居然和第 1 次一样惊艳。</p>
+<p>吃完饭又去了六花亭，也是第 2 次去。 我在堂食区吃了个 Marusei 冰淇淋三明治。 那股清雅的甜味真让人受不了。</p>
+<p>就这么逛着逛着，快到下午 4 点了。 最后，我和札幌站道别。 以前一想到能在札幌生活，日子再难，我也能撑着朝半退休努力。 盼了那么久的生活开始后，我慢慢摸清了半退休该怎么过，也有了继续过下去的信心。 现在，我就要往下一站走了。 在札幌度过的 3 年零 3 个月，已经牢牢记在我心里，这辈子都不会忘。</p>
+<p>我从札幌站坐巴士去苫小牧港。 在那里登上了太平洋渡轮。</p>
+<p>晚上 7 点准时离港。 北方的陆地一点点远去。 我一直望着它。 直到再也看不见，我在北海道的日子也就结束了。</p></div>
+</article>
+<article class="book-section" id="entry-3993">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.33</span> · <time datetime="2021-09-07">2021-09-07</time> · 仙台旅居</p>
+    <h3>我在仙台住下了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3993.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>9月5日，星期日，我离开了住了3年3个月的北海道。 第二天早上，我在渡轮上看着海，吃了杯泡面。</p>
+<p>总算看见仙台港了。</p>
+<p>从仙台港坐公交，再转 JR 到仙台站。 天阴着。</p>
+<p>也不知道为什么，午饭居然吃了内脏锅。 好吃得很啊。</p>
+<p>平时到了这一步，我早就跑去逛景点了，可仙台是接下来要住的地方。 何况天又阴，行李又沉，没什么好着急的。 我进了家咖啡馆，接着读昨天买的小说。</p>
+<p>下午3点，我到胶囊旅馆办了入住。 放下行李就去了房产中介。 我领了合同之类的全套文件，也听他们讲了电子锁怎么用。 新住处用的是密码电子锁，没有实体钥匙。 头一回用，多少有点不踏实。不过一想到以后跑步可以空着手出门，又觉得挺划算。</p>
+<p>在旅馆歇了一会儿，我就出门找饭吃。 不过这时天放晴了，我先去了叫 SS30 的高楼看夜景。 那座亮着灯的发射塔是电视台的。 放眼望去一栋接一栋的高楼，不愧是日本数得上的大城市。 我还是会以半退休生活为前提，不过，住进能看到这种夜景的高层公寓，这个梦我可没放弃！</p>
+<p>晚饭吃了牛舌。 不吃这口，总觉得没来过仙台。 我去了家叫牛舌屋善次郎的店，试了试他们的真中牛舌，也就是牛舌的正中段。 据说这是牛舌里比较少见的部位，一份套餐大约2700日元。 差不多是普通牛舌的2倍，但我要给自己打打气，庆祝乔迁，就破例放纵一回。 普通牛舌切得也厚，鲜嫩多汁，很好吃。这份更软，汁水也更多。 还在奔着半退休去的好孩子们可别吃。已经半退休的朋友，或本来也没打算半退休的朋友，请务必尝尝。</p>
+<p>吃过晚饭，我回旅馆泡了澡、蒸了桑拿，就睡了。</p>
+<p>过了一夜，今天是9月7日。 搬家正日子到了。</p>
+<p>早上我去神田荞麦面，呼噜呼噜吃完一碗330日元的特价早餐荞麦面。</p>
+<p>仙台大晴天，满眼的绿真好看。</p>
+<p>搬家大概从11点开始。 摆好大件家具，把垃圾收走，才30分钟就完事了。</p>
+<p>稍微收拾了一下，我去区政府办手续，又去家居建材店买齐需要的东西。 回到家，我动手把日子恢复到在札幌时的样子。</p>
+<p>拆开纸箱，该放哪儿就放哪儿，线路也都理好了。 电、煤气和自来水都没问题。 电视连 BS 卫星频道都能看，洗衣机也能用。 大概下午3点半，基本恢复原样，已经能正常住了。</p>
+<p>房间是6叠大，不过储物和厨房空间都比以前宽敞。 衣服也不用晾在屋里。 这样一来，客厅清爽多了。</p>
+<p>眼下最大的问题是网络。 这儿是乐天金鹰队的大本营，离市中心也不太远，我还指望乐天移动的网速能飞起来…… 覆盖倒是有，可惜也就1.5 Mbps 左右。 离用着顺手还差得远，我得想想别的办法。</p>
+<p>不过嘛，总之我在仙台顺顺利利地住下了。 接下来一边把地址变更之类的零碎手续办妥，一边好好享受仙台。</p></div>
+</article>
+<article class="book-section" id="entry-4000">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.34</span> · <time datetime="2021-09-16">2021-09-16</time> · 仙台旅居</p>
+    <h3>我对仙台的3个不满</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4000.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>搬来仙台已经10天了，好的地方我之前已经说过不少。</p>
+<p>还有一点让我高兴，这里随便就能买到8片装的吐司。 日本西部主流是6片装，也有8片装，可便宜的吐司不一定有这个规格。 我喜欢8片装，在福冈却只能不情不愿地买6片装。 北海道地处日本东部，我以为会有，不知怎么的，吐司这件事上倒随了日本西部。 仙台连便宜吐司都有8片装，太好了。</p>
+<p>当然，也不能光报喜。 那样有违新闻精神，所以不满的地方我也列一下。</p>
+<p class="subhead"><strong>①没有东京电视台</strong></p>
+<p>说到电视台，有 NHK 的2个频道，还有富士电视台、日本电视台、朝日电视台、TBS 和东京电视台这5家民营台。 这些民营台在各地有各自的联播台，偶尔也会插播一些地方台自己做的节目。</p>
+<p>可宫城县没有东京电视台的联播台。 少了哪家影响最小，那确实是它，所以实际损失也没多大。</p>
+<p>但没有算怎么回事？ 乡下也就罢了，仙台可是日本屈指可数的大城市，竟然少了1个频道…… 实在可惜，这还像个大城市吗？</p>
+<p>不过东京电视台的节目也不是完全看不到。 不知怎么的，周日中午在富士系地方台能看《随性逛街》。 《出川哲朗，可以让我充个电吗？》则是周六中午在朝日系地方台播。</p>
+<p>就不能给我们弄个东京电视台的地方台吗？</p>
+<p class="subhead"><strong>②扔废纸太费劲</strong></p>
+<p>垃圾怎么扔，各地的规定差别很大。 在福冈，晚上把垃圾拿出去，深夜就有人收走。光从市容上看，这办法也很棒。</p>
+<p>仙台有个好处，可燃和不可燃垃圾都能装进同一个生活垃圾袋。 不可燃垃圾每月才收1到2次，为了一点垃圾用掉1个袋子又浪费，所以总容易越攒越多。 能一起扔，我挺感激。</p>
+<p>可废纸的扔法让我很不满。 废纸要和生活垃圾分开，这很常见。 仙台也是这样，但这里不能装进指定袋或透明、半透明的袋子里，得捆起来，或者装进纸袋再拿出去。 碎纸怎么捆？纸袋也没那么容易随手就有。 我去100日元店看过，2个纸袋卖100日元。专门花钱买袋子扔废纸，太傻了。</p>
+<p>不那么讲究的人大概就混进生活垃圾扔了吧。 我这人比较较真，不想这么干。</p>
+<p>股票相关的股东文件什么的，让我家废纸特别多。这可是攸关生死的大事。 能不能想想办法？</p>
+<p class="subhead"><strong>③姓佐藤的人太多了</strong></p>
+<p>来了仙台我就想，姓佐藤的也太多了吧？</p>
+<p>佐藤确实是日本第1大姓。 可各地分布差别挺大的。 看<a href="https://office-morioka.com/myoji/kenbetsu.html">日本各都道府县姓氏排名</a>，日本西部有不少县，佐藤连前5都进不了。 我从小学到高中，印象里都没跟佐藤同过班。 一个班里同时有2个佐藤，那更是怎么想都不可能。</p>
+<p>不过既然能压过田中和高桥排第1，我早就想过，日本东部的佐藤应该相当多。 看来东北地区简直是佐藤的大本营。 才住了10天，我就深有体会。</p>
+<p>健身房有2个教练姓佐藤，看晚间新闻，连续介绍的2个人也都姓佐藤。 到处都是佐藤。 北海道的第1大姓好像也是佐藤，可我没觉得那里有这么多。 多得我都有点烦了。</p>
+<p>顺带一提，三重县最常见的是伊藤，这个姓源自伊势的藤原氏。 我想见个伊藤了。</p>
+<p>我这人挑毛病可有天分，才来这么几天就找出了3个。 想想以后就头疼……</p>
+<p>不过我觉得，连这些不满也是移居的乐趣。各种滋味都体会一下也挺好。</p></div>
+</article>
+<article class="book-section" id="entry-4009">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.35</span> · <time datetime="2021-09-24">2021-09-24</time> · 提前半退休</p>
+    <h3>大阪的房租也太贵了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4009.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>已经搬到仙台了，下一站是大阪。 大阪 2025 年要办世博会，配套的城市改造也在积极推进。 我觉得时机正好，打算在仙台住 3 年，2024 年移居大阪。</p>
+<p>现在考虑是早了点，不过我明年就想去实地看看，已经相当认真地翻房源、找合适的片区了。 结果一头撞上个难题：大阪的房租实在太贵了。</p>
+<p>移居大阪是早就有的计划，所以我以前也会时不时看一眼。 离市中心相对近的地方，月租 3 万多、4 万多日元的房子也不难找。 我想着，只要能接受地方窄点、浴室是一体式的，城里生活应该过得起来。</p>
+<p>结果我还是小看了大阪这个大城市。 房租便宜，自然有便宜的道理。</p>
+<p>先说厨房，很多房子根本没法装燃气灶。 只有一个自带的破电炉，还是单头的。 我大学租的那间房就是这样，连水都烧不好，只能用卡式炉。 地方小，只能放一个炉头，还得老换气罐，那日子挺难熬。 不过这一点我早就注意到了。</p>
+<p>最近又发现一件事：“咦？怎么连放洗衣机的地方都没有？” 在福冈、札幌、仙台找房的时候，有洗衣机位是理所当然的，我从来没留意过。 可在大阪，月租 4 万多日元的房子没洗衣机位，好像还挺常见。 房源介绍也没写清楚衣服到底怎么洗。 公共区域有投币洗衣房吗？ 还是得去附近找投币洗衣店？</p>
+<p>我大学租的那间房也没有洗衣机位。 有台住户专用的洗衣机，洗 1 次要 200 日元，备零钱就挺烦。有时忘了提前存点硬币，衣服就洗不成。 还有机器被人占着，或者人家洗完了也不来拿，轮不到我用的时候。 而且还得花钱。</p>
+<p>以市中心为起点，范围大约画到 4 公里，要求能装双头灶、室内有洗衣机位，这么一筛，候选房源已经少了一大截。 再加上楼龄不超过 30 年、街区看着还算干净、附近有健身房和跑步路线，就基本没剩下什么了。</p>
+<p>月租 3 万、4 万日元的房子确实多，乍看之下，大阪房租好像也没多高…… 可我的感觉是，房租是撑住了，房子的条件给降下来了。 跟食品的常见做法挺像，价钱照旧，分量悄悄给你减了。 就跟变相涨价一样，大阪的实际房租比福冈、札幌、仙台高多了，根本没法比。 在大阪肯定没法像以前那样住得舒服。</p>
+<p>即便如此，我也没打算放弃移居大阪。</p>
+<p>要不要接受居住条件大幅下降，住久了自然就习惯？ 还是多打点工，维持现在的居住条件？ 或者把范围再往郊区放一放？</p>
+<p>我想从头再多琢磨几遍。</p></div>
+</article>
+<article class="book-section" id="entry-4723">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.36</span> · <time datetime="2023-08-19">2023-08-19</time> · 仙台旅居</p>
+    <h3>有一件事，东日本明显比西日本强</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4723.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我这 38 年，北到北海道，南到九州，前后住过 5 座城市。</p>
+<p>地方虽然不同，说到底都是日本，差别也没那么大。 各地都有长处和短处，很难一口咬定哪儿最好。</p>
+<p>不过有一点，东日本明显比西日本强。</p>
+<p>西日本居然买不到一条切 8 片的吐司……</p>
+<p>准确说，也不是完全买不到。 就是能挑的少得离谱。 切 8 片的一般就 1 到 2 种，我买的最便宜那款有时就只有切 6 片的。</p>
+<p>爱吃厚吐司的人好像是说，切厚点更能吃出麦香。 可咱们买的这种 100 日元以下的难吃吐司，哪来的麦香啊。 吃的是人造黄油、鸡蛋和果酱的味道，厚薄以切 8 片最合适。 越是便宜吐司越该切 8 片，结果就只卖切 6 片的…… 傻不傻啊？</p>
+<p>再说，切 6 片的我根本不知道怎么分着吃。 一顿到底吃 1 片，还是吃 2 片？ 一条 100 日元，每顿吃 2 片，一顿就要 33 日元，实在有点舍不得。 可每顿只吃 1 片吧，又不够，保质期也撑不到吃完。 切 8 片的一顿吃 2 片，正好 25 日元，价钱和饱腹感都合适。</p>
+<p>我在横滨开始一个人住以后，就养成了早餐吃吐司的习惯。 买只买切 8 片的。</p>
+<p>可搬去福冈以后，100 日元以下最最便宜的吐司里，找不到切 8 片的。 真要买切 8 片的，大概要 170 日元，我根本下不了手。 没办法，只好买切 6 片的，一天吃 1 片，隔天吃 2 片。</p>
+<p>搬去札幌的时候，我还以为这下总算能买到切 8 片的了，结果…… 不知怎么的，当地吐司偏偏是西日本那一套，主流还是切 6 片的。 真是想不通。</p>
+<p>后来搬到仙台，隔了 10 多年，我总算又过上了吃 8 片装吐司的日子。 简直太爽了！</p>
+<p>3 月去大阪考察时，我特意看了超市的面包货架。果然，最便宜的吐司也没有切 8 片的。 居然还有切 5 片、切 4 片的，听说切 5 片的才是主流。 太离谱了。</p>
+<p>看来我在仙台吃得开开心心的早餐，又要退回福冈、札幌那会儿了。</p></div>
+</article>
+<article class="book-section" id="entry-5112">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.37</span> · <time datetime="2024-08-25">2024-08-25</time> · 大阪旅居</p>
+    <h3>大阪生活开始了①</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5112.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今天是8月25日，行李搬进去了，我的大阪生活开始了。 这两天的事，我想分2篇来写。</p>
+<p>搬家选的是便宜方案，不到最后关头不知道几点来搬，所以我决定提前去住一晚。 前一天，也就是8月24日，我从临时落脚的老家出发，快中午的时候往大阪去。 一想到总算要开始了，人也越来越兴奋。</p>
+<p>提前住一晚，照例选西成。 可能赶上暑假里的周六，有空调的房间只找得到3000日元的。 不过酒店从房间到公共区域都挺干净。 还有饮水机，设施也挺齐全。</p>
+<p>午饭吃得晚了些，去了西成那家能吃单人锅的 Nabeya。 我点了一份牛肉铁锅，端上来才发现，锅里满满铺着牛肉，比想象中多不少。</p>
+<p>锅刚煮起来，店里的阿姨就过来倒了寿喜烧汁，跟我说：“拌一拌再吃。” 牛肉、豆芽和洋葱都煮得咸甜入味，往蛋液里一蘸，再扒口白米饭。 太幸福了。</p>
+<p>味道没得说，放了这么多牛肉，按西成的物价也就1150日元。 加上必须点的250日元饮料、200日元的小碗饭和70日元的鸡蛋，一共也才1670日元。</p>
+<p>在我吃过的大阪美食里，这顿的满足感排得上前几名。</p>
+<p>吃饱以后，我先回了趟酒店。 前阵子一直住胶囊旅馆和老家，好久没自己解决了，正好趁这会儿来一下。</p>
+<p>来的路上，我在电车里看了最近很火的《地面师》的最后一集。 在大房地产公司上班的山本耕史谈成了一笔大买卖，虽然最后还是被骗了。之后他和自己的婚外情对象，也就是社长秘书，上了床。那段看得我挺兴奋，就拿它当了下手的素材。</p>
+<p>弄完一身轻松，我去领了明天搬家要用的钥匙。 正好先去看看房间，也把多带的行李放过去。</p>
+<p>结果一进门，我傻眼了…… 房里有一部分墙纸丑得要命。 就像照片里那样，绿得很奇怪。</p>
+<p>其实一个半月前来看房的时候，上一位住户才搬走不久，屋里还在打扫。 当时墙纸是白灰相间的花纹，我就觉得有点怪……不过别的条件不错，也就接受了。 估计是后来又换了新的。 当然，完全没问过我的意思。</p>
+<p>在我碰到的房子里，这种事好像还挺常见的。可他们何必多此一举呢？ 贴个普通白色的不就好了…… 早知道是这个颜色，我说不定就不签了。</p>
+<p>好在电视和桌子那么一摆，我平时都是背对着那片丑墙纸的。 而且房子在乐天移动的5G覆盖范围内，信号很好。 看房时已经测过一回，这次还要快，快得离谱。</p>
+<p>我勉强压下这股没处撒的郁闷，回了酒店。 晚饭在大阪的平价超市玉出买了点熟食，一边看足球一边吃。 很少听人夸它，不过我吃着完全没问题。</p>
+<p>看完球，从晚上9点起，我去了通天阁所在的新世界散步。 真住下来以后，晚上可能也不怎么会去热闹的商业区，就趁这个机会逛一逛。 这里是大阪数得上的观光地，又是周六晚上，倒也没挤到走不动。 不少店都还有空位，我稍微松了口气。</p>
+<p>逛完回酒店洗澡。 平常住的那家西成旅馆，浴室地垫臭得要命。这家的地垫倒也湿得透透的，不过没有臭味。 不愧是3000日元的高级酒店。</p>
+<p>总算要到明天正式搬家的日子了。 我兴冲冲地钻进了被窝。</p></div>
+</article>
+<article class="book-section" id="entry-5136">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.38</span> · <time datetime="2024-09-17">2024-09-17</time> · 大阪旅居</p>
+    <h3>大阪探访记③</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5136.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>搬来还不到 1 个月，探访记已经写到第 3 篇了。 我也知道好玩的地方可以留着慢慢逛，可就是忍不住想出门……</p>
+<p class="subhead"><strong>■格兰绿地大阪</strong></p>
+<p>我在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-5032.html">《大阪真厉害》</a>里提过的 <strong>格兰绿地大阪</strong> ，在 9 月 6 日开放了将近一半的区域。</p>
+<p>从大阪站走人行通道就能到，交通特别方便。</p>
+<p>主角 <strong>梅北公园</strong> 是世界上规模最大的交通枢纽直连城市公园之一。 梅田一栋栋高楼之间留出这么大一片绿地，这样的城市景观拿到世界上也值得骄傲。</p>
+<p>刚开放时，草坪是可以进去的。是不是人太多，被踩坏了呢？ 中间的草坪已经禁止进入了。 不过我踩到的那片天然草地软乎乎的，感觉很好。</p>
+<p>听说这里原来是货运站，重新开发以后，变得特别现代。 大阪那种杂杂乱乱的劲儿，在这儿一点儿都看不到。</p>
+<p>来都来了，当然也要吃点好的。 Grand Green 在大阪站北边，我走到南边的阪神百货。</p>
+<p>先吃 <strong>阪神招牌鱿鱼烧</strong> 。 面粉做的饼皮有嚼劲，跟酱汁很搭。 鱿鱼放得也不少，吃起来很香。 187 日元，价钱也厚道。</p>
+<p>接着是地下 2 层、阪神电车检票口前面的 <strong>梅田混合果汁</strong> 。 付 200 日元，摊位就给你倒一杯。 柑橘的清爽酸味，混着香蕉和桃子的柔和甜味。 还有碎冰沙沙的口感，太好喝了。 暂时排我的大阪美食第 1 名！</p>
+<p class="subhead"><strong>■难波</strong></p>
+<p>大阪站和梅田站一带叫北区， <strong>难波、心斋桥</strong> 一带则叫 <strong>南区</strong> 。 北区比较精致，南区更能让人感受到大阪的味道。</p>
+<p>我家离北区近，之前逛得多的是那边。不过都来大阪了，难波也得好好逛一遍。</p>
+<p>这几年大阪站周边开发得特别热闹，相比之下，难波没那么容易迷路。 地下街的面积也小些，走起来容易摸清方向。</p>
+<p>第一站是购物中心 <strong>难波公园</strong> 。 从 2 楼到 9 楼，室外一路都是公园花园。可以沿着台阶往上走，一边走一边看绿植。 从上面俯瞰，一片绿意，真好看。</p>
+<p>接下来去 <strong>千日前道具屋商店街</strong> 。 这里聚了不少卖餐具和厨具的店。 光逛餐具就挺好玩，价格也实在，平时专程过来买东西都行。 不愧是大阪，章鱼烧机尤其显眼。</p>
+<p>再走不远就是 <strong>黑门市场</strong> 。 这里主要是吃的，卖金枪鱼、烤肉串的店很多，可以边逛边吃。 这一带外国游客很多，我还看见了那种专卖给外国游客的盖饭。 下次来这儿吃午饭也不错。</p>
+<p>最后去了大概是大阪排第 1 的景点 <strong>道顿堀</strong> 。 没见到格力高那块招牌，总觉得还没算到大阪。 道顿堀川也好好沿着走了一趟。 在那儿很有身在大阪的实感，往后大概还会来好多遍。</p>
+<p>这次去的地方，之前旅游和踩点时其实都到过。那时候，我不知道它们各自在难波的什么位置。 现在算有了点进步，渐渐弄明白了这些地方之间的位置关系。 我喜欢这种一个个地点终于能串起来的感觉。</p>
+<p>这片想吃的店实在太多，我想至少每月来 1 次。</p>
+<p class="subhead"><strong>■大阪烧</strong></p>
+<p>刚好在京桥有一单神秘顾客调查，我就去了附近的 <strong>大阪烧花</strong> 。</p>
+<p>点了最基本的猪肉鸡蛋大阪烧，750 日元。 午餐加 200 日元就能配米饭和味噌汤，很有关西特色，可惜当天暂停供应。</p>
+<p>卷心菜切得很细，面糊里的鸡蛋味很足。 甜甜的大阪烧酱很好吃，算是领教了大阪做大阪烧的水平。</p>
+<p>我把想去的店列了一下，差不多一半都是大阪烧或者章鱼烧店。 趁住在关西，我要敞开肚皮多吃点。</p>
+<p>难得来了，我还去了附近的 <strong>藤田邸遗址公园</strong> 走走。 听说这位藤田先生是大阪数得上的大富豪，留下了一座藏在市区里的大庭园。 园里有些地方像小树林，走一走很放松。 这儿也在我平时跑步经过的大川沿岸，我想把它也加进跑步路线。</p></div>
+</article>
+<article class="book-section" id="entry-5774">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.39</span> · <time datetime="2026-06-12">2026-06-12</time> · 神户旅居</p>
+    <h3>移居神户看房记②</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5774.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>为了移居神户，我跑了一趟去看房，结果不是已经签约，就是不符合条件，最后只剩排第 7 的那套。</p>
+<p>实际月租要 6.2 万日元，厨房却小得离谱，怎么看都不值。</p>
+<p>我想到 4 个选项：</p>
+<ul><li><strong>A．虽然不太情愿，还是定下这套公寓，照计划搬去神户。</strong></li></ul>
+<ul><li><strong>B．去神户的其他地段找，比如六甲道。</strong></li></ul>
+<ul><li><strong>C．把神户留到十几年后，这次先搬去京都。</strong></li></ul>
+<ul><li><strong>D．先缓一缓，半年后再来神户找一次，如果还是找不到，就放弃移居神户，继续住在大阪。</strong></li></ul>
+<p>这里面先排除 B 和 C。</p>
+<p>先说 C，京都本来不在这次的计划里，临时改过去，实在不现实。 连具体住哪个区都没想好，急匆匆找也不会有什么好结果。</p>
+<p>再说 B，从大阪本来就能去神户，既然特意搬过来，我还是很想住市中心。</p>
+<p>这样就只剩 A 和 D。</p>
+<p>最后我选了 <strong>A．虽然不太情愿，还是定下这套公寓，照计划搬去神户</strong> 。</p>
+<p>这算是我这个立志住遍日本的人给自己守的一点原则。</p>
+<p>就算等上半年，也没有谁能保证会有好房子出来。 情况完全可能更糟。</p>
+<p>就算到时找到了，真搬去神户住，1 年半也嫌短。要是住满 2 年，整个移居计划就会推迟半年。 这样一来，住遍全国的机会就小了，我想尽量避免。</p>
+<p>哪怕要妥协一点，也得先住进神户，朝住遍全国的目标往前走。这比什么都重要。</p>
+<p>性价比是差了点，可也绝对不是不能住。 住惯了哪儿都好，想想办法总能过下去吧。</p>
+<p>地段倒是绝佳，想四处逛逛神户，再好不过了。</p>
+<p>我决定先不纠结设施，交了租房申请。</p>
+<p>中介费本来有点问题。 不过毕竟人家带我看了房，费用也降到了约 50％，我就继续在这家公司办了。</p>
+<p>初期费用加上预付的房租，估计不到 25 万日元。</p>
+<p>暂时先按打零工的身份申请。 听说担保公司审核时，可能会要银行的余额证明。</p>
+<p>审核大概需要 3 到 10 天。 我觉得问题不大，接下来就等结果了。</p>
+<p>这回租得不怎么样，从中介公司出来时，我心里也挺失落。 这是我租房以来最不满意的一次。 可在神户街上走着走着，又有了盼头。</p>
+<p>房子位置实在太好。我脚下这片神户滨水区，以后就是我的慢跑路线了。</p>
+<p>等 10 年后回头看，这段经历应该会是个挺好的回忆。</p>
+<p>想想在神户的日子，已经快能过上了。</p></div>
+</article>
+<article class="book-section" id="entry-5782">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.40</span> · <time datetime="2026-06-20">2026-06-20</time> · 神户旅居</p>
+    <h3>神户公寓的租房审核结果</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5782.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>为了把移居神户这事办下来，我申请了一套其实不太满意的公寓。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5773.html">移居神户看房①</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5774.html">移居神户看房②</a></p>
+<p>审核结果出来了。 <strong>没过……</strong></p>
+<p>真的假的！？</p>
+<p>对方解释说，房东不同意。</p>
+<p>估计是觉得没个正式工作的人，还是算了吧……</p>
+<p>41 岁，年收入 90 万日元，靠打零工过活。 从大阪搬来神户，也说不出什么特别的理由。 市中心的公寓，稍微等等大概就有人租。 房东不想把可疑的人放进来，我完全能理解。</p>
+<p>这回的经办人可能也不太行。</p>
+<p>以前经手的人很懂当地的区域和房源。 他们会事先跟我说，哪套没工作就很难租，帮我避开那些基本没戏的房子。 所以我一直以为，只要走到提交申请这一步，审核就没问题。</p>
+<p>这次就不一样了。 事先没消息，也没确认，直接向不收无业租客的房东提交申请，结果被拒。</p>
+<p>而且从递申请到被告知没戏，足足等了 8 天。 不行就不行，能不能早点回我啊……</p>
+<p>不过我自己也有责任，没好好问一句，这房东接受没工作的人吗？</p>
+<p>教训归教训，还是得接着找房。 我会再去咨询一次。</p>
+<p>确认是否续租的期限到了，我已经通知大阪这边要搬走。 再这样下去，我就要无家可归了。</p>
+<p>大方向还是移居神户，就算要再多妥协一点，也还是想搬过去。</p>
+<p>不过房子也不能随便租。 从大阪去神户也完全可以通勤，所以跟搬去其他城市比，我给自己设的底线反而更严格一点。</p>
+<p>现在的公寓还能住不到 2 个月。 虽说已经告知不续租，房东应该还没开始找下一个租客。 房东是个人，实在不行，我去求一求，应该还有办法。</p>
+<p>总之，至少再去咨询、看房 1 次，争取搬去神户。 还不行的话，我就去求现在的房东，让我续租。 对方看出我没退路，可能会开口涨租之类的，那也没办法。</p>
+<p>最坏的情况，神户也搬不成，现在这套也续不上…… 那就只能回老家暂住了。</p></div>
+</article>
+<article class="book-section" id="entry-5802">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.41</span> · <time datetime="2026-07-09">2026-07-09</time> · 大阪旅居</p>
+    <h3>想半退休，就去大阪</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5802.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>在大阪的日子只剩不到 1 个月了，我也想写几篇文章回头看看。</p>
+<p>我最想说的是，要半退休，还有比这更好的城市吗！</p>
+<p>半退休以后，有三件事特别要紧， <strong>兼职</strong> 、 <strong>娱乐</strong> 和 <strong>房租</strong> 。 大阪这 3 样平衡得特别好。</p>
+<p>兼职这块，我只在 1 家派遣公司登记过。 就这么一家，活儿也足够多。 不接固定兼职，也能绕开那些让人烦的活儿，照样能挣到差不多 108 万日元，够得上我的半退休收入线。 有的活儿能出差，也有些兼职挺有意思，我也有机会做。</p>
+<p>除了兼职，神秘顾客调查，也就是 MS，单量也一下子多了起来。 我每个月都能稳稳做完 20 单以上。</p>
+<p>我靠的是兼职和神秘顾客调查，换成别人，应该也挺容易找到适合自己的收入来源。</p>
+<p>玩乐的地方也多得很。</p>
+<p>梅田、难波、心斋桥、天王寺、京桥，到处都有热闹的商圈。 买东西、吃饭喝酒的地方一大堆。 景点和活动也不少。 想看场比赛或演唱会，随时就能出门。</p>
+<p>去京都和神户也很方便，这一点特别加分。 交通费单程 400 日元左右。 路上连 1 小时都用不了。</p>
+<p>兼职多，又有这么多好玩的事，房租还算压得住。</p>
+<p>我住的地方离市中心比较近。 只要不是盛夏或者下雨，骑车去梅田和难波轻轻松松。 JR 大阪环状线和大阪地铁的车站也近。 就这条件，我的房租是 5.4 万日元。 对面积和设备之类的要求低一点，附近也有 4 万多日元的房子。</p>
+<p>当然，比福冈和札幌还是贵些，不过说到底也就差 1 万日元左右。 考虑到这儿兼职和娱乐有多丰富，这差价花得值，还有得赚。</p>
+<p>换成东京，同样的地段得什么价？ 山手线沿线，超过 10 万日元也不奇怪。 想住 5 万多日元的房子，就一定得搬到离市中心挺远的地方。</p>
+<p>东京的兼职和消遣肯定更多。 想享受到这些，就得交高房租。 要说挣够半退休收入线那 108 万日元，在大阪就够了。</p>
+<p>想压租金，就得离市中心很远。 工作和娱乐选择多的好处，也就打了对折。 那还不如住大阪市中心呢？</p>
+<p>没准也有人觉得名古屋才最强。 不过，大阪特别适合半退休，这点我是毫不怀疑的。</p>
+<p class="subhead"><strong>想半退休，就去大阪</strong></p>
+<p>在这里的 2 年，我真的过得挺好。 某种意义上，日子实在太舒服、太轻松了，反倒让我有点担心，以后移居别处还能不能过得这么顺。</p></div>
+</article>
+<article class="book-section" id="entry-5830">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.42</span> · <time datetime="2026-08-05">2026-08-05</time> · 神户旅居</p>
+    <h3>神户生活开始了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5830.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>昨天的文章里写到，大阪公寓的行李已经搬空，我也动身了。 阪神电车开过淀川，到了尼崎站，我在大阪的日子就此结束。</p>
+<p>电车继续开往神户。 我到了公寓，搬家师傅已经在那儿了。 行李都堆在门口。</p>
+<p>他们马上开始往里搬。 大件家具按我指定的位置放好，腾出来的空当就放纸箱。 才 15 分钟左右，就全搬完了。</p>
+<p>这会儿还不到下午 3 点。 行李就先搁着，我决定先去把政府那边的手续办了。 我往中央区役所骑去。</p>
+<p>骑着自行车穿过神户街头，还是觉得跟做梦一样。</p>
+<p>先办迁入登记，再请工作人员把个人编号卡上的地址改了。 这样就可以办其他手续了。</p>
+<p>接着办好国民健康保险的参保手续，就全搞定了。</p>
+<p>回家后，我就开始拆箱。 大概 2 个小时，家里就收拾回原来的样子了。</p>
+<p>电和自来水都能用，网也连上了，电视也能看。 总算有个能过日子的样子了。</p>
+<p>晚饭我出去吃。 去的是元町站前的中餐馆四兴楼。 晚上也有套餐。</p>
+<p>八宝菜、虾天妇罗、叉烧，菜色还挺丰富。 汤和榨菜也好吃。 在神户，即便出了中华街南京町，也有不少中餐可吃。 顺带一提，这家店的外带猪肉包也很有名，下回想尝尝。</p>
+<p>吃完饭买了东西，我又骑车去了港口。 我搬来神户，就是为了平时也能看到这样的景色。</p>
+<p>个人编号卡上的地址也改好了，我干脆把健身房的入会手续也塞进搬来的第 1 天。 这天我只洗了个澡、蒸了会儿桑拿，就回家了。</p>
+<p>全忙完以后，不到 0 点我就躺下了，可是…… 是搬来新地方太兴奋了？还是窗帘尺寸差一点，漏了光？又或者只是还不习惯新环境？总之怎么也睡不着。 结果到天快亮时才迷糊了一小会儿。</p>
+<p>昨天已经买好了食材，今天从早饭起就自己做。 洗衣机也接好了，正常运转。 日子又回到了正轨。</p>
+<p>在福冈实现半退休，是第 1 章。 第 2 章是札幌篇，第 3 章是仙台篇，第 4 章是大阪篇。 半退休生活的第 5 章，神户篇，开始了。</p></div>
+</article></section>
+<aside class="takeaway"><h3>觉得这本实录有收获？欢迎点亮一颗 ★ Star</h3><p>本项目经原作者金村圭介先生授权，以完全免费、非商用的形式开源编译并持续维护。如果这套跨越十五年的真实账本对你有所启发，欢迎前往 GitHub 原仓库点亮一颗 Star，让更多中文与英文读者看到这份稀缺的一手记录。</p><a href="https://github.com/anneheartrecord/time-is-money-fire">前往 GitHub 点 Star ↗</a></aside>
+<nav class="pager" aria-label="全书七卷"><a href="./vol-3.html" rel="prev"><small>上一卷</small>← 第三卷</a><a href="./vol-5.html" rel="next"><small>下一卷</small>第五卷 →</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="本卷篇章"><p class="rail-heading">本卷篇章</p><ul><li><a href="#entry-2808" data-section="entry-2808">§ 4.1 · 读者答疑（2018 年 9 月 20 日至 30 日）</a></li><li><a href="#entry-2796" data-section="entry-2796">§ 4.2 · 无聊的小事也能玩得很开心</a></li><li><a href="#entry-2812" data-section="entry-2812">§ 4.3 · 为什么别人的建议很难当参考</a></li><li><a href="#entry-2826" data-section="entry-2826">§ 4.4 · 一把年纪的大叔还到处玩，很丢人吗？</a></li><li><a href="#entry-2830" data-section="entry-2830">§ 4.5 · 连我这种废柴都能过得挺开心，能让你知道这点我就很荣幸</a></li><li><a href="#entry-3017" data-section="entry-3017">§ 4.6 · 半退休后，我为什么还能和爸妈相处得这么好</a></li><li><a href="#entry-3013" data-section="entry-3013">§ 4.7 · 半退休满 1 年，我现在的感受</a></li><li><a href="#entry-3243" data-section="entry-3243">§ 4.8 · 半退休后过得孤独又懒散，会有什么坏处吗？</a></li><li><a href="#entry-3264" data-section="entry-3264">§ 4.9 · 上班说我不行，不上班也不行，稍微干一点还是不行……</a></li><li><a href="#entry-3537" data-section="entry-3537">§ 4.10 · 为什么聊到半退休，我们总聊不到一块儿？</a></li><li><a href="#entry-4187" data-section="entry-4187">§ 4.11 · 两种幸福，我都想要</a></li><li><a href="#entry-4347" data-section="entry-4347">§ 4.12 · 问答：我怎么看低资产 FIRE？</a></li><li><a href="#entry-4556" data-section="entry-4556">§ 4.13 · 半退休5周年，我现在的感受</a></li><li><a href="#entry-4600" data-section="entry-4600">§ 4.14 · 为什么主动半退休这么难</a></li><li><a href="#entry-4936" data-section="entry-4936">§ 4.15 · 迫不得已选半退休，还有别的路吗？</a></li><li><a href="#entry-5260" data-section="entry-5260">§ 4.16 · 看来大家还是没明白什么叫消极半退休</a></li><li><a href="#entry-5682" data-section="entry-5682">§ 4.17 · 半退休8周年，我现在的感受</a></li><li><a href="#entry-5884" data-section="entry-5884">§ 4.18 · 没有朋友，日子会过成什么样？</a></li><li><a href="#entry-2719" data-section="entry-2719">§ 4.19 · 我去参加了劳务派遣公司的说明会和登记</a></li><li><a href="#entry-2874" data-section="entry-2874">§ 4.20 · 我去做了一天手游测试兼职</a></li><li><a href="#entry-3188" data-section="entry-3188">§ 4.21 · 日雇零工的时薪，其实给得很公道</a></li><li><a href="#entry-3383" data-section="entry-3383">§ 4.22 · 呼叫中心固定兼职进展⑤：苦日子来了……还有互加 LINE 的女生后来怎样了</a></li><li><a href="#entry-3838" data-section="entry-3838">§ 4.23 · 今晚我要上电视了</a></li><li><a href="#entry-3856" data-section="entry-3856">§ 4.24 · 2021年黄金周阿寒湖度假区打工记，第2天晚上到第5天中午</a></li><li><a href="#entry-4188" data-section="entry-4188">§ 4.25 · 打零工除了挣钱，还有什么好处</a></li><li><a href="#entry-5155" data-section="entry-5155">§ 4.26 · 兼职可能也该告一段落了</a></li><li><a href="#entry-5366" data-section="entry-5366">§ 4.27 · 我回大阪了</a></li><li><a href="#entry-3310" data-section="entry-3310">§ 4.28 · 我给自己排了一份余生的移居计划</a></li><li><a href="#entry-3884" data-section="entry-3884">§ 4.29 · 在札幌住满 3 年，每 3 年移居一次最合适吗？</a></li><li><a href="#entry-3927" data-section="entry-3927">§ 4.30 · 三件式整体卫浴住起来到底怎么样？</a></li><li><a href="#entry-3957" data-section="entry-3957">§ 4.31 · 只看气候，哪里最宜居？</a></li><li><a href="#entry-3991" data-section="entry-3991">§ 4.32 · 离开北海道②</a></li><li><a href="#entry-3993" data-section="entry-3993">§ 4.33 · 我在仙台住下了</a></li><li><a href="#entry-4000" data-section="entry-4000">§ 4.34 · 我对仙台的3个不满</a></li><li><a href="#entry-4009" data-section="entry-4009">§ 4.35 · 大阪的房租也太贵了</a></li><li><a href="#entry-4723" data-section="entry-4723">§ 4.36 · 有一件事，东日本明显比西日本强</a></li><li><a href="#entry-5112" data-section="entry-5112">§ 4.37 · 大阪生活开始了①</a></li><li><a href="#entry-5136" data-section="entry-5136">§ 4.38 · 大阪探访记③</a></li><li><a href="#entry-5774" data-section="entry-5774">§ 4.39 · 移居神户看房记②</a></li><li><a href="#entry-5782" data-section="entry-5782">§ 4.40 · 神户公寓的租房审核结果</a></li><li><a href="#entry-5802" data-section="entry-5802">§ 4.41 · 想半退休，就去大阪</a></li><li><a href="#entry-5830" data-section="entry-5830">§ 4.42 · 神户生活开始了</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">原作者：金村圭介（キム） · 原博客：Time is money キムのセミリタイア日記 · 本项目为非商用开源学习编译</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="全书七卷目录">
+  <header><h2>全书七卷目录</h2><form method="dialog"><button aria-label="关闭">×</button></form></header>
+  <nav aria-label="全书七卷目录"><ul><li><a href="./index.html">封面与序卷</a></li><li><a href="./vol-1.html">第一卷</a></li><li><a href="./vol-2.html">第二卷</a></li><li><a href="./vol-3.html">第三卷</a></li><li><a href="./vol-4.html" aria-current="page">第四卷</a><ul class="spine-parts"><li><a href="#part-4-1">第一章 · 脱下西装之后：孤独感、世俗眼光与消极半退休</a></li><li><a href="#part-4-2">第二章 · 轻劳动实验：不背责任的零工与意外上电视</a></li><li><a href="#part-4-3">第三章 · 候鸟式旅居：札幌、仙台、大阪与神户的居住实测</a></li></ul></li><li><a href="./vol-5.html">第五卷</a></li><li><a href="./vol-6.html">附录</a></li></ul><a href="./archive.html" class=archive-link>全站 5,383 篇总目录</a></nav><nav class="section-links" aria-label="本卷篇章"><p class="rail-heading">本卷篇章</p><ul><li><a href="#entry-2808" data-section="entry-2808">§ 4.1 · 读者答疑（2018 年 9 月 20 日至 30 日）</a></li><li><a href="#entry-2796" data-section="entry-2796">§ 4.2 · 无聊的小事也能玩得很开心</a></li><li><a href="#entry-2812" data-section="entry-2812">§ 4.3 · 为什么别人的建议很难当参考</a></li><li><a href="#entry-2826" data-section="entry-2826">§ 4.4 · 一把年纪的大叔还到处玩，很丢人吗？</a></li><li><a href="#entry-2830" data-section="entry-2830">§ 4.5 · 连我这种废柴都能过得挺开心，能让你知道这点我就很荣幸</a></li><li><a href="#entry-3017" data-section="entry-3017">§ 4.6 · 半退休后，我为什么还能和爸妈相处得这么好</a></li><li><a href="#entry-3013" data-section="entry-3013">§ 4.7 · 半退休满 1 年，我现在的感受</a></li><li><a href="#entry-3243" data-section="entry-3243">§ 4.8 · 半退休后过得孤独又懒散，会有什么坏处吗？</a></li><li><a href="#entry-3264" data-section="entry-3264">§ 4.9 · 上班说我不行，不上班也不行，稍微干一点还是不行……</a></li><li><a href="#entry-3537" data-section="entry-3537">§ 4.10 · 为什么聊到半退休，我们总聊不到一块儿？</a></li><li><a href="#entry-4187" data-section="entry-4187">§ 4.11 · 两种幸福，我都想要</a></li><li><a href="#entry-4347" data-section="entry-4347">§ 4.12 · 问答：我怎么看低资产 FIRE？</a></li><li><a href="#entry-4556" data-section="entry-4556">§ 4.13 · 半退休5周年，我现在的感受</a></li><li><a href="#entry-4600" data-section="entry-4600">§ 4.14 · 为什么主动半退休这么难</a></li><li><a href="#entry-4936" data-section="entry-4936">§ 4.15 · 迫不得已选半退休，还有别的路吗？</a></li><li><a href="#entry-5260" data-section="entry-5260">§ 4.16 · 看来大家还是没明白什么叫消极半退休</a></li><li><a href="#entry-5682" data-section="entry-5682">§ 4.17 · 半退休8周年，我现在的感受</a></li><li><a href="#entry-5884" data-section="entry-5884">§ 4.18 · 没有朋友，日子会过成什么样？</a></li><li><a href="#entry-2719" data-section="entry-2719">§ 4.19 · 我去参加了劳务派遣公司的说明会和登记</a></li><li><a href="#entry-2874" data-section="entry-2874">§ 4.20 · 我去做了一天手游测试兼职</a></li><li><a href="#entry-3188" data-section="entry-3188">§ 4.21 · 日雇零工的时薪，其实给得很公道</a></li><li><a href="#entry-3383" data-section="entry-3383">§ 4.22 · 呼叫中心固定兼职进展⑤：苦日子来了……还有互加 LINE 的女生后来怎样了</a></li><li><a href="#entry-3838" data-section="entry-3838">§ 4.23 · 今晚我要上电视了</a></li><li><a href="#entry-3856" data-section="entry-3856">§ 4.24 · 2021年黄金周阿寒湖度假区打工记，第2天晚上到第5天中午</a></li><li><a href="#entry-4188" data-section="entry-4188">§ 4.25 · 打零工除了挣钱，还有什么好处</a></li><li><a href="#entry-5155" data-section="entry-5155">§ 4.26 · 兼职可能也该告一段落了</a></li><li><a href="#entry-5366" data-section="entry-5366">§ 4.27 · 我回大阪了</a></li><li><a href="#entry-3310" data-section="entry-3310">§ 4.28 · 我给自己排了一份余生的移居计划</a></li><li><a href="#entry-3884" data-section="entry-3884">§ 4.29 · 在札幌住满 3 年，每 3 年移居一次最合适吗？</a></li><li><a href="#entry-3927" data-section="entry-3927">§ 4.30 · 三件式整体卫浴住起来到底怎么样？</a></li><li><a href="#entry-3957" data-section="entry-3957">§ 4.31 · 只看气候，哪里最宜居？</a></li><li><a href="#entry-3991" data-section="entry-3991">§ 4.32 · 离开北海道②</a></li><li><a href="#entry-3993" data-section="entry-3993">§ 4.33 · 我在仙台住下了</a></li><li><a href="#entry-4000" data-section="entry-4000">§ 4.34 · 我对仙台的3个不满</a></li><li><a href="#entry-4009" data-section="entry-4009">§ 4.35 · 大阪的房租也太贵了</a></li><li><a href="#entry-4723" data-section="entry-4723">§ 4.36 · 有一件事，东日本明显比西日本强</a></li><li><a href="#entry-5112" data-section="entry-5112">§ 4.37 · 大阪生活开始了①</a></li><li><a href="#entry-5136" data-section="entry-5136">§ 4.38 · 大阪探访记③</a></li><li><a href="#entry-5774" data-section="entry-5774">§ 4.39 · 移居神户看房记②</a></li><li><a href="#entry-5782" data-section="entry-5782">§ 4.40 · 神户公寓的租房审核结果</a></li><li><a href="#entry-5802" data-section="entry-5802">§ 4.41 · 想半退休，就去大阪</a></li><li><a href="#entry-5830" data-section="entry-5830">§ 4.42 · 神户生活开始了</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="书内搜索">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">书内搜索</label>
+    <input type="search" id="search-input" placeholder="搜索全书章节、标题或正文…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="关闭">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"没有找到匹配的条目。","load_error":"索引加载失败，请刷新后重试。","results":"共 {count} 篇 · 第 {page} / {pages} 页","badge_in_book":"本书收录","meta_comments":"原帖评论"}}</script>
 </body>
 </html>

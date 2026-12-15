@@ -14,19 +14,27 @@ def link(href, label, attributes=""):
     return f'<a href="{rc.esc(href)}"{attributes}>{rc.esc(label)}</a>'
 
 
-def toc_list(items):
-    return "<ul>" + "".join(f"<li>{link('#' + anchor, title)}</li>" for anchor, title in items) + "</ul>"
+def section_links(edition, volume_id):
+    items = ((f'entry-{entry["id"]}', entry) for entry in edition.in_volume(volume_id))
+    return "<ul>" + "".join(
+        f'<li>{link("#" + anchor, f'{entry["section"]} · {entry["title"]}', f' data-section="{anchor}"')}</li>'
+        for anchor, entry in items
+    ) + "</ul>"
 
 
-def page(edition, name, title, content, headings, volume_id=None):
-    lang, ui = edition.lang, edition.ui
+def volume_label(edition, volume):
+    return edition.ui["nav_home"] if volume["id"] == "vol-0" else (
+        "附录" if edition.lang == "zh" and volume["id"] == "vol-6" else volume["number"]
+    )
+
+
+def page(edition, name, title, content, volume_id=None, *, has_pdf=True):
+    lang, ui, esc = edition.lang, edition.ui, rc.esc
     current = f"{lang}/{name}.html"
     local = lambda target: rc.relative(current, target)
-    esc = rc.esc
-    nav = "".join(
-        link(local(f"{lang}/{target}"), ui[key])
-        for target, key in (("index.html", "nav_home"), ("archive.html", "nav_archive"), ("index.html#pdf", "nav_pdf"))
-    )
+    pdf = local(f"pdf/{rc.pdf_filename(lang)}")
+    repo = edition.book["repo_url"]
+    pdf_nav = link(pdf, "PDF", f' title="{esc(ui["nav_pdf"])}"') if has_pdf else '<span aria-disabled="true">PDF</span>'
     languages = "".join(
         link(local(f"{target}/{name}.html"), label,
              f' lang="{language}" hreflang="{language}" data-lang="{target}"'
@@ -35,33 +43,54 @@ def page(edition, name, title, content, headings, volume_id=None):
     )
     header = f"""
 <a class="skip-link" href="#main-content">{esc(ui["skip"])}</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
-    {link(local(f"{lang}/index.html"), "Time is Money", ' class="brand"')}
-    <nav class="topnav">{nav}</nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">{esc(ui["search"])}</label>
-      <input type="search" id="search-input" placeholder="{esc(ui["nav_search_placeholder"])}"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">{esc(ui["toc_mobile_btn"])}</button>
+    {link("./index.html", "Time is Money", ' class="brand"')}
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="{esc(ui["search"])}" title="{esc(ui["search"])}">{esc(ui["search_shortcut"])}</button>
+      {pdf_nav}
+      {link(repo, "★ Star", f' class="pill nav-star" aria-label="{esc(ui["nav_star"])}" title="{esc(ui["nav_star"])}"')}
+      <nav class="languages" aria-label="{esc(ui["language_label"])}">{languages}</nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="{esc(ui["theme"])}" title="{esc(ui["theme"])}" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="{esc(ui["theme"])}" title="{esc(ui["theme"])}" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="{esc(ui["language_label"])}">{languages}</nav>
   </div>
 </header>"""
-    volumes = "".join(
-        "<li>" + link(local(f'{lang}/{volume["id"]}.html'),
-                       f'{volume["number"]} · {volume["title"]}',
-                       ' aria-current="page"' if volume_id == volume["id"] else "") + "</li>"
-        for volume in edition.volumes
-    )
-    sidebar = (f'<aside class="sidebar"><details data-responsive><summary>{esc(ui["sidebar_title"])}</summary>'
-               f'<nav aria-label="{esc(ui["sidebar_title"])}"><ul>{volumes}</ul></nav></details></aside>')
-    toc = (f'<aside class="toc"><details data-responsive><summary>{esc(ui["toc_title"])}</summary>'
-           f'<nav aria-label="{esc(ui["toc_title"])}">{toc_list(headings)}</nav></details></aside>') if headings else ""
-    footer = f'<footer class="site-footer">{esc(ui["footer_attribution"])}</footer>'
+    volumes = []
+    for volume in edition.volumes:
+        identifier = volume["id"]
+        selected = volume_id == identifier
+        path = "./index.html" if identifier == "vol-0" else f"./{identifier}.html"
+        item = link(path, volume_label(edition, volume), ' aria-current="page"' if selected else "")
+        if selected:
+            parts = "".join(f'<li>{link("#" + part["id"], part["title"])}</li>'
+                            for part in edition.parts[identifier])
+            item += f'<ul class="spine-parts">{parts}</ul>'
+        volumes.append(f"<li>{item}</li>")
+    spine = (f'<nav aria-label="{esc(ui["sidebar_title"])}"><ul>{"".join(volumes)}</ul>'
+             f'{link("./archive.html", ui["nav_archive"], " class=archive-link")}</nav>')
+    sidebar = f'<aside class="sidebar"><p class="rail-heading">{esc(ui["sidebar_title"])}</p>{spine}</aside>'
+    sections = (f'<nav class="section-links" aria-label="{esc(ui["toc_title"])}">'
+                f'<p class="rail-heading">{esc(ui["toc_title"])}</p>{section_links(edition, volume_id)}</nav>') if volume_id else ""
+    toc = f'<aside class="toc">{sections}</aside>' if sections else ""
+    overlays = f"""
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="{esc(ui["sidebar_title"])}">
+  <header><h2>{esc(ui["sidebar_title"])}</h2><form method="dialog"><button aria-label="{esc(ui["close"])}">×</button></form></header>
+  {spine}{sections}
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="{esc(ui["search"])}">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">{esc(ui["search"])}</label>
+    <input type="search" id="search-input" placeholder="{esc(ui["nav_search_placeholder"])}"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="{esc(ui["close"])}">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>"""
     config = rc.json_text({
         "search": local(f"{lang}/search-index"),
         "archive": local("assets/archive-index"),
@@ -71,138 +100,99 @@ def page(edition, name, title, content, headings, volume_id=None):
     }).replace("<", "\\u003c")
     return rc.template(
         "page.html", language=edition.language, title=esc(title), assets=local("assets"),
-        header=header, sidebar=sidebar, content=content, toc=toc, footer=footer, config=config,
+        header=header, sidebar=sidebar, content=content, toc=toc, overlays=overlays,
+        footer=f'<footer class="site-footer">{esc(ui["footer_attribution"])}</footer>', config=config,
     )
 
 
-def pdf_cards(edition, docs_dir):
-    ui = edition.ui
+def pdf_exists(edition, docs_dir):
+    return (docs_dir / "pdf" / rc.pdf_filename(edition.lang)).is_file()
+
+
+def pdf_button(edition, docs_dir):
+    ui, esc = edition.ui, rc.esc
     path = docs_dir / "pdf" / rc.pdf_filename(edition.lang)
-    url = rc.relative(f"{edition.lang}/index.html", f"pdf/{path.name}")
-    actions = (
-        (ui["nav_pdf"], " download"),
-        (ui["btn_preview_pdf"], ' target="_blank" rel="noopener"'),
-    )
-    if path.is_file():
-        data = path.read_bytes()
-        size = f"{len(data) / 1_000_000:.2f} MB"
-        count = rc.pdf_page_count(data)
-        metadata = size + (f' · {ui["pdf_pages"].format(count=count)}' if count else "")
-        cards = [link(url, label, attributes) for label, attributes in actions]
-    else:
-        metadata = ui["pdf_pending"]
-        cards = [f'<span>{rc.esc(label)}</span>' for label, _ in actions]
-    return '<div class="pdf-cards">' + "".join(
-        f'<div class="pdf-card">{card}<small>{rc.esc(metadata)}</small></div>' for card in cards
-    ) + "</div>"
+    if not path.is_file():
+        return f'<span class="btn-ghost" aria-disabled="true">{esc(ui["pdf_pending"])}</span>'
+    data = path.read_bytes()
+    metadata = [f"{len(data) / 1_000_000:.2f} MB"]
+    if count := rc.pdf_page_count(data):
+        metadata.insert(0, ui["pdf_pages"].format(count=count))
+    return (f'<a class="btn-ghost" href="../pdf/{path.name}" target="_blank" rel="noopener">'
+            f'{esc(ui["btn_preview_pdf"])} <small>{" · ".join(map(esc, metadata))}</small></a>')
 
 
-def home(edition, docs_dir, monthly):
-    ui, book = edition.ui, edition.book
-    esc = rc.esc
-    prologue, subheadings = rc.markdown(edition.prologue, "prologue", book["source_blog_url"], min_level=3)
-    chart, milestone_table = rc.wealth_chart(edition, monthly, interactive=True)
-    cards = "".join(
-        f'<a class="volume-card" href="./{esc(volume["id"])}.html">'
-        f'<span class="eyebrow">{esc(volume["number"])} · {esc(volume["period"])}</span>'
-        f'<strong>{esc(volume["title"])}</strong></a>' for volume in edition.volumes
-    )
-    headings = [
-        ("permission", ui["permission"]), ("pdf", ui["nav_pdf"]), ("wealth", ui["chart_title"]),
-        ("prologue", ui["prologue"]), *subheadings, ("volumes", ui["volumes"]),
-    ]
+def pager(edition, index):
+    links = []
+    for other, key, direction in ((index - 1, "btn_prev_chapter", "prev"), (index + 1, "btn_next_chapter", "next")):
+        if not 0 <= other < len(edition.volumes):
+            continue
+        volume = edition.volumes[other]
+        path = "index" if other == 0 else volume["id"]
+        label = rc.esc(volume_label(edition, volume))
+        arrow_label = f"← {label}" if direction == "prev" else f"{label} →"
+        links.append(f'<a href="./{path}.html" rel="{direction}"><small>{rc.esc(edition.ui[key])}</small>{arrow_label}</a>')
+    return f'<nav class="pager" aria-label="{rc.esc(edition.ui["volumes"])}">{"".join(links)}</nav>'
+
+
+def home(edition, docs_dir, monthly, name="index"):
+    ui, book, esc = edition.ui, edition.book, rc.esc
+    volume = edition.volumes[0]
     body = f"""
-<header class="hero">
-  <p class="eyebrow">2012–2026 <span>·</span> {rc.AUTHOR}</p>
+<header class="book-cover" id="top">
+  <p class="eyebrow">2012–2026 · {rc.AUTHOR}</p>
   <h1>{esc(book["title"])}</h1>
   <p class="subtitle">{esc(book["subtitle"])}</p>
   <p class="tagline">{esc(book["tagline"])}</p>
-  {link("./vol-0.html", ui["btn_start_reading"], ' class="primary-button"')}
+  <div class="cover-actions">
+    {link("./vol-1.html", ui["btn_start_reading"], ' class="btn-primary"')}
+    {pdf_button(edition, docs_dir)}
+    {link(book["repo_url"], ui["btn_star_repo"], ' class="btn-ghost"')}
+  </div>
 </header>
-<section class="content-section" aria-labelledby="permission">
-  <h2 id="permission">{esc(ui["permission"])}</h2>{rc.permission(edition)}
+<section class="callout prose" id="permission">
+  <h2>{esc(ui["permission"])}</h2>{rc.permission(edition)}
 </section>
-<section class="content-section" aria-labelledby="pdf">
-  <h2 id="pdf">{esc(ui["nav_pdf"])}</h2>{pdf_cards(edition, docs_dir)}
-</section>
-<section class="content-section" aria-labelledby="wealth">
-  <h2 id="wealth">{esc(ui["chart_title"])}</h2>{chart}{milestone_table}
-</section>
-<section class="content-section prose" aria-labelledby="prologue">
-  <h2 id="prologue">{esc(ui["prologue"])}</h2>{prologue}
-</section>
-<section class="content-section" aria-labelledby="volumes">
-  <h2 id="volumes">{esc(ui["volumes"])}</h2><div class="volume-grid">{cards}</div>
-</section>"""
-    return page(edition, "index", book["title"], body, headings)
+{rc.prologue_content(edition, monthly, interactive=True)}
+{rc.volume_intro(edition, volume)}
+{rc.book_parts(edition, "vol-0")}
+{rc.takeaway(edition)}
+{pager(edition, 0)}"""
+    return page(edition, name, book["title"], body, "vol-0", has_pdf=pdf_exists(edition, docs_dir))
 
 
-def chapter_meta(entry, ui):
-    date = rc.esc(entry["date"])
-    return (f'<span>{rc.esc(ui["meta_date"])} <time datetime="{date}">{date}</time></span> · '
-            f'<span>{rc.esc(ui["meta_category"])} {rc.esc(entry["category"])}</span> · '
-            f'<span>{rc.esc(ui["meta_comments"])} {rc.esc(entry.get("comment_count", 0))}</span>')
+def volume_outline(edition, volume_id):
+    groups = []
+    for part in edition.parts[volume_id]:
+        entries = "".join(f'<li>{link(f'#entry-{entry["id"]}', entry["section"], f' title="{rc.esc(entry["title"])}"')}</li>'
+                          for entry in part["chapters"])
+        groups.append(f'<div>{link("#" + part["id"], part["title"])}<ul>{entries}</ul></div>')
+    return (f'<nav class="volume-outline" aria-label="{rc.esc(edition.ui["chapter_list_heading"])}">'
+            f'{"".join(groups)}</nav>')
 
 
-def volume_page(edition, volume, annual):
-    ui = edition.ui
-    esc = rc.esc
-    identifier = volume["id"]
-    intro, headings = rc.markdown(volume["intro_md"], "intro", edition.book["source_blog_url"])
-    chapters = "".join(
-        f'<li><h3>{link(f"./entry-{entry["id"]}.html", entry["title"])}</h3>'
-        f'<p class="metadata">{chapter_meta(entry, ui)}</p>'
-        f'<p>{esc(entry["summary"] or (ui["missing"] if not entry["body_md"].strip() else ""))}</p></li>'
-        for entry in edition.in_volume(identifier)
-    )
-    ledger = ""
-    if identifier == "vol-6":
-        ledger = (f'<section class="content-section" aria-labelledby="annual"><h2 id="annual">{esc(ui["ledger_title"])}</h2>'
-                  f'{rc.annual_table(edition, annual)}</section>')
-        headings.append(("annual", ui["ledger_title"]))
-    headings += [("chapters", ui["chapters"])]
+def volume_page(edition, volume, index, annual, has_pdf):
+    identifier, esc = volume["id"], rc.esc
     body = f"""
-<header class="page-heading">
+<header class="volume-header" id="top">
   <p class="eyebrow">{esc(volume["number"])} · {esc(volume["period"])}</p>
   <h1>{esc(volume["title"])}</h1>
 </header>
-<div class="prose volume-intro">{intro}</div>
-{ledger}
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">{esc(ui["chapters"])}</h2><ol class="chapter-list">{chapters}</ol>
-</section>"""
-    return page(edition, identifier, volume["title"], body, headings, identifier)
+{rc.volume_intro(edition, volume)}
+{volume_outline(edition, identifier)}
+{rc.ledger_section(edition, annual) if identifier == "vol-6" else ""}
+{rc.book_parts(edition, identifier)}
+{rc.takeaway(edition)}
+{pager(edition, index)}"""
+    return page(edition, identifier, volume["title"], body, identifier, has_pdf=has_pdf)
 
 
-def entry_page(edition, entry, previous, following):
-    ui, esc = edition.ui, rc.esc
-    identifier = f'entry-{entry["id"]}'
-    back = link(f'./{entry["volume_id"]}.html', ui["btn_back_volume"])
-    source = link(entry["url"], ui["btn_original_post"])
-    body, headings = rc.markdown(entry["body_md"], identifier, entry["url"])
-    if not body:
-        body = f'<p class="missing-notice">{esc(ui["missing"])}</p>'
-    chapter_nav = "".join(
-        f'<div><small>{esc(ui[key])}</small>{link(f"./entry-{neighbor["id"]}.html", neighbor["title"], f" rel={relation}")}</div>'
-        for neighbor, key, relation in ((previous, "btn_prev_chapter", "prev"), (following, "btn_next_chapter", "next"))
-        if neighbor
-    )
-    content = f"""
-<article>
-<header class="page-heading">
-  <p class="breadcrumb">{back}</p>
-  <h1 id="chapter-title">{esc(entry["title"])}</h1>
-  <p class="metadata">{chapter_meta(entry, ui)}</p>
-  <p>{source}</p>
-</header>
-<div class="prose">{body}</div>
-</article>
-<nav class="chapter-nav">{chapter_nav}</nav>"""
-    return page(edition, identifier, entry["title"], content,
-                [("chapter-title", entry["title"]), *headings], entry["volume_id"])
+def redirect(edition, href, title):
+    return rc.template("entry-redirect.html", language=edition.language, href=rc.esc(href),
+                       location=rc.json_text(href), title=rc.esc(title))
 
 
-def archive_page(edition):
+def archive_page(edition, has_pdf):
     ui, esc = edition.ui, rc.esc
     years = "".join(f'<option value="{year}">{year}</option>' for year in range(2026, 2011, -1))
     body = f"""
@@ -222,14 +212,14 @@ def archive_page(edition):
   <button type="button" id="archive-prev">{esc(ui["btn_prev_chapter"])}</button>
   <button type="button" id="archive-next">{esc(ui["btn_next_chapter"])}</button>
 </nav>"""
-    return page(edition, "archive", ui["archive_title"], body, [("archive-title", ui["archive_title"])])
+    return page(edition, "archive", ui["archive_title"], body, has_pdf=has_pdf)
 
 
 def search_rows(edition):
     for volume in edition.volumes:
-        yield [f'{volume["id"]}.html', volume["title"], volume["intro_md"]]
+        yield [f'{volume["id"]}.html#top', volume["title"], volume["intro_md"]]
     for entry in edition.chapters:
-        yield [f'entry-{entry["id"]}.html', entry["title"],
+        yield [f'{entry["volume_id"]}.html#entry-{entry["id"]}', entry["title"],
                " ".join((entry["category"], entry["summary"], entry["body_md"]))]
 
 
@@ -244,12 +234,13 @@ def build(root, docs_dir):
     assets = docs_dir / "assets"
     assets.mkdir(parents=True, exist_ok=True)
     (docs_dir / "pdf").mkdir(exist_ok=True)
-    for name in ("styles.css", "theme.js", "app.js"):
+    for name in ("styles.css", "book.css", "theme.js", "app.js"):
         shutil.copyfile(rc.SRC / name, assets / name)
     rc.write_text(docs_dir / ".nojekyll", "")
     shutil.copyfile(rc.SRC / "redirect.html", docs_dir / "index.html")
 
     manifest = rc.read_json(root / "data" / "book" / "manifest.json")
+    structure = rc.read_json(root / "data" / "book" / "structure.json")
     raw = rc.read_json(root / "data" / "raw" / "index.json", [])
     monthly, annual = rc.ledger_data(root, raw)
     monthly_keys = ("year_month", "total_assets_man", "after_tax_assets_man", "cumulative_return_pct", "asset_url")
@@ -265,15 +256,18 @@ def build(root, docs_dir):
     write_index(assets / "archive-index", archive, "archive")
 
     for lang in rc.LANGUAGES:
-        edition = rc.Edition(root, lang, manifest)
+        edition = rc.Edition(root, lang, manifest, structure)
         destination = docs_dir / lang
         rc.write_text(destination / "index.html", home(edition, docs_dir, monthly))
-        rc.write_text(destination / "archive.html", archive_page(edition))
-        for volume in edition.volumes:
-            rc.write_text(destination / f'{volume["id"]}.html', volume_page(edition, volume, annual))
-        chapters = [None, *edition.chapters, None]
-        for previous, entry, following in zip(chapters, chapters[1:], chapters[2:]):
-            rc.write_text(destination / f'entry-{entry["id"]}.html', entry_page(edition, entry, previous, following))
+        has_pdf = pdf_exists(edition, docs_dir)
+        rc.write_text(destination / "archive.html", archive_page(edition, has_pdf))
+        rc.write_text(destination / "vol-0.html", home(edition, docs_dir, monthly, "vol-0"))
+        for index, volume in enumerate(edition.volumes[1:], 1):
+            rc.write_text(destination / f'{volume["id"]}.html', volume_page(edition, volume, index, annual, has_pdf))
+        for entry in edition.chapters:
+            name = f'entry-{entry["id"]}'
+            href = f'./{entry["volume_id"]}.html#{name}'
+            rc.write_text(destination / f"{name}.html", redirect(edition, href, entry["title"]))
         write_index(destination / "search-index", list(search_rows(edition)), "search")
     print(f"Built {len(raw):,} archive entries and {len(manifest)} chapter URLs per language in {docs_dir}")
 

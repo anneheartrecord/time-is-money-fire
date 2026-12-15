@@ -9,7 +9,7 @@ English | [简体中文](README.md)
 
 From his first blog entry as an ordinary salaryman in January 2012, to walking away from corporate life at age 33 in March 2018 with 41.89 million JPY, to compounding his net worth to 85.67 million JPY by November 2026 while planning how to die with zero, Japanese blogger **Keisuke Kanamura (Kim)** has published **5,383 posts across 180 consecutive months without missing a single month**.
 
-With explicit permission from the original author, this open-source project curates **106 high-signal chapters** from that 5,383-post archive alongside a **179-month structured financial ledger**, compiled into a trilingual (**Chinese / Japanese / English**) online reader and three print-grade, bookmarked PDF editions.
+With explicit permission from the original author, this open-source project curates **200 high-signal chapters** from that 5,383-post archive alongside a **179-month structured financial ledger**, compiled into a trilingual (**Chinese / Japanese / English**) online reader and three print-grade, bookmarked PDF editions.
 
 - **Online Trilingual Reader (ZH / JA / EN)**: https://anneheartrecord.github.io/time-is-money-fire/
 
@@ -59,16 +59,14 @@ Responsive mobile layout with collapsible navigation and zero horizontal overflo
 # Run offline unit tests (35 tests)
 python3 -m unittest scripts/test_step1.py scripts/test_site_build.py
 
-# Normalize Chinese formatting and verify numerical parity across 106 trilingual chapters
+# Normalize Chinese formatting and verify numerical parity across 200 trilingual chapters
 python3 scripts/normalize_zh.py
 python3 scripts/verify_translations.py
 
-# Build static trilingual site and print-grade PDFs
-python3 scripts/build_site.py
+# Build PDFs and refresh the static site with Playwright’s bundled Chromium
 python3 scripts/build_pdfs.py
-python3 scripts/build_site.py
 
-# Run subpath headless Chrome and PDF bookmark verification
+# Run offline subpath and PDF bookmark verification
 python3 scripts/verify_site_and_pdfs.py
 ```
 

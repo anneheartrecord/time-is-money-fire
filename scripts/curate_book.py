@@ -20,8 +20,16 @@ PINS = (
     (2796, 2812, 2826, 2830, 3243, 3264, 3838, 4009, 4936, 5260),
     (4120, 4191, 4714, 5943, 5948, 5949),
 )
-VOLUME_SIZES = (3, 18, 18, 20, 22, 17, 8)
-APPENDIX_YEARS = (2012, 2014, 2016, 2017, 2019, 2022, 2024, 2025)
+EXPANSION_PINS = (
+    (2959, 2961, 2962, 4128),
+    (8, 16, 290, 291, 293, 724, 731, 1131, 1183, 1347, 1495, 1599, 1645, 1681, 1913, 1968, 2058, 2220),
+    (2400, 2432, 2435, 2445, 2472, 2512, 2515, 2520, 2529, 2546, 2617, 2621, 2623, 2665, 2689, 2715),
+    (2876, 2895, 2913, 2972, 3131, 3225, 3417, 3454, 3999, 4006, 4068, 4084, 4295, 4530, 5035, 5477, 5601, 5844),
+    (2719, 2874, 3013, 3017, 3188, 3310, 3537, 3856, 3884, 3993, 4187, 4188, 4556, 4600, 4723, 5112, 5155, 5682, 5830, 5884),
+    (4119, 4278, 4314, 4348, 4493, 4592, 4898, 5051, 5172, 5474, 5556, 5667),
+)
+VOLUME_SIZES = (7, 36, 34, 38, 42, 29, 14)
+APPENDIX_YEARS = tuple(range(2012, 2026))
 ACCUMULATION = {"仕事", "社労士", "節約", "目標", "給与"}
 RETIREMENT = {"早期セミリタイア", "資産管理", "仕事", "資産状況"}
 MONEY = {"お金についての考え方", "投資", "資産管理", "個別株"}
@@ -73,11 +81,12 @@ def appendix_entries(entries):
 def curate(entries):
     by_id = {entry["id"]: entry for entry in entries}
     pinned = [entry_id for volume in PINS for entry_id in volume]
-    missing = sorted(set(pinned) - by_id.keys())
+    expansion = [entry_id for volume in EXPANSION_PINS for entry_id in volume]
+    missing = sorted((set(pinned) | set(expansion)) - by_id.keys())
     if missing:
         raise ValueError(f"Pinned IDs missing from archive index: {', '.join(map(str, missing))}")
     appendix = appendix_entries(by_id.values())
-    reserved = pinned + [entry["id"] for entry in appendix]
+    reserved = pinned + expansion + [entry["id"] for entry in appendix]
     if len(set(reserved)) != len(reserved):
         raise ValueError("Duplicate ID among pinned entries and appendix milestones")
     used = set(reserved)
@@ -93,7 +102,8 @@ def curate(entries):
 
     def add(volume_id, pool, *, diversity=None, rank=score, limit=None):
         volume = volumes[volume_id]
-        count = VOLUME_SIZES[volume_id] - len(volume) if limit is None else limit
+        target = VOLUME_SIZES[volume_id] - (len(EXPANSION_PINS[volume_id]) if volume_id < len(EXPANSION_PINS) else 0)
+        count = target - len(volume) if limit is None else limit
         if len(pool) < count:
             raise ValueError(f"vol-{volume_id} needs {count} more candidates, found {len(pool)}")
         tallies = Counter()
@@ -124,6 +134,8 @@ def curate(entries):
     add(5, candidates(SECOND_HALF, 2022, 2026), rank=lambda entry: (
         matches_topic(SECOND_HALF_FOCUS, entry), matches_topic(SECOND_HALF_CUES, entry), score(entry),
     ))
+    for volume_id, extra_ids in enumerate(EXPANSION_PINS):
+        volumes[volume_id].extend(by_id[entry_id] for entry_id in extra_ids)
 
     # Keep the prologue in its requested reading order. Arrange the other volumes chronologically.
     def chronology(entry):

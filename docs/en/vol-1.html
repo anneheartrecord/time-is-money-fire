@@ -6,43 +6,749 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Awakening &amp; Asceticism: Salaried Capital Accumulation</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">Contents</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">Home &amp; Prologue</a><a href="./archive.html">Full 5,383-Post Index</a><a href="./index.html#pdf">Download PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">Search the book</label>
-      <input type="search" id="search-input" placeholder="Search curated chapters &amp; text…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="Search the book" title="Search the book">⌘K</button>
+      <a href="../pdf/time-is-money-en.pdf" title="PDF Edition">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star" title="★ Star">★ Star</a>
+      <nav class="languages" aria-label="Language"><a href="../zh/vol-1.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中</a><a href="../ja/vol-1.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="./vol-1.html" lang="en" hreflang="en" data-lang="en" aria-current="page">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="Language"><a href="../zh/vol-1.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">简体中文</a><a href="../ja/vol-1.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="./vol-1.html" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>Book Contents</summary><nav aria-label="Book Contents"><ul><li><a href="./vol-0.html">Prologue · Introduction &amp; 15-Year Wealth Panorama</a></li><li><a href="./vol-1.html" aria-current="page">Volume I · Awakening &amp; Asceticism: Salaried Capital Accumulation</a></li><li><a href="./vol-2.html">Volume II · The Tipping Point: Walking Away at Age 33</a></li><li><a href="./vol-3.html">Volume III · Money Philosophy &amp; The Compounding Engine</a></li><li><a href="./vol-4.html">Volume IV · Life After Leaving: Light Gigs, Low Desires &amp; Multi-City Living</a></li><li><a href="./vol-5.html">Volume V · The Second Half: Die With Zero &amp; The Courage to Spend</a></li><li><a href="./vol-6.html">Appendix · 15-Year Primary Financial Ledger Archive</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">Book Contents</p><nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html" aria-current="page">Volume I</a><ul class="spine-parts"><li><a href="#part-1-1">Chapter 1 · The Early Blueprint: Cash Buffer, Insurance Cuts &amp; Allocation</a></li><li><a href="#part-1-2">Chapter 2 · Surviving Corporate Life: Self-Employed Mindset &amp; Frugality</a></li><li><a href="#part-1-3">Chapter 3 · Approaching Escape Velocity: Crossing 30M Yen &amp; Peak Salary</a></li></ul></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">Volume I · 2012–2017</p>
   <h1>Awakening &amp; Asceticism: Salaried Capital Accumulation</h1>
 </header>
-<div class="prose volume-intro"><p>Six years of grinding inside corporate Japan while studying for the Sharoushi exam, stripping away unnecessary insurance and housing costs, and turning ordinary wages into 35.69M JPY by Year 8.</p></div>
+<div class="lead prose"><p>Six years of grinding inside corporate Japan while studying for the Sharoushi exam, stripping away unnecessary insurance and housing costs, and turning ordinary wages into 35.69M JPY by Year 8.</p></div>
+<nav class="volume-outline" aria-label="Chapters &amp; Sections"><div><a href="#part-1-1">Chapter 1 · The Early Blueprint: Cash Buffer, Insurance Cuts &amp; Allocation</a><ul><li><a href="#entry-3" title="Emergency Funds and the Risk-Free Cash Buffer">§ 1.1</a></li><li><a href="#entry-8" title="Is Long-Term Global Diversification Really That Unappealing?">§ 1.2</a></li><li><a href="#entry-9" title="Why do single people buy insurance, anyway?">§ 1.3</a></li><li><a href="#entry-12" title="How My Asset Allocation Has Changed">§ 1.4</a></li><li><a href="#entry-16" title="For a Guy Living Alone, I Think Food and Drinks Are Where the Biggest Savings Are">§ 1.5</a></li><li><a href="#entry-290" title="How a Hopeless Salaryman Like Me Saved 10 Million Yen in 4½ Years: Income">§ 1.6</a></li><li><a href="#entry-291" title="How a Hopeless Salaryman Saved 10 Million Yen in Four and a Half Years: Spending">§ 1.7</a></li><li><a href="#entry-293" title="How a Lousy Salaryman Saved 10 Million Yen in Four and a Half Years: Investing">§ 1.8</a></li><li><a href="#entry-383" title="50 Things to Do This Year: Goals 15 Through 26 Completed in 2012">§ 1.9</a></li><li><a href="#entry-390" title="I Made It Through the Year… Good Job, Me!">§ 1.10</a></li><li><a href="#entry-724" title="What an Ordinary Person Needs to Semi-Retire Early">§ 1.11</a></li><li><a href="#entry-731" title="An Early Semi-Retirement Plan at a 2% Investment Return">§ 1.12</a></li></ul></div><div><a href="#part-1-2">Chapter 2 · Surviving Corporate Life: Self-Employed Mindset &amp; Frugality</a><ul><li><a href="#entry-836" title="We’re All Sole Proprietors">§ 1.13</a></li><li><a href="#entry-837" title="Paycheck for December 2013">§ 1.14</a></li><li><a href="#entry-1131" title="Some Things Matter More Than Overtime Pay">§ 1.15</a></li><li><a href="#entry-1183" title="For Tracking Assets, the Amount Matters More Than the Percentage">§ 1.16</a></li><li><a href="#entry-1278" title="How to Buy a Seishun 18 Ticket for Less">§ 1.17</a></li><li><a href="#entry-1282" title="My 2014 Hometown Tax Donations">§ 1.18</a></li><li><a href="#entry-1347" title="As Long as I Don&#x27;t Have to Work, I Can Put Up With a Lot">§ 1.19</a></li><li><a href="#entry-1495" title="People Ask Me What I’ll Do If I Don’t Work...">§ 1.20</a></li><li><a href="#entry-1599" title="Most People Don&#x27;t Want to Bother Saving. That&#x27;s Exactly Why I Do!">§ 1.21</a></li><li><a href="#entry-1645" title="It Pays to Have Free Ways to Pass the Time">§ 1.22</a></li><li><a href="#entry-1681" title="Does Stress Make You Overspend?">§ 1.23</a></li><li><a href="#entry-1688" title="I Managed to Cut My Working Hours Substantially">§ 1.24</a></li><li><a href="#entry-1691" title="Here&#x27;s What I Earned in 2015!">§ 1.25</a></li><li><a href="#entry-2481" title="You Guys Don’t Need Smartphones!">§ 1.26</a></li><li><a href="#entry-2495" title="I Want to Take on as Few Things as Possible at Work">§ 1.27</a></li></ul></div><div><a href="#part-1-3">Chapter 3 · Approaching Escape Velocity: Crossing 30M Yen &amp; Peak Salary</a><ul><li><a href="#entry-1913" title="Honestly, I Could Probably Semi-Retire Right Now">§ 1.28</a></li><li><a href="#entry-1968" title="Who Knew You Could Make Calls With a Cheap SIM?">§ 1.29</a></li><li><a href="#entry-2058" title="Free Time Is Priceless, and I’m Going to Get It">§ 1.30</a></li><li><a href="#entry-2067" title="Progress on my list of 100 things to do this year (November 2016)">§ 1.31</a></li><li><a href="#entry-2072" title="Asset Report: November 2016">§ 1.32</a></li><li><a href="#entry-2103" title="100 Things to Do in 2016: The Results">§ 1.33</a></li><li><a href="#entry-2220" title="For Those Who Want to Quit After 2 Weeks (How to Hang On at Work)">§ 1.34</a></li><li><a href="#entry-2469" title="Asset Report: November 2017">§ 1.35</a></li><li><a href="#entry-2500" title="My 2017 Annual Income">§ 1.36</a></li></ul></div></nav>
 
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">Chapters</h2><ol class="chapter-list"><li><h3><a href="./entry-3.html">Emergency Funds and the Risk-Free Cash Buffer</a></h3><p class="metadata"><span>Published <time datetime="2012-01-16">2012-01-16</time></span> · <span>Category Asset Management</span> · <span>Comments 0</span></p><p>I divide my money among an emergency fund, a risk-free cash buffer, and risk assets. I keep about six months of living expenses on hand, invest what I can reliably spare from pay and bonuses, and put the rest in the cash buffer.</p></li><li><h3><a href="./entry-9.html">Why do single people buy insurance, anyway?</a></h3><p class="metadata"><span>Published <time datetime="2012-01-23">2012-01-23</time></span> · <span>Category Money Philosophy</span> · <span>Comments 0</span></p><p>When I started working, I nearly bought insurance because everyone around me seemed to have it. Studying financial planning made me realize that public health insurance and a little savings were enough for me.</p></li><li><h3><a href="./entry-12.html">How My Asset Allocation Has Changed</a></h3><p class="metadata"><span>Published <time datetime="2012-01-27">2012-01-27</time></span> · <span>Category Investing</span> · <span>Comments 0</span></p><p>My target allocation has stayed steady for about a year. In my first year and a half of investing, I reconsidered how much to hold in Japanese bonds, commodities, and emerging-market bonds.</p></li><li><h3><a href="./entry-383.html">50 Things to Do This Year: Goals 15 Through 26 Completed in 2012</a></h3><p class="metadata"><span>Published <time datetime="2012-12-22">2012-12-22</time></span> · <span>Category Annual Goals</span> · <span>Comments 0</span></p><p>I can tick off another 12 items on my list of 50 things to do this year. Most were habits I wanted to keep up all year.</p></li><li><h3><a href="./entry-390.html">I Made It Through the Year… Good Job, Me!</a></h3><p class="metadata"><span>Published <time datetime="2012-12-28">2012-12-28</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 0</span></p><p>I made it to the last workday of the year. To stay on track for semi-retirement at 40, my only goal for next year is to keep showing up.</p></li><li><h3><a href="./entry-836.html">We’re All Sole Proprietors</a></h3><p class="metadata"><span>Published <time datetime="2013-12-19">2013-12-19</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 0</span></p><p>I see each salaried employee as an independent sole proprietor. Even when we work together, we’re ultimately looking out for our own interests.</p></li><li><h3><a href="./entry-837.html">Paycheck for December 2013</a></h3><p class="metadata"><span>Published <time datetime="2013-12-20">2013-12-20</time></span> · <span>Category Salary</span> · <span>Comments 0</span></p><p>I took home 239,775 yen this month, bringing my annual take-home pay to 3,774,141 yen. I also look back on the year at work and set a pretty low bar for next year, when I may have to train someone.</p></li><li><h3><a href="./entry-1278.html">How to Buy a Seishun 18 Ticket for Less</a></h3><p class="metadata"><span>Published <time datetime="2014-12-24">2014-12-24</time></span> · <span>Category Frugality</span> · <span>Comments 0</span></p><p>For my New Year trip home, I auctioned off two rides I didn&#x27;t need before buying the full Seishun 18 Ticket.</p></li><li><h3><a href="./entry-1282.html">My 2014 Hometown Tax Donations</a></h3><p class="metadata"><span>Published <time datetime="2014-12-29">2014-12-29</time></span> · <span>Category Frugality</span> · <span>Comments 0</span></p><p>The biggest money saver for me this year was using Japan&#x27;s hometown tax donation program for the first time. I donated 30,000 yen for gift cards, rice, and meat, and I&#x27;ve already got my eye on next year&#x27;s deals.</p></li><li><h3><a href="./entry-1688.html">I Managed to Cut My Working Hours Substantially</a></h3><p class="metadata"><span>Published <time datetime="2015-12-24">2015-12-24</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 0</span></p><p>I worked 77 fewer hours of overtime and took 4.5 more days of paid leave this year, cutting my working time by about 14 days. Here&#x27;s how I did it.</p></li><li><h3><a href="./entry-1691.html">Here&#x27;s What I Earned in 2015!</a></h3><p class="metadata"><span>Published <time datetime="2015-12-25">2015-12-25</time></span> · <span>Category Salary</span> · <span>Comments 0</span></p><p>I earned 5,327,349 yen in 2015, up 450,298 yen from the year before. With seven years to go until semi-retirement, I want to try new things so my free time will feel worth more than my salary.</p></li><li><h3><a href="./entry-2067.html">Progress on my list of 100 things to do this year (November 2016)</a></h3><p class="metadata"><span>Published <time datetime="2016-11-29">2016-11-29</time></span> · <span>Category Annual Goals</span> · <span>Comments 0</span></p><p>I checked off 3 goals in November: adding at least 5 reciprocal links, reaching 600 Twitter followers, and going to the public pool. I have 31 goals left.</p></li><li><h3><a href="./entry-2072.html">Asset Update for November 2016</a></h3><p class="metadata"><span>Published <time datetime="2016-11-30">2016-11-30</time></span> · <span>Category Asset Updates</span> · <span>Comments 0</span></p><p>Total assets rose by 1.41 million yen from last month to a record 32.30 million yen. I’m still only about halfway to the sum I’d want before I could semi-retire with peace of mind.</p></li><li><h3><a href="./entry-2103.html">100 Things to Do in 2016: The Results</a></h3><p class="metadata"><span>Published <time datetime="2016-12-31">2016-12-31</time></span> · <span>Category Annual Goals</span> · <span>Comments 0</span></p><p>I completed 39 of the 100 goals I set at the start of 2016. Looking back, I could have ticked off a few more if I’d taken a little more initiative.</p></li><li><h3><a href="./entry-2469.html">Assets Update (November 2017)</a></h3><p class="metadata"><span>Published <time datetime="2017-11-30">2017-11-30</time></span> · <span>Category Asset Updates</span> · <span>Comments 0</span></p><p>My total assets reached a new high of 40.99 million yen at the end of November. I&#x27;m aiming for 42 million yen by the time I leave my job.</p></li><li><h3><a href="./entry-2481.html">You Guys Don’t Need Smartphones!</a></h3><p class="metadata"><span>Published <time datetime="2017-12-13">2017-12-13</time></span> · <span>Category Frugality</span> · <span>Comments 0</span></p><p>Most people I see using smartphones on the train are gaming or on LINE. I’ve got more to get out of my own phone, so I want to move more of my computer tasks onto it.</p></li><li><h3><a href="./entry-2495.html">I Want to Take on as Few Things as Possible at Work</a></h3><p class="metadata"><span>Published <time datetime="2017-12-26">2017-12-26</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 0</span></p><p>I get about half the calls I answer wrong, so I have a simple survival strategy. Pick up less often, keep out of things, and hang in there until semi-retirement.</p></li><li><h3><a href="./entry-2500.html">My 2017 Annual Income</a></h3><p class="metadata"><span>Published <time datetime="2017-12-27">2017-12-27</time></span> · <span>Category Salary</span> · <span>Comments 0</span></p><p>I earned 5,760,301 yen this year, up 299,043 yen from last year. With semi-retirement coming in March, this will probably be the most I ever earn in a year.</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>On This Page</summary><nav aria-label="On This Page"><ul><li><a href="#chapters">Chapters</a></li></ul></nav></details></aside>
+<section class="thematic-part" id="part-1-1"><h2>Chapter 1 · The Early Blueprint: Cash Buffer, Insurance Cuts &amp; Allocation</h2><div class="part-bridge prose"><p>Before chasing returns, he separated emergency reserves, stripped away unnecessary single-person insurance, and locked in a global index allocation.</p></div>
+<article class="book-section" id="entry-3">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.1</span> · <time datetime="2012-01-16">2012-01-16</time> · Asset Management</p>
+    <h3>Emergency Funds and the Risk-Free Cash Buffer</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>When I read blogs by index investors, they all agree on the importance of an emergency fund. I agree. I have a job for now, but I&#x27;m not very good at it, and I&#x27;ve thought about quitting plenty of times. I could lose my job or change jobs down the road. I could get sick, too. It makes sense to keep an emergency fund so I can get through times like those with a little more peace of mind and keep investing with less stress when the market falls.</p>
+<p>I manage my money in three categories: an emergency fund, a risk-free cash buffer, and risk assets. Here&#x27;s how I define them:</p>
+<ul><li>Emergency fund: Assets I can turn into cash immediately without risking a loss of principal. Examples include cash and ordinary bank deposits.</li></ul>
+<ul><li>Risk-free cash buffer: Assets I can turn into cash within a few days without risking a loss of principal. Examples include MRFs, MMFs, time deposits, and government bonds.</li></ul>
+<ul><li>Risk assets: Products that carry a risk of losing principal. Examples include investment funds, ETFs, stocks, and bonds.</li></ul>
+<p>The emergency fund is money I can get my hands on in within a few dozen minutes, and I don&#x27;t care what interest it earns. I use my ordinary bank account pretty much like a wallet or a piggy bank. With the risk-free cash buffer, I aim for a slightly higher yield while protecting my principal. Right now it&#x27;s in time deposits at an online bank. For risk assets, I pay attention to my asset allocation and use index funds and ETFs to invest for the long term across international markets.</p>
+<p>In practice, I keep about six months of living expenses in my emergency fund. I decide how much I can reliably set aside from my monthly pay and bonuses and invest that amount regularly. Whatever is left goes into the risk-free cash buffer. If that buffer grows bigger than I expected, I sometimes use some of it to buy risk assets.</p>
+<p>Managing the three categories this way helps me avoid taking on too much risk or getting too timid about investing.</p></div>
+</article>
+<article class="book-section" id="entry-8">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.2</span> · <time datetime="2012-01-22">2012-01-22</time> · Investing</p>
+    <h3>Is Long-Term Global Diversification Really That Unappealing?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-8.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I don&#x27;t go out of my way to tell people around me that I invest, and I don&#x27;t hide it either. I suppose I mention it when the conversation happens to go that way.</p>
+<p>When I do talk about investing, I&#x27;d like to explain what&#x27;s so great about long-term globally diversified investing. But I rarely get to talk it through. I mention it in passing, and then the subject changes. I think that&#x27;s down to my own lack of people skills.</p>
+<p>That summer, though, I got what looked like a chance to explain the merits of long-term globally diversified investing. A coworker who knew I invested asked me how I went about it. I figured this was my chance to spread the word, so I lent him Shinobu Naito&#x27;s <a href="https://www.amazon.co.jp/%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AF%E6%A0%AA%E3%82%92%E8%B2%B7%E3%81%86%E3%81%AA-%E6%97%A5%E7%B5%8C%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E5%86%85%E8%97%A4-%E5%BF%8D/dp/4532260442">Beginners, Don&#x27;t Buy Stocks!</a> and Hajime Yamazaki&#x27;s <a href="https://www.amazon.co.jp/s/ref=nb_sb_ss_i_0_3?__mk_ja_JP=%83J%83%5E%83J%83i&amp;url=search-alias%3Dstripbooks&amp;field-keywords=%92%B4%8A%C8%92P%82%A8%8B%E0%82%CC%89%5E%97p%8Fp&amp;sprefix=%92%B4%8A%C8%92P%2Cstripbooks%2C241">The Super-Simple Guide to Investing Your Money</a>.</p>
+<p>A few days later, I asked what he&#x27;d thought of the books, hoping they&#x27;d made an impression. They hadn&#x27;t, by the look of it. He&#x27;d already been interested in forex before asking me. He&#x27;d bought books on it and made up his mind to trade. He&#x27;d only asked to get another opinion. He said he was using a demo account and would start trading for real once he&#x27;d got the hang of it. For what it&#x27;s worth, he said he was up a few tens of thousands of yen in the demo account.</p>
+<p>Forex is a classic zero-sum game. Once you count the fees, it&#x27;s negative-sum. It has no business being the core of a portfolio. And for a beginner who&#x27;s done a little reading and jumps straight in, it&#x27;s like walking naked across the savanna. There are predators everywhere, and they&#x27;ll eat you in no time.</p>
+<p>This coworker runs circles around a dead weight like me at work. He&#x27;s always showing me how things are done or helping me out. I couldn&#x27;t very well tell him he was wrong, so I said, “Sounds pretty risky. Let me know how it goes.”</p>
+<p>The other day I asked him, “How&#x27;s forex been going lately?”</p>
+<p>“I made about 100,000 yen at first, but then the exchange rate went the other way and I lost about 200,000 yen... I figured trading that often wasn&#x27;t helping, so I haven&#x27;t done much lately. I thought it was easy at first, but once it moves against you, it&#x27;s hard. The bigger the loss gets, the harder it is to sell. Call it tuition.”</p>
+<p>It made me think all over again that even someone who&#x27;s excellent at their job should steer clear of forex as a novice. You start out with a high-risk approach, make a little on beginner&#x27;s luck, then quickly lose money and leave the market. It&#x27;s the textbook example of how investing goes wrong.</p>
+<p>I&#x27;d still like to tell him what&#x27;s so good about long-term globally diversified investing, but I doubt it would land if I pitched him on it now. Do people get interested in investing because they want to make a killing, and find steady, long-term global diversification unappealing for that very reason?</p></div>
+</article>
+<article class="book-section" id="entry-9">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.3</span> · <time datetime="2012-01-23">2012-01-23</time> · Money Philosophy</p>
+    <h3>Why do single people buy insurance, anyway?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-9.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;ve wanted to learn more about money for a while, so I&#x27;ve been studying for qualifications that look interesting. I&#x27;ve already passed the Level 3 and Level 2 financial planning exams.</p>
+<p>I think there&#x27;s a lot you lose out on simply because you don&#x27;t know enough about money. The same probably goes for other things, too.</p>
+<p>Buying life or medical insurance because someone tells you to, without really understanding it, is a classic example. Before I started studying, I knew embarrassingly little about life insurance. I couldn&#x27;t tell you the difference between term life, whole life, and endowment insurance. Actually, I hadn&#x27;t even heard those names.</p>
+<p>I remember getting really anxious in my first year on the job when I found out that almost all my senior coworkers had life insurance. I thought, “I have no clue how life insurance works, but everyone around me understands it and is managing their risks properly. How naive am I? These people really have it together. I&#x27;m getting left behind.”</p>
+<p>So I did a quick search online. I found something that said new workers don&#x27;t need a particularly large death benefit. Enough to cover a funeral will do, though you should still buy medical insurance in case you get sick. That sounded reasonable, and I thought about going to one of those insurance consultation counters.</p>
+<p>But it seemed like a bit of a hassle, so I never went and just left it at that.</p>
+<p>I&#x27;m really glad I didn&#x27;t go.</p>
+<p>I think public health insurance is enough for medical bills. If those bills get high, there&#x27;s the High-Cost Medical Expense Benefit. A lot of private medical policies only pay out if you&#x27;re hospitalized, and the average hospital stay has been getting shorter.</p>
+<p>Even if you get sick, public health insurance covers a good share of the costs, you probably won&#x27;t spend all that long in the hospital, and you can get a sickness and injury allowance. With a little money saved, you don&#x27;t have to worry all that much about the cost.</p>
+<p>Given all that, going out of your way to buy medical insurance that costs you money on average strikes me as a huge waste.</p>
+<p>If I had gone to an insurance counter back then, I doubt they&#x27;d have explained the high-cost medical benefit in much detail. They&#x27;d have scared me with, “Look how much it could cost you if you get sick.” Then they&#x27;d have said, “For this little a month, you can have peace of mind about medical bills for the rest of your life.” I&#x27;d probably have thought I understood it all and signed up. I&#x27;m really glad I never went.</p>
+<p>Sometimes a pretty insurance saleswoman shows up at work, too. I bet some people get friendly with her and end up buying insurance they don&#x27;t need.</p>
+<p>Back when I was new, I thought everyone was impressive for knowing so much about insurance. That was probably an illusion. Most of them likely just went along with a recommendation or bought something out of anxiety, and they&#x27;ve kept the policy ever since.</p>
+<p>There are so many ways to lose money because you don&#x27;t know how something works. I think learning the facts and going through life without taking those unnecessary hits might open up the road to early retirement a little more.</p></div>
+</article>
+<article class="book-section" id="entry-12">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.4</span> · <time datetime="2012-01-27">2012-01-27</time> · Investing</p>
+    <h3>How My Asset Allocation Has Changed</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-12.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Here&#x27;s my target asset allocation.</p>
+<ul><li>Japanese stocks: 25%</li><li>Japanese bonds: 15%</li><li>Developed-market stocks: 27%</li><li>Emerging-market stocks: 13%</li><li>Foreign bonds: 10%, with the full 10% in developed-market bonds</li><li>Other: 10%, split between Japanese real estate at 5% and foreign real estate at 5%</li></ul>
+<p>I&#x27;ve settled on this allocation for about a year now, but I changed it around quite a bit in my first year and a half of investing.</p>
+<p>At first I copied the allocation Shinobu Naito presented in <a href="https://www.amazon.co.jp/%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AF%E6%A0%AA%E3%82%92%E8%B2%B7%E3%81%86%E3%81%AA-%E6%97%A5%E7%B5%8C%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E5%86%85%E8%97%A4-%E5%BF%8D/dp/4532260442">Beginners, Don&#x27;t Buy Stocks!</a>.</p>
+<ul><li>Japanese stocks: 20%</li><li>Japanese bonds: 20%</li><li>Developed-market stocks: 20%</li><li>Emerging-market stocks: 10%</li><li>Foreign bonds: 10%, with 7% in developed-market bonds and 3% in emerging-market bonds</li><li>Other: 20%, with 5% in Japanese real estate, 5% in foreign real estate, and 10% in commodities</li></ul>
+<p>I invested this way for a while, but then I began to wonder if I had too much in Japanese bonds. Apart from the money I invest, I keep an emergency fund and a risk-free cash buffer with guaranteed principal, using ordinary savings accounts and time deposits. Broadly speaking, I can count those as Japanese bonds. The Employees&#x27; Pension also invests a sizable share in Japanese bonds. So a large part of what I hold outside my risk assets was effectively in Japanese bonds. I was in my 20s, healthy and employed, and figured I could take some risk. I moved 5 percentage points from Japanese bonds to Japanese stocks, which carry no currency risk for me.</p>
+<p>Next I started to have doubts about commodities as an asset class. At the time I held a commodities fund called <a href="https://www.sbisec.co.jp/ETGate/?_ControlID=WPLETfiR001Control&amp;_PageID=WPLETfiR001Ilst10&amp;goBack_PageID=WPLETfiR001Ilst10&amp;_DataStoreID=DSWPLETfiR001Control&amp;getFlg=on&amp;_ActionID=getDetailFundInfo&amp;search_name=&amp;sec_id=&amp;ref_from=21&amp;ref_to=40&amp;et_category=%83%52%83%82%83%66%83%42%83%65%83%42&amp;sort_key=01&amp;sort_kbn=1&amp;sec_profile_name_01=&amp;sec_profile_value_01=&amp;s_rflg=1&amp;fund_sec_code=245311078&amp;index=2">Sompo Japan Nipponkoa DBLCI Commodity 6</a>. The biggest problem was the cost: a 1.05% purchase fee and a 1.1025% management fee. As I read more books, I started to think commodities might be a poor choice for the core of a portfolio I&#x27;m trying to build. Unlike stocks and bonds, they generate no dividends or interest. Their prices simply depend on supply and demand. I could see the case for holding a little to diversify. But I was still in my 20s and building up my assets, so I figured I could do without a curveball like commodities. The fees were also much too high, as I mentioned, so I dropped them. I put that 10% into developed-market and emerging-market stocks at a 2:1 ratio.</p>
+<p>Then I began to question emerging-market bonds too. At first I found the high interest rates in emerging markets very appealing. I figured there was currency risk, but that the expected return would be higher than on Japanese or developed-market bonds. But a familiar idea in economics is that, under purchasing power parity, currencies with high interest rates tend to have higher inflation and to weaken. I came around to the view I&#x27;d heard from many people: emerging-market and Japanese bonds have the same expected return. Seen that way, the currency risk in emerging markets was too large for the expected return, so I took those bonds out of the portfolio. I also considered dropping developed-market bonds and sticking with Japanese bonds alone. In the end, my preference for investing across a broad range of assets won out. I moved the emerging-market bond allocation into developed-market bonds.</p>
+<p>That&#x27;s how I arrived at the target allocation at the top of this post. Of course, that doesn&#x27;t settle it for good. There&#x27;s plenty more to think about. You can go on forever once you start, but thinking it through can be fun in its own right. I may change the allocation again someday. If I do, I want to make sure I&#x27;m following an investment philosophy of my own.</p></div>
+</article>
+<article class="book-section" id="entry-16">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.5</span> · <time datetime="2012-02-01">2012-02-01</time> · Frugality</p>
+    <h3>For a Guy Living Alone, I Think Food and Drinks Are Where the Biggest Savings Are</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-16.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>People often say the key to saving money is cutting fixed costs, but I think food and going out for drinks are a pretty big part of it.</p>
+<p>Rent is probably the biggest fixed cost. Let&#x27;s start by looking at how my spending compares with that of the people around me.</p>
+<p>In Fukuoka, a little over 40,000 yen gets you a decent rental. My apartment costs 42,000 yen a month. The building is 7 years old and a 10-minute walk from the station. For that price I get a 1K, with a six-tatami-mat room, a separate kitchen and a loft. When I ask coworkers who live alone, a lot of them seem to pay somewhere in the mid-50,000-yen range. Their apartments are a little bigger, closer to the station, and often have a locked building entrance. At 55,000 yen, that&#x27;s 13,000 yen more than I spend per month, or 156,000 yen per year.</p>
+<p>But I think the gap is even bigger when it comes to food and drinks. Let&#x27;s compare those too. I spend about 8,000 yen a month on food. How much do other people spend? I don&#x27;t know the exact numbers, but I imagine plenty of people skip breakfast, go out for lunch, and either eat out again or pick up a bento for dinner. That probably comes to 1,000 yen or more a day. Even at a conservative 1,000 yen, that&#x27;s 30,000 yen a month, or 22,000 yen more than I spend.</p>
+<p>Going out for drinks is another place where the gap can add up. I&#x27;ve never been much of a drinker, so I go out once a month on average and spend about 3,000 to 5,000 yen. What about you? Even once a week at 4,000 yen a time comes to 16,000 yen a month, another difference of roughly 12,000 yen.</p>
+<p>Put food and drinks together, and the gap between my spending and that typical budget is 34,000 yen a month. That&#x27;s 408,000 yen a year, a lot more than the difference in rent.</p>
+<p>Eating out does save time on chores, which might leave you more time for work or hobbies. Going out for drinks might help you blow off steam or get along better with people. But the difference really can come to more than 400,000 yen in a year. Couldn&#x27;t you save quite a bit just by paying a little more attention to these two things?</p></div>
+</article>
+<article class="book-section" id="entry-290">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.6</span> · <time datetime="2012-10-07">2012-10-07</time> · Money Philosophy</p>
+    <h3>How a Hopeless Salaryman Like Me Saved 10 Million Yen in 4½ Years: Income</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-290.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I mentioned in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-283.html">a recent post</a>, my total assets passed 10 million yen at the end of September. I managed to save 10 million yen in my first 4.5 years of working, which puts me one step closer to semi-retirement at 40.</p>
+<p>To celebrate hitting 10 million yen in total assets, I&#x27;m going to spend the next three nights writing about how I saved 10 million yen in 4.5 years. Night 1 will be about income, night 2 about expenses, and night 3 about investing.</p>
+<p>Tonight is night 1, so I&#x27;ll start with income.</p>
+<p>One reason I managed to save 10 million yen is that, hopeless as I was at my job, I somehow managed to stick with it.</p>
+<p>When you&#x27;re as bad at work as I am, from communicating and understanding things to remembering how to do the job, the people you have to contend with to stay employed are in HR. The customers are the least of your worries.</p>
+<p>When I got transferred to head office, I couldn&#x27;t keep up at all. Honestly, I thought about quitting and even handed in my resignation. But I fought my corner with my boss and HR, got my workload cut, and managed to get transferred after a year. I found somewhere I could breathe a little, and I&#x27;ve managed to hang on.</p>
+<p>If you&#x27;re capable or motivated, working hard, getting promoted, and earning a higher salary is a shortcut to building wealth.</p>
+<p>But for those of us who are useless at our jobs, one wrong step can leave us such a wreck, mentally and physically, that we have no choice but to quit.</p>
+<p>So it comes down to finding a workplace where you can stick it out.</p>
+<p>As long as you show up, you&#x27;ll get at least a basic paycheck. If I changed jobs, someone would actually judge me on my abilities. I&#x27;d definitely earn less for working the way I do now.</p>
+<p>Hang on to the advantages you already have, and stand your ground with your boss and HR when you need to.</p>
+<p>I think that&#x27;s how someone like me, who barely measures up as a working adult, managed to earn an average income and save 10 million yen.</p></div>
+</article>
+<article class="book-section" id="entry-291">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.7</span> · <time datetime="2012-10-08">2012-10-08</time> · Money Philosophy</p>
+    <h3>How a Hopeless Salaryman Saved 10 Million Yen in Four and a Half Years: Spending</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-291.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>This is night two of my series on reaching 10 million yen in total assets. Tonight I want to talk about spending.</p>
+<p>The biggest reason I managed to save 10 million yen, I think, is that I took saving money seriously and stuck with it.</p>
+<p>There are three things I keep in mind when I try to save:</p>
+<p>① Do what I can myself, whenever possible.</p>
+<p>② As much as possible, face up to decisions about money.</p>
+<p>③ Ask myself whether I actually need it.</p>
+<p>Let me go through them one at a time.</p>
+<p>① Do what I can myself, whenever possible.</p>
+<p>Looking around, I think people pay others far too often to do things they could easily do themselves.</p>
+<ul><li>They eat out or buy prepared food all the time when they could cook with a little time.</li><li>They buy tea while out when they could just fill a flask or a plastic bottle at home.</li><li>They take the train or bus somewhere they could bike to.</li><li>They send their clothes to the cleaners when they could wash and iron them themselves.</li></ul>
+<p>These things are easy enough to do yourself. Paying someone else costs a fortune, and it seems silly to me.</p>
+<p>② As much as possible, face up to decisions about money.</p>
+<p>When a system is complicated and you cannot make sense of it, it can feel safer just to do what everyone else does.</p>
+<ul><li>You buy life insurance without really understanding it.</li><li>You go with whichever mobile plan someone recommends.</li><li>When you travel, you pay for expensive transportation and hotels without doing much research.</li><li>You buy a popular investment fund with high fees without really understanding it.</li></ul>
+<p>If you take the time to learn how things work before making a decision, I think you will find there is an awful lot you can do without. I came close to signing up for medical insurance I did not need myself.</p>
+<p>③ Ask myself whether I actually need it.</p>
+<p>I also see people around me spending out of habit or to keep up appearances.</p>
+<ul><li>Buying drinks and snacks they do not need.</li><li>Showing up for drinks they barely want to go to.</li><li>Buying nothing but designer brands.</li></ul>
+<p>If the spending genuinely makes you happy, fine. But sometimes you can plainly see that it is for show or just force of habit.</p>
+<p>I think the basics of saving are to keep points ① through ③ in mind.</p>
+<p>I stuck to those three and did a little extra. I kept a household ledger, drew up budgets, reviewed the actual figures, and used all that to manage my spending and decide what to do next. I think that is how I hit 10 million yen early on a perfectly ordinary take-home pay of 220,000 to 230,000 yen a month.</p>
+<p>One thing I hope you will remember is to make room for your hobbies and enjoy the present, too. Once you have managed to cut spending to a point, try to get the same satisfaction for less money, or more satisfaction for the same price. And if saving money itself eventually becomes a hobby, dealing with money can be pretty enjoyable.</p></div>
+</article>
+<article class="book-section" id="entry-293">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.8</span> · <time datetime="2012-10-09">2012-10-09</time> · Money Philosophy</p>
+    <h3>How a Lousy Salaryman Saved 10 Million Yen in Four and a Half Years: Investing</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-293.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s the third night of celebrating my 10 million yen milestone, and tonight I&#x27;d like to write about investing.</p>
+<p>First off, as of the end of September, my investments had made me about 100,000 yen, a return of 1.2%. That profit wasn&#x27;t what got me to 10 million yen.</p>
+<p>But since I started investing, I&#x27;ve really taken to thinking about money.</p>
+<p>Once I started paying attention to investment fund fees, I began watching my everyday spending, too. I looked up all sorts of things about money and tried to get good value when I did spend it.</p>
+<p>I got curious about what other people were doing, too, and picked up money-saving tips from reading their blogs. I also learned about mystery shopping, which I&#x27;ve been doing a lot lately, from a blog.</p>
+<p>Starting to invest got me to pay attention to both my income and my spending. I think that&#x27;s how I managed to get to 10 million yen as early as I did.</p>
+<p>Investing hasn&#x27;t directly done much for my total assets so far, but I&#x27;ll need it if I want them to grow from here. I plan to keep investing a fixed amount regularly and just get on with it.</p></div>
+</article>
+<article class="book-section" id="entry-383">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.9</span> · <time datetime="2012-12-22">2012-12-22</time> · Annual Goals</p>
+    <h3>50 Things to Do This Year: Goals 15 Through 26 Completed in 2012</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-383.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Here&#x27;s what I&#x27;ve accomplished from my list of <a href="https://kimyonggyu.blog.fc2.com/blog-entry-7.html">50 things to do this year</a>. Quite a few items were things I had to keep up all year. There are technically about 10 days left, but I&#x27;ll go ahead and count them as done.</p>
+<p class="subhead"><strong>1. Keep working. (15th goal completed)</strong></p>
+<p><strong>3. Keep my desk at work clean. (16th goal completed)</strong></p>
+<p><strong>5. Keep up with cleaning my room. (17th goal completed)</strong></p>
+<p><strong>9. Expand my cooking repertoire. (18th goal completed)</strong></p>
+<p><strong>15. Get through the year without getting sick. (19th goal completed)</strong></p>
+<p><strong>16. Stay on good terms with my relatives. (20th goal completed)</strong></p>
+<p><strong>23. Keep studying Korean. (21st goal completed)</strong></p>
+<p><strong>33. Read the Nikkei. (22nd goal completed)</strong></p>
+<p><strong>37. Stick to my asset management plan and keep investing steadily. (23rd goal completed)</strong></p>
+<p><strong>42. Keep going to the gym. (24th goal completed)</strong></p>
+<p><strong>44. Run at least 4 times a week. (25th goal completed)</strong></p>
+<p><strong>45. Explore the city by bike at least once a month. (26th goal completed)</strong></p>
+<p>This was my first year making a list like this. Putting the goals in writing gave me a little more motivation to follow through. Now I&#x27;ll get to work on the remaining goals and next year&#x27;s list. Early in the new year, I plan to report on the remaining goals, look back on how I did, and publish the 2013 list.</p></div>
+</article>
+<article class="book-section" id="entry-390">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.10</span> · <time datetime="2012-12-28">2012-12-28</time> · Work &amp; Career</p>
+    <h3>I Made It Through the Year… Good Job, Me!</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-390.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Today was the last workday of the year. I&#x27;m really glad I made it through another whole year.</p>
+<p>Looking back, things were really rough until I transferred in April. I&#x27;d been transferred the previous April and couldn&#x27;t keep up with the work at all. Everyone around me was fed up with me, and whatever motivation I had was gone… I was at rock bottom.</p>
+<p>You don&#x27;t normally get transferred after just one year, but I pushed them to move me anyway. The work at the new post was easier, and I managed to keep up somehow. Of course, I&#x27;m still a lousy salaryman. I&#x27;m just about as lousy as people there expect me to be.</p>
+<p>I had exactly one work goal this year: show up. I&#x27;ll do the same next year. If I can manage that, it&#x27;s enough for me.</p>
+<p>I need to hang on to this job if I&#x27;m going to semi-retire at 40. Next year I intend to stick around as the same lousy salaryman.</p>
+<p>Over the New Year holidays, I want to give myself a little credit for getting through the year.</p></div>
+</article>
+<article class="book-section" id="entry-724">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.11</span> · <time datetime="2013-09-25">2013-09-25</time> · Semi-Retirement</p>
+    <h3>What an Ordinary Person Needs to Semi-Retire Early</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-724.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>There&#x27;s one thing an ordinary person needs to semi-retire early. That&#x27;s <strong>having no friends, or very few</strong>.</p>
+<p>I have very few friends myself. I have about 5 friends from my school days. I don&#x27;t have a single friend in Fukuoka, and I spend my days off mostly on my own. You could probably say I&#x27;m missing out on one of life&#x27;s great pleasures.</p>
+<p>But when it comes to semi-retiring early, I couldn&#x27;t ask for better circumstances.</p>
+<p>Once you&#x27;re working, people are always saying things like, “Let&#x27;s go for a drink!” I go out for drinks with someone from outside work maybe once a year, if that.</p>
+<p>I also often hear people say, “I&#x27;ve got a wedding this week.” I haven&#x27;t been to a single one.</p>
+<p>If you dutifully keep up with all those social obligations, several hundred thousand yen (100,000+ yen) a year will go up in smoke. How much effort you put into seeing friends can shift your retirement date by several years.</p>
+<p>I would like friends who share my values. Ideally, I&#x27;d have someone working toward semi-retirement alongside me. But I don&#x27;t enjoy talking to most people. It feels like a waste of time and a complete waste of money. They might even try to get me into some silly hobby like golf or scuba diving.</p>
+<p>For early semi-retirement, spending time with people who cost you money is an absolute evil. Stay well away from them. That&#x27;s something I intend to keep a very close eye on.</p></div>
+</article>
+<article class="book-section" id="entry-731">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.12</span> · <time datetime="2013-09-29">2013-09-29</time> · Semi-Retirement</p>
+    <h3>An Early Semi-Retirement Plan at a 2% Investment Return</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-731.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m putting together a financial plan to get a clearer picture of what it&#x27;ll take to go into early semi-retirement at 40.</p>
+<p>After various revisions, all I had was my <a href="https://kimyongyu.web.fc2.com/ritaia3p.pdf">Early Semi-Retirement Plan (3% Investment Return, Baseline)</a>. Investment returns vary with market conditions, though, so it makes sense to have plans for different returns.</p>
+<p>That&#x27;s why I&#x27;ve made an <a href="https://kimyongyu.web.fc2.com/ritaia2.pdf">Early Semi-Retirement Plan (2% Investment Return)</a> for tougher market conditions.</p>
+<p>Here’s what changed from the 3% version.</p>
+<ul><li>Investment return drops from <strong>3% to 2%</strong>.</li><li>Part-time income during semi-retirement rises from <strong>40,000 to 45,000 yen a month</strong>.</li><li>Spending drops from <strong>1.3 million to 1.2 million yen</strong> while still working, from <strong>1.45 million to 1.4 million yen</strong> during semi-retirement, and from <strong>1.6 million to 1.55 million yen</strong> during full retirement. All three amounts rise with inflation thereafter.</li><li>The investment return during full retirement drops from <strong>0.5% to 0.4%</strong>.</li><li>The <strong>0.3% annual pension increase</strong> goes away.</li></ul>
+<p>I&#x27;m assuming a fairly tough set of conditions, with a 2% investment return, prices rising by 0.5% each year, and pension growth of 0%. Even so, if I cut expenses further and put in a little more effort after leaving my job, semi-retirement at 40 is possible.</p>
+<p>Incidentally, it looks like the consumption tax will go up to 8% next year and 10% the year after. I&#x27;ve factored all of that into the assumed annual inflation rate of 0.5%. Well, there&#x27;s no consumption tax on rent. Some businesses will probably keep their tax-inclusive prices unchanged. There&#x27;ll probably be years when prices don&#x27;t rise or even fall, and I can probably find more ways to save, so… Am I being too optimistic?</p>
+<p>The 2% return version assumes I&#x27;ll spend 1.2 million yen a year while I&#x27;m still working, but this year&#x27;s spending is on pace to come in below 1.1 million yen.</p>
+<p>I won&#x27;t be relying entirely on part-time wages after semi-retirement, either. I&#x27;ve been building up several sources of income, including mystery shopping, rewards sites, and affiliate marketing. From January through August 2013 (Heisei 25), I made 48,174 yen on the side.</p>
+<p>I&#x27;m hoping for returns of 3% or 4%, while working toward being able to semi-retire comfortably at 2%. To get there, I&#x27;ll keep working on things I can control: securing my salary income, finding more ways to earn, and cutting expenses.</p></div>
+</article></section><section class="thematic-part" id="part-1-2"><h2>Chapter 2 · Surviving Corporate Life: Self-Employed Mindset &amp; Frugality</h2><div class="part-bridge prose"><p>Reframing employment as a solo business, he cut overtime, kept low-cost hobbies, and used tax deductions and phone minimalism to maximize savings.</p></div>
+<article class="book-section" id="entry-836">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.13</span> · <time datetime="2013-12-19">2013-12-19</time> · Work &amp; Career</p>
+    <h3>We’re All Sole Proprietors</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-836.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Salaried employees are supposed to pull together and work hard for the company’s benefit. Well, no. Each one of us is an independent sole proprietor.</p>
+<p>Sure, people in the same team or section often work together on a job. That’s because working together lets them turn a profit more efficiently than working alone. What they’re working so hard to improve is their own bottom line. The company’s interests are beside the point.</p>
+<p>Few people probably think about it this way, but it’s how everyone acts subconsciously. To put it bluntly, who cares what happens to a coworker?</p>
+<ul><li>As long as I get promoted and take home a bigger paycheck, I’m happy.</li></ul>
+<ul><li>As long as I can earn my money without breaking a sweat, I’m happy.</li></ul>
+<p>So if you ask a question, people will answer and seem friendly enough, but hardly anyone volunteers to help somebody who’s struggling. They’re thinking, “Looks rough, but what’s it got to do with me?”</p>
+<p>This person and that person are both just trying to maximize their own interests. Stop taking people at their word, especially over drinks, and counting on them to come through. When things get really hard, they’ll quietly fade away. It can’t be helped. They’re sole proprietors, after all. It’s none of their business.</p>
+<p>In the end, you can count only on yourself and your family. At work, you have to make it on your own.</p></div>
+</article>
+<article class="book-section" id="entry-837">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.14</span> · <time datetime="2013-12-20">2013-12-20</time> · Salary</p>
+    <h3>Paycheck for December 2013</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-837.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Time for my usual monthly paycheck update.</p>
+<p>I got an income tax refund this month, and I put in a decent 16 hours of overtime last month, so this paycheck was quite a bit bigger than usual. My take-home pay was 239,775 yen.</p>
+<p>This was my last paycheck of the year, putting my annual take-home pay at 3,774,141 yen. That&#x27;s up 198,594 yen from last year.</p>
+<p>Unfortunately I didn&#x27;t get promoted, but between my regular pay raise and the extra overtime, I still made more. Pretty good for a lousy salaryman. Frankly, I couldn&#x27;t blame anyone for saying I was stealing a paycheck.</p>
+<p>Looking back on work this year, things got busy around the start of the year and I had a rough patch, though most people would probably say it wasn&#x27;t much to complain about... On the whole, though, there were no major problems, and I got through work in reasonably good shape, mentally and physically.</p>
+<p>Next April marks my third year at this workplace, and it looks like I&#x27;ll be put in charge of training a new hire. I have no confidence whatsoever that I can train anyone. I might end up working more overtime and feeling more stressed. Still, however badly I do, if I can show up, sit at my desk, and make it home again, that&#x27;s a pass. I&#x27;ll take it as it comes.</p></div>
+</article>
+<article class="book-section" id="entry-1131">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.15</span> · <time datetime="2014-08-19">2014-08-19</time> · Money Philosophy</p>
+    <h3>Some Things Matter More Than Overtime Pay</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1131.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;d been working at least 10 hours of overtime every month since the start of the year. So far this month I&#x27;ve only worked 2.</p>
+<p>There are a few reasons for that.</p>
+<ul><li>There haven&#x27;t been any major issues to deal with, and work has been moving along steadily.</li><li>I&#x27;m in my 3rd year in this department, so I can handle more things quickly by drawing on past experience.</li><li>The colleague I&#x27;m training was already good at the job. Now that they&#x27;ve settled in, they come to me with fewer questions.</li><li>I&#x27;ve been lucky and not much has gone wrong.</li></ul>
+<p>I&#x27;m doing my work carefully and still getting everything I need to do done by around the end of the afternoon, without staying late. Honestly, I&#x27;ve got quite a bit of breathing room.</p>
+<p>The thing about working less overtime is that there&#x27;s less overtime pay.</p>
+<p>I&#x27;ve budgeted for monthly pay of 245,000 yen going forward, but without overtime I&#x27;d only get about 220,000 yen. It takes a little over 10 hours of overtime a month to hit the budget.</p>
+<p>I&#x27;d been putting in 10 to 25 hours of overtime, and honestly, I don&#x27;t remember it wearing me out much, mentally or physically. With the work I&#x27;m doing now, I could probably put in those hours and still have a normal life. I can&#x27;t exactly stay late when there&#x27;s nothing to do, but if I take on a few more duties, I&#x27;m sure there&#x27;ll be overtime. A moderate amount isn&#x27;t that hard, and it could get me to semi-retirement sooner, so maybe it&#x27;s a good deal.</p>
+<p>But that goes against my blog&#x27;s name, Time is Money. Whatever I make in overtime, it comes to only a little over 2,000 yen an hour. I really shouldn&#x27;t sell my time for around 2,000 yen. I should get home and spend the time on something worth more to me.</p>
+<p>Leaving on time is also a test of how I use my own time. When I&#x27;m working overtime, there&#x27;s money coming in, so I don&#x27;t have to think too hard about what I&#x27;m doing. But if I&#x27;ve passed up the overtime pay and gone home on time only to sit around doing nothing, that&#x27;s the worst. I can have a blast, study, or get some exercise. If I don&#x27;t do something worth more than the overtime pay, what&#x27;s the point?</p>
+<p>In a way, these stretches when I&#x27;ve got time to spare are the ones that matter most. Trying to make every minute count gets tiring, but I do want to get more out of the time I have.</p></div>
+</article>
+<article class="book-section" id="entry-1183">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.16</span> · <time datetime="2014-10-05">2014-10-05</time> · Money Philosophy</p>
+    <h3>For Tracking Assets, the Amount Matters More Than the Percentage</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1183.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Take a look at the table below.</p>
+<p>This is how my total assets have changed this year. I already publish my assets every month, so I won&#x27;t go into those figures here.</p>
+<p>What I want to talk about is what to show in an asset tracker. The thing I care about and insist on tracking is the amount of money involved. Percentages come second.</p>
+<p>The table shows how much my assets went up and leaves out the growth rate. I want to know how much money I gained. The percentage doesn&#x27;t tell me that on its own.</p>
+<p>Say A starts out with 100,000 yen and ends up with 110,000 yen. That&#x27;s a 10% increase. B starts out with 1 million yen and ends up with 1.05 million yen. That&#x27;s a 5% increase. Judging by the growth rate, A comes out ahead. But B actually did better, adding 50,000 yen to their assets.</p>
+<p>I do show the percentage of my target I&#x27;ve reached because it makes a handy reference. What matters is the amount still to go. How much more do I need to reach my goal?</p>
+<p>I started thinking this way when I was studying for university entrance exams. When we got our results from a mock National Center Test, for instance, most people paid attention to their standardized score. What really mattered was how many points they&#x27;d scored.</p>
+<p>Say I learn that I need to raise my standardized score by five to get into the university I want. That doesn&#x27;t tell me what I should actually do. But if I know I need 50 more points on the Center Test, I can come up with a plan. For example, if I&#x27;m losing a lot of points on English reading comprehension, I can work on that and pick up 20 points. If I haven&#x27;t gotten far with biology or ethics yet, I can study both hard and gain 15 points in each. That gives me the 50 points I need.</p>
+<p>Early semi-retirement works the same way. What matters is how much money I need to save and by when. Chasing a different number doesn&#x27;t make my goal any clearer. Percentages and the like are beside the point. That&#x27;s why I want to see exactly how much I&#x27;ve gained and how much I&#x27;m still short.</p>
+<p>Keep your eye on the actual amount!!</p></div>
+</article>
+<article class="book-section" id="entry-1278">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.17</span> · <time datetime="2014-12-24">2014-12-24</time> · Frugality</p>
+    <h3>How to Buy a Seishun 18 Ticket for Less</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1278.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m going home for the New Year holidays. It&#x27;s quite a way from Fukuoka, so most people would probably take the Shinkansen or fly. But for us penny-pinchers, it&#x27;s the <strong>Seishun 18 Ticket</strong>, obviously.</p>
+<p>A quick explanation for anyone unfamiliar with it. It&#x27;s a ticket that gives you five days of unlimited travel on JR local trains between December 10, Heisei 26, and January 10, Heisei 27. You can use it on your own, or use it with someone else and count that as two days. It went up after the tax hike and now costs 11,850 yen.</p>
+<p>As I did the year before, I&#x27;m staying somewhere overnight on the way there, so I&#x27;ll use three rides in all. Up to now I&#x27;ve usually just bought the ticket at a JR Midori no Madoguchi ticket office and sold the remaining rides to a discount ticket shop.</p>
+<p>Last year I tried something different and got a ticket with three rides left for 8,430 yen on Yahoo! Auctions. That saved me 1,870 yen compared with buying it the usual way and selling off the rest. For reference, here&#x27;s <a href="https://kimyonggyu.blog.fc2.com/blog-entry-834.html">last year&#x27;s post about the Seishun 18 Ticket</a>.</p>
+<p>This year I went a step further. Before I even bought the ticket, I listed two Seishun 18 rides on Rakuten Auction. I needed it at the end of the year, so the buyer had to use their two rides and return the ticket by an agreed date. Once someone won the auction, I&#x27;d buy the ticket and send it out.</p>
+<p>There&#x27;s a lively market for Seishun 18 Tickets. The listing got plenty of views, and the two rides eventually sold for 4,700 yen.</p>
+<p>11,850 yen for the ticket minus 4,478 yen in auction proceeds comes to 7,372 yen. That means I got three rides for 7,232 yen. That&#x27;s 1,058 yen less than last time. The savings are even better when you account for the tax increase.</p>
+<p>And there was a nice surprise. When I checked the returned ticket, only one ride had been used.</p>
+<p>Seishun 18 veterans might tell me I still paid way too much, but for me this was a big step forward. I&#x27;m going to keep looking for new ways to save every yen I can. If you&#x27;ve got any good tips, come and share them!</p></div>
+</article>
+<article class="book-section" id="entry-1282">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.18</span> · <time datetime="2014-12-29">2014-12-29</time> · Frugality</p>
+    <h3>My 2014 Hometown Tax Donations</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1282.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The biggest money saver for me this year was starting to use the <strong>hometown tax donation program</strong>. It was my first time, and I think I got pretty good value out of it, so here&#x27;s how it went.</p>
+<p>Filing a tax return is a hassle, and when local governments use their specialties to outbid one another for donations, it feels like the program is straying from its original purpose. But it&#x27;s a good deal, so if you have a decent income, go ahead and make the most of it!</p>
+<p class="subhead"><strong>How the program works</strong></p>
+<p>Despite the name, the hometown tax is a donation to a local government. Many municipalities send you some of their local specialties in return.</p>
+<p>When you file a tax return, the part of your donation above 2,000 yen comes back as an income tax refund and a reduction in resident tax. Basically, you get local specialties for 2,000 yen.</p>
+<p>That doesn&#x27;t mean you can donate as much as you like and pay only 2,000 yen out of pocket. There&#x27;s a limit based on your annual income and household composition, among other things. Anything above the limit isn&#x27;t deductible.</p>
+<p class="subhead"><strong>How much I donated</strong></p>
+<p>30,000 yen</p>
+<p>The maximum you can donate while paying only 2,000 yen out of pocket depends on your income, household composition, and so on. I&#x27;ve included a calculator in the reference links at the bottom.</p>
+<p class="subhead"><strong>Where I donated</strong></p>
+<p>① <a href="https://www.city.omachi.nagano.jp/00002000/00002100/00002107_2_3.html">Ōmachi, Nagano Prefecture</a>. A 5,000 yen donation got me a QUO gift card worth 2,000 yen.</p>
+<p>② <a href="https://www.town.mutsuzawa.chiba.jp/chousei/soshiki/zaisei/furusatonouzei.html">Mutsuzawa, Chōsei District, Chiba Prefecture</a>. A 10,000 yen donation got me 15 kg of rice.</p>
+<p>③ <a href="https://www.town.aya.miyazaki.jp/ayatown/i_living/tax/furusatonouzei_top.html">Aya, Higashimorokata District, Miyazaki Prefecture</a>. A 10,000 yen donation got me 2,550 g of pork.</p>
+<p>Here&#x27;s what was in the package:</p>
+<ul><li>Pork loin for tonkatsu, 3 slices at 100 g each</li><li>Pork belly for grilling, 550 g</li><li>Leg meat for ginger pork, 550 g</li><li>Leg meat for shabu-shabu, 550 g</li><li>Chopped shoulder meat, 600 g</li></ul>
+<p>That&#x27;s 2,550 g in all.</p>
+<p>④ <a href="https://www.urahoro.jp/furusatonozei/seido.html">Urahoro, Tokachi District, Hokkaido</a>. A 5,000 yen donation got me jingisukan barbecue meat and a few other things.</p>
+<p>Here&#x27;s what was in the package:</p>
+<ul><li>Lamb for jingisukan barbecue, 500 g</li><li>Pork for jingisukan barbecue, 500 g</li><li>Miso-seasoned offal, 400 g</li><li>Smoked wieners, 5</li><li>Unsmoked wieners, 5</li></ul>
+<p class="subhead"><strong>My plans for 2015</strong></p>
+<p>Every municipality I picked offered great value, so I&#x27;m happy. There was a better deal on rice, though. One municipality offered 20 kg for a 10,000 yen donation, but applications had already closed. If it&#x27;s a popular item, you have to move fairly fast.</p>
+<p>Next year I plan to squeeze just as much value out of the program as I did this year. There&#x27;s also talk of raising the donation cap and doing away with the tax return requirement, which makes it even more appealing.</p>
+<p>I&#x27;ll decide once I see what&#x27;s on offer next year, but I plan to stick with ①, ③, and ④. I&#x27;ve got a decent stock of rice already, so I&#x27;m still on the fence about that one.</p>
+<p>One place I&#x27;ve got my eye on is <a href="https://www.city.izumisano.lg.jp/kakuka/koushitsu/seisaku/menu/furusato/">Izumisano, Osaka Prefecture</a>. It&#x27;s right by Kansai International Airport, which may be why a 10,000 yen donation gets you 5,000 points with Peach, the low-cost airline. I&#x27;m planning to go to Naha next year and can fly Peach, so that sounds pretty good.</p>
+<p class="subhead"><strong>Reference sites</strong></p>
+<p><a href="https://www.furusato-tax.jp/">Hometown tax donation portal, Furusato Choice</a></p>
+<p><a href="https://www.furusato-nouzei.jp/guide/simulator.html">Tax deduction calculator</a></p>
+<p><a href="https://diamond.jp/category/z-furusatonouzei-info">Hometown tax donation deals</a></p></div>
+</article>
+<article class="book-section" id="entry-1347">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.19</span> · <time datetime="2015-02-26">2015-02-26</time> · Semi-Retirement</p>
+    <h3>As Long as I Don&#x27;t Have to Work, I Can Put Up With a Lot</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1347.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Work had been relatively easy since the start of the year. Lately, it&#x27;s been getting rough.</p>
+<p>The workload is growing, all sorts of headaches are cropping up, and my mistakes are piling up... I couldn&#x27;t get work out of my head on my recent day of paid leave, so I couldn&#x27;t really enjoy it.</p>
+<p>I came across this post on a blog I&#x27;ve been reading a lot lately. <a href="https://blog.livedoor.jp/kk_moveabroad/archives/1019938776.html">KK&#x27;s Move Abroad: “Life as a Salaryman Isn&#x27;t All That Different From Prison”</a></p>
+<blockquote><p>Every morning, everyone shows up at the same time, eats lunch at the same time, works until late at night, and drags themselves home exhausted. Then the next morning you do it all over again. Pretty much the same as doing time, right? (Laughs.) You have no freedom whatsoever. It&#x27;s like being handed a 40-year prison sentence at your company induction.</p></blockquote>
+<p>I couldn&#x27;t agree more.</p>
+<p>You do get weekends and public holidays off, so I&#x27;d say there&#x27;s a bit more freedom than in prison. But the pressure at work is clearly worse. For a hopeless salaryman like me, earnest and thin-skinned, work really is prison. Stay in a place like that and it&#x27;ll grind down your mind and body.</p>
+<p>Work accounts for 99.9% of my stress and worries in the first place. In everyday life, I have so much room to make my own choices that there&#x27;s hardly any way for me to get stressed. If I don&#x27;t want to do something, I just don&#x27;t do it.</p>
+<p>That&#x27;s why I think I could put up with a lot if I didn&#x27;t have to work.</p>
+<p>Taken to the extreme, all I need is a warm place out of the wind and rain, 3 meals a day, a TV, and internet access. Give me time and a healthy body on top of that, and I&#x27;ll find a way to enjoy life.</p>
+<p>So what I value is crystal clear to me. I just want freedom.</p>
+<p>Which makes what I need to do obvious. Quit the job that keeps me shackled. Of course, if I quit without a plan, I&#x27;ll just be worse off eventually. First I&#x27;ll save up, then quit once I can see a path to real, lasting freedom.</p>
+<p>Put it that way and it&#x27;s clear I can&#x27;t afford to waste even 1 yen. I can&#x27;t wait to get out of jail!</p></div>
+</article>
+<article class="book-section" id="entry-1495">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.20</span> · <time datetime="2015-07-10">2015-07-10</time> · Semi-Retirement</p>
+    <h3>People Ask Me What I’ll Do If I Don’t Work...</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1495.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>When I tell people my goal is semi-retirement, a common response is, “But what will you do if you don&#x27;t work?”</p>
+<p>I don&#x27;t particularly want to get into it, so I say, “Oh, hobbies and stuff.”</p>
+<p>What I really want to ask is, “Would you seriously be that bored without work?”</p>
+<p>When I listen carefully and pay attention, it seems people don&#x27;t really like work all that much after all. They seem to dread coming in after a long weekend, and when there&#x27;s some thorny issue hanging over them, they let on that they&#x27;re struggling. Then again, when I see them getting animated talking shop over drinks, I suppose there are parts they like...</p>
+<p>They don&#x27;t hate it as much as I do, but for plenty of people, wouldn&#x27;t you say it ranges from a bit of a drag to quite a drag? People who find work fulfilling, take pride in it, and call it their reason for living are probably in the minority.</p>
+<p>And yet out comes, “What will you do if you don&#x27;t work?” Do people really have so little to do with their lives that they have to fill the time with something they dislike? If so, forgive me for saying it, but isn&#x27;t that a pretty dull life?</p>
+<p>If I do manage to semi-retire, I&#x27;m 20,000% sure I’ll never find myself saying, “Oh no, I quit my job and now I&#x27;m bored. If I&#x27;d known it&#x27;d be like this, I would&#x27;ve kept working.”</p>
+<p>I&#x27;ll sleep in and get up and have breakfast. Then there&#x27;s jogging, lifting weights, sitting in on court hearings, reading, going online, watching TV—Miyane-ya and the like—cooking, cycling... I&#x27;ve got a mountain of things I want to do. I&#x27;m planning to move around Japan every 2–3 years. Wherever I end up, I want to go all over town just to get to know the place.</p>
+<p>So when on earth would I have time for work? I never want my life to be so uneventful that I have to kill time at a job I hate.</p></div>
+</article>
+<article class="book-section" id="entry-1599">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.21</span> · <time datetime="2015-10-07">2015-10-07</time> · Frugality</p>
+    <h3>Most People Don&#x27;t Want to Bother Saving. That&#x27;s Exactly Why I Do!</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1599.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>To all the frugal folks who read this blog: living on 100,000 yen a month or less is pretty normal for us, right? Just routine, isn&#x27;t it?</p>
+<p>With 100,000 yen a month, you can eat three proper meals a day, enjoy a few modest hobbies, live in a decent apartment, and even travel abroad. If you&#x27;ve read my blog, you know what I mean.</p>
+<p>And on top of all that, I&#x27;m now fighting a lonely battle to find a girlfriend.</p>
+<p>In other words, 100,000 yen a month, or 1.2 million yen a year, is plenty for us to enjoy life.</p>
+<p>But a lot of people seem to find a frugal life unbearable. Just recently a coworker told me he&#x27;d gone to France with friends, three of them in all, and spent 300,000 yen in total.</p>
+<p>People don&#x27;t want to live like I do: eat 19-yen servings of udon, cycle anywhere within a 10-kilometer radius, always fly budget airlines when they travel, and use a cheap SIM card in their phones...</p>
+<p>They want to have a 1,000-yen lunch with friends, take the bus or a taxi even for 2 kilometers, splash out on trips, and sign up with a major mobile carrier without giving it a second thought. They don&#x27;t want to live a life where they&#x27;re always counting pennies.</p>
+<p>If most people can still get by that way, then wages in Japan are high enough that you don&#x27;t have to think all that hard about money.</p>
+<p>So what happens if you start saving??? Something amazing. Things take off. Full throttle.</p>
+<p>If you hate your job, early retirement is well within reach. If you want something, most of the time you can buy it. And if trouble comes up, sometimes you can pay to make it go away.</p>
+<p>We&#x27;ve stumbled on an incredibly powerful trick: spending less. Do that, and you can pull way ahead of the crowd, at least when it comes to money.</p>
+<p><strong>The very fact that everyone else is skipping it is why we do it!</strong></p></div>
+</article>
+<article class="book-section" id="entry-1645">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.22</span> · <time datetime="2015-11-17">2015-11-17</time> · Frugality</p>
+    <h3>It Pays to Have Free Ways to Pass the Time</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1645.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I go jogging on Sundays at a park nearby with all kinds of sports facilities. I usually head straight home when I&#x27;m done, but the other day I stopped by the baseball field.</p>
+<p>Some working adults were playing rubber-ball baseball. Sitting in the warm sun and zoning out to a baseball game isn&#x27;t half bad. I watched for about 30 minutes.</p>
+<p>Student teams often play at this field, too. It&#x27;s free to watch, of course, so I might drop by now and then on my way home from a jog. This could turn into a new hobby.</p>
+<p>Having time to spare is precious, but sheer boredom rarely does anyone any good.</p>
+<p>Boredom is one reason we waste money. When you&#x27;ve got time on your hands and nothing to do, you end up gambling or buying stuff you don&#x27;t need.</p>
+<p>That&#x27;s why it pays to have hobbies you can enjoy for free. When you&#x27;re absorbed in them, you can get by without spending money you don&#x27;t need to spend.</p>
+<p>Here are some of mine.</p>
+<ul><li>Watching TV</li><li>Writing my blog</li><li>Jogging</li><li>Going to the library</li></ul>
+<p>Watching amateur baseball might end up on that list, too.</p>
+<p>I&#x27;d like to find more free hobbies and get more out of the ones I already have.</p></div>
+</article>
+<article class="book-section" id="entry-1681">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.23</span> · <time datetime="2015-12-19">2015-12-19</time> · Money Philosophy</p>
+    <h3>Does Stress Make You Overspend?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1681.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I was watching something on TV a while back, and they ran a segment about people who had got into debt with multiple lenders.</p>
+<p>The woman in the segment started borrowing over and over because stress at work had driven her to buy piles of clothes and bags. Apparently she had been put in charge of training new hires, among other things, and it was tough doing work she was not used to.</p>
+<p>She borrowed from Company B to pay back Company A, then borrowed from Company C to pay back Company B. The debt snowballed.</p>
+<p>In the end, she consulted a lawyer and started personal bankruptcy proceedings. The segment followed her as she moved toward a resolution.</p>
+<p>The story made it sound as though anyone could fall into this kind of debt over something that small. But the idea that stress leads to a spending spree is where I get stuck in the first place.</p>
+<p>I have been in a pretty bad place mentally because of stress at work, and I had nowhere near enough energy to go on a spending spree. “Ugh, that deadline is coming up. What am I going to do? I have no idea what to do, and even when I asked, I could barely make sense of the answer…” When thoughts like that kept running through my head, I could barely bring myself to move, let alone do anything.</p>
+<p>Of course, I had no energy to think about saving, either, so I did waste some money. But I was a long way from splurging. I could not have done it even if I wanted to.</p>
+<p>When stress gets really bad, how are you supposed to have the energy to blow money? If you can go on a spending spree, you must have some energy to spare.</p>
+<p>Stress sounds like a plausible excuse, but I cannot shake the feeling that she gave in to the urge to buy things, spent like crazy, and blamed that foolish behavior on stress. It is an insult to stress.</p>
+<p>Who came out ahead here? She bought all the things she wanted and had a great time doing it, then walked away from the debt without any consequences. The person who filed for bankruptcy got all the perks.</p>
+<p>In many cases, people who owe several lenders have only themselves to blame. If money is the problem, they just need to work hard, earn it, and pay it back. So I see no need for relief. They should never be let off the hook until they have paid it all back.</p></div>
+</article>
+<article class="book-section" id="entry-1688">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.24</span> · <time datetime="2015-12-24">2015-12-24</time> · Work &amp; Career</p>
+    <h3>I Managed to Cut My Working Hours Substantially</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1688.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>After today&#x27;s shift, I&#x27;ve got two workdays left this year. Somehow I managed to stay employed for another year. ^^</p>
+<p>There&#x27;s nothing else on the schedule, so I&#x27;m taking stock of my overtime and paid leave for the year.</p>
+<p>Overtime: 160 hours, down 77 hours from last year. Paid leave taken: 20 days, up 4.5 days from last year.</p>
+<p>At eight hours a day, 77 hours ÷ 8 hours = about 9.6 days. Add the extra paid leave and I&#x27;ve cut my working time by about 14 days.</p>
+<p>That&#x27;s a great result. As a lousy salaryman who considers working a losing proposition, I&#x27;d say I did well.</p>
+<p>Here&#x27;s the mindset and the methods I use to cut my hours.</p>
+<p>The ground rule is to do enough work to scrape a passing grade. I&#x27;m mentally fragile. If I&#x27;m failing, I won&#x27;t get any peace even when I take time off. I make an effort to clear that passing line somehow. Once I&#x27;ve passed, I can move on to the next grade. I might as well hold my head up.</p>
+<p>With that in mind:</p>
+<ul><li><strong>Set a target for paid leave for the year.</strong></li><li><strong>At the start of each month, schedule days off first and work second.</strong></li><li><strong>If somebody outside tries to schedule something for a day I&#x27;m planning to take off, my default answer is, “I&#x27;ve got something else that day…”</strong></li><li><strong>Stay out of work that isn&#x27;t mine unless someone asks me to help.</strong></li><li><strong>When someone asks, “Who&#x27;s doing this?” keep quiet. Someone will crack under the silence and take it on.</strong></li><li><strong>Don&#x27;t offer advice to junior colleagues. They&#x27;d probably just find it annoying coming from a lousy salaryman.</strong></li><li><strong>Don&#x27;t try too hard to play the nice guy. Being slightly hard to ask for favors is about right.</strong></li></ul>
+<p>I do the bare minimum so I don&#x27;t cause anyone serious trouble, then put myself first. I&#x27;m willing to be disliked.</p>
+<p>I&#x27;m a lousy salaryman anyway. The last thing I need is to be a lousy salaryman everyone finds convenient.</p>
+<p>I&#x27;ll most likely transfer to another department next year, so I probably won&#x27;t have such an easy time taking paid leave. I&#x27;m still determined to get at least 15 days!</p></div>
+</article>
+<article class="book-section" id="entry-1691">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.25</span> · <time datetime="2015-12-25">2015-12-25</time> · Salary</p>
+    <h3>Here&#x27;s What I Earned in 2015!</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1691.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Just one day of work left in this rough 2015. My hours were shorter this year, and there were no major disasters. Somehow I made it through.</p>
+<p>The withholding statement I got the other day puts my annual income at <strong>5,327,349 yen</strong>. That&#x27;s <strong>up 450,298 yen</strong> from last year.</p>
+<p>I was expecting around 5 million yen, so I came in well above that!</p>
+<p>Here&#x27;s what I&#x27;ve earned since I started working:</p>
+<ul><li>2008 (first year out of school): 2,701,583 yen</li><li>2009: 3,834,946 yen</li><li>2010: 4,005,933 yen</li><li>2011: 4,231,237 yen</li><li>2012: 4,254,280 yen</li><li>2013: 4,516,531 yen</li><li>2014: 4,877,051 yen</li><li>2015: 5,327,349 yen</li></ul>
+<p>It&#x27;s been going up steadily. I&#x27;m way behind on promotions, but those regular annual raises make a big difference. There was a base pay increase this year, too.</p>
+<p>If I can somehow hang on to this job, I&#x27;ll probably make 7–8 million yen a year eventually, even if I stay in the rank and file my whole career. But I don&#x27;t want to let myself be domesticated for a measly 8 million yen.</p>
+<p>I think life in semi-retirement is worth more than that. Of course, I&#x27;d feel like an idiot if I quit only to realize I&#x27;d been better off working for a decent paycheck after all.</p>
+<p>If all goes well, I&#x27;ve got seven years until semi-retirement. I&#x27;d better start trying new things so I can get more out of my free time than I get from a paycheck!</p></div>
+</article>
+<article class="book-section" id="entry-2481">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.26</span> · <time datetime="2017-12-13">2017-12-13</time> · Frugality</p>
+    <h3>You Guys Don’t Need Smartphones!</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2481.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>When I look around on the train, more than half the people are fiddling with their smartphones. Sneak a peek at what they’re doing and it’s almost always a game or LINE. The rest are looking at the news or something that looks like Instagram.</p>
+<p>Every time I see it, I think the same thing. You guys don’t need smartphones!</p>
+<p>A smartphone plan with a big carrier costs around 7,000 yen a month. Paying 7,000 yen every month for games and LINE is a lousy deal.</p>
+<p>My impression is that most people do these things because they have a smartphone. Few bought one because there was something they actually wanted to do with it. The games are probably just a way to kill time, and it’s hardly like they reply instantly on LINE. Email would do fine.</p>
+<p>They have this incredibly handy device and still use paper planners and carry around all sorts of printouts. I’ve hardly ever seen anyone use their phone to pay with electronic money, either. What a waste of a perfectly good tool.</p>
+<p>Nearly everyone has a smartphone now, especially younger people, but I get the feeling only a handful get more value out of it than they pay for it. They’d probably be better off with a feature phone.</p>
+<p>I’m hardly one to talk. I have a cheap SIM plan, but the phone itself cost me 35,000 yen.</p>
+<p>I stash all sorts of information in Evernote and use spare moments to pick up useful things on Twitter and elsewhere. I like to think I make good use of my calendar and budgeting apps, too.</p>
+<p>I think I get enough out of it to cover what I pay over and above a feature phone... But I’m still a long way from making full use of it.</p>
+<p>Apparently, the smart folks are already doing most of what they used to do on a computer on their phones.</p>
+<p>Me, I still haven’t learned to use my smartphone as a little computer. Writing the blog, handling paperwork, doing mystery-shopping reports and so on. Somehow I still end up on my computer.</p>
+<p>If I did those things on my phone in spare moments, I’d probably save a lot of time. Then I could do something else at home or just take it easy.</p>
+<p>My next challenge is to shift more of my work to my phone. I want to start trying the things I do on my computer one by one on my phone and see how much time I can save.</p>
+<p>That would make my smartphone several times more valuable to me.</p></div>
+</article>
+<article class="book-section" id="entry-2495">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.27</span> · <time datetime="2017-12-26">2017-12-26</time> · Work &amp; Career</p>
+    <h3>I Want to Take on as Few Things as Possible at Work</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2495.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>We&#x27;ve hit the busy season at work, and the workload is piling up. I want to finish my own work as quickly as I can, so I don&#x27;t exactly jump to answer the phone when it rings.</p>
+<p>Some people at work are like me and stop picking up as soon as they get a little busy. Others still make a point of answering even when they&#x27;re swamped, and they&#x27;re always polite to the caller.</p>
+<p>The other day, a caller misunderstood something on a call one of those frequent phone-answerers handled, and it caused a bit of trouble. My colleague looked like they were having a rough time sorting it out.</p>
+<p>They&#x27;re excellent at their job and very courteous on the phone. Their handling of calls is just about perfect. If they took 100 calls, they&#x27;d probably handle 95 of them well.</p>
+<p>I say the wrong thing or get flustered all the time. Out of 100 calls, I&#x27;d probably get about 50 right. At this rate, I&#x27;ll keep making mistakes and feeling miserable.</p>
+<p>There&#x27;s an easy way to solve this problem. I can just leave the phone alone.</p>
+<p>Everyone else takes 100 calls, so they mess up about 5. Sometimes that leads to trouble. I only take 8 calls, so I only mess up 4. That&#x27;s a pretty extreme example, admittedly, but it&#x27;s how I get by.</p>
+<p>Of course, the company should give credit to the person who handled 95 calls successfully. My goal, though, is to avoid mistakes. Getting things right doesn&#x27;t make me particularly happy, and getting them wrong makes me feel awful. I&#x27;m happy to pass up as many chances to succeed as it takes. I just want fewer failures.</p>
+<p>To make fewer mistakes, I&#x27;m going to give myself fewer chances to make them.</p>
+<p>I&#x27;ll handle as few customers as I can when there&#x27;s a chance of trouble. I&#x27;ll keep my nose out of anything I don&#x27;t need to be involved in. I won&#x27;t give anyone advice, and I&#x27;ll keep conversation to small talk as much as I can.</p>
+<p>I&#x27;ll stay passive at work and active everywhere else. That&#x27;s how I&#x27;ll make it to semi-retirement.</p></div>
+</article></section><section class="thematic-part" id="part-1-3"><h2>Chapter 3 · Approaching Escape Velocity: Crossing 30M Yen &amp; Peak Salary</h2><div class="part-bridge prose"><p>Climbing past 32.30M JPY in 2016 to 40.99M JPY in late 2017 alongside his highest corporate paycheck, setting up the final countdown.</p></div>
+<article class="book-section" id="entry-1913">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.28</span> · <time datetime="2016-07-12">2016-07-12</time> · Semi-Retirement</p>
+    <h3>Honestly, I Could Probably Semi-Retire Right Now</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1913.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Work is still awful, full of anxiety and stress. Every day as I get close to the office, I think, “Oh... I&#x27;m here,” and a wave of dread comes over me.</p>
+<p>Still, at the end of June I had 28.31 million yen in assets. I&#x27;ve done well to save that much, but I haven&#x27;t even made it halfway yet. If I quit now and go into semi-retirement, working just one or two days a week, I&#x27;m bound to run out of money. Even if I live more frugally than I do now, by the time I&#x27;m around 60...</p>
+<p>But honestly, I&#x27;d probably be fine even if I quit now. The reason is <strong>the inheritance from my parents</strong>.</p>
+<p>There&#x27;s my dad, who&#x27;s 59, my mom, who&#x27;s 57, me at 31, and my 27-year-old sister. It turns out we&#x27;re fairly well-off.</p>
+<p>The land my parents&#x27; house sits on is in my grandfather&#x27;s name. Apparently he built the house for them when they got married. So there&#x27;s no rent or mortgage to pay.</p>
+<p>My dad works for a manufacturer, and my mom was a nurse at a small hospital until she quit about five years ago. Their household income was probably around 10 million yen a year. They had no housing costs and lived pretty frugally. My sister and I went to public schools all the way from kindergarten through university, so they never had to spend a fortune on our education. Dad invests in stocks, and since he gets several million yen in dividends alone, their assets are probably over 100 million yen. I&#x27;d guess around 200 million yen. The dividends alone ought to be enough to live on, so they&#x27;ll likely keep adding to their assets with future wages, pensions, and so on.</p>
+<p>If I semi-retire now, I&#x27;d run out of money in about 30 years. Dad would be nearly 90 by then. Getting to be about that time...</p>
+<p>They probably have at least 200 million yen, so my share of the inheritance would be 50 million yen. That would easily see me through the rest of my life. If I factor in the inheritance, I really could semi-retire right now.</p>
+<p>Then again, there&#x27;s no knowing when they&#x27;ll die, and they might decide to blow the lot at the end. Honestly, you&#x27;d be a fool to die leaving 200 million yen behind. More than anything, I&#x27;d like to think I&#x27;m not so low as to build my semi-retirement plan around my parents&#x27; inheritance.</p>
+<p>For now, I plan to find a way to keep working and make my semi-retirement dream happen on my own. Still, I&#x27;d like to keep the peace of mind that comes from knowing I&#x27;d find a way to get by even if I quit now.</p></div>
+</article>
+<article class="book-section" id="entry-1968">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.29</span> · <time datetime="2016-08-29">2016-08-29</time> · Frugality</p>
+    <h3>Who Knew You Could Make Calls With a Cheap SIM?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1968.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I once wrote a blog post called <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1053.html">I Tried Rakuten Denwa</a>. Ever since, I&#x27;ve used Rakuten Denwa on the flip phone I carry as my second handset. That cut my call charges in half.</p>
+<p>See, my cheap SIM is data-only, so I can&#x27;t make regular calls with it. A SIM with voice service costs more... I&#x27;d been carrying two phones and using the flip phone just for calls. One way or another, I do need to make calls, and I thought this was the best setup.</p>
+<p>But it turns out you can make calls even on a cheap data-only SIM. And it&#x27;s cheap, too.</p>
+<p>You&#x27;ve probably heard of internet calling, or VoIP. I knew it existed, but I&#x27;d always assumed you needed a voice-enabled SIM to use it. Turns out it works just fine.</p>
+<p>I only found out recently while looking into replacing my smartphone. Man, it&#x27;s scary what you can get wrong and still think you know. Has it always worked like this?</p>
+<p>There are several VoIP apps. I went with <a href="https://ip-phone-smart.jp/smart/smartalk/">SMARTalk</a>, which has no sign-up fee or monthly charge.</p>
+<p>I entered my email address, completed registration through the email they sent, and immediately got a phone number starting with 050. Call history, voicemail, and saving numbers all work just like they do on a regular phone.</p>
+<p>I could call the flip phone and receive calls from it without any trouble. At first, calls went straight to voicemail when the app wasn&#x27;t running. Once I changed the settings, incoming calls came through even when the phone was asleep. All good!</p>
+<p>By the way, calls cost 8 yen per 30 seconds. Rakuten Denwa costs 10 yen per 30 seconds, so this is even cheaper.</p>
+<p>If I had to name a downside, call quality is less reliable than on a regular phone line. You also can&#x27;t call 110 or 119. I guess that&#x27;s about it?</p>
+<p>I figure I can use the 050 number most places that ask me to register a phone number. I wonder if some places won&#x27;t accept it.</p>
+<p>Right now I&#x27;m keeping my au flip phone going for 3 yen, and next March will mark 2 years. It looks like it&#x27;ll be hard to keep it going for 3 yen after that. Between now and then, I&#x27;ll gradually update the phone number on my accounts to the 050 number. If that works out, I&#x27;ll use the 050 number alone.</p></div>
+</article>
+<article class="book-section" id="entry-2058">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.30</span> · <time datetime="2016-11-16">2016-11-16</time> · Semi-Retirement</p>
+    <h3>Free Time Is Priceless, and I’m Going to Get It</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2058.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Yesterday I took a day of paid leave and had a thoroughly satisfying day.</p>
+<p>I stayed under the covers until just before 8, when I&#x27;d normally be heading out the door, looking at my phone and dozing. When I got up, I had a late breakfast while watching a show I&#x27;d recorded.</p>
+<p>After doing laundry and a few light chores, I went to the municipal pool. I swam 1 kilometer with breaks along the way, then got in the hot tub and used the sauna. It was a weekday, so the place was quiet. It was great.</p>
+<p>I picked up some groceries, came home, and ate lunch while watching the midday news. I spent the afternoon taking it easy, reading, blogging, and browsing the web. Lately I&#x27;ve been reading every Keigo Higashino book I can get my hands on.</p>
+<p>Come evening I watched some videos, got up to a little something under the covers, then took a nap. Fooling around in bed while everyone else is working their tails off feels several times as good!</p>
+<p>For dinner I had ginger pork. I watched soccer while I ate. It was a genuinely great match.</p>
+<p>To finish the day, I watched Gakky in The Full-Time Wife Escapist and went to bed. She&#x27;s ridiculously cute.</p>
+<p>What a good day. It&#x27;s worlds away from the time I spend at work.</p>
+<p>Free time when nobody can make you do a thing is priceless. It&#x27;s worth more than hundreds of millions of yen.</p>
+<p>The other day I read the book below.</p>
+<p>It had this passage about how to spend money.</p>
+<blockquote><p>How can I use money wisely as a tool and enjoy using it too? I&#x27;ve set myself a rule for that. It&#x27;s the all-or-nothing principle. 100 or 0. Everything or nothing. Spend big on the good stuff and as little as possible on everything else.</p></blockquote>
+<p>For example, the author, Mr. Deguchi, says he&#x27;d usually eat cheap meals and go to a famous restaurant of the kind listed in the Michelin Guide once a month.</p>
+<p>I&#x27;m going with the all-or-nothing approach too, so I can spend freely and without hesitation on what really matters to me. For me, of course, that&#x27;s early semi-retirement and the free time it buys.</p>
+<p>I’m absolutely never going to blow money just to relieve stress from work. All that would do is push semi-retirement further out of reach. I&#x27;ll save every bit of that money for semi-retirement.</p>
+<p>I don&#x27;t want to become one of the many people who complain about work and keep doing it forever. Then again, for all their complaining, maybe they like it that way…</p>
+<p>If it means getting to spend my time the way I did yesterday, I&#x27;ll do everything I can. All for a little priceless happiness!</p></div>
+</article>
+<article class="book-section" id="entry-2067">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.31</span> · <time datetime="2016-11-29">2016-11-29</time> · Annual Goals</p>
+    <h3>Progress on my list of 100 things to do this year (November 2016)</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2067.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The day before the end of the month is when I give my usual update on the 100 things I want to do this year. Here&#x27;s what I accomplished between the last update and November 29.</p>
+<p class="subhead"><strong>47. Add at least 5 reciprocal links</strong></p>
+<p>Before I knew it, I&#x27;d added at least 5. To be honest, I don&#x27;t even remember when I set them up.</p>
+<p>It makes me really happy when someone finds my blog interesting enough to ask to exchange links. I&#x27;d like to keep teaming up with other interesting blogs.</p>
+<p class="subhead"><strong>48. Pass 600 followers on Twitter</strong></p>
+<p>Growth slowed in the second half of the year, but I somehow made it to 600. Since then I&#x27;ve managed to stay at 600 or above.</p>
+<p>I use Twitter and the blog a little differently:</p>
+<ul><li>On Twitter, whatever comes into my head goes straight into a post.</li></ul>
+<ul><li>On the blog, I organize my thoughts a bit before putting them out there.</li></ul>
+<p>My Twitter posts probably contradict each other all over the place. They&#x27;re just ramblings. But a place to get whatever I&#x27;m thinking off my chest is valuable to me, messy as it is.</p>
+<p>Feel free to follow me and put up with my nonsense. As long as I&#x27;m off work, I&#x27;m pretty confident about how quickly I reply.</p>
+<p class="subhead"><strong>64. Go to the pool</strong></p>
+<p>I went to the municipal pool for the first time in ages, and it was great. Even on a day off, it isn&#x27;t so crowded that you can&#x27;t get a proper swim in.</p>
+<p>When I swim at an easy pace, it feels like the stress of everyday life is washing away.</p>
+<p>After 2 sets of 500 meters, I took it easy in the hot tub and sauna.</p>
+<p>I think I&#x27;ve found a new favorite spot.</p>
+<p class="subhead"><strong>Wrap-up</strong></p>
+<p>I completed <strong>3 goals</strong> this month.</p>
+<p>It was good to see the little things I do every day, like exchanging blog links and picking up Twitter followers, finally add up to goals I could check off.</p>
+<p>There&#x27;s only 1 month left in the year. I&#x27;ve still got a lot of annual goals to tackle, so I&#x27;d like to stay focused and finish the year strong.</p>
+<p>Here are the <strong>31 goals</strong> I have left.</p></div>
+</article>
+<article class="book-section" id="entry-2072">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.32</span> · <time datetime="2016-11-30">2016-11-30</time> · Asset Updates</p>
+    <h3>Asset Report: November 2016</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2072.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s the end of the month, so here&#x27;s my asset update.</p>
+<p>Total assets are <strong>32.30 million yen</strong>. <strong>A new all-time high.</strong> That&#x27;s <strong>up 1.41 million yen</strong> from last month.</p>
+<p>Returns on risk assets are <strong>45.1%</strong> cumulatively and <strong>−0.7%</strong> this year.</p>
+<p>With the unexpected Trump wave, stock prices rose while the yen weakened. My total assets jumped too, clearing 32 million yen. There&#x27;s a bonus coming in December, so I can see myself breaking 33 million yen by year-end.</p>
+<p>It really is something to think I have 32 million yen. Even if I quit now, I could probably get by until around age 60. Longer still if I had some side income or investment gains. Honestly, the temptation is getting to me a little.</p>
+<p>Still, I don&#x27;t have enough to go into semi-retirement with peace of mind. I&#x27;m only about halfway to my target.</p>
+<p>I want a happy retirement with room to spare, so next month I&#x27;ll treat it as starting from zero again and keep at it.</p></div>
+</article>
+<article class="book-section" id="entry-2103">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.33</span> · <time datetime="2016-12-31">2016-12-31</time> · Annual Goals</p>
+    <h3>100 Things to Do in 2016: The Results</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2103.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The results are in for the list of 100 things I set out to do at the beginning of 2016.</p>
+<p>First, here are the goals I completed in December.</p>
+<p><strong>1. Keep working</strong> → Somehow I made it into work for a whole year.</p>
+<p><strong>2. Keep my annual income from my main job at 5.20 million yen or more</strong> → 4.56 million yen.</p>
+<p><strong>28. Get my total assets above 34.12 million yen</strong> → 34.13 million yen.</p>
+<p><strong>29. Earn more than 4.97 million yen</strong> → 5.33 million yen.</p>
+<p><strong>34. Invest at least 1.80 million yen over the year (1.20 million yen in NISA allowance)</strong> → I invested 1.94 million yen.</p>
+<p><strong>35. Use up my hometown tax donation allowance</strong> → I donated 75,000 yen.</p>
+<p><strong>41. Do at least 3 household finance consultations</strong> → I did 3.</p>
+<p><strong>67. Catch no more than 1 cold all year</strong> → I didn&#x27;t come down with a full-blown cold.</p>
+<p>That&#x27;s 8 goals completed.</p>
+<p>Here&#x27;s how I did for the year.</p>
+<p>I completed <strong>39 goals</strong> in all.</p>
+<p>I could&#x27;ve racked up a bunch in the relationships section alone if the woman who works in finance had said yes... There were some other goals I could have met if I&#x27;d been a little more proactive. That&#x27;s something to work on next year.</p>
+<p>When there&#x27;s something I want to do or something that looks fun, I want to dive in and give it a shot. I&#x27;ll keep that in mind next year and stay curious.</p>
+<p>By the way, I&#x27;ll put up the 2017 list early in the new year.</p></div>
+</article>
+<article class="book-section" id="entry-2220">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.34</span> · <time datetime="2017-04-15">2017-04-15</time> · Work &amp; Career</p>
+    <h3>For Those Who Want to Quit After 2 Weeks (How to Hang On at Work)</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2220.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Yesterday we looked at whether you really were lousy salarymen. This is for anyone who ticked 5 or 6 boxes on that checklist and still wants to hang on at the company.</p>
+<p>I&#x27;ve been a lousy salaryman for 9 years myself, so I thought I&#x27;d share what I&#x27;ve learned in case it helps even a little.</p>
+<p class="subhead"><strong>■Turn something in</strong></p>
+<p>We&#x27;re at the bottom of the ladder, so we mostly take instructions from the boss and do what we&#x27;re told. But we&#x27;re lousy at the job, so we don&#x27;t really understand what the boss is saying. Even when we ask questions, we can&#x27;t get the answers we&#x27;re after.</p>
+<p>The worst thing you can do here is freeze because you don&#x27;t know what to do. Nothing moves forward while the clock ticks, and all that anxiety, stress, panic, and despair just get worse.</p>
+<p>What I try to remember is to turn something in and get it off my hands for the moment. If it&#x27;s worth 60 points, hand it in. Hell, hand it in even if it&#x27;s worth 30. Of course it&#x27;s a mess, so the boss won&#x27;t sign off on it. But when it comes back, you should have a reasonably clear idea of what&#x27;s wrong with it. That may not fix everything, but it should give you something more concrete to go on than the answer you got when you asked.</p>
+<p>If you want that kind of feedback, make a point of turning something in.</p>
+<p class="subhead"><strong>■Don&#x27;t be quick to take on work</strong></p>
+<p>Everyone has their own responsibilities at work. When a new task comes in, though, sometimes there&#x27;s that awkward silence where it&#x27;s unclear who should do it.</p>
+<p>Whatever you do, don&#x27;t volunteer. Just keep your head down and stay quiet. Someone will crack first and say, “I&#x27;ll do it.”</p>
+<p>Volunteer once and people will figure they can count on you to say yes. Then they&#x27;ll start taking advantage of it. More and more difficult jobs with serious responsibility will land on your desk. You might even get transferred to some elite or high-profile department. You&#x27;ll end up doing more work you never had to take on.</p>
+<p>People tend to dislike someone who&#x27;s no good at the job anyway, so it&#x27;s fine if they think you&#x27;re a bit of a jerk. Be careful what you agree to take on outside your own assignment.</p>
+<p class="subhead"><strong>■Just apologize</strong></p>
+<p>The thing I say most often at work is “Sorry.” I&#x27;ve probably said it about 1 million times since I started working.</p>
+<p>A lousy salaryman makes one mistake after another. Our documents are full of typos and missing words. We say the wrong thing, do things in the wrong order, and can&#x27;t explain anything clearly. That&#x27;s an everyday occurrence, and sometimes the people around you give you a hard time about it.</p>
+<p>Usually I think it was my fault. Every now and then I think somebody else was to blame… I still say, “I&#x27;m sorry.” That puts all the blame on me, and I&#x27;m fine with that.</p>
+<p>If you make excuses or push back, people argue right back and dig in. That many people are sure they&#x27;re right. Those arguments are a huge pain and they wear you out. And I usually lose anyway.</p>
+<p>So I find it&#x27;s better to apologize quickly and get it over with. Once you&#x27;ve waved the white flag, there aren&#x27;t all that many people who&#x27;ll keep hammering away at you. Apologize first and people will let most things go.</p>
+<p>Those are my 3 practical suggestions. I mostly used some combination of those 3 to hang on for 9 years.</p>
+<p>The idea is to use all 3 as you gradually get used to things and feel a little more at ease.</p>
+<p>There&#x27;s also yourself to get used to. You need to get used to the screwup you, the you who&#x27;s in the wrong, and the you who looks like an idiot.</p>
+<p>Let&#x27;s get through it however we can.</p>
+<p>One word of advice, though. When things get really bad, it&#x27;s important to be able to walk away. Quitting is an option, and so is taking leave. I developed an adjustment disorder and took time off along the way, and that helped me make it through 9 years. I wrote about what the adjustment disorder was like in these posts.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1916.html">What Is an Adjustment Disorder? ①</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1917.html">What Is an Adjustment Disorder? ②</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1918.html">What Is an Adjustment Disorder? ③</a></p>
+<p>One last thing. It&#x27;d be a waste for us to spend our whole lives shrinking into ourselves at work as lousy salarymen. There&#x27;s no limit to how much fun we can have in life once work is out of the way. Let&#x27;s aim for semi-retirement together!</p></div>
+</article>
+<article class="book-section" id="entry-2469">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.35</span> · <time datetime="2017-11-30">2017-11-30</time> · Asset Updates</p>
+    <h3>Asset Report: November 2017</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2469.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s the last day of November. Hard to believe there&#x27;s only one month left in the year. Time for my usual assets update.</p>
+<p>Total assets: <strong>40.99 million yen</strong>. <strong>A new all-time high!</strong> Up <strong>480,000 yen</strong> from last month.</p>
+<p>Returns on risk assets: <strong>62.9%</strong> cumulatively and <strong>11.5%</strong> this year.</p>
+<p>Stock prices went back and forth, so returns barely changed. I did spend less than I earned, though, and that kept my assets growing steadily.</p>
+<p>I&#x27;m getting close to 41 million yen in total assets. Honestly, I could already semi-retire. Come to think of it, I should&#x27;ve made the end of the year my exit date, even if it meant inconveniencing a few people…</p>
+<p>Money-wise, I&#x27;ve pretty much reached my semi-retirement goal. Now I just have to make sure the job doesn&#x27;t kill me first.</p>
+<p>From here on out, I&#x27;m saving as much as I can so I can live a little better in semi-retirement and work as little as possible!</p>
+<p>My goal is <strong>42 million yen</strong> by the time I quit.</p></div>
+</article>
+<article class="book-section" id="entry-2500">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.36</span> · <time datetime="2017-12-27">2017-12-27</time> · Salary</p>
+    <h3>My 2017 Annual Income</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2500.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I got my withholding statement yesterday, so I finally know my income for the year.</p>
+<p>Annual income: <strong>5,760,301 yen</strong></p>
+<p>Change from last year: <strong>+299,043 yen</strong></p>
+<p>Between my regular raise and all the overtime around New Year, I ended up making nearly 300,000 yen more. A pretty good result. That&#x27;s nothing to sneeze at for a world-class, 32-year-old excuse for a salaryman.</p>
+<p>Here&#x27;s how it&#x27;s gone since I started working.</p>
+<ul><li><strong>2008 (from April): 2,701,583 yen</strong></li></ul>
+<ul><li><strong>2009: 3,834,946 yen (+1,133,363 yen)</strong></li></ul>
+<ul><li><strong>2010: 4,005,933 yen (+170,987 yen)</strong></li></ul>
+<ul><li><strong>2011: 4,231,237 yen (+225,304 yen)</strong></li></ul>
+<ul><li><strong>2012: 4,254,280 yen (+23,043 yen)</strong></li></ul>
+<ul><li><strong>2013: 4,516,531 yen (+262,251 yen)</strong></li></ul>
+<ul><li><strong>2014: 4,877,051 yen (+360,520 yen)</strong></li></ul>
+<ul><li><strong>2015: 5,327,349 yen (+450,298 yen)</strong></li></ul>
+<ul><li><strong>2016: 5,461,258 yen (+133,909 yen)</strong></li></ul>
+<p>It&#x27;s gone up steadily every year. I joined straight out of school, and my abilities haven&#x27;t improved at all. If anything, I&#x27;ve gotten worse at my job as my motivation has faded. I&#x27;ve enjoyed every perk of the seniority system, though.</p>
+<p>I&#x27;m going into semi-retirement in March next year, so 5.76 million yen will probably be my lifetime peak.</p>
+<p>In principle, I ought to make sure it stays that way.</p>
+<p>There&#x27;s a labor shortage these days. I&#x27;ll generally be living in big cities, so there should be a fair amount of work to pick up. I might see that I can make, say, 10,000 yen for a little work and jump at the chance to do it a few times a week.</p>
+<p>But I quit a job with pretty decent conditions because I hate working more than anything. If I gave in to the temptation to earn pocket money, I&#x27;d be defeating the whole point.</p>
+<p>Starting next year, I&#x27;m wearing low income and tax exemption as badges of honor.</p>
+<p class="subhead"><strong>If you work, you lose!</strong></p></div>
+</article></section>
+<aside class="takeaway"><h3>Found this chronicle valuable? Give it a ★ Star on GitHub</h3><p>Compiled with explicit permission from Keisuke Kanamura as a completely free, non-commercial open-source edition. If this 15-year primary financial log helped your own planning, starring the repository helps more readers discover it.</p><a href="https://github.com/anneheartrecord/time-is-money-fire">Star on GitHub ↗</a></aside>
+<nav class="pager" aria-label="The Seven Volumes"><a href="./index.html" rel="prev"><small>Previous Volume</small>← Cover &amp; Prologue</a><a href="./vol-2.html" rel="next"><small>Next Volume</small>Volume II →</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-3" data-section="entry-3">§ 1.1 · Emergency Funds and the Risk-Free Cash Buffer</a></li><li><a href="#entry-8" data-section="entry-8">§ 1.2 · Is Long-Term Global Diversification Really That Unappealing?</a></li><li><a href="#entry-9" data-section="entry-9">§ 1.3 · Why do single people buy insurance, anyway?</a></li><li><a href="#entry-12" data-section="entry-12">§ 1.4 · How My Asset Allocation Has Changed</a></li><li><a href="#entry-16" data-section="entry-16">§ 1.5 · For a Guy Living Alone, I Think Food and Drinks Are Where the Biggest Savings Are</a></li><li><a href="#entry-290" data-section="entry-290">§ 1.6 · How a Hopeless Salaryman Like Me Saved 10 Million Yen in 4½ Years: Income</a></li><li><a href="#entry-291" data-section="entry-291">§ 1.7 · How a Hopeless Salaryman Saved 10 Million Yen in Four and a Half Years: Spending</a></li><li><a href="#entry-293" data-section="entry-293">§ 1.8 · How a Lousy Salaryman Saved 10 Million Yen in Four and a Half Years: Investing</a></li><li><a href="#entry-383" data-section="entry-383">§ 1.9 · 50 Things to Do This Year: Goals 15 Through 26 Completed in 2012</a></li><li><a href="#entry-390" data-section="entry-390">§ 1.10 · I Made It Through the Year… Good Job, Me!</a></li><li><a href="#entry-724" data-section="entry-724">§ 1.11 · What an Ordinary Person Needs to Semi-Retire Early</a></li><li><a href="#entry-731" data-section="entry-731">§ 1.12 · An Early Semi-Retirement Plan at a 2% Investment Return</a></li><li><a href="#entry-836" data-section="entry-836">§ 1.13 · We’re All Sole Proprietors</a></li><li><a href="#entry-837" data-section="entry-837">§ 1.14 · Paycheck for December 2013</a></li><li><a href="#entry-1131" data-section="entry-1131">§ 1.15 · Some Things Matter More Than Overtime Pay</a></li><li><a href="#entry-1183" data-section="entry-1183">§ 1.16 · For Tracking Assets, the Amount Matters More Than the Percentage</a></li><li><a href="#entry-1278" data-section="entry-1278">§ 1.17 · How to Buy a Seishun 18 Ticket for Less</a></li><li><a href="#entry-1282" data-section="entry-1282">§ 1.18 · My 2014 Hometown Tax Donations</a></li><li><a href="#entry-1347" data-section="entry-1347">§ 1.19 · As Long as I Don&#x27;t Have to Work, I Can Put Up With a Lot</a></li><li><a href="#entry-1495" data-section="entry-1495">§ 1.20 · People Ask Me What I’ll Do If I Don’t Work...</a></li><li><a href="#entry-1599" data-section="entry-1599">§ 1.21 · Most People Don&#x27;t Want to Bother Saving. That&#x27;s Exactly Why I Do!</a></li><li><a href="#entry-1645" data-section="entry-1645">§ 1.22 · It Pays to Have Free Ways to Pass the Time</a></li><li><a href="#entry-1681" data-section="entry-1681">§ 1.23 · Does Stress Make You Overspend?</a></li><li><a href="#entry-1688" data-section="entry-1688">§ 1.24 · I Managed to Cut My Working Hours Substantially</a></li><li><a href="#entry-1691" data-section="entry-1691">§ 1.25 · Here&#x27;s What I Earned in 2015!</a></li><li><a href="#entry-2481" data-section="entry-2481">§ 1.26 · You Guys Don’t Need Smartphones!</a></li><li><a href="#entry-2495" data-section="entry-2495">§ 1.27 · I Want to Take on as Few Things as Possible at Work</a></li><li><a href="#entry-1913" data-section="entry-1913">§ 1.28 · Honestly, I Could Probably Semi-Retire Right Now</a></li><li><a href="#entry-1968" data-section="entry-1968">§ 1.29 · Who Knew You Could Make Calls With a Cheap SIM?</a></li><li><a href="#entry-2058" data-section="entry-2058">§ 1.30 · Free Time Is Priceless, and I’m Going to Get It</a></li><li><a href="#entry-2067" data-section="entry-2067">§ 1.31 · Progress on my list of 100 things to do this year (November 2016)</a></li><li><a href="#entry-2072" data-section="entry-2072">§ 1.32 · Asset Report: November 2016</a></li><li><a href="#entry-2103" data-section="entry-2103">§ 1.33 · 100 Things to Do in 2016: The Results</a></li><li><a href="#entry-2220" data-section="entry-2220">§ 1.34 · For Those Who Want to Quit After 2 Weeks (How to Hang On at Work)</a></li><li><a href="#entry-2469" data-section="entry-2469">§ 1.35 · Asset Report: November 2017</a></li><li><a href="#entry-2500" data-section="entry-2500">§ 1.36 · My 2017 Annual Income</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">Original Author: Keisuke Kanamura (Kim) · Source: Time is money キムのセミリタイア日記 · Non-Commercial Open-Source Edition</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="Book Contents">
+  <header><h2>Book Contents</h2><form method="dialog"><button aria-label="Close">×</button></form></header>
+  <nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html" aria-current="page">Volume I</a><ul class="spine-parts"><li><a href="#part-1-1">Chapter 1 · The Early Blueprint: Cash Buffer, Insurance Cuts &amp; Allocation</a></li><li><a href="#part-1-2">Chapter 2 · Surviving Corporate Life: Self-Employed Mindset &amp; Frugality</a></li><li><a href="#part-1-3">Chapter 3 · Approaching Escape Velocity: Crossing 30M Yen &amp; Peak Salary</a></li></ul></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-3" data-section="entry-3">§ 1.1 · Emergency Funds and the Risk-Free Cash Buffer</a></li><li><a href="#entry-8" data-section="entry-8">§ 1.2 · Is Long-Term Global Diversification Really That Unappealing?</a></li><li><a href="#entry-9" data-section="entry-9">§ 1.3 · Why do single people buy insurance, anyway?</a></li><li><a href="#entry-12" data-section="entry-12">§ 1.4 · How My Asset Allocation Has Changed</a></li><li><a href="#entry-16" data-section="entry-16">§ 1.5 · For a Guy Living Alone, I Think Food and Drinks Are Where the Biggest Savings Are</a></li><li><a href="#entry-290" data-section="entry-290">§ 1.6 · How a Hopeless Salaryman Like Me Saved 10 Million Yen in 4½ Years: Income</a></li><li><a href="#entry-291" data-section="entry-291">§ 1.7 · How a Hopeless Salaryman Saved 10 Million Yen in Four and a Half Years: Spending</a></li><li><a href="#entry-293" data-section="entry-293">§ 1.8 · How a Lousy Salaryman Saved 10 Million Yen in Four and a Half Years: Investing</a></li><li><a href="#entry-383" data-section="entry-383">§ 1.9 · 50 Things to Do This Year: Goals 15 Through 26 Completed in 2012</a></li><li><a href="#entry-390" data-section="entry-390">§ 1.10 · I Made It Through the Year… Good Job, Me!</a></li><li><a href="#entry-724" data-section="entry-724">§ 1.11 · What an Ordinary Person Needs to Semi-Retire Early</a></li><li><a href="#entry-731" data-section="entry-731">§ 1.12 · An Early Semi-Retirement Plan at a 2% Investment Return</a></li><li><a href="#entry-836" data-section="entry-836">§ 1.13 · We’re All Sole Proprietors</a></li><li><a href="#entry-837" data-section="entry-837">§ 1.14 · Paycheck for December 2013</a></li><li><a href="#entry-1131" data-section="entry-1131">§ 1.15 · Some Things Matter More Than Overtime Pay</a></li><li><a href="#entry-1183" data-section="entry-1183">§ 1.16 · For Tracking Assets, the Amount Matters More Than the Percentage</a></li><li><a href="#entry-1278" data-section="entry-1278">§ 1.17 · How to Buy a Seishun 18 Ticket for Less</a></li><li><a href="#entry-1282" data-section="entry-1282">§ 1.18 · My 2014 Hometown Tax Donations</a></li><li><a href="#entry-1347" data-section="entry-1347">§ 1.19 · As Long as I Don&#x27;t Have to Work, I Can Put Up With a Lot</a></li><li><a href="#entry-1495" data-section="entry-1495">§ 1.20 · People Ask Me What I’ll Do If I Don’t Work...</a></li><li><a href="#entry-1599" data-section="entry-1599">§ 1.21 · Most People Don&#x27;t Want to Bother Saving. That&#x27;s Exactly Why I Do!</a></li><li><a href="#entry-1645" data-section="entry-1645">§ 1.22 · It Pays to Have Free Ways to Pass the Time</a></li><li><a href="#entry-1681" data-section="entry-1681">§ 1.23 · Does Stress Make You Overspend?</a></li><li><a href="#entry-1688" data-section="entry-1688">§ 1.24 · I Managed to Cut My Working Hours Substantially</a></li><li><a href="#entry-1691" data-section="entry-1691">§ 1.25 · Here&#x27;s What I Earned in 2015!</a></li><li><a href="#entry-2481" data-section="entry-2481">§ 1.26 · You Guys Don’t Need Smartphones!</a></li><li><a href="#entry-2495" data-section="entry-2495">§ 1.27 · I Want to Take on as Few Things as Possible at Work</a></li><li><a href="#entry-1913" data-section="entry-1913">§ 1.28 · Honestly, I Could Probably Semi-Retire Right Now</a></li><li><a href="#entry-1968" data-section="entry-1968">§ 1.29 · Who Knew You Could Make Calls With a Cheap SIM?</a></li><li><a href="#entry-2058" data-section="entry-2058">§ 1.30 · Free Time Is Priceless, and I’m Going to Get It</a></li><li><a href="#entry-2067" data-section="entry-2067">§ 1.31 · Progress on my list of 100 things to do this year (November 2016)</a></li><li><a href="#entry-2072" data-section="entry-2072">§ 1.32 · Asset Report: November 2016</a></li><li><a href="#entry-2103" data-section="entry-2103">§ 1.33 · 100 Things to Do in 2016: The Results</a></li><li><a href="#entry-2220" data-section="entry-2220">§ 1.34 · For Those Who Want to Quit After 2 Weeks (How to Hang On at Work)</a></li><li><a href="#entry-2469" data-section="entry-2469">§ 1.35 · Asset Report: November 2017</a></li><li><a href="#entry-2500" data-section="entry-2500">§ 1.36 · My 2017 Annual Income</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="Search the book">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">Search the book</label>
+    <input type="search" id="search-input" placeholder="Search chapters &amp; text…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="Close">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"No matching entries.","load_error":"The index could not load. Reload to try again.","results":"{count} posts · Page {page} of {pages}","badge_in_book":"In Book","meta_comments":"Comments"}}</script>
 </body>
 </html>

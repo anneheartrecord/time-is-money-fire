@@ -1,0 +1,95 @@
+:root {
+  --desk: #efede4;
+  --paper: #faf9f5;
+  --ivory: #f5f4ed;
+  --ink: #141413;
+  --near-black: var(--ink);
+  --dark-warm: #3d3d3a;
+  --olive: #504e49;
+  --stone: #6b6a64;
+  --brand: #1B365D;
+  --brand-light: #2D5A8A;
+  --brand-tint: #E4ECF5;
+  --rust: #9b472a;
+  --border: #e5e3d8;
+  --border-soft: #eae8de;
+}
+html:lang(zh) {
+  font-family: Charter, "Source Serif 4 Variable", "TsangerJinKai02", "Source Han Serif SC", "Noto Serif SC", "Songti SC", Georgia, serif;
+}
+html:lang(ja) {
+  font-family: Charter, "YuMincho", "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", Georgia, serif;
+}
+html:lang(en) { font-family: Charter, "Source Serif 4 Variable", Georgia, Palatino, serif; }
+*, *::before, *::after { box-sizing: border-box; }
+body { color: var(--ink); overflow-wrap: anywhere; }
+h1, h2, h3, h4, h5, h6 { color: var(--ink); font-weight: 500; line-height: 1.24; text-wrap: balance; }
+p { margin: 0 0 1em; }
+a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--brand); }
+.prose { max-width: 66ch; }
+.prose > :last-child, .callout > :last-child { margin-bottom: 0; }
+.prose :is(ul, ol) { padding-inline-start: 1.5em; }
+.prose li + li { margin-top: .4em; }
+.prose blockquote { margin: 1em 0; border-left: 2pt solid var(--brand); padding-left: 1em; color: var(--olive); }
+.prose hr { border: 0; border-top: 1px solid var(--border); margin-block: 1.5em; }
+.prose pre { background: var(--ivory); padding: .8em 1em; white-space: pre-wrap; overflow-wrap: anywhere; }
+.lead, .subtitle { color: var(--olive); }
+.lead { font-size: 1.12em; }
+.eyebrow, .tagline, .original-post, .note, figcaption, .metadata { color: var(--stone); font-size: .86em; }
+.eyebrow { letter-spacing: .045em; }
+.eyebrow, time, table, .wealth-svg { font-variant-numeric: lining-nums tabular-nums; }
+
+.callout, .exec-summary, .takeaway {
+  background: var(--ivory);
+  padding: 1em 1.25em;
+}
+.callout { border-left: 2pt solid var(--brand); }
+.callout .permission { padding: 0; border: 0; margin: 0 0 1em; }
+.callout cite { font-style: normal; color: var(--stone); }
+:is(.callout, .exec-summary, .takeaway) > :first-child { margin-top: 0; }
+:is(.callout, .exec-summary, .takeaway) > :last-child { margin-bottom: 0; }
+.exec-summary, .takeaway { border-radius: 4px; }
+.part-bridge { color: var(--olive); }
+.thematic-part > h2 { border-left: 2.5pt solid var(--brand); padding-left: 10px; }
+.book-section { border-top: 1px solid var(--border-soft); }
+.book-section header { margin-bottom: 1em; }
+.book-section header .eyebrow { margin-bottom: .4em; }
+.book-section header h3 { margin: 0; }
+.original-post { display: block; text-align: right; }
+
+.table-scroll { max-width: 100%; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .88em; line-height: 1.4; }
+th, td { text-align: start; padding: .55em .45em; border-bottom: 1px solid var(--border-soft); vertical-align: top; }
+th { color: var(--dark-warm); font-weight: 500; border-color: var(--border); }
+.financial :is(th, td):not(:first-child) { text-align: end; }
+.financial td { white-space: nowrap; }
+.milestones-table td:first-child { white-space: normal; }
+
+figure { margin: 1em 0; }
+.wealth-svg { display: block; width: 100%; height: auto; }
+.wealth-svg text { fill: var(--stone); font-size: 17px; }
+.wealth-svg .chart-milestone-label {
+  fill: var(--rust);
+  font-size: 21px;
+  font-weight: 500;
+  paint-order: stroke;
+  stroke: var(--chart-paper, var(--paper));
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+.chart-grid { fill: none; stroke: var(--border); }
+.chart-area { fill: var(--brand); opacity: .08; }
+.chart-total, .chart-net { fill: none; stroke: var(--brand); stroke-width: 2.5; stroke-linejoin: round; }
+.chart-net { stroke: var(--stone); stroke-dasharray: 7 4; }
+.chart-milestone { fill: var(--rust); }
+.chart-legend { display: flex; flex-wrap: wrap; gap: .35em 1.2em; color: var(--olive); font-size: .86em; }
+.chart-legend span::before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 1.3em;
+  margin-inline-end: .4em;
+  border-top: 2px solid var(--brand);
+}
+.chart-legend span + span::before { border-top: 2px dashed var(--stone); }

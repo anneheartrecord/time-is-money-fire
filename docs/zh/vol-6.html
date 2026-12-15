@@ -6,43 +6,313 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>十五年原始财务档案汇编</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">跳到正文</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">目录</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">首页与序卷</a><a href="./archive.html">全站 5,383 篇总目录</a><a href="./index.html#pdf">下载 PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">书内搜索</label>
-      <input type="search" id="search-input" placeholder="搜索书内章节标题与正文…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="书内搜索" title="书内搜索">⌘K</button>
+      <a href="../pdf/time-is-money-zh.pdf" title="下载 PDF">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star 仓库" title="★ Star 仓库">★ Star</a>
+      <nav class="languages" aria-label="语言"><a href="./vol-6.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh" aria-current="page">中</a><a href="../ja/vol-6.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="../en/vol-6.html" lang="en" hreflang="en" data-lang="en">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" title="切换主题" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" title="切换主题" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="语言"><a href="./vol-6.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh" aria-current="page">简体中文</a><a href="../ja/vol-6.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="../en/vol-6.html" lang="en" hreflang="en" data-lang="en">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>全书七卷目录</summary><nav aria-label="全书七卷目录"><ul><li><a href="./vol-0.html">序卷 · 导读与十五年财富全景图</a></li><li><a href="./vol-1.html">第一卷 · 觉醒与苦行：普通上班族的原始积累</a></li><li><a href="./vol-2.html">第二卷 · 临界点与纵身一跃：33 岁的半退休决断</a></li><li><a href="./vol-3.html">第三卷 · 金钱哲学与复利引擎：从人力储蓄到资本驱动</a></li><li><a href="./vol-4.html">第四卷 · 半退休后的真实日常：轻劳动、低欲望与多城游牧</a></li><li><a href="./vol-5.html">第五卷 · 下半场新命题：Die With Zero 与把钱花完的勇气</a></li><li><a href="./vol-6.html" aria-current="page">附录卷 · 十五年原始财务档案汇编</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">全书七卷目录</p><nav aria-label="全书七卷目录"><ul><li><a href="./index.html">封面与序卷</a></li><li><a href="./vol-1.html">第一卷</a></li><li><a href="./vol-2.html">第二卷</a></li><li><a href="./vol-3.html">第三卷</a></li><li><a href="./vol-4.html">第四卷</a></li><li><a href="./vol-5.html">第五卷</a></li><li><a href="./vol-6.html" aria-current="page">附录</a><ul class="spine-parts"><li><a href="#part-6-1">十四年完整年终资产决算原帖（2012–2025）</a></li></ul></li></ul><a href="./archive.html" class=archive-link>全站 5,383 篇总目录</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">附录卷 · 2012–2026</p>
   <h1>十五年原始财务档案汇编</h1>
 </header>
-<div class="prose volume-intro"><p>本卷从全站 181 篇月度资产报告中提取出横跨 2012 至 2026 年的连续年度快照与代表性年终复盘原帖。每一组关键数字均可点击直达 FC2 原始博客页面核验，为希望研究日本普通工薪族长期资产复利曲线的读者留下可追溯的一手底稿。</p></div>
-<section class="content-section" aria-labelledby="annual"><h2 id="annual">十五年关键财务年度快照</h2><div class="table-scroll ledger-table"><table><thead><tr><th scope="col">年份</th><th scope="col">快照月份</th><th scope="col">总资产（万日元）</th><th scope="col">税后净值（万日元）</th><th scope="col">累计收益率</th><th scope="col">年内收入</th><th scope="col">年内支出</th><th scope="col">资产同比</th><th scope="col">原帖出处</th></tr></thead><tbody><tr><td>2012</td><td>2012-10</td><td>1,050</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-316.html" aria-label="FC2 2012">FC2</a></td></tr><tr><td>2013</td><td>2013-12</td><td>1,908</td><td>—</td><td>43.4%</td><td>—</td><td>—</td><td>81.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-845.html" aria-label="FC2 2013">FC2</a></td></tr><tr><td>2014</td><td>2014-12</td><td>2,541</td><td>—</td><td>59.8%</td><td>—</td><td>—</td><td>33.18%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1285.html" aria-label="FC2 2014">FC2</a></td></tr><tr><td>2015</td><td>2015-12</td><td>2,916</td><td>—</td><td>50.7%</td><td>—</td><td>—</td><td>14.76%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1695.html" aria-label="FC2 2015">FC2</a></td></tr><tr><td>2016</td><td>2016-12</td><td>3,413</td><td>—</td><td>50.3%</td><td>—</td><td>—</td><td>17.04%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2100.html" aria-label="FC2 2016">FC2</a></td></tr><tr><td>2017</td><td>2017-12</td><td>4,255</td><td>—</td><td>65.2%</td><td>—</td><td>—</td><td>24.67%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2501.html" aria-label="FC2 2017">FC2</a></td></tr><tr><td>2018</td><td>2018-12</td><td>4,097</td><td>—</td><td>47.9%</td><td>—</td><td>—</td><td>-3.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2918.html" aria-label="FC2 2018">FC2</a></td></tr><tr><td>2019</td><td>2019-12</td><td>4,666</td><td>—</td><td>75.9%</td><td>—</td><td>—</td><td>13.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3338.html" aria-label="FC2 2019">FC2</a></td></tr><tr><td>2020</td><td>2020-12</td><td>4,890</td><td>—</td><td>82.2%</td><td>—</td><td>—</td><td>4.8%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3727.html" aria-label="FC2 2020">FC2</a></td></tr><tr><td>2021</td><td>2021-12</td><td>5,647</td><td>—</td><td>117.1%</td><td>—</td><td>—</td><td>15.48%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4114.html" aria-label="FC2 2021">FC2</a></td></tr><tr><td>2022</td><td>2022-12</td><td>5,484</td><td>—</td><td>105.4%</td><td>—</td><td>—</td><td>-2.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4485.html" aria-label="FC2 2022">FC2</a></td></tr><tr><td>2023</td><td>2023-12</td><td>6,396</td><td>5,953</td><td>149.3%</td><td>—</td><td>—</td><td>16.63%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html" aria-label="FC2 2023">FC2</a></td></tr><tr><td>2024</td><td>2024-12</td><td>7,282</td><td>6,754</td><td>194.3%</td><td>—</td><td>—</td><td>13.85%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5241.html" aria-label="FC2 2024">FC2</a></td></tr><tr><td>2025</td><td>2025-12</td><td>8,271</td><td>7,645</td><td>241.6%</td><td>—</td><td>—</td><td>13.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5615.html" aria-label="FC2 2025">FC2</a></td></tr><tr><td>2026</td><td>2026-11</td><td>8,567</td><td>8,002</td><td>257.7%</td><td>293</td><td>287.9</td><td>3.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5949.html" aria-label="FC2 2026">FC2</a></td></tr></tbody></table></div><p class="note">金额以万日元计。破折号表示账本暂无数据。部分年份只收录了原帖链接。</p></section>
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">章节</h2><ol class="chapter-list"><li><h3><a href="./entry-391.html">资产状况（2012 年 12 月）</a></h3><p class="metadata"><span>发布日期 <time datetime="2012-12-28">2012-12-28</time></span> · <span>分类 资产状况</span> · <span>原帖评论 0</span></p><p>年底总资产比上月多了约 117 万日元，突破了 1,200 万日元。今年风险资产回报率是 19.7％，明年的目标是总资产超过 1,500 万日元。</p></li><li><h3><a href="./entry-1285.html">资产状况（2014 年 12 月）</a></h3><p class="metadata"><span>发布日期 <time datetime="2014-12-27">2014-12-27</time></span> · <span>分类 资产状况</span> · <span>原帖评论 0</span></p><p>年底总资产达到 2,541 万日元，创了新高，今年一共增加 634 万日元。行情再好，我还是打算靠保住收入和省钱，争取早点半退休。</p></li><li><h3><a href="./entry-2100.html">2016 年 12 月资产状况</a></h3><p class="metadata"><span>发布日期 <time datetime="2016-12-29">2016-12-29</time></span> · <span>分类 资产状况</span> · <span>原帖评论 0</span></p><p>年底总资产达到 3413 万日元，比去年多 500 万日元，创下新高。年初股市一直跌，后来却突然大涨，我能赶上这波行情，全靠一直留在市场里。</p></li><li><h3><a href="./entry-2501.html">2017年12月资产情况</a></h3><p class="metadata"><span>发布日期 <time datetime="2017-12-29">2017-12-29</time></span> · <span>分类 资产状况</span> · <span>原帖评论 0</span></p><p>2017年收账时，我的总资产创下新高，达到4,255 万日元，比去年多了824 万日元。钱已经够我半退休了，不过现实里还得再上3个月班。</p></li><li><h3><a href="./entry-3338.html">资产情况，2019 年 12 月</a></h3><p class="metadata"><span>发布日期 <time datetime="2019-12-31">2019-12-31</time></span> · <span>分类 资产状况</span> · <span>原帖评论 2</span></p><p>2019 年底，我的总资产达到 4666 万日元，全年增加 569 万日元。我更高兴的是，这两年的股市涨跌都没打乱我的生活开支。</p></li><li><h3><a href="./entry-4485.html">资产状况：2022 年 12 月</a></h3><p class="metadata"><span>发布日期 <time datetime="2023-01-01">2023-01-01</time></span> · <span>分类 资产状况</span> · <span>原帖评论 6</span></p><p>2022 年底，我的总资产是 5,484 万日元，比上月少了 184 万日元，全年少了 164 万日元。过去一年我没动过投资，今年得想想新 NISA 怎么用。</p></li><li><h3><a href="./entry-5241.html">资产情况｜2024 年 12 月</a></h3><p class="metadata"><span>发布日期 <time datetime="2025-01-01">2025-01-01</time></span> · <span>分类 资产状况</span> · <span>原帖评论 7</span></p><p>2024 年末，我的总资产创下 7282 万日元的新高，税后净资产为 6754 万日元。全年总资产增加 886 万日元，风险资产当年收益率为 18.0％。</p></li><li><h3><a href="./entry-5615.html">资产状况：2025 年 12 月</a></h3><p class="metadata"><span>发布日期 <time datetime="2026-01-01">2026-01-01</time></span> · <span>分类 资产状况</span> · <span>原帖评论 13</span></p><p>截至 2025 年末，总资产创下 8,271 万日元的新高。照这个势头，今年我可能就会达到完全退休的资产门槛，到时候要不要继续打零工，还得好好想想。</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>本页目录</summary><nav aria-label="本页目录"><ul><li><a href="#annual">十五年关键财务年度快照</a></li><li><a href="#chapters">章节</a></li></ul></nav></details></aside>
+<div class="lead prose"><p>本卷从全站 181 篇月度资产报告中提取出横跨 2012 至 2026 年的连续年度快照与代表性年终复盘原帖。每一组关键数字均可点击直达 FC2 原始博客页面核验，为希望研究日本普通工薪族长期资产复利曲线的读者留下可追溯的一手底稿。</p></div>
+<nav class="volume-outline" aria-label="本卷主题与篇章"><div><a href="#part-6-1">十四年完整年终资产决算原帖（2012–2025）</a><ul><li><a href="#entry-391" title="2012 年 12 月资产决算">§ 6.1</a></li><li><a href="#entry-845" title="资产状况（2013年12月）">§ 6.2</a></li><li><a href="#entry-1285" title="2014 年 12 月资产决算">§ 6.3</a></li><li><a href="#entry-1695" title="资产状况｜2015 年 12 月">§ 6.4</a></li><li><a href="#entry-2100" title="2016 年 12 月资产决算">§ 6.5</a></li><li><a href="#entry-2501" title="2017 年 12 月资产决算">§ 6.6</a></li><li><a href="#entry-2918" title="资产状况（2018 年 12 月）">§ 6.7</a></li><li><a href="#entry-3338" title="2019 年 12 月资产决算">§ 6.8</a></li><li><a href="#entry-3727" title="资产状况（2020年12月）">§ 6.9</a></li><li><a href="#entry-4114" title="资产状况（2021 年 12 月）">§ 6.10</a></li><li><a href="#entry-4485" title="2022 年 12 月资产决算">§ 6.11</a></li><li><a href="#entry-4868" title="2023年12月资产状况">§ 6.12</a></li><li><a href="#entry-5241" title="2024 年 12 月资产决算">§ 6.13</a></li><li><a href="#entry-5615" title="2025 年 12 月资产决算">§ 6.14</a></li></ul></div></nav>
+<section class="annual-ledger" id="annual"><h2>十五年关键财务年度快照</h2><div class="table-scroll ledger-table"><table class="financial"><thead><tr><th scope="col">年份</th><th scope="col">快照月份</th><th scope="col">总资产（万日元）</th><th scope="col">税后净值（万日元）</th><th scope="col">累计收益率</th><th scope="col">年内收入</th><th scope="col">年内支出</th><th scope="col">资产同比</th><th scope="col">原帖出处</th></tr></thead><tbody><tr><td>2012</td><td>2012-10</td><td>1,050</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-316.html" aria-label="FC2 2012">FC2</a></td></tr><tr><td>2013</td><td>2013-12</td><td>1,908</td><td>—</td><td>43.4%</td><td>—</td><td>—</td><td>81.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-845.html" aria-label="FC2 2013">FC2</a></td></tr><tr><td>2014</td><td>2014-12</td><td>2,541</td><td>—</td><td>59.8%</td><td>—</td><td>—</td><td>33.18%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1285.html" aria-label="FC2 2014">FC2</a></td></tr><tr><td>2015</td><td>2015-12</td><td>2,916</td><td>—</td><td>50.7%</td><td>—</td><td>—</td><td>14.76%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1695.html" aria-label="FC2 2015">FC2</a></td></tr><tr><td>2016</td><td>2016-12</td><td>3,413</td><td>—</td><td>50.3%</td><td>—</td><td>—</td><td>17.04%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2100.html" aria-label="FC2 2016">FC2</a></td></tr><tr><td>2017</td><td>2017-12</td><td>4,255</td><td>—</td><td>65.2%</td><td>—</td><td>—</td><td>24.67%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2501.html" aria-label="FC2 2017">FC2</a></td></tr><tr><td>2018</td><td>2018-12</td><td>4,097</td><td>—</td><td>47.9%</td><td>—</td><td>—</td><td>-3.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2918.html" aria-label="FC2 2018">FC2</a></td></tr><tr><td>2019</td><td>2019-12</td><td>4,666</td><td>—</td><td>75.9%</td><td>—</td><td>—</td><td>13.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3338.html" aria-label="FC2 2019">FC2</a></td></tr><tr><td>2020</td><td>2020-12</td><td>4,890</td><td>—</td><td>82.2%</td><td>—</td><td>—</td><td>4.8%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3727.html" aria-label="FC2 2020">FC2</a></td></tr><tr><td>2021</td><td>2021-12</td><td>5,647</td><td>—</td><td>117.1%</td><td>—</td><td>—</td><td>15.48%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4114.html" aria-label="FC2 2021">FC2</a></td></tr><tr><td>2022</td><td>2022-12</td><td>5,484</td><td>—</td><td>105.4%</td><td>—</td><td>—</td><td>-2.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4485.html" aria-label="FC2 2022">FC2</a></td></tr><tr><td>2023</td><td>2023-12</td><td>6,396</td><td>5,953</td><td>149.3%</td><td>—</td><td>—</td><td>16.63%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html" aria-label="FC2 2023">FC2</a></td></tr><tr><td>2024</td><td>2024-12</td><td>7,282</td><td>6,754</td><td>194.3%</td><td>—</td><td>—</td><td>13.85%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5241.html" aria-label="FC2 2024">FC2</a></td></tr><tr><td>2025</td><td>2025-12</td><td>8,271</td><td>7,645</td><td>241.6%</td><td>—</td><td>—</td><td>13.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5615.html" aria-label="FC2 2025">FC2</a></td></tr><tr><td>2026</td><td>2026-11</td><td>8,567</td><td>8,002</td><td>257.7%</td><td>293</td><td>287.9</td><td>3.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5949.html" aria-label="FC2 2026">FC2</a></td></tr></tbody></table></div><p class="note">金额以万日元计。破折号表示账本暂无数据。部分年份只收录了原帖链接。</p></section>
+<section class="thematic-part" id="part-6-1"><h2>十四年完整年终资产决算原帖（2012–2025）</h2><div class="part-bridge prose"><p>上方汇总了 2012 至 2026 年十五个年度的资产快照表；下方完整收录 2012 至 2025 年连续十四个年度的年终资产决算全文，方便读者对照时间线逐年核验复利轨迹。</p></div>
+<article class="book-section" id="entry-391">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.1</span> · <time datetime="2012-12-28">2012-12-28</time> · 资产状况</p>
+    <h3>2012 年 12 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-391.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今年总算也快过完了。 这是今年最后一份资产报告。 来看看结果怎么样？</p>
+<p>供参考，<a href="https://kimyonggyu.blog.fc2.com/blog-entry-354.html">上月的资产状况</a>。</p>
+<p>和上个月相比，总资产增加了约 117 万日元。 一下子就超过了 1,200 万日元。 奖金到账也添了一笔，不过能走到这一步，靠的是股市猛涨和日元迅速走弱。</p>
+<p>今年风险资产的回报率是 19.7％，累计也有 12.7％。</p>
+<p>从这些数字看，今年的结果确实挺让人满意。</p>
+<p>明年行情会怎么样，我不知道。 我要做的，就是保住收入，开开心心地省钱。 然后把钱投进风险资产，再留出一笔无风险现金资产，就这些。</p>
+<p>明年也照样做下去。 目标是超过 1,500 万日元。</p></div>
+</article>
+<article class="book-section" id="entry-845">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.2</span> · <time datetime="2013-12-27">2013-12-27</time> · 资产状况</p>
+    <h3>资产状况（2013年12月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-845.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今年就结账到今天吧。 这是今年最后一次公开我的资产状况。</p>
+<p>参考：<a href="https://kimyonggyu.blog.fc2.com/blog-entry-808.html">上月的资产状况</a></p>
+<p>总资产1908 万日元，又创新高了。 比上个月增加了87 万日元。</p>
+<p>风险资产的收益率，累计是43.4%，今年是30.0%。</p>
+<p>时间过得也太快了，今年这就要结束了。 生活和工作上，好事坏事都没碰上什么，钱这边倒真出了点动静！</p>
+<p>总资产足足增加了691 万日元。 行情好得不得了，风险资产赚的钱甚至比我到手的工资还多。 这样的年头，往后也许再也碰不上了。 能亲身经历一回，挺好的。</p>
+<p>看好明年行情的人也很多。 看多了这些说法，连我都觉得好像真会这样。 猜行情挺好玩，我也会猜，但不会因为猜了什么就改自己的投法。 我就只管按计划机械地投下去。 不动摇，沿着自己的投资路一直走。 毕竟我这人，笨手笨脚的嘛。</p></div>
+</article>
+<article class="book-section" id="entry-1285">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.3</span> · <time datetime="2014-12-27">2014-12-27</time> · 资产状况</p>
+    <h3>2014 年 12 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1285.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>昨天结清了 2014 年的账，来公开今年最后一次资产状况。</p>
+<p>参考：<a href="https://kimyonggyu.blog.fc2.com/blog-entry-1251.html">上个月的资产状况</a></p>
+<p>总资产 2,541 万日元，再创新高。 比上个月多了 89 万日元。</p>
+<p>风险资产累计回报率 59.8%，今年的回报率是 16.7%。</p>
+<p>这个月奖金也到账了，资产一下子多出 89 万日元，突破了 2,500 万日元。 按我的<a href="https://kimyongyu.web.fc2.com/ritaia3p.pdf">提前半退休计划</a>，29 岁年底的目标是 1,587 万日元，现在已经领先 950 万日元了。</p>
+<p>既然是今年最后一次更新资产状况，我也把资产走势一并公开。</p>
+<p>继去年之后，今年股价又很争气，结果资产一下子多了 634 万日元。</p>
+<p>就像前面说的，已经比最初的目标多了 950 万日元以上。照这么下去，我甚至会想，到了三十五六岁，或者三十好几的时候，是不是就能半退休了？ 也会想，要不要置办点东西？</p>
+<p>不过，这么好的行情不可能一直有。 有人说，日本央行在搞宽松，美国经济也不错，明年日经平均指数说不定就能突破 2 万点。我不打算做任何预测。 我会把力气都花在保住收入和省钱上，一心想着尽快从单位逃出去。</p></div>
+</article>
+<article class="book-section" id="entry-1695">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.4</span> · <time datetime="2015-12-30">2015-12-30</time> · 资产状况</p>
+    <h3>资产状况｜2015 年 12 月</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1695.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>12 月 28 日结了账，现在公布今年最后一次资产盘点。</p>
+<p>总资产是 <strong>2,916 万日元</strong> 。 <strong>创了历史新高</strong> 。 比上个月 <strong>增加 19 万日元</strong> 。</p>
+<p>风险资产的累计回报率是 <strong>50.7%</strong> ，今年的回报率是 <strong>−1.2%</strong> 。</p>
+<p>总资产第一次超过了 2,900 万日元。</p>
+<p>可这个月拿了奖金，收支结余有 70 万日元以上。这样一看，资产涨得还是挺少的。 原因是日元升值，股市又跌了。</p>
+<p>今年的全年回报率也是自 2011 年以来第一次转负…… 回报率是 −1.2%，换成金额就是亏了 29 万日元。</p>
+<p>不过，总资产还是实打实地增加了 372 万日元。 投资虽然亏了，收支结余倒是创了纪录。</p>
+<p>唉，有这样的年份也正常。 明年的成绩说不定更糟……</p>
+<p>重要的是，就算到了寒冬，也得老老实实地继续定投。 等到以后，总会开出大朵的花来。</p>
+<p>我的投资能赚到将近 800 万日元，就是因为日经平均指数跌破 1 万日元、美元兑日元跌到 1 美元兑 70 多日元时，我也照样不声不响地投下去。</p>
+<p>明年的资产目标是 3,412 万日元。 这个目标不低，我就盯住两件事，保持收支有结余，继续踏踏实实地定投！</p></div>
+</article>
+<article class="book-section" id="entry-2100">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.5</span> · <time datetime="2016-12-29">2016-12-29</time> · 资产状况</p>
+    <h3>2016 年 12 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2100.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>昨天给 2016 年的家计账本结了账。 这是今年最后一次公开资产。</p>
+<p>总资产 <strong>3413 万日元</strong> 。 <strong>刷新历史纪录</strong></p>
+<p>比上月 <strong>增加 183 万日元</strong> ，比上年 <strong>增加 500 万日元</strong></p>
+<p>风险资产的收益率，累计 <strong>50.3%</strong> ，今年 <strong>3.6%</strong></p>
+<p>奖金、股市上涨、日元走弱，三样赶到一起，资产一下子冲了上去。 年内收益率今年头一回翻正，也是最后一回。 这个月太棒了。</p>
+<p>总资产一口气到了 3400 万日元。 我在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-1698.html">2016 年预算</a>里定的资产目标是 3412 万日元，差一点就正中靶心。</p>
+<p>一年下来增加了 500 万日元，结果挺好。</p>
+<p>今年年初起，股市一路走低。没想到特朗普政府即将上台，股价一下子蹿了上去。 不少专家的预测错得那叫一个彻底。</p>
+<p>我又一次体会到，一直留在股市里有多重要。</p>
+<p>特朗普政府上台后的经济走向让人心里没底。 再加上 12 月天天加班。</p>
+<p>有人说，股票走出上涨趋势再买就行。说起来简单，碰上我这种情况，根本做不到。 我能吃到这波涨幅，全靠一直留在市场里。 哪怕行情没法预测，生活也忙得顾不上想股价，只要还在市场里，浪来了就能赶上。 至于浪什么时候来，专家也很难猜中。 既然这样，留在那儿就行，什么时候涨起来都不会错过。</p>
+<p>明年会怎么样，我也不知道。股价怎么走，就让它走吧，我只想继续老老实实投资。</p></div>
+</article>
+<article class="book-section" id="entry-2501">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.6</span> · <time datetime="2017-12-29">2017-12-29</time> · 资产状况</p>
+    <h3>2017 年 12 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2501.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>要回老家，我昨天就把2017年的家庭账本结了。 这是今年最后一次公开资产情况。</p>
+<p>总资产是 <strong>4,255 万日元</strong> ， <strong>创历史新高</strong> 。 环比 <strong>＋156 万日元</strong> ，同比 <strong>＋824 万日元</strong> 。</p>
+<p>风险资产的累计收益率是 <strong>65.2％</strong> ，今年的收益率是 <strong>13.8％</strong> 。</p>
+<p>这个月发了奖金，收入高，股价也挺稳，资产一下子涨了一大截。 比上个月多了156 万日元，今年竟然一共多了824 万日元。 前不久刚破4,000 万日元，我还在喊“终于来啦！！！”，一转眼就超过4,200 万日元了。</p>
+<p>今年一整年行情都不错。 资产一路顺顺当当地往上涨，真是个好年头。 全年的总账我打算放到年初的决算报告里，到时候也请大家来看看。</p>
+<p>钱这方面，我已经完全够半退休了。 说真的，我现在后悔得不行，早知道就该年底辞了，哪怕给人添点麻烦呢，哈哈。</p>
+<p>不过现实是，还有3个月班得上。 为了往后的日子，我想靠到3月为止的工资和退职金，能给资产多添多少就添多少。</p></div>
+</article>
+<article class="book-section" id="entry-2918">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.7</span> · <time datetime="2018-12-31">2018-12-31</time> · 资产状况</p>
+    <h3>资产状况（2018 年 12 月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2918.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>又到月底了，来公开一下我的资产状况。</p>
+<p>总资产是 <strong>4,097 万日元</strong> 。 比上个月 <strong>少 191 万日元</strong> ，其中风险资产 <strong>少 187 万日元</strong> ，其他资产 <strong>少 4 万日元</strong> 。</p>
+<p>风险资产累计回报率为 <strong>47.9%</strong> ，今年是 <strong>−9.8%</strong> 。</p>
+<p>正好也到年底了，顺便把今年总结一下。</p>
+<p>今年总资产 <strong>减少了 158 万日元</strong> 。</p>
+<p>其中风险资产 <strong>少了 282 万日元</strong> ，其他资产 <strong>多了 124 万日元</strong> 。 风险资产这边，我还追加投了 36 万日元，所以实际少了 300 万日元以上。</p>
+<p>12 月下旬，资产可能一度连 4,000 万日元都没守住，不过年底收在了 4,000 万日元以上。</p>
+<p>这么说来，今年股市确实不太好，但回报率是 −9.8%。 本金大，少掉的钱看着也多。可按回报率算，跌幅连 10% 都不到。 感觉就是挺普通的一年。</p>
+<p>拉长时间看，股价有望上涨。但按年看，有高有低再正常不过。</p>
+<p>历年的回报率如下：</p>
+<ul><li>2009 年　＋2.7%</li></ul>
+<ul><li>2010 年　＋3.9%</li></ul>
+<ul><li>2011 年　−10.3%</li></ul>
+<ul><li>2012 年　＋19.7%</li></ul>
+<ul><li>2013 年　＋30.0%</li></ul>
+<ul><li>2014 年　＋16.7%</li></ul>
+<ul><li>2015 年　−1.2%</li></ul>
+<ul><li>2016 年　＋3.6%</li></ul>
+<ul><li>2017 年　＋13.8%</li></ul>
+<ul><li>2018 年　−9.8%</li></ul>
+<p>投了快 10 年，我真正在实践中明白了，成天为眼前那点回报一会儿高兴、一会儿发愁，有多傻。</p>
+<p>有中美贸易问题、消费税上调这些事，大家也预计明年股市不好过。到底会怎么样呢？ 我就当看个热闹。自己的投资只要没明显偏离目标配置比例，我打算完全不动。</p></div>
+</article>
+<article class="book-section" id="entry-3338">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.8</span> · <time datetime="2019-12-31">2019-12-31</time> · 资产状况</p>
+    <h3>2019 年 12 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3338.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>到月底了，来公开一下资产情况。</p>
+<p>总资产是 <strong>4666 万日元</strong> ， <strong>再创新高！</strong> 比上个月 <strong>增加 66 万日元</strong> ，其中风险资产 <strong>增加 61 万日元</strong> ，其他资产 <strong>增加 5 万日元</strong> 。</p>
+<p>风险资产的累计回报是 <strong>75.9%</strong> ，今年的回报是 <strong>16.8%</strong> 。</p>
+<p>继上个月之后，股价又涨了，资产也再创新高。 兼职工资到账，无风险现金资产也多了一些，资产情况挺顺利。</p>
+<p>既然也到年底了，就顺便给今年算个总账。</p>
+<p>今年总资产 <strong>增加了 569 万日元</strong> 。</p>
+<p>其中，风险资产 <strong>增加 491 万日元</strong> ，其他资产 <strong>增加 78 万日元</strong> 。</p>
+<p>去年风险资产的回报是负 9.8%。 我的资产这辈子头一次缩水，今年倒是掉了个头，大幅增加。</p>
+<p>收支有结余，不过主要还是全球股市表现好。 我也就是把股息投回去，其他时候完全放着不管，就涨了将近 500 万日元。</p>
+<p>不过，今年最值得高兴的是，我确认了行情涨跌不会牵着我的情绪走。</p>
+<p>去年股价跌，今年股价涨，风险资产也跟着大起大落。 可我的心情和做法一点没变。</p>
+<p>资产跌了一大截，我也不会说那就不去旅行了。 涨了，我也不会使劲花钱，或者干脆一次兼职都不做。</p>
+<p>风险资产有多少，家里的账怎么管，这两件事我能分开看了。</p>
+<p>2020 年股价会怎么走？我不知道。 确切地说，我一贯的原则就是不做预测。</p>
+<p>不管行情怎么样，我要做的就是不被它带着跑，照样把收支管好。 我想继续舒舒服服地跟钱打交道，过我的半退休生活。</p>
+<p>这是今年最后一篇博客。</p>
+<p>谢谢大家今年也来读。 祝大家过个好年～</p></div>
+</article>
+<article class="book-section" id="entry-3727">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.9</span> · <time datetime="2021-01-01">2021-01-01</time> · 资产状况</p>
+    <h3>资产状况（2020年12月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3727.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>新年快乐！ 今年也请大家多关照。</p>
+<p>新年第1篇，就来报一下去年年底的资产状况。</p>
+<p>总资产 <strong>4890 万日元</strong> ， <strong>再创新高！</strong> 比上个月增加 <strong>91 万日元</strong> ，其中风险资产增加 <strong>86 万日元</strong> ，其他资产增加 <strong>5 万日元</strong> 。</p>
+<p>风险资产的回报，累计 <strong>82.2%</strong> ，全年 <strong>3.5%</strong> 。</p>
+<p>英国和南非都发现了新冠病毒的新变种，日本国内外的疫情都在继续恶化…… 股价却跟没看见一样，12月接着涨。</p>
+<p>总资产连续2个月刷新历史最高纪录。 我一直说自己是靠4000 万日元半退休的，回过神来，已经快够上5000 万日元的准富裕阶层门槛了。</p>
+<p>也顺便回顾一下2020年吧。</p>
+<p>年初受新冠疫情影响，股价大跌。 和2019年底相比，我的风险资产一度少了367 万日元。</p>
+<p>后来疫情也没消停，市场却慢慢回来了，可能也有各国货币宽松的作用。 再往后，股价甚至涨过了原来的水平。</p>
+<p>我全程放着没管，到年底一看，风险资产涨了3.5%，增加了121 万日元。 无风险现金资产也增加了103 万日元，最后总资产一共多了224 万日元。</p>
+<p>这一年股价起伏很大，和实体经济的走势又差得很远。我再一次感到，预测股价这事能做到的实在有限。 至于我自己，股价怎么大起大落，心里都挺平静。 看来指数投资那套做法已经进了脑子，也成了习惯，这让我比以前更有信心。</p>
+<p>今年股价应该还会受到疫情和应对措施的很大影响。 很难想象就这么一路涨下去。 股价完全可能再次转跌，我也考虑过总资产跌破4000 万日元的情况。</p>
+<p>今年我也打算继续不盯股价，把收支管好，想买的东西就买，想做的事就去做。</p></div>
+</article>
+<article class="book-section" id="entry-4114">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.10</span> · <time datetime="2022-01-01">2022-01-01</time> · 资产状况</p>
+    <h3>资产状况（2021 年 12 月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4114.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>新年快乐！ 今年也请多关照。</p>
+<p>新年第一篇，先来报一下去年年底的资产状况。</p>
+<p>总资产 <strong>5647 万日元</strong> ， <strong>创历史新高</strong> 。 比上月 <strong>增加 113 万日元</strong> ，其中风险资产 <strong>增加 137 万日元</strong> ，其他资产 <strong>减少 24 万日元</strong> 。</p>
+<p>风险资产的回报率，累计 <strong>117.1％</strong> ，全年 <strong>19.2％</strong> 。</p>
+<p>11 月资产少了 100 多万日元，这回算是全涨回来了。 总资产又创了新高。</p>
+<p>回顾 2021 年，总资产 <strong>增加了 757 万日元</strong> 。 其中风险资产 <strong>增加 680 万日元</strong> ，其他资产 <strong>增加 77 万日元</strong> 。</p>
+<p>疫情那么惨，股市却好得过头，这一年过完，心里多少有些不是滋味。 好在我没被外头的动静带跑，照着原定方针，什么都没动。 心情也没被行情搅乱，几乎没怎么想投资的事，这点也挺好。</p>
+<p>今年也打算继续把风险资产放着不动，管好收支，让资产慢慢降到合适的水平。</p></div>
+</article>
+<article class="book-section" id="entry-4485">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.11</span> · <time datetime="2023-01-01">2023-01-01</time> · 资产状况</p>
+    <h3>2022 年 12 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4485.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>新年快乐！ 今年也请多多关照。</p>
+<p>新年第一篇，来报一下截至去年年底的资产状况。</p>
+<p>总资产 <strong>5,484 万日元</strong> 。 比上月 <strong>减少 184 万日元</strong> ，其中风险资产 <strong>减少 191 万日元</strong> ，其他资产 <strong>增加 7 万日元</strong> 。</p>
+<p>风险资产的累计回报是 <strong>105.4％</strong> ，年度回报是 <strong>－5.4％</strong> 。</p>
+<p>股价下跌，日元走强，资产大幅缩水。 最后一下子跌破 5,500 万日元收官。</p>
+<p>回顾 2022 年，总资产 <strong>减少了 164 万日元</strong> 。 其中风险资产 <strong>减少 228 万日元</strong> ，其他资产 <strong>增加 64 万日元</strong> 。</p>
+<p>倒也不能说收尾好就一切都好，不过 2022 年能以这样的好结果收官，新年一开头就能开开心心地报个账。 每年都能这样的话，什么辛苦都不用吃了。</p>
+<p>2022 年我照旧全程放着投资没管。 什么也没做，什么也没想，就这么过完了 1 年。</p>
+<p>不过，新版 NISA，也就是日本小额投资免税制度，明年就要启动了。今年我得想想以后的投资方针。 我会慢慢琢磨怎么投，基本方针还是放着不管，稳稳当当地投下去。</p></div>
+</article>
+<article class="book-section" id="entry-4868">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.12</span> · <time datetime="2024-01-01">2024-01-01</time> · 资产状况</p>
+    <h3>2023年12月资产状况</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>新年快乐！ 今年也请大家多关照。</p>
+<p>新年第一篇，先报一下去年年底的资产状况。</p>
+<p>总资产 <strong>6,396 万日元</strong> ，税后净资产 <strong>5,953 万日元</strong> ， <strong>创历史新高</strong> 。 比上月 <strong>增加51 万日元</strong> ，其中风险资产 <strong>增加50 万日元</strong> ，其他资产 <strong>增加1 万日元</strong> 。</p>
+<p>风险资产累计回报 <strong>＋149.3%</strong> ，今年回报 <strong>＋21.4%</strong> 。</p>
+<p>日元升值了，我本来还以为资产会小跌一点，结果反倒略有增加。 总资产创了历史新高，税后净资产也在年末逼近6,000 万日元。</p>
+<p>回头看2023年，总资产 <strong>增加912 万日元</strong> 。 其中风险资产 <strong>增加854 万日元</strong> ，其他资产 <strong>增加58 万日元</strong> 。</p>
+<p>股市表现好，我的资产也跟着涨得很快。 6月总资产突破6,000 万日元，夏天到秋天没怎么动，入冬又涨起来，刷新了历史纪录。</p>
+<p>对半退休来说，这一年过得还挺不容易…… 既然把钱放在股市里，总会碰上这样的年份。</p>
+<p>今年新 NISA 也开始了，我久违地要动手买卖资产。 不过就是按比例办事，卖出超过目标占比的资产，目前是发达国家股票，再用新 NISA 额度买 eMAXIS Slim 平衡基金的8类资产等权重版本。 平时我还是会放着不动。</p>
+<p>无风险现金资产这边，从今年起收入少了，很可能一直有不小的赤字。 即便如此，我也没打算大改自己的花钱习惯。</p>
+<p>接下来我会好好管钱，让资产慢慢减少。</p></div>
+</article>
+<article class="book-section" id="entry-5241">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.13</span> · <time datetime="2025-01-01">2025-01-01</time> · 资产状况</p>
+    <h3>2024 年 12 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5241.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>新年快乐！ 今年也请多关照。</p>
+<p>新年第一篇，来汇报一下去年年底的资产情况。</p>
+<p>总资产 <strong>7282 万日元</strong> ，税后净资产 <strong>6754 万日元</strong> ， <strong>再创新高</strong> 。 比上月 <strong>增加 157 万日元</strong> ，其中风险资产 <strong>增加 167 万日元</strong> ，其他资产 <strong>减少 10 万日元</strong> 。</p>
+<p>风险资产收益率累计 <strong>＋194.3％</strong> ，当年 <strong>＋18.0％</strong> 。</p>
+<p>回看 2024 年，总资产 <strong>增加了 886 万日元</strong> 。其中风险资产 <strong>增加 875 万日元</strong> ，其他资产 <strong>增加 11 万日元</strong> 。</p>
+<p>日经平均指数也创下历史新高，股市整体走得不错。夏天一度暴跌，但影响有限，很快就涨回来了。</p>
+<p>半退休生活这一年过得不容易，我常常得为钱怎么花伤脑筋。投资倒是可以丢在那儿不用管，所以单从投资来看，这一年过得还不坏。</p></div>
+</article>
+<article class="book-section" id="entry-5615">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.14</span> · <time datetime="2026-01-01">2026-01-01</time> · 资产状况</p>
+    <h3>2025 年 12 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5615.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>新年快乐！ 今年也请多关照。</p>
+<p>新年头一篇，来报一下去年年底的资产状况。</p>
+<p>总资产 <strong>8,271 万日元</strong> ，税后净资产 <strong>7,645 万日元</strong> 。 <strong>历史新高</strong> 比上月 <strong>增加96 万日元</strong> ，其中风险资产 <strong>增加100 万日元</strong> ，其他资产 <strong>减少4 万日元</strong> 。</p>
+<p>风险资产的回报率，累计 <strong>＋241.6％</strong> ，今年 <strong>＋16.1％</strong> 。</p>
+<p>回顾 2025 年，总资产 <strong>增加了989 万日元</strong> 。 其中风险资产 <strong>增加921 万日元</strong> ，其他资产 <strong>增加68 万日元</strong> 。</p>
+<p>继 2024 年之后，又是大幅增长的一年。 也就是说，资产增值将近 1,000 万日元。 记资产的时候，我还真没少露出一副吃了苦瓜的表情。</p>
+<p>这下问题来了，我什么时候完全退休？</p>
+<p>我定的<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">完全退休条件</a>是， <strong>持有240 万日元×（75岁－当前年龄）的资产</strong> 。</p>
+<p>我现在 40 岁，套进公式就是 8,400 万日元。 不知不觉已经离得很近了，哪天到了也不奇怪。</p>
+<p>而等今年满 41 岁，完全退休的门槛就是 8,160 万日元。 按这条线，我已经过了。</p>
+<p>还得看行情，不过今年之内，我的资产有可能突破自己定下的完全退休门槛，甚至希望还不小。</p>
+<p>到时候要照着公式，到了就完全退休吗？ 还是说，反正打零工挣钱挺轻松的，就这么接着干？</p>
+<p>这是个大决定，我得好好想想，回头再写篇文章。</p></div>
+</article></section>
+<aside class="takeaway"><h3>觉得这本实录有收获？欢迎点亮一颗 ★ Star</h3><p>本项目经原作者金村圭介先生授权，以完全免费、非商用的形式开源编译并持续维护。如果这套跨越十五年的真实账本对你有所启发，欢迎前往 GitHub 原仓库点亮一颗 Star，让更多中文与英文读者看到这份稀缺的一手记录。</p><a href="https://github.com/anneheartrecord/time-is-money-fire">前往 GitHub 点 Star ↗</a></aside>
+<nav class="pager" aria-label="全书七卷"><a href="./vol-5.html" rel="prev"><small>上一卷</small>← 第五卷</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="本卷篇章"><p class="rail-heading">本卷篇章</p><ul><li><a href="#entry-391" data-section="entry-391">§ 6.1 · 2012 年 12 月资产决算</a></li><li><a href="#entry-845" data-section="entry-845">§ 6.2 · 资产状况（2013年12月）</a></li><li><a href="#entry-1285" data-section="entry-1285">§ 6.3 · 2014 年 12 月资产决算</a></li><li><a href="#entry-1695" data-section="entry-1695">§ 6.4 · 资产状况｜2015 年 12 月</a></li><li><a href="#entry-2100" data-section="entry-2100">§ 6.5 · 2016 年 12 月资产决算</a></li><li><a href="#entry-2501" data-section="entry-2501">§ 6.6 · 2017 年 12 月资产决算</a></li><li><a href="#entry-2918" data-section="entry-2918">§ 6.7 · 资产状况（2018 年 12 月）</a></li><li><a href="#entry-3338" data-section="entry-3338">§ 6.8 · 2019 年 12 月资产决算</a></li><li><a href="#entry-3727" data-section="entry-3727">§ 6.9 · 资产状况（2020年12月）</a></li><li><a href="#entry-4114" data-section="entry-4114">§ 6.10 · 资产状况（2021 年 12 月）</a></li><li><a href="#entry-4485" data-section="entry-4485">§ 6.11 · 2022 年 12 月资产决算</a></li><li><a href="#entry-4868" data-section="entry-4868">§ 6.12 · 2023年12月资产状况</a></li><li><a href="#entry-5241" data-section="entry-5241">§ 6.13 · 2024 年 12 月资产决算</a></li><li><a href="#entry-5615" data-section="entry-5615">§ 6.14 · 2025 年 12 月资产决算</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">原作者：金村圭介（キム） · 原博客：Time is money キムのセミリタイア日記 · 本项目为非商用开源学习编译</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="全书七卷目录">
+  <header><h2>全书七卷目录</h2><form method="dialog"><button aria-label="关闭">×</button></form></header>
+  <nav aria-label="全书七卷目录"><ul><li><a href="./index.html">封面与序卷</a></li><li><a href="./vol-1.html">第一卷</a></li><li><a href="./vol-2.html">第二卷</a></li><li><a href="./vol-3.html">第三卷</a></li><li><a href="./vol-4.html">第四卷</a></li><li><a href="./vol-5.html">第五卷</a></li><li><a href="./vol-6.html" aria-current="page">附录</a><ul class="spine-parts"><li><a href="#part-6-1">十四年完整年终资产决算原帖（2012–2025）</a></li></ul></li></ul><a href="./archive.html" class=archive-link>全站 5,383 篇总目录</a></nav><nav class="section-links" aria-label="本卷篇章"><p class="rail-heading">本卷篇章</p><ul><li><a href="#entry-391" data-section="entry-391">§ 6.1 · 2012 年 12 月资产决算</a></li><li><a href="#entry-845" data-section="entry-845">§ 6.2 · 资产状况（2013年12月）</a></li><li><a href="#entry-1285" data-section="entry-1285">§ 6.3 · 2014 年 12 月资产决算</a></li><li><a href="#entry-1695" data-section="entry-1695">§ 6.4 · 资产状况｜2015 年 12 月</a></li><li><a href="#entry-2100" data-section="entry-2100">§ 6.5 · 2016 年 12 月资产决算</a></li><li><a href="#entry-2501" data-section="entry-2501">§ 6.6 · 2017 年 12 月资产决算</a></li><li><a href="#entry-2918" data-section="entry-2918">§ 6.7 · 资产状况（2018 年 12 月）</a></li><li><a href="#entry-3338" data-section="entry-3338">§ 6.8 · 2019 年 12 月资产决算</a></li><li><a href="#entry-3727" data-section="entry-3727">§ 6.9 · 资产状况（2020年12月）</a></li><li><a href="#entry-4114" data-section="entry-4114">§ 6.10 · 资产状况（2021 年 12 月）</a></li><li><a href="#entry-4485" data-section="entry-4485">§ 6.11 · 2022 年 12 月资产决算</a></li><li><a href="#entry-4868" data-section="entry-4868">§ 6.12 · 2023年12月资产状况</a></li><li><a href="#entry-5241" data-section="entry-5241">§ 6.13 · 2024 年 12 月资产决算</a></li><li><a href="#entry-5615" data-section="entry-5615">§ 6.14 · 2025 年 12 月资产决算</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="书内搜索">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">书内搜索</label>
+    <input type="search" id="search-input" placeholder="搜索全书章节、标题或正文…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="关闭">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"没有找到匹配的条目。","load_error":"索引加载失败，请刷新后重试。","results":"共 {count} 篇 · 第 {page} / {pages} 页","badge_in_book":"本书收录","meta_comments":"原帖评论"}}</script>
 </body>
 </html>

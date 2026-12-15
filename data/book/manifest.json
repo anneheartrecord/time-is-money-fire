@@ -30,6 +30,46 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4678.html"
   },
   {
+    "id": 2959,
+    "volume_id": "vol-0",
+    "order": 4,
+    "title": "セミリタイア体験記（就職前～社会人３年目）",
+    "date": "2019/02/03 (Sun) 19:34",
+    "category": "早期セミリタイア",
+    "comment_count": 14,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2959.html"
+  },
+  {
+    "id": 2961,
+    "volume_id": "vol-0",
+    "order": 5,
+    "title": "セミリタイア体験記（社会人４年目～７年目）",
+    "date": "2019/02/04 (Mon) 19:11",
+    "category": "早期セミリタイア",
+    "comment_count": 4,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2961.html"
+  },
+  {
+    "id": 2962,
+    "volume_id": "vol-0",
+    "order": 6,
+    "title": "セミリタイア体験記（社会人８年目～１０年目・セミリタイア達成）",
+    "date": "2019/02/05 (Tue) 19:31",
+    "category": "早期セミリタイア",
+    "comment_count": 7,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2962.html"
+  },
+  {
+    "id": 4128,
+    "volume_id": "vol-0",
+    "order": 7,
+    "title": "ブログ１０周年",
+    "date": "2022/01/15 (Sat) 19:09",
+    "category": "日記",
+    "comment_count": 21,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4128.html"
+  },
+  {
     "id": 3,
     "volume_id": "vol-1",
     "order": 1,
@@ -40,9 +80,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3.html"
   },
   {
-    "id": 9,
+    "id": 8,
     "volume_id": "vol-1",
     "order": 2,
+    "title": "長期国際分散投資って魅力的じゃないのかな？",
+    "date": "2012-01-22T23:01:01+09:00",
+    "category": "投資",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-8.html"
+  },
+  {
+    "id": 9,
+    "volume_id": "vol-1",
+    "order": 3,
     "title": "独身の人ってなんで保険とか入るの？？",
     "date": "2012-01-23T23:32:40+09:00",
     "category": "お金についての考え方",
@@ -52,7 +102,7 @@
   {
     "id": 12,
     "volume_id": "vol-1",
-    "order": 3,
+    "order": 4,
     "title": "アセットロケーションの変遷",
     "date": "2012-01-27T23:34:31+09:00",
     "category": "投資",
@@ -60,9 +110,49 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-12.html"
   },
   {
+    "id": 16,
+    "volume_id": "vol-1",
+    "order": 5,
+    "title": "1人暮らし男子の一番の節約ポイントは食費と飲み会費と思う",
+    "date": "2012-02-01T23:27:18+09:00",
+    "category": "節約",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-16.html"
+  },
+  {
+    "id": 290,
+    "volume_id": "vol-1",
+    "order": 6,
+    "title": "ダメサラリーマンの僕が４年半で１０００万円を貯めることができた訳（収入編）",
+    "date": "2012-10-07T22:33:54+09:00",
+    "category": "お金についての考え方",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-290.html"
+  },
+  {
+    "id": 291,
+    "volume_id": "vol-1",
+    "order": 7,
+    "title": "ダメサラリーマンの僕が４年半で１０００万円を貯めることができた訳（支出編）",
+    "date": "2012-10-08T20:46:58+09:00",
+    "category": "お金についての考え方",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-291.html"
+  },
+  {
+    "id": 293,
+    "volume_id": "vol-1",
+    "order": 8,
+    "title": "ダメサラリーマンの僕が４年半で１０００万円を貯めることができた訳（投資編）",
+    "date": "2012-10-09T20:56:17+09:00",
+    "category": "お金についての考え方",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-293.html"
+  },
+  {
     "id": 383,
     "volume_id": "vol-1",
-    "order": 4,
+    "order": 9,
     "title": "今年やるべき５０のリストの達成（２０１２年１５～２６個目）",
     "date": "2012-12-22T11:49:18+09:00",
     "category": "目標",
@@ -72,7 +162,7 @@
   {
     "id": 390,
     "volume_id": "vol-1",
-    "order": 5,
+    "order": 10,
     "title": "１年間お疲れ様・・・僕！",
     "date": "2012-12-28T19:22:57+09:00",
     "category": "仕事",
@@ -80,9 +170,29 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-390.html"
   },
   {
+    "id": 724,
+    "volume_id": "vol-1",
+    "order": 11,
+    "title": "凡人が早期セミリタイアするための必須条件",
+    "date": "2013-09-25T20:42:10+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-724.html"
+  },
+  {
+    "id": 731,
+    "volume_id": "vol-1",
+    "order": 12,
+    "title": "早期セミリタイア計画（運用２％）の作成",
+    "date": "2013-09-29T18:05:34+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-731.html"
+  },
+  {
     "id": 836,
     "volume_id": "vol-1",
-    "order": 6,
+    "order": 13,
     "title": "僕ら全員、個人事業主",
     "date": "2013-12-19T21:51:27+09:00",
     "category": "仕事",
@@ -92,7 +202,7 @@
   {
     "id": 837,
     "volume_id": "vol-1",
-    "order": 7,
+    "order": 14,
     "title": "給与（２０１３年１２月）",
     "date": "2013-12-20T19:27:53+09:00",
     "category": "給与",
@@ -100,9 +210,29 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-837.html"
   },
   {
+    "id": 1131,
+    "volume_id": "vol-1",
+    "order": 15,
+    "title": "残業代を稼ぐよりも大切なことがある",
+    "date": "2014-08-19T20:55:24+09:00",
+    "category": "お金についての考え方",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1131.html"
+  },
+  {
+    "id": 1183,
+    "volume_id": "vol-1",
+    "order": 16,
+    "title": "資産管理で大事なのは、率ではなく額",
+    "date": "2014-10-05T18:21:46+09:00",
+    "category": "お金についての考え方",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1183.html"
+  },
+  {
     "id": 1278,
     "volume_id": "vol-1",
-    "order": 8,
+    "order": 17,
     "title": "青春１８きっぷを安く買う方法",
     "date": "2014-12-24T19:57:37+09:00",
     "category": "節約",
@@ -112,7 +242,7 @@
   {
     "id": 1282,
     "volume_id": "vol-1",
-    "order": 9,
+    "order": 18,
     "title": "２０１４年ふるさと納税のまとめ",
     "date": "2014-12-29T19:53:05+09:00",
     "category": "節約",
@@ -120,9 +250,59 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1282.html"
   },
   {
+    "id": 1347,
+    "volume_id": "vol-1",
+    "order": 19,
+    "title": "仕事さえなければ、かなりのことには耐えられる",
+    "date": "2015-02-26T19:40:24+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1347.html"
+  },
+  {
+    "id": 1495,
+    "volume_id": "vol-1",
+    "order": 20,
+    "title": "仕事しないで何するのって言われるけど・・・",
+    "date": "2015-07-10T19:20:49+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1495.html"
+  },
+  {
+    "id": 1599,
+    "volume_id": "vol-1",
+    "order": 21,
+    "title": "多くの人は節約なんかしたくない、だからこそするんだ！",
+    "date": "2015-10-07T19:17:35+09:00",
+    "category": "節約",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1599.html"
+  },
+  {
+    "id": 1645,
+    "volume_id": "vol-1",
+    "order": 22,
+    "title": "無料で暇つぶしができると強い",
+    "date": "2015-11-17T19:26:21+09:00",
+    "category": "節約",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1645.html"
+  },
+  {
+    "id": 1681,
+    "volume_id": "vol-1",
+    "order": 23,
+    "title": "ストレスで浪費する？",
+    "date": "2015-12-19T18:31:54+09:00",
+    "category": "お金についての考え方",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1681.html"
+  },
+  {
     "id": 1688,
     "volume_id": "vol-1",
-    "order": 10,
+    "order": 24,
     "title": "労働時間の大幅削減に成功",
     "date": "2015-12-24T19:37:40+09:00",
     "category": "仕事",
@@ -132,7 +312,7 @@
   {
     "id": 1691,
     "volume_id": "vol-1",
-    "order": 11,
+    "order": 25,
     "title": "２０１５年の年収はこれだ！",
     "date": "2015-12-25T21:44:44+09:00",
     "category": "給与",
@@ -140,9 +320,39 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1691.html"
   },
   {
+    "id": 1913,
+    "volume_id": "vol-1",
+    "order": 26,
+    "title": "ぶっちゃけ今すぐにセミリタイアしてもたぶん大丈夫",
+    "date": "2016-07-12T19:19:41+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1913.html"
+  },
+  {
+    "id": 1968,
+    "volume_id": "vol-1",
+    "order": 27,
+    "title": "知らんかった・・・格安SIMでも電話できるんか！",
+    "date": "2016-08-29T19:32:52+09:00",
+    "category": "節約",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1968.html"
+  },
+  {
+    "id": 2058,
+    "volume_id": "vol-1",
+    "order": 28,
+    "title": "自由な時間はpriceless 絶対に手に入れてやる",
+    "date": "2016-11-16T19:28:44+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2058.html"
+  },
+  {
     "id": 2067,
     "volume_id": "vol-1",
-    "order": 12,
+    "order": 29,
     "title": "今年やるべき１００のリストの達成状況（２０１６年１１月）",
     "date": "2016-11-29T19:36:07+09:00",
     "category": "目標",
@@ -152,7 +362,7 @@
   {
     "id": 2072,
     "volume_id": "vol-1",
-    "order": 13,
+    "order": 30,
     "title": "資産状況（２０１６年１１月）",
     "date": "2016-11-30T19:30:38+09:00",
     "category": "資産状況",
@@ -162,7 +372,7 @@
   {
     "id": 2103,
     "volume_id": "vol-1",
-    "order": 14,
+    "order": 31,
     "title": "今年やるべき１００のリスト（２０１６年）の結果",
     "date": "2016-12-31T13:31:33+09:00",
     "category": "目標",
@@ -170,9 +380,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2103.html"
   },
   {
+    "id": 2220,
+    "volume_id": "vol-1",
+    "order": 32,
+    "title": "２週間で会社を辞めたくなった君たちへ（居座る具体的方法）",
+    "date": "2017-04-15T19:28:58+09:00",
+    "category": "仕事",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2220.html"
+  },
+  {
     "id": 2469,
     "volume_id": "vol-1",
-    "order": 15,
+    "order": 33,
     "title": "資産状況（２０１７年１１月）",
     "date": "2017-11-30T19:31:53+09:00",
     "category": "資産状況",
@@ -182,7 +402,7 @@
   {
     "id": 2481,
     "volume_id": "vol-1",
-    "order": 16,
+    "order": 34,
     "title": "お前らスマホなんかいらんやろ！",
     "date": "2017-12-13T19:38:31+09:00",
     "category": "節約",
@@ -192,7 +412,7 @@
   {
     "id": 2495,
     "volume_id": "vol-1",
-    "order": 17,
+    "order": 35,
     "title": "仕事の試行回数を徹底的に減らしていきたい",
     "date": "2017-12-26T19:37:01+09:00",
     "category": "仕事",
@@ -202,7 +422,7 @@
   {
     "id": 2500,
     "volume_id": "vol-1",
-    "order": 18,
+    "order": 36,
     "title": "２０１７年年収",
     "date": "2017-12-27T19:59:34+09:00",
     "category": "給与",
@@ -210,9 +430,49 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2500.html"
   },
   {
-    "id": 2452,
+    "id": 2400,
     "volume_id": "vol-2",
     "order": 1,
+    "title": "会社を辞めて、承認欲求や社会貢献欲は大丈夫か？",
+    "date": "2017-10-05T19:19:59+09:00",
+    "category": "仕事",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2400.html"
+  },
+  {
+    "id": 2432,
+    "volume_id": "vol-2",
+    "order": 2,
+    "title": "面談で係長に退職意向を伝えてきた",
+    "date": "2017-10-28T19:21:36+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2432.html"
+  },
+  {
+    "id": 2435,
+    "volume_id": "vol-2",
+    "order": 3,
+    "title": "どれだけ否定されても全く躊躇なくセミリタイアできる理由",
+    "date": "2017-10-30T19:59:05+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2435.html"
+  },
+  {
+    "id": 2445,
+    "volume_id": "vol-2",
+    "order": 4,
+    "title": "親にセミリタイアを告げた",
+    "date": "2017-11-09T19:43:45+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2445.html"
+  },
+  {
+    "id": 2452,
+    "volume_id": "vol-2",
+    "order": 5,
     "title": "セミリタイア後の税金と社会保障費を試算してみた",
     "date": "2017-11-14T19:56:02+09:00",
     "category": "早期セミリタイア",
@@ -222,7 +482,7 @@
   {
     "id": 2463,
     "volume_id": "vol-2",
-    "order": 2,
+    "order": 6,
     "title": "退職金を試算してみた",
     "date": "2017-11-25T19:27:02+09:00",
     "category": "資産管理",
@@ -232,7 +492,7 @@
   {
     "id": 2464,
     "volume_id": "vol-2",
-    "order": 3,
+    "order": 7,
     "title": "セミリタイア後の仕事について",
     "date": "2017-12-05T19:28:41+09:00",
     "category": "早期セミリタイア",
@@ -240,9 +500,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2464.html"
   },
   {
+    "id": 2472,
+    "volume_id": "vol-2",
+    "order": 8,
+    "title": "有給消化をどうするか？",
+    "date": "2017-12-06T19:33:40+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2472.html"
+  },
+  {
     "id": 2474,
     "volume_id": "vol-2",
-    "order": 4,
+    "order": 9,
     "title": "セミリタイアしたら、多くのことがポジティブに感じられるはずだ",
     "date": "2017-12-07T19:43:33+09:00",
     "category": "早期セミリタイア",
@@ -252,7 +522,7 @@
   {
     "id": 2491,
     "volume_id": "vol-2",
-    "order": 5,
+    "order": 10,
     "title": "セミリタイアまでの楽しみ",
     "date": "2017-12-24T19:09:27+09:00",
     "category": "早期セミリタイア",
@@ -260,9 +530,59 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2491.html"
   },
   {
+    "id": 2512,
+    "volume_id": "vol-2",
+    "order": 11,
+    "title": "セミリタイア報告後初めての帰省",
+    "date": "2018-01-06T19:21:31+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2512.html"
+  },
+  {
+    "id": 2515,
+    "volume_id": "vol-2",
+    "order": 12,
+    "title": "セミリタイアは毎日が日曜日という誤解",
+    "date": "2018-01-10T19:37:34+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2515.html"
+  },
+  {
+    "id": 2520,
+    "volume_id": "vol-2",
+    "order": 13,
+    "title": "退職願を提出した あとは有休の攻防だ！",
+    "date": "2018-01-13T19:37:24+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2520.html"
+  },
+  {
+    "id": 2529,
+    "volume_id": "vol-2",
+    "order": 14,
+    "title": "同僚に退職を報告 反応は？",
+    "date": "2018-01-21T19:30:09+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2529.html"
+  },
+  {
+    "id": 2546,
+    "volume_id": "vol-2",
+    "order": 15,
+    "title": "セミリタイアブルーはあるか？",
+    "date": "2018-02-06T19:22:55+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2546.html"
+  },
+  {
     "id": 2558,
     "volume_id": "vol-2",
-    "order": 6,
+    "order": 16,
     "title": "逃げて後悔したことはない",
     "date": "2018-02-18T19:12:10+09:00",
     "category": "早期セミリタイア",
@@ -272,7 +592,7 @@
   {
     "id": 2568,
     "volume_id": "vol-2",
-    "order": 7,
+    "order": 17,
     "title": "有休攻防の末に最終出勤日が決定",
     "date": "2018-02-24T18:55:54+09:00",
     "category": "早期セミリタイア",
@@ -282,7 +602,7 @@
   {
     "id": 2579,
     "volume_id": "vol-2",
-    "order": 8,
+    "order": 18,
     "title": "サラリーマンの天井",
     "date": "2018-03-06T19:05:43+09:00",
     "category": "仕事",
@@ -292,7 +612,7 @@
   {
     "id": 2580,
     "volume_id": "vol-2",
-    "order": 9,
+    "order": 19,
     "title": "【添削依頼】 最後の職場挨拶を全文公開",
     "date": "2018-03-10T18:53:36+09:00",
     "category": "仕事",
@@ -302,7 +622,7 @@
   {
     "id": 2582,
     "volume_id": "vol-2",
-    "order": 10,
+    "order": 20,
     "title": "仕事で特に嫌だった４つのこと",
     "date": "2018-03-12T19:51:28+09:00",
     "category": "仕事",
@@ -312,7 +632,7 @@
   {
     "id": 2583,
     "volume_id": "vol-2",
-    "order": 11,
+    "order": 21,
     "title": "最終出勤日終了 セミリタイア生活のスタート",
     "date": "2018-03-13T19:21:54+09:00",
     "category": "早期セミリタイア",
@@ -322,7 +642,7 @@
   {
     "id": 2586,
     "volume_id": "vol-2",
-    "order": 12,
+    "order": 22,
     "title": "セミリタイア達成へのお礼と今後の還元案",
     "date": "2018-03-16T19:42:19+09:00",
     "category": "早期セミリタイア",
@@ -332,7 +652,7 @@
   {
     "id": 2590,
     "volume_id": "vol-2",
-    "order": 13,
+    "order": 23,
     "title": "ニートの１週間の振り返りと感想",
     "date": "2018-03-19T19:53:15+09:00",
     "category": "早期セミリタイア",
@@ -342,7 +662,7 @@
   {
     "id": 2596,
     "volume_id": "vol-2",
-    "order": 14,
+    "order": 24,
     "title": "仕事の責任がマジで怖い",
     "date": "2018-03-25T19:40:52+09:00",
     "category": "仕事",
@@ -352,7 +672,7 @@
   {
     "id": 2599,
     "volume_id": "vol-2",
-    "order": 15,
+    "order": 25,
     "title": "社会不適合者は無職適合者",
     "date": "2018-03-28T19:37:31+09:00",
     "category": "仕事",
@@ -362,7 +682,7 @@
   {
     "id": 2603,
     "volume_id": "vol-2",
-    "order": 16,
+    "order": 26,
     "title": "資産状況（２０１８年３月）",
     "date": "2018-03-31T19:31:34+09:00",
     "category": "資産状況",
@@ -372,7 +692,7 @@
   {
     "id": 2609,
     "volume_id": "vol-2",
-    "order": 17,
+    "order": 27,
     "title": "無職で賃貸契約はできるのか？ アパート契約途中経過",
     "date": "2018-04-06T19:12:11+09:00",
     "category": "早期セミリタイア",
@@ -382,12 +702,72 @@
   {
     "id": 2613,
     "volume_id": "vol-2",
-    "order": 18,
+    "order": 28,
     "title": "人生初の無所属",
     "date": "2018-04-10T19:35:24+09:00",
     "category": "早期セミリタイア",
     "comment_count": 0,
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2613.html"
+  },
+  {
+    "id": 2617,
+    "volume_id": "vol-2",
+    "order": 29,
+    "title": "無職は肩身が狭い？",
+    "date": "2018-04-15T19:11:51+09:00",
+    "category": "仕事",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2617.html"
+  },
+  {
+    "id": 2621,
+    "volume_id": "vol-2",
+    "order": 30,
+    "title": "年金と保険の手続きが完了",
+    "date": "2018-04-16T19:25:14+09:00",
+    "category": "資産管理",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2621.html"
+  },
+  {
+    "id": 2623,
+    "volume_id": "vol-2",
+    "order": 31,
+    "title": "アパート審査の結果が出た",
+    "date": "2018-04-19T19:30:51+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2623.html"
+  },
+  {
+    "id": 2665,
+    "volume_id": "vol-2",
+    "order": 32,
+    "title": "住所不定・職業無職",
+    "date": "2018-05-28T19:55:37+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2665.html"
+  },
+  {
+    "id": 2689,
+    "volume_id": "vol-2",
+    "order": 33,
+    "title": "セミリタイアの元は既に取ることができた",
+    "date": "2018-06-19T19:55:37+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2689.html"
+  },
+  {
+    "id": 2715,
+    "volume_id": "vol-2",
+    "order": 34,
+    "title": "セミリタイアのデメリットをお伝えしておく",
+    "date": "2018-07-15T19:53:28+09:00",
+    "category": "早期セミリタイア",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2715.html"
   },
   {
     "id": 840,
@@ -450,9 +830,49 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2829.html"
   },
   {
-    "id": 3050,
+    "id": 2876,
     "volume_id": "vol-3",
     "order": 7,
+    "title": "資産運用で意識していること",
+    "date": "2018/11/29 (Thu) 19:35",
+    "category": "投資",
+    "comment_count": 24,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2876.html"
+  },
+  {
+    "id": 2895,
+    "volume_id": "vol-3",
+    "order": 8,
+    "title": "節約は法の抜け穴",
+    "date": "2018/12/12 (Wed) 19:35",
+    "category": "お金についての考え方",
+    "comment_count": 22,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2895.html"
+  },
+  {
+    "id": 2913,
+    "volume_id": "vol-3",
+    "order": 9,
+    "title": "株価下落時こそ独身個人投資家が有利",
+    "date": "2018/12/28 (Fri) 19:19",
+    "category": "投資",
+    "comment_count": 18,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2913.html"
+  },
+  {
+    "id": 2972,
+    "volume_id": "vol-3",
+    "order": 10,
+    "title": "買ってよかったモノ記事はガン無視することにしている",
+    "date": "2019/02/11 (Mon) 19:01",
+    "category": "節約",
+    "comment_count": 5,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2972.html"
+  },
+  {
+    "id": 3050,
+    "volume_id": "vol-3",
+    "order": 11,
     "title": "女子高生がスタバのカップを持っているのを見かける",
     "date": "2019/04/07 (Sun) 19:13",
     "category": "お金についての考え方",
@@ -460,9 +880,39 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3050.html"
   },
   {
+    "id": 3131,
+    "volume_id": "vol-3",
+    "order": 12,
+    "title": "今年度の住民税と国保の額が決定",
+    "date": "2019/06/19 (Wed) 19:09",
+    "category": "資産管理",
+    "comment_count": 11,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3131.html"
+  },
+  {
+    "id": 3225,
+    "volume_id": "vol-3",
+    "order": 13,
+    "title": "国民年金を納付するか？免除するか？考えてみた",
+    "date": "2019/09/16 (Mon) 19:40",
+    "category": "資産管理",
+    "comment_count": 10,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3225.html"
+  },
+  {
+    "id": 3417,
+    "volume_id": "vol-3",
+    "order": 14,
+    "title": "株価暴落のニュースに物申したいこと",
+    "date": "2020/03/14 (Sat) 19:24",
+    "category": "投資",
+    "comment_count": 9,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3417.html"
+  },
+  {
     "id": 3443,
     "volume_id": "vol-3",
-    "order": 8,
+    "order": 15,
     "title": "家賃は無理してでも払ってください。できないなら諦めて住居を出てください。",
     "date": "2020/04/06 (Mon) 19:35",
     "category": "お金についての考え方",
@@ -470,9 +920,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3443.html"
   },
   {
+    "id": 3454,
+    "volume_id": "vol-3",
+    "order": 16,
+    "title": "１０年に一度の暴落直後でもセミリタイアしたか？",
+    "date": "2020/04/18 (Sat) 19:32",
+    "category": "早期セミリタイア",
+    "comment_count": 7,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3454.html"
+  },
+  {
     "id": 3531,
     "volume_id": "vol-3",
-    "order": 9,
+    "order": 17,
     "title": "１億円もいらなくね？",
     "date": "2020/06/28 (Sun) 19:32",
     "category": "お金についての考え方",
@@ -482,7 +942,7 @@
   {
     "id": 3854,
     "volume_id": "vol-3",
-    "order": 10,
+    "order": 18,
     "title": "資産状況（２０２１年４月）",
     "date": "2021/05/01 (Sat) 19:28",
     "category": "資産状況",
@@ -492,7 +952,7 @@
   {
     "id": 3904,
     "volume_id": "vol-3",
-    "order": 11,
+    "order": 19,
     "title": "国保を払わないとどうなるのか？",
     "date": "2021/06/18 (Fri) 19:30",
     "category": "資産管理",
@@ -500,9 +960,49 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3904.html"
   },
   {
+    "id": 3999,
+    "volume_id": "vol-3",
+    "order": 20,
+    "title": "節約で見える世界が変わる",
+    "date": "2021/09/14 (Tue) 19:11",
+    "category": "お金についての考え方",
+    "comment_count": 20,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3999.html"
+  },
+  {
+    "id": 4006,
+    "volume_id": "vol-3",
+    "order": 21,
+    "title": "節約に時給など関係ない",
+    "date": "2021/09/20 (Mon) 19:27",
+    "category": "お金についての考え方",
+    "comment_count": 21,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4006.html"
+  },
+  {
+    "id": 4068,
+    "volume_id": "vol-3",
+    "order": 22,
+    "title": "ガチ節約の弊害",
+    "date": "2021/11/20 (Sat) 19:30",
+    "category": "お金についての考え方",
+    "comment_count": 19,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4068.html"
+  },
+  {
+    "id": 4084,
+    "volume_id": "vol-3",
+    "order": 23,
+    "title": "暴落時こそセミリタイアの真価が問われる",
+    "date": "2021/12/06 (Mon) 19:57",
+    "category": "早期セミリタイア",
+    "comment_count": 8,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4084.html"
+  },
+  {
     "id": 4092,
     "volume_id": "vol-3",
-    "order": 12,
+    "order": 24,
     "title": "社員食堂って行く意味ある？",
     "date": "2021/12/13 (Mon) 19:11",
     "category": "お金についての考え方",
@@ -510,9 +1010,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4092.html"
   },
   {
+    "id": 4295,
+    "volume_id": "vol-3",
+    "order": 25,
+    "title": "５，０００万円あると全然お金が減らない",
+    "date": "2022/06/28 (Tue) 19:30",
+    "category": "お金についての考え方",
+    "comment_count": 23,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4295.html"
+  },
+  {
     "id": 4322,
     "volume_id": "vol-3",
-    "order": 13,
+    "order": 26,
     "title": "仕事できる人、投資で失敗しがち",
     "date": "2022/07/24 (Sun) 19:46",
     "category": "投資",
@@ -520,9 +1030,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4322.html"
   },
   {
+    "id": 4530,
+    "volume_id": "vol-3",
+    "order": 27,
+    "title": "新NISAの活用法をちょっと検討",
+    "date": "2023/02/16 (Thu) 19:08",
+    "category": "投資",
+    "comment_count": 16,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4530.html"
+  },
+  {
     "id": 4755,
     "volume_id": "vol-3",
-    "order": 14,
+    "order": 28,
     "title": "非紳士的行為",
     "date": "2023/09/14 (Thu) 19:49",
     "category": "お金についての考え方",
@@ -532,7 +1052,7 @@
   {
     "id": 4800,
     "volume_id": "vol-3",
-    "order": 15,
+    "order": 29,
     "title": "賃貸にまつわるエトセトラ",
     "date": "2023/10/28 (Sat) 19:06",
     "category": "資産管理",
@@ -542,7 +1062,7 @@
   {
     "id": 4913,
     "volume_id": "vol-3",
-    "order": 16,
+    "order": 30,
     "title": "親の資産",
     "date": "2024/02/15 (Thu) 19:29",
     "category": "資産管理",
@@ -550,9 +1070,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4913.html"
   },
   {
+    "id": 5035,
+    "volume_id": "vol-3",
+    "order": 31,
+    "title": "もし大暴落が起こったらセミリタイアはどうなるのか？",
+    "date": "2024/06/13 (Thu) 19:58",
+    "category": "投資",
+    "comment_count": 13,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5035.html"
+  },
+  {
     "id": 5056,
     "volume_id": "vol-3",
-    "order": 17,
+    "order": 32,
     "title": "整合性を取らないとダメですか？",
     "date": "2024/07/04 (Thu) 19:16",
     "category": "お金についての考え方",
@@ -562,7 +1092,7 @@
   {
     "id": 5178,
     "volume_id": "vol-3",
-    "order": 18,
+    "order": 33,
     "title": "安アパートは底辺高校と同じ？",
     "date": "2024/10/28 (Mon) 19:03",
     "category": "お金についての考え方",
@@ -570,9 +1100,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5178.html"
   },
   {
+    "id": 5477,
+    "volume_id": "vol-3",
+    "order": 34,
+    "title": "年間１００万円生活のモデル支出",
+    "date": "2025/08/21 (Thu) 19:08",
+    "category": "節約",
+    "comment_count": 18,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5477.html"
+  },
+  {
     "id": 5561,
     "volume_id": "vol-3",
-    "order": 19,
+    "order": 35,
     "title": "１人暮らしで資産１億円は恥",
     "date": "2025/11/09 (Sun) 19:09",
     "category": "お金についての考え方",
@@ -580,9 +1120,29 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5561.html"
   },
   {
+    "id": 5601,
+    "volume_id": "vol-3",
+    "order": 36,
+    "title": "時短家電はマジで要らん",
+    "date": "2025/12/20 (Sat) 19:14",
+    "category": "節約",
+    "comment_count": 26,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5601.html"
+  },
+  {
+    "id": 5844,
+    "volume_id": "vol-3",
+    "order": 37,
+    "title": "NISA貧乏はなぜ生まれる？",
+    "date": "2026/08/19 (Wed) 19:30",
+    "category": "投資",
+    "comment_count": 6,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5844.html"
+  },
+  {
     "id": 5866,
     "volume_id": "vol-3",
-    "order": 20,
+    "order": 38,
     "title": "バカになれ",
     "date": "2026/09/10 (Thu) 19:37",
     "category": "資産管理",
@@ -590,9 +1150,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5866.html"
   },
   {
-    "id": 2808,
+    "id": 2719,
     "volume_id": "vol-4",
     "order": 1,
+    "title": "派遣会社の説明＆登録会に行ってきた",
+    "date": "2018-07-18T19:32:11+09:00",
+    "category": "副業",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2719.html"
+  },
+  {
+    "id": 2808,
+    "volume_id": "vol-4",
+    "order": 2,
     "title": "Q＆A回答（２０１８年９月２０日～３０日分）",
     "date": "2018/10/04 (Thu) 19:51",
     "category": "Q＆A",
@@ -602,7 +1172,7 @@
   {
     "id": 2796,
     "volume_id": "vol-4",
-    "order": 2,
+    "order": 3,
     "title": "しょーもないことを楽しむ",
     "date": "2018/10/06 (Sat) 19:31",
     "category": "早期セミリタイア",
@@ -612,7 +1182,7 @@
   {
     "id": 2812,
     "volume_id": "vol-4",
-    "order": 3,
+    "order": 4,
     "title": "人のアドバイスが参考にならない理由",
     "date": "2018/10/13 (Sat) 19:16",
     "category": "早期セミリタイア",
@@ -622,7 +1192,7 @@
   {
     "id": 2826,
     "volume_id": "vol-4",
-    "order": 4,
+    "order": 5,
     "title": "いい歳したオッサンが遊んでたら恥ずかしい？",
     "date": "2018/10/20 (Sat) 19:17",
     "category": "早期セミリタイア",
@@ -632,7 +1202,7 @@
   {
     "id": 2830,
     "volume_id": "vol-4",
-    "order": 5,
+    "order": 6,
     "title": "ゴミカス野郎でもまあまあ楽しくやっていけると知ってもらえれば光栄",
     "date": "2018/10/23 (Tue) 20:39",
     "category": "早期セミリタイア",
@@ -640,9 +1210,49 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2830.html"
   },
   {
+    "id": 2874,
+    "volume_id": "vol-4",
+    "order": 7,
+    "title": "ゲームアプリの動作確認バイトをやってきた",
+    "date": "2018/11/28 (Wed) 19:03",
+    "category": "副業",
+    "comment_count": 19,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2874.html"
+  },
+  {
+    "id": 3017,
+    "volume_id": "vol-4",
+    "order": 8,
+    "title": "セミリタイア後に両親との関係が良好な理由",
+    "date": "2019/03/06 (Wed) 19:20",
+    "category": "早期セミリタイア",
+    "comment_count": 9,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3017.html"
+  },
+  {
+    "id": 3013,
+    "volume_id": "vol-4",
+    "order": 9,
+    "title": "セミリタイア１周年 今の感情",
+    "date": "2019/03/12 (Tue) 19:59",
+    "category": "早期セミリタイア",
+    "comment_count": 12,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3013.html"
+  },
+  {
+    "id": 3188,
+    "volume_id": "vol-4",
+    "order": 10,
+    "title": "日雇いバイトの時給めっちゃ適正価格な件",
+    "date": "2019/08/15 (Thu) 19:31",
+    "category": "副業",
+    "comment_count": 17,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3188.html"
+  },
+  {
     "id": 3243,
     "volume_id": "vol-4",
-    "order": 6,
+    "order": 11,
     "title": "セミリタイアの孤独で怠惰な生活は悪影響があるのか？",
     "date": "2019/10/04 (Fri) 19:25",
     "category": "早期セミリタイア",
@@ -652,7 +1262,7 @@
   {
     "id": 3264,
     "volume_id": "vol-4",
-    "order": 7,
+    "order": 12,
     "title": "働いても、働かなくても、ちょっと働いても全部ダメって言われる・・・",
     "date": "2019/10/24 (Thu) 19:30",
     "category": "仕事",
@@ -660,9 +1270,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3264.html"
   },
   {
+    "id": 3310,
+    "volume_id": "vol-4",
+    "order": 13,
+    "title": "超長期（死ぬまで）の移住計画を立ててみた",
+    "date": "2019/12/06 (Fri) 19:37",
+    "category": "早期セミリタイア",
+    "comment_count": 18,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3310.html"
+  },
+  {
     "id": 3383,
     "volume_id": "vol-4",
-    "order": 8,
+    "order": 14,
     "title": "コールセンターレギュラーバイト途中経過⑤（激務が始まる・・・＆LINE交換女子とのその後）",
     "date": "2020/02/12 (Wed) 19:02",
     "category": "副業",
@@ -670,9 +1290,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3383.html"
   },
   {
+    "id": 3537,
+    "volume_id": "vol-4",
+    "order": 15,
+    "title": "セミリタイアの話題が噛み合わない理由",
+    "date": "2020/07/15 (Wed) 19:33",
+    "category": "早期セミリタイア",
+    "comment_count": 4,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3537.html"
+  },
+  {
     "id": 3838,
     "volume_id": "vol-4",
-    "order": 9,
+    "order": 16,
     "title": "【緊急告知】今夜テレビに出ることになりました",
     "date": "2021/04/14 (Wed) 12:03",
     "category": "早期セミリタイア",
@@ -680,9 +1310,29 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3838.html"
   },
   {
+    "id": 3856,
+    "volume_id": "vol-4",
+    "order": 17,
+    "title": "阿寒湖リゾバin２０２１GW体験記（２日目夜～５日目昼）",
+    "date": "2021/05/03 (Mon) 19:06",
+    "category": "副業",
+    "comment_count": 17,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3856.html"
+  },
+  {
+    "id": 3884,
+    "volume_id": "vol-4",
+    "order": 18,
+    "title": "札幌移住３年間終了 ３年毎の移住はベストなのか？",
+    "date": "2021/05/30 (Sun) 19:26",
+    "category": "札幌",
+    "comment_count": 16,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3884.html"
+  },
+  {
     "id": 3927,
     "volume_id": "vol-4",
-    "order": 10,
+    "order": 19,
     "title": "ユニットバスってどうなんやろ？",
     "date": "2021/07/05 (Mon) 19:57",
     "category": "仙台",
@@ -692,7 +1342,7 @@
   {
     "id": 3957,
     "volume_id": "vol-4",
-    "order": 11,
+    "order": 20,
     "title": "気候的に１番住みやすい所ってどこなの？",
     "date": "2021/08/05 (Thu) 19:51",
     "category": "札幌",
@@ -702,7 +1352,7 @@
   {
     "id": 3991,
     "volume_id": "vol-4",
-    "order": 12,
+    "order": 21,
     "title": "北海道を離れる②",
     "date": "2021/09/06 (Mon) 19:42",
     "category": "札幌",
@@ -710,9 +1360,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3991.html"
   },
   {
+    "id": 3993,
+    "volume_id": "vol-4",
+    "order": 22,
+    "title": "仙台生活始めました",
+    "date": "2021/09/07 (Tue) 19:30",
+    "category": "仙台",
+    "comment_count": 17,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3993.html"
+  },
+  {
     "id": 4000,
     "volume_id": "vol-4",
-    "order": 13,
+    "order": 23,
     "title": "仙台の不満",
     "date": "2021/09/16 (Thu) 19:35",
     "category": "仙台",
@@ -722,7 +1382,7 @@
   {
     "id": 4009,
     "volume_id": "vol-4",
-    "order": 14,
+    "order": 24,
     "title": "大阪の家賃が高過ぎ問題",
     "date": "2021/09/24 (Fri) 19:18",
     "category": "早期セミリタイア",
@@ -730,9 +1390,29 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4009.html"
   },
   {
+    "id": 4187,
+    "volume_id": "vol-4",
+    "order": 25,
+    "title": "ハイブリッド幸福",
+    "date": "2022/03/14 (Mon) 19:31",
+    "category": "早期セミリタイア",
+    "comment_count": 20,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4187.html"
+  },
+  {
+    "id": 4188,
+    "volume_id": "vol-4",
+    "order": 26,
+    "title": "バイトで金以外のメリット",
+    "date": "2022/03/15 (Tue) 19:25",
+    "category": "副業",
+    "comment_count": 20,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4188.html"
+  },
+  {
     "id": 4347,
     "volume_id": "vol-4",
-    "order": 15,
+    "order": 27,
     "title": "Q&A（低資産FIREについてはどう思うか？）",
     "date": "2022/08/17 (Wed) 19:59",
     "category": "Q＆A",
@@ -740,9 +1420,39 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4347.html"
   },
   {
+    "id": 4556,
+    "volume_id": "vol-4",
+    "order": 28,
+    "title": "セミリタイア５周年 今の感情",
+    "date": "2023/03/12 (Sun) 19:30",
+    "category": "早期セミリタイア",
+    "comment_count": 7,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4556.html"
+  },
+  {
+    "id": 4600,
+    "volume_id": "vol-4",
+    "order": 29,
+    "title": "積極的セミリタイアが難しい理由",
+    "date": "2023/04/24 (Mon) 19:35",
+    "category": "早期セミリタイア",
+    "comment_count": 9,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4600.html"
+  },
+  {
+    "id": 4723,
+    "volume_id": "vol-4",
+    "order": 30,
+    "title": "明確に東日本＞西日本である点",
+    "date": "2023/08/19 (Sat) 19:07",
+    "category": "仙台",
+    "comment_count": 20,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4723.html"
+  },
+  {
     "id": 4936,
     "volume_id": "vol-4",
-    "order": 16,
+    "order": 31,
     "title": "消極的セミリタイアの代替案はなし",
     "date": "2024/03/08 (Fri) 19:42",
     "category": "早期セミリタイア",
@@ -750,9 +1460,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4936.html"
   },
   {
+    "id": 5112,
+    "volume_id": "vol-4",
+    "order": 32,
+    "title": "大阪生活スタート①",
+    "date": "2024/08/25 (Sun) 19:52",
+    "category": "大阪",
+    "comment_count": 9,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5112.html"
+  },
+  {
     "id": 5136,
     "volume_id": "vol-4",
-    "order": 17,
+    "order": 33,
     "title": "大阪探訪記③",
     "date": "2024/09/17 (Tue) 19:03",
     "category": "大阪",
@@ -760,9 +1480,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5136.html"
   },
   {
+    "id": 5155,
+    "volume_id": "vol-4",
+    "order": 34,
+    "title": "バイトも潮時かもしれない",
+    "date": "2024/10/07 (Mon) 19:45",
+    "category": "副業",
+    "comment_count": 14,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5155.html"
+  },
+  {
     "id": 5260,
     "volume_id": "vol-4",
-    "order": 18,
+    "order": 35,
     "title": "まだ消極的セミリタイアをご理解いただいてないみたいです",
     "date": "2025/01/19 (Sun) 19:53",
     "category": "早期セミリタイア",
@@ -772,7 +1502,7 @@
   {
     "id": 5366,
     "volume_id": "vol-4",
-    "order": 19,
+    "order": 36,
     "title": "大阪に帰ってきました",
     "date": "2025/05/01 (Thu) 10:05",
     "category": "副業",
@@ -780,9 +1510,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5366.html"
   },
   {
+    "id": 5682,
+    "volume_id": "vol-4",
+    "order": 37,
+    "title": "セミリタイア８周年 今の感情",
+    "date": "2026/03/12 (Thu) 19:46",
+    "category": "早期セミリタイア",
+    "comment_count": 9,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5682.html"
+  },
+  {
     "id": 5774,
     "volume_id": "vol-4",
-    "order": 20,
+    "order": 38,
     "title": "神戸移住の物件内覧②",
     "date": "2026/06/12 (Fri) 19:07",
     "category": "神戸",
@@ -792,7 +1532,7 @@
   {
     "id": 5782,
     "volume_id": "vol-4",
-    "order": 21,
+    "order": 39,
     "title": "神戸マンションの審査結果",
     "date": "2026/06/20 (Sat) 19:58",
     "category": "神戸",
@@ -802,7 +1542,7 @@
   {
     "id": 5802,
     "volume_id": "vol-4",
-    "order": 22,
+    "order": 40,
     "title": "セミリタイアなら大阪",
     "date": "2026/07/09 (Thu) 19:06",
     "category": "大阪",
@@ -810,9 +1550,39 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5802.html"
   },
   {
-    "id": 4120,
+    "id": 5830,
+    "volume_id": "vol-4",
+    "order": 41,
+    "title": "神戸生活がスタート",
+    "date": "2026/08/05 (Wed) 19:05",
+    "category": "神戸",
+    "comment_count": 6,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5830.html"
+  },
+  {
+    "id": 5884,
+    "volume_id": "vol-4",
+    "order": 42,
+    "title": "友達がいないとどうなるのか？",
+    "date": "2026/09/28 (Mon) 19:21",
+    "category": "日記",
+    "comment_count": 21,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5884.html"
+  },
+  {
+    "id": 4119,
     "volume_id": "vol-5",
     "order": 1,
+    "title": "『DIE WITH ZERO 人生が豊かになりすぎる究極のルール』 （ビル・パーキンス 著）の読書感想文",
+    "date": "2022/01/06 (Thu) 19:38",
+    "category": "読書感想文",
+    "comment_count": 7,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4119.html"
+  },
+  {
+    "id": 4120,
+    "volume_id": "vol-5",
+    "order": 2,
     "title": "ゼロで死ぬプラン",
     "date": "2022/01/07 (Fri) 19:47",
     "category": "資産管理",
@@ -822,7 +1592,7 @@
   {
     "id": 4132,
     "volume_id": "vol-5",
-    "order": 2,
+    "order": 3,
     "title": "ゼロで死ぬための収支計画",
     "date": "2022/01/20 (Thu) 19:21",
     "category": "資産管理",
@@ -832,7 +1602,7 @@
   {
     "id": 4191,
     "volume_id": "vol-5",
-    "order": 3,
+    "order": 4,
     "title": "Q&A（家計赤字化計画してるのに何でそんなにバイト入れるの？）",
     "date": "2022/03/18 (Fri) 19:18",
     "category": "Q＆A",
@@ -842,7 +1612,7 @@
   {
     "id": 4220,
     "volume_id": "vol-5",
-    "order": 4,
+    "order": 5,
     "title": "バイト環境がいいので、もうちょいセミリタイアを推したい",
     "date": "2022/04/15 (Fri) 19:24",
     "category": "早期セミリタイア",
@@ -850,9 +1620,39 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4220.html"
   },
   {
+    "id": 4278,
+    "volume_id": "vol-5",
+    "order": 6,
+    "title": "人生のどのタイミングで、最もお金を使うのがいいのか？",
+    "date": "2022/06/11 (Sat) 19:49",
+    "category": "お金についての考え方",
+    "comment_count": 12,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4278.html"
+  },
+  {
+    "id": 4314,
+    "volume_id": "vol-5",
+    "order": 7,
+    "title": "セミリタイアで頭がおかしくならないために",
+    "date": "2022/07/16 (Sat) 19:13",
+    "category": "早期セミリタイア",
+    "comment_count": 14,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4314.html"
+  },
+  {
+    "id": 4348,
+    "volume_id": "vol-5",
+    "order": 8,
+    "title": "セミリタイアで増える支出、減る支出",
+    "date": "2022/08/19 (Fri) 19:51",
+    "category": "早期セミリタイア",
+    "comment_count": 8,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4348.html"
+  },
+  {
     "id": 4410,
     "volume_id": "vol-5",
-    "order": 5,
+    "order": 9,
     "title": "国民年金の納付期間延長は朗報",
     "date": "2022/10/19 (Wed) 19:01",
     "category": "資産管理",
@@ -860,9 +1660,29 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4410.html"
   },
   {
+    "id": 4493,
+    "volume_id": "vol-5",
+    "order": 10,
+    "title": "年間支出額が２倍になって感じたこと",
+    "date": "2023/01/08 (Sun) 19:56",
+    "category": "お金についての考え方",
+    "comment_count": 9,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4493.html"
+  },
+  {
+    "id": 4592,
+    "volume_id": "vol-5",
+    "order": 11,
+    "title": "ガチ節約時代の支出を振り返る",
+    "date": "2023/04/15 (Sat) 19:08",
+    "category": "お金についての考え方",
+    "comment_count": 9,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4592.html"
+  },
+  {
     "id": 4714,
     "volume_id": "vol-5",
-    "order": 6,
+    "order": 12,
     "title": "責任の伴わない自由",
     "date": "2023/08/10 (Thu) 19:52",
     "category": "早期セミリタイア",
@@ -872,7 +1692,7 @@
   {
     "id": 4799,
     "volume_id": "vol-5",
-    "order": 7,
+    "order": 13,
     "title": "ゼロで死ぬプラン（増強バージョン）",
     "date": "2023/10/26 (Thu) 19:28",
     "category": "資産管理",
@@ -882,7 +1702,7 @@
   {
     "id": 4895,
     "volume_id": "vol-5",
-    "order": 8,
+    "order": 14,
     "title": "完全リタイアの条件",
     "date": "2024/01/26 (Fri) 19:49",
     "category": "早期セミリタイア",
@@ -890,9 +1710,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4895.html"
   },
   {
+    "id": 4898,
+    "volume_id": "vol-5",
+    "order": 15,
+    "title": "働き続けていたら既に完全リタイアできていた事実",
+    "date": "2024/02/05 (Mon) 19:55",
+    "category": "早期セミリタイア",
+    "comment_count": 9,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4898.html"
+  },
+  {
     "id": 5031,
     "volume_id": "vol-5",
-    "order": 9,
+    "order": 16,
     "title": "完全リタイアはもったいない",
     "date": "2024/06/09 (Sun) 19:34",
     "category": "早期セミリタイア",
@@ -900,9 +1730,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5031.html"
   },
   {
+    "id": 5051,
+    "volume_id": "vol-5",
+    "order": 17,
+    "title": "お金を使わずに後悔することってあるのか？",
+    "date": "2024/06/29 (Sat) 19:33",
+    "category": "お金についての考え方",
+    "comment_count": 15,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5051.html"
+  },
+  {
     "id": 5067,
     "volume_id": "vol-5",
-    "order": 10,
+    "order": 18,
     "title": "ゼロで死ぬプランが劣化",
     "date": "2024/07/16 (Tue) 19:58",
     "category": "資産管理",
@@ -910,9 +1750,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5067.html"
   },
   {
+    "id": 5172,
+    "volume_id": "vol-5",
+    "order": 19,
+    "title": "パーッと使うスキル",
+    "date": "2024/10/24 (Thu) 19:43",
+    "category": "お金についての考え方",
+    "comment_count": 13,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5172.html"
+  },
+  {
     "id": 5222,
     "volume_id": "vol-5",
-    "order": 11,
+    "order": 20,
     "title": "快適性への支出",
     "date": "2024/12/11 (Wed) 19:30",
     "category": "お金についての考え方",
@@ -922,7 +1772,7 @@
   {
     "id": 5371,
     "volume_id": "vol-5",
-    "order": 12,
+    "order": 21,
     "title": "完全リタイアの目標",
     "date": "2025/05/06 (Tue) 19:57",
     "category": "早期セミリタイア",
@@ -930,9 +1780,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5371.html"
   },
   {
+    "id": 5474,
+    "volume_id": "vol-5",
+    "order": 22,
+    "title": "人との交流がゼロになっても大丈夫か？",
+    "date": "2025/08/18 (Mon) 19:25",
+    "category": "早期セミリタイア",
+    "comment_count": 11,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5474.html"
+  },
+  {
     "id": 5510,
     "volume_id": "vol-5",
-    "order": 13,
+    "order": 23,
     "title": "完全リタイア後の資産取り崩しのやり方",
     "date": "2025/09/21 (Sun) 19:22",
     "category": "資産管理",
@@ -940,9 +1800,29 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5510.html"
   },
   {
+    "id": 5556,
+    "volume_id": "vol-5",
+    "order": 24,
+    "title": "セミリタイアの黄金期",
+    "date": "2025/11/04 (Tue) 19:47",
+    "category": "早期セミリタイア",
+    "comment_count": 17,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5556.html"
+  },
+  {
+    "id": 5667,
+    "volume_id": "vol-5",
+    "order": 25,
+    "title": "お金を幸福に変換せねば",
+    "date": "2026/02/26 (Thu) 19:57",
+    "category": "お金についての考え方",
+    "comment_count": 19,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-5667.html"
+  },
+  {
     "id": 5722,
     "volume_id": "vol-5",
-    "order": 14,
+    "order": 26,
     "title": "完全リタイアして収入が激減した場合のメンタル",
     "date": "2026/04/23 (Thu) 19:33",
     "category": "早期セミリタイア",
@@ -952,7 +1832,7 @@
   {
     "id": 5948,
     "volume_id": "vol-5",
-    "order": 15,
+    "order": 27,
     "title": "収支（２０２６年１１月）",
     "date": "2026/12/01 (Tue) 19:34",
     "category": "収支",
@@ -962,7 +1842,7 @@
   {
     "id": 5949,
     "volume_id": "vol-5",
-    "order": 16,
+    "order": 28,
     "title": "資産状況（２０２６年１１月）",
     "date": "2026/12/02 (Wed) 19:22",
     "category": "資産状況",
@@ -972,7 +1852,7 @@
   {
     "id": 5943,
     "volume_id": "vol-5",
-    "order": 17,
+    "order": 29,
     "title": "完全リタイア後に達成ラインを下回ったらどうするのか？",
     "date": "2026/12/05 (Sat) 19:42",
     "category": "早期セミリタイア",
@@ -990,9 +1870,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-391.html"
   },
   {
-    "id": 1285,
+    "id": 845,
     "volume_id": "vol-6",
     "order": 2,
+    "title": "資産状況（２０１３年１２月）",
+    "date": "2013-12-27T21:38:14+09:00",
+    "category": "資産状況",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-845.html"
+  },
+  {
+    "id": 1285,
+    "volume_id": "vol-6",
+    "order": 3,
     "title": "資産状況（２０１４年１２月）",
     "date": "2014-12-27T18:37:53+09:00",
     "category": "資産状況",
@@ -1000,9 +1890,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1285.html"
   },
   {
+    "id": 1695,
+    "volume_id": "vol-6",
+    "order": 4,
+    "title": "資産状況（２０１５年１２月）",
+    "date": "2015-12-30T19:07:00+09:00",
+    "category": "資産状況",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-1695.html"
+  },
+  {
     "id": 2100,
     "volume_id": "vol-6",
-    "order": 3,
+    "order": 5,
     "title": "資産状況（２０１６年１２月）",
     "date": "2016-12-29T11:53:52+09:00",
     "category": "資産状況",
@@ -1012,7 +1912,7 @@
   {
     "id": 2501,
     "volume_id": "vol-6",
-    "order": 4,
+    "order": 6,
     "title": "資産状況（２０１７年１２月）",
     "date": "2017-12-29T19:46:29+09:00",
     "category": "資産状況",
@@ -1020,9 +1920,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2501.html"
   },
   {
+    "id": 2918,
+    "volume_id": "vol-6",
+    "order": 7,
+    "title": "資産状況（２０１８年１２月）",
+    "date": "2018/12/31 (Mon) 11:00",
+    "category": "資産状況",
+    "comment_count": 12,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-2918.html"
+  },
+  {
     "id": 3338,
     "volume_id": "vol-6",
-    "order": 5,
+    "order": 8,
     "title": "資産状況（２０１９年１２月）",
     "date": "2019/12/31 (Tue) 20:34",
     "category": "資産状況",
@@ -1030,9 +1940,29 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3338.html"
   },
   {
+    "id": 3727,
+    "volume_id": "vol-6",
+    "order": 9,
+    "title": "資産状況（２０２０年１２月）",
+    "date": "2021/01/01 (Fri) 19:32",
+    "category": "資産状況",
+    "comment_count": 0,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-3727.html"
+  },
+  {
+    "id": 4114,
+    "volume_id": "vol-6",
+    "order": 10,
+    "title": "資産状況（２０２１年１２月）",
+    "date": "2022/01/01 (Sat) 19:57",
+    "category": "資産状況",
+    "comment_count": 8,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4114.html"
+  },
+  {
     "id": 4485,
     "volume_id": "vol-6",
-    "order": 6,
+    "order": 11,
     "title": "資産状況（２０２２年１２月）",
     "date": "2023/01/01 (Sun) 19:13",
     "category": "資産状況",
@@ -1040,9 +1970,19 @@
     "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4485.html"
   },
   {
+    "id": 4868,
+    "volume_id": "vol-6",
+    "order": 12,
+    "title": "資産状況（２０２３年１２月）",
+    "date": "2024/01/01 (Mon) 19:07",
+    "category": "資産状況",
+    "comment_count": 3,
+    "url": "https://kimyonggyu.blog.fc2.com/blog-entry-4868.html"
+  },
+  {
     "id": 5241,
     "volume_id": "vol-6",
-    "order": 7,
+    "order": 13,
     "title": "資産状況（２０２４年１２月）",
     "date": "2025/01/01 (Wed) 19:46",
     "category": "資産状況",
@@ -1052,7 +1992,7 @@
   {
     "id": 5615,
     "volume_id": "vol-6",
-    "order": 8,
+    "order": 14,
     "title": "資産状況（２０２５年１２月）",
     "date": "2026/01/01 (Thu) 19:10",
     "category": "資産状況",

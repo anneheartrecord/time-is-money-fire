@@ -6,43 +6,678 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Second Half: Die With Zero &amp; The Courage to Spend</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">Contents</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">Home &amp; Prologue</a><a href="./archive.html">Full 5,383-Post Index</a><a href="./index.html#pdf">Download PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">Search the book</label>
-      <input type="search" id="search-input" placeholder="Search curated chapters &amp; text…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="Search the book" title="Search the book">⌘K</button>
+      <a href="../pdf/time-is-money-en.pdf" title="PDF Edition">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star" title="★ Star">★ Star</a>
+      <nav class="languages" aria-label="Language"><a href="../zh/vol-5.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中</a><a href="../ja/vol-5.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="./vol-5.html" lang="en" hreflang="en" data-lang="en" aria-current="page">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="Language"><a href="../zh/vol-5.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">简体中文</a><a href="../ja/vol-5.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="./vol-5.html" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>Book Contents</summary><nav aria-label="Book Contents"><ul><li><a href="./vol-0.html">Prologue · Introduction &amp; 15-Year Wealth Panorama</a></li><li><a href="./vol-1.html">Volume I · Awakening &amp; Asceticism: Salaried Capital Accumulation</a></li><li><a href="./vol-2.html">Volume II · The Tipping Point: Walking Away at Age 33</a></li><li><a href="./vol-3.html">Volume III · Money Philosophy &amp; The Compounding Engine</a></li><li><a href="./vol-4.html">Volume IV · Life After Leaving: Light Gigs, Low Desires &amp; Multi-City Living</a></li><li><a href="./vol-5.html" aria-current="page">Volume V · The Second Half: Die With Zero &amp; The Courage to Spend</a></li><li><a href="./vol-6.html">Appendix · 15-Year Primary Financial Ledger Archive</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">Book Contents</p><nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html" aria-current="page">Volume V</a><ul class="spine-parts"><li><a href="#part-5-1">Chapter 1 · The Die With Zero Blueprint: Age-75 Pension &amp; Intentional Deficits</a></li><li><a href="#part-5-2">Chapter 2 · Toward Full Retirement: Buying Comfort &amp; Threshold Calculations</a></li><li><a href="#part-5-3">Chapter 3 · Late 2026 Reality: 85.67M Yen &amp; Welcoming Market Dips</a></li></ul></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">Volume V · 2022–2026</p>
   <h1>The Second Half: Die With Zero &amp; The Courage to Spend</h1>
 </header>
-<div class="prose volume-intro"><p>When assets keep compounding past 80M JPY, the fear flips from running out of money to dying with tens of millions unspent. Covers his 75-year-old deferred pension plan, intentional annual deficits, and welcoming a 2.22M JPY dip in November 2026.</p></div>
+<div class="lead prose"><p>When assets keep compounding past 80M JPY, the fear flips from running out of money to dying with tens of millions unspent. Covers his 75-year-old deferred pension plan, intentional annual deficits, and welcoming a 2.22M JPY dip in November 2026.</p></div>
+<nav class="volume-outline" aria-label="Chapters &amp; Sections"><div><a href="#part-5-1">Chapter 1 · The Die With Zero Blueprint: Age-75 Pension &amp; Intentional Deficits</a><ul><li><a href="#entry-4119" title="My Thoughts on Bill Perkins’s Die With Zero: Getting All You Can from Your Money and Your Life">§ 5.1</a></li><li><a href="#entry-4120" title="My Plan to Die With Zero">§ 5.2</a></li><li><a href="#entry-4132" title="My Spending Plan to Die With Zero">§ 5.3</a></li><li><a href="#entry-4191" title="Q&amp;A: Why Take So Many Gigs When You&#x27;re Planning to Run a Household Deficit?">§ 5.4</a></li><li><a href="#entry-4220" title="Part-time work has gotten better, so I&#x27;m a little more in favor of semi-retirement">§ 5.5</a></li><li><a href="#entry-4278" title="When in Life Is It Best to Spend the Most Money?">§ 5.6</a></li><li><a href="#entry-4348" title="Which Expenses Rise or Fall in Semi-Retirement?">§ 5.7</a></li><li><a href="#entry-4410" title="A Longer National Pension Contribution Period Is Good News">§ 5.8</a></li><li><a href="#entry-4493" title="How I Felt After My Annual Spending Doubled">§ 5.9</a></li><li><a href="#entry-4592" title="Looking Back at What I Spent When I Was Saving Hard">§ 5.10</a></li><li><a href="#entry-4799" title="My Die With Zero Plan, Upgraded">§ 5.11</a></li><li><a href="#entry-5067" title="My Die With Zero Plan Took a Hit">§ 5.12</a></li></ul></div><div><a href="#part-5-2">Chapter 2 · Toward Full Retirement: Buying Comfort &amp; Threshold Calculations</a><ul><li><a href="#entry-4314" title="How to Keep From Losing the Plot in Semi-Retirement">§ 5.13</a></li><li><a href="#entry-4714" title="Freedom Without Responsibility">§ 5.14</a></li><li><a href="#entry-4895" title="My Condition for Full Retirement">§ 5.15</a></li><li><a href="#entry-4898" title="If I&#x27;d Kept Working, I Could Already Be Fully Retired">§ 5.16</a></li><li><a href="#entry-5031" title="Full Retirement Seems Like a Waste">§ 5.17</a></li><li><a href="#entry-5051" title="Do I Ever Regret Not Spending Money?">§ 5.18</a></li><li><a href="#entry-5172" title="The Skill of Splurging">§ 5.19</a></li><li><a href="#entry-5222" title="Spending Money on Comfort">§ 5.20</a></li><li><a href="#entry-5371" title="My Full Retirement Target">§ 5.21</a></li><li><a href="#entry-5474" title="Will I Be All Right If I Have Zero Contact With Other People?">§ 5.22</a></li><li><a href="#entry-5510" title="How I&#x27;ll Draw Down My Assets in Full Retirement">§ 5.23</a></li><li><a href="#entry-5556" title="The Golden Years of Semi-Retirement">§ 5.24</a></li><li><a href="#entry-5722" title="How will I feel when my income drops in full retirement?">§ 5.25</a></li></ul></div><div><a href="#part-5-3">Chapter 3 · Late 2026 Reality: 85.67M Yen &amp; Welcoming Market Dips</a><ul><li><a href="#entry-5667" title="I Need to Turn Money into Happiness">§ 5.26</a></li><li><a href="#entry-5948" title="Income &amp; Expenses: November 2026">§ 5.27</a></li><li><a href="#entry-5949" title="Asset Report: November 2026">§ 5.28</a></li><li><a href="#entry-5943" title="What If My Assets Fall Below the Target After Full Retirement?">§ 5.29</a></li></ul></div></nav>
 
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">Chapters</h2><ol class="chapter-list"><li><h3><a href="./entry-4120.html">My Plan to Die With Zero</a></h3><p class="metadata"><span>Published <time datetime="2022-01-07">2022-01-07</time></span> · <span>Category Asset Management</span> · <span>Comments 13</span></p><p>I&#x27;d like to delay claiming my pension until age 75, spend my assets by then, and live on the pension from that point on. The numbers work on paper, but the rules, taxes, and my health decades from now are all up in the air.</p></li><li><h3><a href="./entry-4132.html">My Spending Plan to Die With Zero</a></h3><p class="metadata"><span>Published <time datetime="2022-01-20">2022-01-20</time></span> · <span>Category Asset Management</span> · <span>Comments 13</span></p><p>I plan to draw down my risk-free cash buffer through age 50, sell risk assets to live on from 51 to 74, and start collecting a pension of just under 2 million yen a year at 75.</p></li><li><h3><a href="./entry-4191.html">Q&amp;A: Why Take So Many Gigs When You&#x27;re Planning to Run a Household Deficit?</a></h3><p class="metadata"><span>Published <time datetime="2022-03-18">2022-03-18</time></span> · <span>Category Reader Q&amp;A</span> · <span>Comments 29</span></p><p>I want to keep my income steady and run a deficit by spending more. Full retirement would improve my life by about five points, and the spending increases I&#x27;ve already made have improved it by more than that.</p></li><li><h3><a href="./entry-4220.html">Part-time work has gotten better, so I&#x27;m a little more in favor of semi-retirement</a></h3><p class="metadata"><span>Published <time datetime="2022-04-15">2022-04-15</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 12</span></p><p>Part-time jobs pay more than they did when I was in college, and after a spell of full-time work, I&#x27;ve found them easier than I expected. That makes me a little more inclined to recommend semi-retirement over full retirement.</p></li><li><h3><a href="./entry-4410.html">A Longer National Pension Contribution Period Is Good News</a></h3><p class="metadata"><span>Published <time datetime="2022-10-19">2022-10-19</time></span> · <span>Category Asset Management</span> · <span>Comments 16</span></p><p>Japan is considering extending the National Pension contribution period from 40 to 45 years. For someone like me who expects to be out of work from age 60 onward, that adds the option of paying in longer for a higher lifetime benefit.</p></li><li><h3><a href="./entry-4714.html">Freedom Without Responsibility</a></h3><p class="metadata"><span>Published <time datetime="2023-08-10">2023-08-10</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 27</span></p><p>In high school I was taught that freedom comes with responsibility. In semi-retirement I’ve found I can live quite freely and have very little responsibility to go with it.</p></li><li><h3><a href="./entry-4799.html">My Die With Zero Plan, Upgraded</a></h3><p class="metadata"><span>Published <time datetime="2023-10-26">2023-10-26</time></span> · <span>Category Asset Management</span> · <span>Comments 13</span></p><p>If the National Pension contribution period is extended by five years, I calculate that deferring my pension to age 75 will bring in about 2.17 million yen a year. That gives me a little more confidence about spending down my assets by 75.</p></li><li><h3><a href="./entry-4895.html">My Condition for Full Retirement</a></h3><p class="metadata"><span>Published <time datetime="2024-01-26">2024-01-26</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 13</span></p><p>My threshold for full retirement is 2.4 million yen for each year until I turn 75. At 38, that means I’d need 88.8 million yen, and I’m still well short of it.</p></li><li><h3><a href="./entry-5031.html">Full Retirement Seems Like a Waste</a></h3><p class="metadata"><span>Published <time datetime="2024-06-09">2024-06-09</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 14</span></p><p>I picked up another one-day event gig, made 8,800 yen for eight hours, and got a meal out of it. I want to keep semi-retiring for now and leave room for good gigs like this even once I turn 50.</p></li><li><h3><a href="./entry-5067.html">My Die With Zero Plan Took a Hit</a></h3><p class="metadata"><span>Published <time datetime="2024-07-16">2024-07-16</time></span> · <span>Category Asset Management</span> · <span>Comments 12</span></p><p>The proposal to extend National Pension contributions by five years was shelved. I was counting on 2.17 million yen a year from age 75, so I&#x27;m back to my original plan of 1.99 million yen a year.</p></li><li><h3><a href="./entry-5222.html">Spending Money on Comfort</a></h3><p class="metadata"><span>Published <time datetime="2024-12-11">2024-12-11</time></span> · <span>Category Money Philosophy</span> · <span>Comments 14</span></p><p>Over dinner, some friends suggested I get a front-loading washer-dryer and take the Shinkansen. Years of saving have made those upgrades a hard sell for me, but at this rate I might struggle to spend more than I earn.</p></li><li><h3><a href="./entry-5371.html">My Full Retirement Target</a></h3><p class="metadata"><span>Published <time datetime="2025-05-06">2025-05-06</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 14</span></p><p>If I maintain my current assets of 68.94 million yen, I can fully retire at 47. I&#x27;m also looking at 43, when I plan to move to Hiroshima, as a possible time to stop working.</p></li><li><h3><a href="./entry-5510.html">How I&#x27;ll Draw Down My Assets in Full Retirement</a></h3><p class="metadata"><span>Published <time datetime="2025-09-21">2025-09-21</time></span> · <span>Category Asset Management</span> · <span>Comments 11</span></p><p>Once I move to Hiroshima and fully retire, I&#x27;ll start by spending down my roughly 16 million yen risk-free cash buffer. When I have to sell funds, I&#x27;ll sell enough to cover the budget shortfall without trying to time the market.</p></li><li><h3><a href="./entry-5722.html">How will I feel when my income drops in full retirement?</a></h3><p class="metadata"><span>Published <time datetime="2026-04-23">2026-04-23</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 12</span></p><p>I plan to fully retire when I relocate to Hiroshima in a little over 2 years, giving up 600,000 to 1 million yen a year in earnings. My experience with semi-retirement makes me confident that budgeting for the drop in advance will help keep both my mood and spending steady.</p></li><li><h3><a href="./entry-5948.html">Income and Spending for November 2026</a></h3><p class="metadata"><span>Published <time datetime="2026-12-01">2026-12-01</time></span> · <span>Category Monthly Budget</span> · <span>Comments 7</span></p><p>I earned 224,000 yen and spent 231,000 yen in November, for a monthly deficit of 7,000 yen. That leaves a year-to-date surplus of 51,000 yen, which I intend to spend in the one month left.</p></li><li><h3><a href="./entry-5949.html">Asset Update: November 2026</a></h3><p class="metadata"><span>Published <time datetime="2026-12-02">2026-12-02</time></span> · <span>Category Asset Updates</span> · <span>Comments 9</span></p><p>My total assets fell by 2.22 million yen in November to 85.67 million yen. As far as my semi-retirement goes, I take that as good news.</p></li><li><h3><a href="./entry-5943.html">What If My Assets Fall Below the Target After Full Retirement?</a></h3><p class="metadata"><span>Published <time datetime="2026-12-05">2026-12-05</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 7</span></p><p>Even if my assets fall below my threshold after I fully retire, I plan to keep spending at the same pace and stay retired. I&#x27;ll budget for a deficit of about 2.4 million yen a year.</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>On This Page</summary><nav aria-label="On This Page"><ul><li><a href="#chapters">Chapters</a></li></ul></nav></details></aside>
+<section class="thematic-part" id="part-5-1"><h2>Chapter 1 · The Die With Zero Blueprint: Age-75 Pension &amp; Intentional Deficits</h2><div class="part-bridge prose"><p>Starting in 2022, his central challenge flipped from saving money to spending down principal before age 75 alongside an +84% deferred National Pension.</p></div>
+<article class="book-section" id="entry-4119">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.1</span> · <time datetime="2022-01-06">2022-01-06</time> · Book Notes</p>
+    <h3>My Thoughts on Bill Perkins’s Die With Zero: Getting All You Can from Your Money and Your Life</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4119.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I used the New Year holiday to read this book.</p>
+<div class="table-scroll "><table><thead><tr><th scope="col"></th><th scope="col"><a href="https://rpx.a8.net/svt/ejp?a8mat=25L9VP+C4ER76+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00q0724.2bo11c45.g00q0724.2bo12179%2Fa13032385508_25L9VP_C4ER76_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbook%252F16433838%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Fbook%252Fi%252F20109362%252F">Die With Zero: Getting All You Can from Your Money and Your Life, by Bill Perkins</a></th></tr></thead><tbody></tbody></table></div>
+<p>I&#x27;d been curious about it for a while, but it didn&#x27;t look like I could borrow it from the library anytime soon, so I just bought it at a bookstore. Now that I&#x27;ve decided to <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4089.html">drop my rule about sticking to free or subscription entertainment</a>, I&#x27;m going to buy the books I want to read without hesitating.</p>
+<p>The book&#x27;s message is that <strong>“the most important thing in life is to make memories.”</strong></p>
+<p>To make plenty of memories, the idea is to <strong>Die With Zero</strong>. The book says to <strong>“put your assets to good use while you&#x27;re alive, using them up to make your life as fulfilling as possible.”</strong></p>
+<p>There&#x27;s a lot in there about ideas and practical ways to die with zero. The phrase I most wanted to jot down was <strong>“the memory dividend.”</strong></p>
+<blockquote><p>Experiences pay us a dividend that never runs out. Think back to a vacation you really enjoyed. You&#x27;ve probably told your friends about it, revisited it on your own, reminisced with the people who went with you, or given advice to someone planning a similar trip. These experiences that grow out of the original one are what you might call memory dividends.</p></blockquote>
+<p>A memory dividend is the enjoyment you get from an experience later on, on top of what you felt at the time.</p>
+<p>I really related to the travel example in the book because something similar happened to me the other day.</p>
+<p>When I lived in Sapporo, I wanted to try as much of the local food as I could, so I went to a lot of places, especially toward the end of my time there. The other day I was watching Bananaman&#x27;s Sekkaku Gourmet, and they did a segment in Sapporo that featured Shirakaba Sanso, a ramen shop I&#x27;d been to. Himura even went to the same flagship location in Makomanai that I&#x27;d visited. “Oh, right, they let you eat as many boiled eggs as you like here.” “Ah, I was sitting a little farther over that way.” All those details came back to me, and I got excited all over again.</p>
+<p>That&#x27;s the memory dividend right there. I got a delicious bowl of ramen out of going to Shirakaba Sanso, and later on the experience paid me back with another little burst of joy.</p>
+<p>As my first step toward dying with zero, my top priority this year is to spend more than I bring in. I&#x27;ve moaned about this plenty of times, but the moment I let my guard down I go right back to thinking about how to finish in the black.</p>
+<p>Keep that up and I&#x27;ll limit the experiences I can have. I need to trust in the memory dividend and get on with spending.</p></div>
+</article>
+<article class="book-section" id="entry-4120">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.2</span> · <time datetime="2022-01-07">2022-01-07</time> · Asset Management</p>
+    <h3>My Plan to Die With Zero</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I wrote in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4119.html">my review of Bill Perkins&#x27;s <em>Die With Zero: Getting All You Can from Your Money and Your Life</em></a>, the idea of dying with zero struck a chord with me.</p>
+<p>The trouble is that you don&#x27;t know when you&#x27;re going to die. That makes it a very hard problem.</p>
+<p>If I keep paying into the National Pension as I do now, <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2903.html">my previous estimate</a> puts my pension from age 65 at about 90,000 yen a month, or 1.08 million yen a year. I figure I should budget about 2 million yen a year, which leaves a shortfall of roughly 900,000 yen a year. I&#x27;d need to have that money set aside.</p>
+<p>So what age should I save enough to reach? I can&#x27;t make a plan that says I&#x27;ll provide for myself up to the average life expectancy and shrug about what comes after. I&#x27;d like to have enough to get to 100. That&#x27;s 35 years at a shortfall of 900,000 yen a year, or 900,000 yen × 35 years = 31.5 million yen. But nine times out of ten I won&#x27;t make it to 100, so odds are I&#x27;ll die with tens of millions of yen left.</p>
+<p>The book acknowledges that dying with exactly zero is impossible, but puts it this way:</p>
+<blockquote><p>The goal of dying with zero can itself point you in the right direction. You can change the life you&#x27;ve been living, where you work, save, and try to grow your assets as much as you can without really thinking about it, and instead live the best life you can. Having a goal of dying with zero gets you thinking about how to make your life more fulfilling. That&#x27;s why there&#x27;s real value in aiming to die with zero.</p></blockquote>
+<p>So I put together a plan of my own to die with zero.</p>
+<p>Here&#x27;s what I have in mind:</p>
+<ul><li><strong>① Defer claiming my pension until age 75.</strong></li><li><strong>② Spend all my assets by age 75.</strong></li><li><strong>③ From age 75 onward, keep my spending in line with my pension income.</strong></li></ul>
+<p>The pension pays out for life, right up until you die. If I can make the payments and my spending balance, I won&#x27;t need to hold on to savings.</p>
+<p>As things stand, the pension alone won&#x27;t cover my expenses, but deferred pension claiming lets me increase it.</p>
+<p>For each month you wait past the normal claiming age of 65, the pension payment goes up by 0.7%. The current limit is age 70, but it&#x27;s been decided that this will be extended to 75. If I wait until 75, the increase is 0.7% × 120 months = 84%.</p>
+<p>In my case, that&#x27;s 1.08 million yen × 1.84 = 1.9872 million yen, which should cover my living expenses.</p>
+<p>Even when I make an effort to spend now, I only get through about 2 million yen a year. At 75 I won&#x27;t be paying pension contributions, I doubt I&#x27;ll still be moving cities, and I should be spending less on entertainment and the like. Even allowing for medical bills and for it getting harder to save money in various ways, 2 million yen a year should do it.</p>
+<p>In that case, I can spend all the assets I have by the time I turn 75.</p>
+<p>I&#x27;d have to get through ages 65 to 75 without a pension even though I&#x27;d normally be collecting one. But even if I spend 2 million yen a year for those ten years, that&#x27;s 2 million yen × 10 years = 20 million yen. I&#x27;ll be fine if I have 20 million yen at age 65. That&#x27;s a lot less than the 31.5 million yen I&#x27;d need at 65 in my original calculation, where I covered the pension shortfall myself and assumed I&#x27;d live to 100.</p>
+<p>It&#x27;s an imperfect plan with a few problems.</p>
+<p>First, I don&#x27;t know what will happen to the pension system. A pension of 1.08 million yen a year is tax-exempt, but if I get nearly 2 million yen, I&#x27;ll be taxed. Insurance premiums will be higher too. I also don&#x27;t know how healthy I&#x27;ll be or what kind of support I&#x27;ll have around me.</p>
+<p>I think I&#x27;m headed in a decent direction, but we&#x27;re talking about 30 or 40 years from now, so there&#x27;s no way to forecast it precisely. Still, if there&#x27;s value in aiming for it, I&#x27;d like to go after dying with zero as hard as I can.</p></div>
+</article>
+<article class="book-section" id="entry-4132">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.3</span> · <time datetime="2022-01-20">2022-01-20</time> · Asset Management</p>
+    <h3>My Spending Plan to Die With Zero</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4132.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Over New Year&#x27;s, I read Bill Perkins&#x27;s Die With Zero: Getting All You Can from Your Money and Your Life. It made a big impression on me. To die with zero, I made a plan: <strong>defer claiming my pension, spend my assets by age 75, and then live on a pension of just under 2 million yen a year.</strong></p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4119.html">My thoughts on Bill Perkins&#x27;s Die With Zero: Getting All You Can from Your Money and Your Life</a></p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">My plan to die with zero</a></p>
+<p>I&#x27;ve now worked out my income and spending in a little more detail.</p>
+<p>I&#x27;ve split the rest of my life into three stages: <strong>① semi-retirement through age 50, ② full retirement from 51 to 74, and ③ living on my pension from 75 onward.</strong></p>
+<p>Here&#x27;s the plan for each stage.</p>
+<p class="subhead"><strong>① Semi-retirement through age 50</strong></p>
+<p>I&#x27;ll keep working part-time as I do now while drawing down my risk-free cash buffer of about 14 million yen.</p>
+<p>I&#x27;m 36, so I have about 14 years until I turn 50. Divide 14 million yen by 14 years and that&#x27;s 1 million yen to draw down each year.</p>
+<p>That doesn&#x27;t mean I&#x27;ll run the same 1 million yen deficit every year.</p>
+<p>I expect my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4098.html">income to fall sharply three years from now</a>, so the baseline is 1 million yen in income minus 2 million yen in expenses, for a deficit of 1 million yen.</p>
+<p>But for these next three years I&#x27;ll still have income from tax return work, so I won&#x27;t run a deficit of 1 million yen. When I&#x27;m living in Osaka and Tokyo, on the other hand, given the going rents and how comfortably I&#x27;d like to live, I want to let the deficit go to 1 million yen or more.</p>
+<p>I&#x27;ll adjust the size of the deficit each year as circumstances warrant and draw down the 14 million yen over 14 years.</p>
+<p class="subhead"><strong>② Full retirement from age 51 to 74</strong></p>
+<p>I&#x27;ll stop working part-time, defer claiming my pension from age 65 to 75, and live by selling risk assets along the way.</p>
+<p>I currently have about 42 million yen in risk assets, or roughly 38.5 million yen after tax on the gains if I sell. How much will that be in 15 years, when I&#x27;m 51?</p>
+<p>If it stays where it is, 38.5 million yen divided by 24 years is about 1.6 million yen. That&#x27;s an annual drawdown of 1.6 million yen.</p>
+<p>But if the assets return 1% a year, I&#x27;ll have 44.7 million yen, or 1.86 million yen a year. At 3%, it&#x27;ll be 59.98 million yen, or 2.5 million yen a year.</p>
+<p>Honestly, doing the calculations now is pointless. I&#x27;ll see what things look like then. How should I draw the money down? How much will I need to live on? Will I have other income? Can I stop part-time work entirely? I&#x27;ll weigh those things and find a balance as I go.</p>
+<p><strong>③ Living on my pension from age 75 onward</strong></p>
+<p>I&#x27;ll stick to the previous plan. If I defer claiming my pension until 75, the benefit will be just under 2 million yen a year. Basically, I&#x27;ll live on the pension alone and keep my income and expenses in balance. If the pension rules get significantly worse, I figure I&#x27;ll just have to set some money aside during stage ②.</p>
+<p>That&#x27;s my lifetime income and spending plan in stages ① through ③.</p>
+<p>From stage ② onward, there are lots of unknowns and the figures are very rough, but I think the framework is in place.</p>
+<p>For now, it&#x27;s simple. Until I&#x27;m 50, I just need to draw down my assets at a pace of 1 million yen a year. My energy and stamina probably won&#x27;t decline too fast during that stretch. I want to put the money to good use and make more memories.</p></div>
+</article>
+<article class="book-section" id="entry-4191">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.4</span> · <time datetime="2022-03-18">2022-03-18</time> · Reader Q&amp;A</p>
+    <h3>Q&amp;A: Why Take So Many Gigs When You&#x27;re Planning to Run a Household Deficit?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4191.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Former Index Investor sent me this question.</p>
+<blockquote><p>Why take so many part-time gigs when you&#x27;re planning to run a household deficit? If you&#x27;re aiming to be down around 1 million yen a year, wouldn&#x27;t it be easy to get there by doing fewer gigs and earning less? It feels like what you say and what you do contradict each other.</p></blockquote>
+<p>I&#x27;ve heard the same thing over 100 times. I answer it from time to time, and ... people still ask. It&#x27;s gotten annoying enough that I figured I&#x27;d write a post about it once and for all.</p>
+<p>Maybe I left some things unsaid and didn&#x27;t explain it well enough. My plan is to keep my income steady and run a deficit by spending more.</p>
+<p>That&#x27;s been consistent since I <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3592.html">first announced the plan to run a deficit</a>.</p>
+<p>I&#x27;ll go over some of the same ground, including what I&#x27;ve experienced since then.</p>
+<p>After leaving my civil service job, I spent a few months in full retirement. Now I&#x27;m semi-retired. For about the past three years, I&#x27;ve settled into doing around 80 days of part-time work a year, or 1.5 days a week, for roughly 600,000 yen.</p>
+<p>Full retirement is definitely better than semi-retirement, but there&#x27;s not much between them. If full retirement is 100 points and working full-time is zero, semi-retirement feels like about 95. That&#x27;s a difference of five points.</p>
+<p>Meanwhile, I see potential in spending more. I started the deficit plan a year and a half ago and have gradually increased my spending. That&#x27;s definitely improved my life by more than five points. I&#x27;m still increasing my spending, and I haven&#x27;t seen where the gains top out yet.</p>
+<p>Giving up work altogether would get me five points. I&#x27;d like to get to a deficit by spending more and seeing what bigger gains are still out there.</p>
+<p>I&#x27;ll keep taking gigs to maintain my income and maybe even raise it if I can. I&#x27;ll stay on this course at least until I can see how much more satisfaction I can get from spending more.</p>
+<p>Still, I need to take it seriously when I hear “You&#x27;d be better off without the gigs” this many times. Some of it may be a vocal minority. I think it probably looks like I&#x27;m not making good use of the money I earn from gigs. The fact is, I still have enough of a surplus to do without the gigs, and I can&#x27;t honestly say I enjoy every day.</p>
+<p>I&#x27;ll give more serious thought to how I spend my money.</p></div>
+</article>
+<article class="book-section" id="entry-4220">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.5</span> · <time datetime="2022-04-15">2022-04-15</time> · Semi-Retirement</p>
+    <h3>Part-time work has gotten better, so I&#x27;m a little more in favor of semi-retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4220.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Do you stick it out at a full-time job and aim for full retirement? Or do you accept that you&#x27;ll work part-time after quitting and semi-retire sooner?</p>
+<p>I wrote in an earlier post that it depends on what kind of work-hater you are.</p>
+<p>If you hate everything about work, you&#x27;ll be stressed either way. Full retirement makes sense because you&#x27;ll work fewer hours overall. If you only hate parts of work, you can cut your stress dramatically by having more control over the job, even if you work more hours in total. That makes you a better fit for semi-retirement.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2866.html">Full retirement or semi-retirement: which should you choose?</a></p>
+<p>I still think the same way. But I think people slightly underestimate how good the conditions for part-time work are now. That can throw off the conclusion.</p>
+<p>So I want to talk about what&#x27;s good about part-time work these days and put in a little more of a plug for semi-retirement.</p>
+<p>Many people probably think of part-time jobs as they remember them from their student days. I&#x27;d like to point out how the conditions have improved since then.</p>
+<p>First, the numbers.</p>
+<p>People have said for years that wages aren&#x27;t going up, but the minimum wage, which affects hourly pay for part-time work, has risen quickly. When I entered university in 2004, the national average was 665 yen. In 2021 it was 930 yen, or 1.4 times what it was back then.</p>
+<p>I lived in Kanagawa in college, where the minimum wage was high. Even there, jobs paying over 1,000 yen an hour were rare. You&#x27;d have to take a late-night shift or find work at a pub around Yokohama Station. Convenience stores paid somewhere in the 700s. Now, even in Sapporo or Sendai, my reaction is, “I&#x27;m not doing it for under 1,000 yen.” Having more flexibility with my time has widened my options, but it&#x27;s fair to say conditions for part-time workers have improved a lot.</p>
+<p>The other reason is entirely subjective. Once you&#x27;ve worked as a regular full-time employee, going back to part-time work feels dead easy.</p>
+<p>It&#x27;s like looking at a word problem involving simultaneous equations that you found difficult in eighth grade and realizing in high school that it&#x27;s ridiculously easy. Even if I was hopeless at my job, having had some rough experience in the working world counts for a lot.</p>
+<p>Besides, when you&#x27;re a student, you have classes, so a part-time job can make your schedule pretty tight. If you&#x27;ve got nothing else you have to do, working 1 or 2 days a week still leaves plenty of time for whatever you want to do.</p>
+<p>In my case, the part-time jobs I did after semi-retiring turned out better than I&#x27;d imagined. With that in mind, I&#x27;m a little more inclined to back semi-retirement in the full-retirement-versus-semi-retirement debate.</p></div>
+</article>
+<article class="book-section" id="entry-4278">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.6</span> · <time datetime="2022-06-11">2022-06-11</time> · Money Philosophy</p>
+    <h3>When in Life Is It Best to Spend the Most Money?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4278.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>When in life is it best to spend the most money?</p>
+<p>Some people say you should spend plenty while you are young, try all sorts of things, and take the mistakes along with the experiences. Others put a lot of stock in saving for old age because they do not want a miserable end to their lives.</p>
+<p>I think the best time to spend generously is in middle age, in your forties and fifties.</p>
+<p>That is when money can make the biggest difference.</p>
+<p>When you are a student, in your twenties, or in your early thirties, you can spend next to nothing and still come across just fine. I remember one kid whose wealthy family went to Hawaii every year, and another who lived with his single mom in a run-down house. I do not remember a huge difference between them.</p>
+<p>Look at people in their forties and fifties, though, and there is a much wider spread. Honestly, there are quite a few who make you think, “Yikes…”</p>
+<p>When they get to grandma and grandpa age, the gap seems to narrow again. I have a harder time telling the difference. Energy and drive inevitably decline, and even if you have money, there is only so much you can spend.</p>
+<p>Of course, looks are only part of the picture. I mean something beyond physical appearance. How full a life you lead shows in how you look and carry yourself.</p>
+<p>I think that difference comes from how much room you have in your life overall, in terms of money, time, and peace of mind. It shows most directly in middle age. That is why I think it matters to have some financial breathing room in those years and be able to spend enough.</p>
+<p>Put in the work and invest in yourself where it makes sense, so you can earn a decent income. Save with a plan and give yourself enough room to breathe.</p>
+<p>There may be many ways to get there, but as a strategy for life, I think middle age is a good time to aim for that peak.</p>
+<p>In my case, I will probably have less money to spend than average. With time and peace of mind factored in, though, I am probably doing all right overall. I want to make use of that room to have a good middle age.</p></div>
+</article>
+<article class="book-section" id="entry-4348">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.7</span> · <time datetime="2022-08-19">2022-08-19</time> · Semi-Retirement</p>
+    <h3>Which Expenses Rise or Fall in Semi-Retirement?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4348.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>If you&#x27;re aiming to semi-retire, you&#x27;ll need to estimate how much you&#x27;ll spend after you quit. I don&#x27;t know how useful this will be to anyone else, but I thought I&#x27;d go through each category and see whether it goes up or down after semi-retirement.</p>
+<p>I&#x27;m using the same categories as in my own budgets and spending reports.</p>
+<p><strong>Food, clothing, culture and recreation, transportation, social spending, housing, household supplies, medical expenses, insurance, utilities, communications, taxes, and social insurance</strong></p>
+<p>I&#x27;ll draw on my own experience and consider what might happen more broadly, then call each one up, down, or flat.</p>
+<p class="subhead"><strong>① Food: DOWN</strong></p>
+<p>With more time, you can shop for cheaper ingredients and really stick to cooking at home, so food spending should go down. On the other hand, all that extra time might also get your appetite going.</p>
+<p class="subhead"><strong>② Clothing: DOWN</strong></p>
+<p>Suits are poor value for money, and you&#x27;ll hardly ever need to buy one again, so this goes down.</p>
+<p class="subhead"><strong>③ Culture and recreation: UP</strong></p>
+<p>More free time means this goes up. You could keep it flat by sticking to free entertainment, but this is an area where I&#x27;d like to spend more.</p>
+<p class="subhead"><strong>④ Transportation: DOWN</strong></p>
+<p>Your commute goes away, so this goes down.</p>
+<p class="subhead"><strong>⑤ Social spending: DOWN</strong></p>
+<p>With fewer work-related social obligations, this goes down.</p>
+<p class="subhead"><strong>⑥ Housing: FLAT</strong></p>
+<p>More precisely, I think it could go either way. You&#x27;ll be home more, so you might spend more to keep the place comfortable. On the other hand, work no longer dictates where you live, so you can move somewhere rents are lower and spend less. I can see it going either way.</p>
+<p class="subhead"><strong>⑦ Household supplies: UP</strong></p>
+<p>You&#x27;re home more, so you go through things faster and spend more.</p>
+<p class="subhead"><strong>⑧ Medical expenses: FLAT</strong></p>
+<p>With no need to push yourself so hard at work, you might get healthier. Then again, your routine could get erratic and your health might suffer. Or with more time on your hands, minor symptoms might bother you enough to see a doctor more often. I&#x27;ve called it flat for now.</p>
+<p class="subhead"><strong>⑨ Insurance: DOWN</strong></p>
+<p>With little earned income, there&#x27;s much less need to carry insurance, so this goes down.</p>
+<p class="subhead"><strong>⑩ Utilities: UP</strong></p>
+<p>You&#x27;re home more, so this goes up.</p>
+<p class="subhead"><strong>⑪ Communications: FLAT</strong></p>
+<p>Internet plans are generally flat-rate, so this stays flat. If you used to make lots of calls for work, it goes down.</p>
+<p class="subhead"><strong>⑫ Taxes: FLAT</strong></p>
+<p>In practice, they might go down, but I think many people leave taxes withheld from their paychecks out of their spending figures. A few years into semi-retirement, you&#x27;ll be tax-exempt and owe zero. That makes this flat for budgeting purposes.</p>
+<p class="subhead"><strong>⑬ Social insurance: UP</strong></p>
+<p>This probably goes down in practice, too, but I suspect many people leave payroll deductions for social insurance out of their spending figures as well. After semi-retiring, pension contributions are around 200,000 yen a year and National Health Insurance costs more than 20,000 yen a year. You can get a reduction or exemption on pension contributions, but unless you get covered as someone&#x27;s dependent, you can&#x27;t avoid paying for National Health Insurance. So for budgeting purposes, this goes up.</p>
+<p>That&#x27;s all 13 categories. Some go up, some go down, and some stay flat. The big decisions are what to do about ③ culture and recreation and ⑥ housing. Those two will probably decide whether spending goes up or down overall.</p>
+<p>Personally, I think I get more for my money in semi-retirement. When I was working, I had little time or energy to enjoy what I spent. So I&#x27;d rather spend more on both recreation and housing.</p></div>
+</article>
+<article class="book-section" id="entry-4410">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.8</span> · <time datetime="2022-10-19">2022-10-19</time> · Asset Management</p>
+    <h3>A Longer National Pension Contribution Period Is Good News</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4410.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Apparently, there&#x27;s a proposal to extend the National Pension contribution period from the current 40 years to 45 years.</p>
+<p>The reference is page 11 of the Ministry of Health, Labour and Welfare&#x27;s <a href="https://www.mhlw.go.jp/content/12500000/000955293.pdf">How the Pension System Works and the Thinking Behind It</a>.</p>
+<p>It seems to be treated as bad news, but for someone like me who&#x27;ll be unemployed from age 60 onward, at least, I see it as good news.</p>
+<p>In a word, it gives me another option.</p>
+<p>Everyone talks about the burden. But if the contribution period goes from 40 to 45 years, the benefit goes up too.</p>
+<p>Using rounded figures to sketch out the current system, you pay 200,000 yen a year for 40 years, from age 20 through 59, for a total of 8 million yen in contributions. Then, from age 65, you get 800,000 yen a year for as long as you live.</p>
+<p>The benefit rises in proportion to the number of months you&#x27;ve paid in. The document above says the increase would be calculated by adding five years at the same annual rate used for the 40-year basic pension.</p>
+<p>Going from 40 to 45 years would put the benefit at 800,000 yen × 45 years ÷ 40 years = 900,000 yen. It&#x27;s possible, though, that the central government&#x27;s half share of funding won&#x27;t apply from age 60 onward. In that case, you might pay 9 million yen to receive 850,000 yen a year. Contributions would be 200,000 yen × 45 years = 9 million yen.</p>
+<p>Up to now, the maximum under the National Pension has been to pay 8 million yen and receive 800,000 yen a year. The proposal adds an option to pay 9 million yen and receive 900,000 yen a year, or perhaps 850,000 yen.</p>
+<p>If you&#x27;re unemployed and have no income, you can get a reduction or exemption, so you can apply for one if you&#x27;d rather not pay. You can also pay in more to increase your benefit.</p>
+<p>But can pension benefits really be kept at their current level?</p>
+<p>Even if they can&#x27;t, there&#x27;s no doubt that 45 years of contributions will give you a higher benefit than 40 years.</p>
+<p>Say pension finances deteriorate and paying 9 million yen over 45 years only gets you 800,000 yen a year. In that case, if you paid 8 million yen over 40 years, you might get something like 700,000 yen a year.</p>
+<p>Under the old arrangement, all you could do would be to pay 8 million yen and get 700,000 yen a year. Now there would also be a plan that lets you pay 9 million yen and get 800,000 yen a year.</p>
+<p>Either way, contributing for 45 years instead of the usual 40 will let you increase your future benefit.</p>
+<p>Building up assets through your own efforts is necessary. But a public pension pays for life, right up until you die, and that&#x27;s useful protection against the risk of outliving your money. When you&#x27;re putting together money for retirement, it matters to find a good mix of savings, risk assets, and pension income that suits your circumstances.</p>
+<p>Wouldn&#x27;t you call another way to build up a bigger pension good news for those of us in semi-retirement?</p></div>
+</article>
+<article class="book-section" id="entry-4493">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.9</span> · <time datetime="2023-01-08">2023-01-08</time> · Money Philosophy</p>
+    <h3>How I Felt After My Annual Spending Doubled</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4493.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I reported in my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4484.html">2022 year-end accounts</a>, I spent 2.38 million yen over the course of last year. Take out the 2 years of National Pension premiums I paid up front, an expense specific to my life after semi-retirement, and it&#x27;s about 2 million yen.</p>
+<p>When I was still working and in the early days of semi-retirement, I spent around 1 million yen a year.</p>
+<p>So I spent roughly twice as much. I&#x27;ve still got a way to go, but you could say my plan to spend more than I bring in is having an effect.</p>
+<p>I thought I&#x27;d jot down how it felt to double my annual spending while it&#x27;s fresh in my mind.</p>
+<p>Doubling what I spend, an extra 1 million yen, naturally changed the way I live.</p>
+<ul><li>I eat better. I used to always buy the cheapest thing. Now I consider how it tastes and buy fruit and eat out more often.</li><li>I upgraded my home, including the location and the way the building is constructed.</li><li>The things I use every day are newer and nicer. I replace my clothes more often and bought a better rice cooker, TV, and computer.</li><li>I travel more often, from 2 or 3 trips a year to almost every month.</li><li>I&#x27;ve started spending on healthcare, including various regular checkups.</li><li>I spend more on entertainment like books, movies, and streaming services.</li></ul>
+<p>So how much did all of this improve the thing that matters, how satisfied I am with my life?</p>
+<p>It feels like around 10% to 20%. It&#x27;s more than about 5%, and even a generous estimate wouldn&#x27;t put it at 30%.</p>
+<p>That&#x27;s twice the spending, or 1 million yen more, for 10% to 20% more satisfaction. What should I make of those numbers?</p>
+<p>For starters, I think my plan to run a deficit was sound. Doubling my spending certainly didn&#x27;t double my satisfaction. Still, throwing some money at things made a noticeable difference in how much I enjoy life.</p>
+<p>If I&#x27;d kept my old lifestyle, I&#x27;d have had money left over for sure. My current sources of income, like investing and part-time work, don&#x27;t particularly stress me out, so spending the money is the right choice for me.</p>
+<p>The other thing I realized is that I&#x27;m still not some dyed-in-the-wool capitalist.</p>
+<p>Back when I was reading every investment book I could find, I read that human desire is what drives capitalism. It went something like this. “Once people get a taste of the good life, they don&#x27;t want to go back. They want a richer life, so they work harder and earn more money.”</p>
+<p>My life is certainly more comfortable than it used to be, but I haven&#x27;t had the slightest thought of giving up semi-retirement for a better one. The most important thing for me is to get rid of any risk of being miserable over work. I wouldn&#x27;t take that risk to spend more, and I&#x27;d be perfectly willing to go back to living on 1 million yen a year if that kept the risk out of my life.</p>
+<p>My parents raised me to be frugal, and once I started working, saving was all I cared about. This was the first time in my life I made a conscious turn toward spending. I can see what spending does for me, but it hasn&#x27;t come close to changing how I feel about semi-retirement. If anything, I&#x27;m more sure than ever that semi-retirement suits me.</p></div>
+</article>
+<article class="book-section" id="entry-4592">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.10</span> · <time datetime="2023-04-15">2023-04-15</time> · Money Philosophy</p>
+    <h3>Looking Back at What I Spent When I Was Saving Hard</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4592.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m fairly easygoing about spending now, but until 5 years and a few months ago, I saved hard so I could semi-retire even 1 second earlier.</p>
+<p>I spent a little over 1 million yen a year. That excludes the taxes and social insurance premiums withheld from my pay, but it includes my commuter pass. I also took 2 or 3 trips a year. Leave out those big expenses and my average month came in under 70,000 yen.</p>
+<p>This time I thought I&#x27;d look back at what I spent when I was saving hard.</p>
+<p>I picked <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2272.html">May 2017</a>, a typical month with no big expenses. I semi-retired in March 2018, so this was about 1 year before that. At the time I still expected to work for a few more years.</p>
+<p>Here&#x27;s what I spent.</p>
+<p>Total expenses came to around 64,000 yen.</p>
+<p>Compared with now, I spent less on food, including meals out, clothing, education and entertainment, housing, and internet and phone service, among other things.</p>
+<p>The quality of my housing was about the same, since rents in Fukuoka, where I lived then, are lower than in Sendai. For the other things I spent money on, what I got was clearly a step down from what I have now.</p>
+<p>Food came to 8,000 yen, including meals out. I went for the cheapest ingredients I could find and ate out maybe once a month, if that.</p>
+<p>I spent something like 15,000 yen on clothes in an entire year. They had to get pretty worn out before I&#x27;d replace them.</p>
+<p>Most of my education and entertainment spending went on a weekly visit to the municipal gym. Now I subscribe to things like DAZN. Back then I didn&#x27;t have a single subscription. I travel roughly once a month now. Back then it was once every few months.</p>
+<p>These days I have a good internet connection from a fast home router with unlimited data. Back then I did everything by tethering to my phone, which was on the slow side. I doubt it even reached 5 Mbps.</p>
+<p>I happened to go out for drinks with people from work that month, but my spending on socializing was usually 0. I didn&#x27;t really see anyone outside of work.</p>
+<p>Above all, I thought about how to avoid spending money.</p>
+<p>I lived that way for the 10 years from starting my first job to quitting. People often said things along the lines of “What do you even live for?” Looking back, I kind of think the same thing.</p>
+<p>At the time, though, it didn&#x27;t bother me. I didn&#x27;t feel any stress from saving money.</p>
+<p>From the outside, it might look like remarkable self-denial when someone studies 10 hours a day for an entrance exam or when an athlete trains relentlessly. It doesn&#x27;t feel that extreme to the person doing it. It was the same for me.</p>
+<p>It was completely habitual. I just did it without thinking.</p>
+<p>Like everyone who&#x27;s serious about saving, I heard “You should spend a little more while you&#x27;re young and get some different experiences” every chance people got to tell me. I heard it until I was sick of it, and I stubbornly ignored it.</p>
+<p>I&#x27;m sure that&#x27;s how I managed to semi-retire at 32. I also figured I wasn&#x27;t exactly a worthwhile investment for my own money. And I think there&#x27;s only so much that spending money can do for you while you&#x27;re still under stress at work.</p>
+<p>Then again, maybe pinching every penny made me a boring person. I know from experience how often people who&#x27;ve been there turn out to have a point.</p>
+<p>You can&#x27;t live two versions of the same life, so it&#x27;s all hypothetical. I&#x27;ll never know for sure.</p></div>
+</article>
+<article class="book-section" id="entry-4799">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.11</span> · <time datetime="2023-10-26">2023-10-26</time> · Asset Management</p>
+    <h3>My Die With Zero Plan, Upgraded</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4799.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In an earlier blog post, I laid out my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">Die With Zero plan</a>.</p>
+<p>The outline was as follows.</p>
+<p><strong>① Defer pension claiming until age 75 ② Use up my assets by age 75 ③ From age 75 onward, keep spending in line with pension income</strong></p>
+<p>At the rate I&#x27;m contributing now, my pension will be 1.08 million yen a year. It usually starts at 65. If I defer it to 75, it rises by 84% to about 1.99 million yen.</p>
+<p>I should be able to cover my living expenses on 2 million yen a year. I&#x27;ll use up my assets by 75, then keep income and spending in balance. There&#x27;ll still be taxes and insurance premiums to pay, and new expenses will come up as I get older, so it&#x27;s hardly foolproof.</p>
+<p>Now I can put together an upgraded version of my Die With Zero plan.</p>
+<p>The reason is <strong>a proposal to extend the pension contribution period by five years</strong>.</p>
+<p>It came up about a year ago, and it sounds like serious discussions have now begun. It&#x27;s <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4410.html">good news for the public</a>, so apparently speaker after speaker has come out in favor. I suspect that sooner or later we&#x27;ll be paying in until age 65.</p>
+<p>● <a href="https://www3.nhk.or.jp/news/html/20231024/k10014236021000.html">Advisory Council Members Voice Support for a Five-Year Extension of National Pension Contributions</a></p>
+<p>Under the current system, you pay in a total of 8 million yen over 40 years and receive 800,000 yen a year from age 65. A five-year extension would multiply both contributions and benefits by 45 years ÷ 40 years, or 9/8. You&#x27;d pay 1 million yen more in total and get 100,000 yen more each year.</p>
+<p>In my case, that takes the pension from 1.08 million to 1.18 million yen a year. Deferring until 75 adds 84%, bringing it to 2.17 million yen. It would be higher still if I could keep contributing to the supplementary pension after age 60.</p>
+<p>When it comes to funding old age, I think it&#x27;s important to find a balance between the assets I&#x27;ve set aside and the pension I&#x27;ll get for the rest of my life.</p>
+<p>Semi-retirement means spending fewer years in the Employees&#x27; Pension, so my pension benefits will inevitably be smaller. I have to build up assets to make up for that. And since I don&#x27;t know when I&#x27;ll die, I have little choice but to err on the safe side. That can leave me with less money I feel comfortable spending, and the worry never quite goes away.</p>
+<p>I&#x27;d be paying more before 75 too, and another 200,000 yen a year in income would hardly make the plan bulletproof. Still, having this upgraded version gives me more peace of mind about the future. It&#x27;s helped me move a little faster toward spending it all by 75 and dying with zero.</p></div>
+</article>
+<article class="book-section" id="entry-5067">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.12</span> · <time datetime="2024-07-16">2024-07-16</time> · Asset Management</p>
+    <h3>My Die With Zero Plan Took a Hit</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5067.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Two years ago, a proposal came out to extend the National Pension contribution period by five years. As I wrote in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4410.html">Extending the National Pension Contribution Period Is Good News</a>, I was in favor of it personally, since it would give me the option to contribute more and get correspondingly higher benefits.</p>
+<p>But it was shelved.</p>
+<p>●<a href="https://www3.nhk.or.jp/news/html/20240704/k10014500611000.html">Health ministry plans to shelve five-year extension of National Pension contribution period</a></p>
+<p>A big reason seems to be that the pension system&#x27;s finances improved as more women and older people joined the workforce and rising stock prices increased the value of its reserves. I figured that once a concrete proposal came out, it was all but decided, so this surprised me.</p>
+<p>Pension benefits are funded partly with taxes. If a longer contribution period leads to higher benefits, the government&#x27;s share of the bill goes up too. So extending the period isn&#x27;t quite that simple.</p>
+<p>The decision has a big impact on me personally.</p>
+<p>I&#x27;ve made a Die With Zero plan to spend all my assets.</p>
+<p>I&#x27;d defer claiming my pension until 75, the latest possible age, and run down my assets by then. From age 75 onward, the higher pension would cover my spending so I&#x27;d break even.</p>
+<p>In <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">my earlier plan</a>, my pension from 75 would have been 1.99 million yen. The five-year extension would have let me switch to <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4799.html">the boosted version</a>. It would have brought my pension up to 2.17 million yen a year, making up for the smaller pension that comes with semi-retiring young.</p>
+<p>Unfortunately, it&#x27;s back to the original 1.99 million yen plan.</p>
+<p>I&#x27;m confident I can make it work, but the extra breathing room in the boosted version sure was appealing... The proposal wasn&#x27;t killed forever, so I hope the debate picks up again next time.</p></div>
+</article></section><section class="thematic-part" id="part-5-2"><h2>Chapter 2 · Toward Full Retirement: Buying Comfort &amp; Threshold Calculations</h2><div class="part-bridge prose"><p>With net worth passing 70–80M JPY, he practiced spending on comfort while probing the psychological trade-offs of stopping paid work completely.</p></div>
+<article class="book-section" id="entry-4314">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.13</span> · <time datetime="2022-07-16">2022-07-16</time> · Semi-Retirement</p>
+    <h3>How to Keep From Losing the Plot in Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4314.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Here are a few things about the suspect in that horrific attack.</p>
+<ul><li>In his forties</li><li>Male</li><li>Unemployed</li><li>Living alone</li><li>Ignored by society</li></ul>
+<p>It may not be widely known, but the day before that incident, a middle school girl was slashed in a separate attack in Sendai. The perpetrator in that case was also an unemployed man in his forties. Judging by the footage of his apartment, he was probably living alone too.</p>
+<p>Other than being a little younger, I fit the same description. I can&#x27;t just treat this as someone else&#x27;s problem.</p>
+<p>I need to keep in mind that for a middle-aged man, being out of work, living alone, and feeling ignored by society can be enough to make him lose the plot.</p>
+<p>By losing the plot, I mean having beliefs and ideas that are way out of step with common sense and letting that show in what you say and do.</p>
+<p>It doesn&#x27;t have to go as far as murder. In my view, people who hurl abuse and slander at others have lost the plot, too. So have people who keep saying things like, “COVID vaccines are harmful to the human body, so stop getting them right now.”</p>
+<p>So how do you keep from losing the plot while living in the kind of environment semi-retirement puts you in?</p>
+<p>I think cutting down on time online is an effective way to do it.</p>
+<p>The internet is convenient, but there&#x27;s also a real risk it&#x27;ll send you down a rabbit hole.</p>
+<p>You can seek out only the information that suits you, say whatever you want, and hang around only with people you like to hear from. You get drawn to one-sided information and opinions, and they just keep getting amplified.</p>
+<p>My take is that when you&#x27;re out of work or living alone, you tend to spend more time online, and the risk of losing perspective grows.</p>
+<p>According to <a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r03/html/nd242510.html">data from Japan&#x27;s Ministry of Internal Affairs and Communications</a>, men in their thirties spend just under 190 minutes a day online, and men in their forties spend 160 minutes. I&#x27;d like to keep my own time below that average.</p>
+<p>I&#x27;d like to go easy on the internet and spend my time exercising, shopping, studying, watching TV, reading, and so on.</p></div>
+</article>
+<article class="book-section" id="entry-4714">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.14</span> · <time datetime="2023-08-10">2023-08-10</time> · Semi-Retirement</p>
+    <h3>Freedom Without Responsibility</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4714.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>When I started high school twenty-plus years ago, I was taught that “freedom always comes with responsibility.”</p>
+<p>Our school gives you a lot of freedom because we trust you to handle it. Unless every one of you acts responsibly, you&#x27;ll lose that freedom. That&#x27;s what they told us.</p>
+<p>Fair enough. The general understanding is that freedom and responsibility go together. At work, for example, a department head has some say over things like their schedule, but they&#x27;re also the one who has to take the heat when something goes wrong.</p>
+<p>Semi-retirement is an exception. It can give you freedom without the responsibility that usually comes with it.</p>
+<p>I&#x27;m free of the constraints of a job. I can live in Sendai, where I had no ties whatsoever, go to the gym in the middle of a weekday, or watch Koshien baseball. The other day I picked a good stretch of weather and took a trip to the Sanriku Coast. I&#x27;ve got an enormous amount of freedom.</p>
+<p>Do I feel a corresponding weight of responsibility? Not in the slightest.</p>
+<p>I don&#x27;t have the income security of a salaried employee, but I can get by even if my income dries up, so it doesn&#x27;t weigh on me. I don&#x27;t have to worry about staying in anyone&#x27;s good graces. There just aren&#x27;t any must-dos in my day-to-day life.</p>
+<p>Living in society comes with some basic responsibilities, but mine are pretty light by adult standards. I doubt there are many people who feel more responsible after semi-retiring. I sometimes think elementary school kids these days have a lot more responsibility than I do.</p>
+<p>It&#x27;s a peculiar state: I get to be free and live with practically no responsibility. That&#x27;s what feels good about semi-retirement to me.</p></div>
+</article>
+<article class="book-section" id="entry-4895">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.15</span> · <time datetime="2024-01-26">2024-01-26</time> · Semi-Retirement</p>
+    <h3>My Condition for Full Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I’m semi-retired now, so I sell off bits of my time for income through part-time jobs, mystery shopping, and the like.</p>
+<p>It’s stress-free and I have plenty of time to do what I enjoy, so I have no major complaints. Still, the work itself is hardly fun, and I’d definitely rather go without it if I could.</p>
+<p>So what would it take for me to retire fully? I gave it some thought.</p>
+<p>My conclusion is that <strong>I’ll retire fully</strong> once I have <strong>2.4 million yen × (75 − my current age)</strong> in assets.</p>
+<p>As I laid out in my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4799.html">expanded Die With Zero plan</a>, if I keep paying into the pension system until 65 and defer claiming until 75, I’ll receive 2.17 million yen a year. From then on, I plan to balance my income and spending at 2.17 million yen. So if I can cover my spending until I’m 75, I can retire fully.</p>
+<p>I’ve set annual spending at 2.4 million yen. That gives me 200,000 yen a month. Some expenses come up every few years, like relocation and pension contributions, but I feel I could live reasonably well on that much on average.</p>
+<p>So my condition for full retirement is to have assets equal to 2.4 million yen times the number of years I have until I turn 75.</p>
+<p>Even if I retire fully, I’ll have investment gains and miscellaneous income here and there, so I probably won’t have zero income. But I want to go into full retirement knowing I can live reasonably well until I die even if every source of income dries up. Until I get there, I figure I’m better off making some money at a part-time job or doing mystery shopping. My life as it is is pretty decent. I quite like it, actually.</p>
+<p>Let’s plug in some real numbers.</p>
+<p>For example, I’m 38 now, so 2.4 million yen × (75 − 38) = 88.8 million yen. My <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html">latest total assets</a> give me an after-tax net worth of just under 60 million yen. I’m nowhere near.</p>
+<p>Now that I have a clear formula for full retirement, I think I’ll play around with the numbers for a few different scenarios.</p></div>
+</article>
+<article class="book-section" id="entry-4898">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.16</span> · <time datetime="2024-02-05">2024-02-05</time> · Semi-Retirement</p>
+    <h3>If I&#x27;d Kept Working, I Could Already Be Fully Retired</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4898.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Last month I wrote a post called <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">What It Takes to Retire Fully</a>.</p>
+<p>In that post, I set my threshold for full retirement at 2.4 million yen × (75 minus my current age) in assets. I&#x27;m 38 now, so I need 88.8 million yen. My <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4900.html">most recently reported total assets after tax</a> were about 6,100 yen, leaving me roughly 28 million yen short. The Japanese text says 6,100 yen here. The stated gap suggests the intended figure may have been 61 million yen.</p>
+<p>Looking at those numbers, I thought I&#x27;d already be fully retired if I&#x27;d just kept working.</p>
+<p>It&#x27;s been nearly six years since I semi-retired at 32 in 2018. In 2017, my last year at work, my take-home pay was about 4.7 million yen, which was roughly 4 million yen more than I make in a year from part-time work after semi-retiring. That&#x27;s 24 million yen over six years, and with investment gains it should have reached 28 million yen.</p>
+<p>If I&#x27;d stuck it out another five or six years, I could probably retire today without ever having to think about annoying part-time jobs. Since I quit at 32, I&#x27;ll be doing gigs until I&#x27;m about 50.</p>
+<p>Even knowing that, I don&#x27;t find myself wishing I&#x27;d hung in there a little longer. I&#x27;m still glad I quit. In fact, I&#x27;d have liked to quit even earlier, even if it meant doing part-time work until I was 60.</p>
+<p>That&#x27;s how big the difference between full-time work and semi-retirement feels to me. The gap between semi-retirement and full retirement feels small.</p>
+<p>The misery of working doesn&#x27;t rise in a straight line. As long as I stay below a certain threshold, it doesn&#x27;t do much damage. It&#x27;s like running. I&#x27;d be worn out after an all-out sprint of 200 meters, but I can keep going for around 10 kilometers at my own pace.</p>
+<p>The plan I&#x27;d go with is to spend a longer stretch in semi-retirement before retiring fully, so I can be done with full-time work as early as possible.</p></div>
+</article>
+<article class="book-section" id="entry-5031">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.17</span> · <time datetime="2024-06-09">2024-06-09</time> · Semi-Retirement</p>
+    <h3>Full Retirement Seems Like a Waste</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5031.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>After <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5024.html">handing out flyers</a>, I got hired for the second time in a row and worked a one-day event operations gig.</p>
+<p>I was assigned to give directions at the shuttle bus stop. The shuttle ran between the event venue and the nearest station, and I stood near the stop and directed passengers.</p>
+<p>That said, the timetable was right there at the stop and the bus was parked in front of us, so people could see for themselves. All I had to do was call out things like, “Next departure is at 11:20! Please board the bus at the front first!”</p>
+<p>I had to be there for nine hours, with eight hours of work. We worked in pairs and there wasn&#x27;t much to do, so we stretched our breaks to about two hours, one of which was paid.</p>
+<p>At 1,100 yen an hour for eight hours, I made 8,800 yen. I got the staff meal I&#x27;d been looking forward to, too.</p>
+<p>I&#x27;d half given up on getting hired for day gigs, so this was a complete windfall and I decided to blow it on something fun. I spent it on a new novel I&#x27;d been wanting to read and some workout clothes.</p>
+<div class="table-scroll "><table><thead><tr><th scope="col"></th><th scope="col"><a href="https://rpx.a8.net/svt/ejp?a8mat=25L9VP+C4ER76+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00q0724.2bo11c45.g00q0724.2bo12179%2Fa13032385508_25L9VP_C4ER76_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbook%252F17746572%252F%26amp%3Bm%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Fbook%252Fi%252F21158903%252F">Our Hakone Ekiden, Vol. 1, by Jun Ikeido</a></th></tr></thead><tbody></tbody></table></div>
+<div class="table-scroll "><table><thead><tr><th scope="col"></th><th scope="col"><a href="https://rpx.a8.net/svt/ejp?a8mat=25L9VP+C4ER76+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00q0724.2bo11c45.g00q0724.2bo12179%2Fa13032385508_25L9VP_C4ER76_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbook%252F17746573%252F%26amp%3Bm%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Fbook%252Fi%252F21158902%252F">Our Hakone Ekiden, Vol. 2, by Jun Ikeido</a></th></tr></thead><tbody></tbody></table></div>
+<p>I get paid for an absurdly easy job that mostly involves standing around, and I get to enjoy a little more in life. It reminded me how great these one-day gigs can be.</p>
+<p>It also made full retirement seem like a waste, since I&#x27;d be giving up the benefits of day gigs.</p>
+<p>It&#x27;d be different if I had more money than I could spend or if my weeks were so full of worthwhile plans that I couldn&#x27;t spare even one day. That&#x27;s hardly realistic for me.</p>
+<p>At least while I&#x27;m still trying to save money, I plan to stay semi-retired.</p>
+<p>As I wrote in my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4896.html">full retirement plan</a>, I&#x27;m loosely aiming for full retirement at 50. Even then, I think something that feels like full retirement would do me fine.</p>
+<p>In practice, that means I wouldn&#x27;t take a regular part-time job, but I&#x27;d stay registered with agencies that place people in one-day gigs. I don&#x27;t know how often I&#x27;d work. I&#x27;d take a good job when it came up and use the money for a little extra spending.</p>
+<p>As long as there are gigs this sweet out there, I can&#x27;t bring myself to let them pass me by.</p></div>
+</article>
+<article class="book-section" id="entry-5051">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.18</span> · <time datetime="2024-06-29">2024-06-29</time> · Money Philosophy</p>
+    <h3>Do I Ever Regret Not Spending Money?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5051.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I showed in my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5021.html">May 2024 Income and Spending Report</a>, my surplus against budget has been creeping up. By the end of May it was at least 570,000 yen. Running a deficit this year should be fine, but I still haven&#x27;t quite managed to let loose with my spending.</p>
+<p>What&#x27;s behind the way I spend is the thought that I sometimes regret spending money and almost never regret not spending it.</p>
+<p>Once I&#x27;ve spent money, I&#x27;m never getting it back. Money I didn&#x27;t spend is there to spend later however I like.</p>
+<p>Sure, there are things you can only do at a particular time. But even if I miss out, something else I want to buy or do will come along. If I&#x27;ve still got money to spend, I can just spend it on that.</p>
+<p>Every now and then I hear someone make a special point of how valuable it is to spend while you&#x27;re young. It makes me want to ask: Is being a middle-aged guy really that boring? I don&#x27;t think the enjoyment you get from spending drops off just because you get older.</p>
+<p>I&#x27;ve been pretty frugal in the past. Even so, I can hardly think of a time I regretted not spending. Times I&#x27;ve thought, “Well, that was a waste of money...” are too many to count.</p>
+<p>I mean, however cheap I am, I&#x27;ll spend if I get a chance I&#x27;d regret passing up. If I had a shot with a woman and got a chance to have dinner with her, I wouldn&#x27;t reluctantly pass it up because I&#x27;m trying to save money.</p>
+<p>If I&#x27;m on the fence, it can&#x27;t matter all that much to me in the first place. It&#x27;s the sort of spending I can always make up for later. It never gets to the point of regret.</p>
+<p>Thinking like this, I&#x27;ll probably just end up even further ahead of budget...</p></div>
+</article>
+<article class="book-section" id="entry-5172">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.19</span> · <time datetime="2024-10-24">2024-10-24</time> · Money Philosophy</p>
+    <h3>The Skill of Splurging</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5172.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I wrote yesterday, I got an allocation in the Tokyo Metro IPO and made 34,000 yen.</p>
+<p>Normally it takes me a whole day on my feet at a part-time job, hollering, “Come get your balloons!” to make 10,000 yen. So I&#x27;m pretty delighted that a few clicks made me several times my daily pay.</p>
+<p>But for that income to mean anything, I&#x27;ve got to put it to good use.</p>
+<p>As I wrote in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5149.html">Income and Expenses (September 2024)</a>, I&#x27;m coming in further and further under budget. I&#x27;ve got a reasonable idea of what I&#x27;ll earn going forward, and I&#x27;ve already got enough set aside for regular expenses, entertainment included.</p>
+<p>So the only thing to do with this IPO money is spend it as a little extra. Splurge, basically.</p>
+<p>But when I tell myself to splurge, well...</p>
+<p>If I could do what some guy did and blow tens of millions of yen at an online casino, that&#x27;d be easy... But I wouldn&#x27;t enjoy it, and I haven&#x27;t got the nerve for it anyway.</p>
+<p>I suppose splurging is about turning money directly into happiness, but I don&#x27;t have much of a menu to choose from. I get as far as thinking, “Maybe I&#x27;ll go out for sushi,” and that&#x27;s about it.</p>
+<p>I&#x27;d like to figure out how to splurge with whatever amount I have, up to around 1 million yen, in a way that suits the circumstances at the time.</p></div>
+</article>
+<article class="book-section" id="entry-5222">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.20</span> · <time datetime="2024-12-11">2024-12-11</time> · Money Philosophy</p>
+    <h3>Spending Money on Comfort</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5222.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The other day I had dinner with Hanchingu and one other person who&#x27;s planning on semi-retirement.</p>
+<p>We talked about all sorts of things and got onto how we spend money. They asked me, <strong>&quot;Couldn&#x27;t you spend a little more on comfort?&quot;</strong></p>
+<p>Specifically, they meant a front-loading washer-dryer and the Shinkansen.</p>
+<p>With a front-loading washer-dryer, you save the time and trouble of hanging up the laundry. You don&#x27;t have to go out onto the balcony in the heat of summer or the dead of winter, and there&#x27;s less chance of bugs getting inside. Apparently your laundry even comes out fluffier than if you hang it outside.</p>
+<p>As for the Shinkansen, they said they couldn&#x27;t do Tokyo to Osaka by highway bus or on a Seishun 18 Ticket. It&#x27;s tiring and takes far too long, apparently.</p>
+<p>A front-loading washer-dryer costs 150,000 yen, and the Shinkansen costs 10,000 yen more than the bus. They said that if you&#x27;ve got a decent amount of money, those prices don&#x27;t matter. Spend a little on being comfortable, they said.</p>
+<p>I do think about comfort.</p>
+<p>But all these years of saving may have given me more tolerance for discomfort than I need.</p>
+<p>Honestly, I don&#x27;t see what&#x27;s so tiring about the bus. You get a seat and plenty of room. It doesn&#x27;t feel all that different from the Shinkansen to me.</p>
+<p>I&#x27;ve got no complaints about doing laundry either.</p>
+<p>As for time, I don&#x27;t give it a second thought. Pay money to buy time? No way. In semi-retirement I&#x27;d happily give up my time. What I want is the money.</p>
+<p>Still, as they pointed out, by most people&#x27;s standards I probably pay very little attention to comfort. If I don&#x27;t change the way I think about money, it may be hard to get my spending above my income.</p>
+<p>I&#x27;m not about to buy a front-loading washer-dryer or start taking the Shinkansen right away. But I may have to think about spending on comfort, even if it hurts.</p></div>
+</article>
+<article class="book-section" id="entry-5371">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.21</span> · <time datetime="2025-05-06">2025-05-06</time> · Semi-Retirement</p>
+    <h3>My Full Retirement Target</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5371.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Previously I set myself this <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">condition for full retirement</a>.</p>
+<p><strong>Hold assets equal to 2.4 million yen times the difference between age 75 and my current age.</strong></p>
+<p>From age 75, I&#x27;ll balance my income and expenses on a pension I&#x27;ve put off claiming for as long as possible. My thinking is that once I have the living expenses to get me there, I won&#x27;t have to work anymore. I picked 2.4 million yen because being able to spend that much in a year would leave me reasonably satisfied.</p>
+<p>Here&#x27;s how much I&#x27;d need at each age to meet my condition for full retirement.</p>
+<ul><li><strong>39: 86.4 million yen</strong></li><li><strong>40: 84 million yen</strong></li><li><strong>41: 81.6 million yen</strong></li><li><strong>42: 79.2 million yen</strong></li><li><strong>43: 76.8 million yen</strong></li><li><strong>44: 74.4 million yen</strong></li><li><strong>45: 72 million yen</strong></li><li><strong>46: 69.6 million yen</strong></li><li><strong>47: 67.2 million yen</strong></li></ul>
+<p>In my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5368.html">latest asset update</a>, I had 68.94 million yen. If I keep that amount, I can fully retire at 47.</p>
+<p>But I can also expect some investment gains, and right now I have income from part-time work and other sources, so I won&#x27;t be running a big deficit. It does depend on stock prices and exchange rates, but my guess is I won&#x27;t have to wait until 47.</p>
+<p>So when, then? One age I&#x27;m aiming for is 43.</p>
+<p>I plan to relocate from Kansai to Hiroshima in about three and a half years, around the fall when I&#x27;m 43. Moving will reset things, so I&#x27;ll have to look for work all over again in Hiroshima. It&#x27;s smaller than Kansai, and I&#x27;ll be over 40, so I may have a hard time.</p>
+<p>Given the timing, that could be a good point to walk away from work for good.</p>
+<p>In terms of assets, the gap from where I am now is just under 8 million yen. Given how my investments have performed in the past, it&#x27;s quite possible my assets could grow by around 8 million yen in three and a half years.</p>
+<p>I have no complaints about semi-retirement, but full retirement would definitely be better. For now, my attitude is that it sure would be nice to retire fully when I move to Hiroshima.</p></div>
+</article>
+<article class="book-section" id="entry-5474">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.22</span> · <time datetime="2025-08-18">2025-08-18</time> · Semi-Retirement</p>
+    <h3>Will I Be All Right If I Have Zero Contact With Other People?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5474.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m moving to Hiroshima in 3 years, and there&#x27;s a chance my contact with other people will drop to zero when I do.</p>
+<p>I&#x27;ve never had any social skills, and I don&#x27;t have any friends. Still, when I go into work, I at least talk to my coworkers.</p>
+<p>After semi-retirement, those chances dropped off sharply. I do still work part-time, though. It&#x27;s one-off shifts, so I don&#x27;t really get to know people, but we chat a little. When I run into someone I recognize, we open up a bit more.</p>
+<p>Sometimes people who live in the places I&#x27;ve moved to get in touch through the blog or X, and we go out for tea. I&#x27;ve also met people locally while traveling.</p>
+<p>But I&#x27;m planning to go into full retirement when I move to Hiroshima. That&#x27;ll be the end of meeting people through work.</p>
+<p>As things stand, I don&#x27;t know anybody in Hiroshima through the blog. I&#x27;ve stopped posting on X, and I&#x27;m getting more cantankerous every year, so fewer and fewer people bother with me.</p>
+<p>If I&#x27;m not working and don&#x27;t know anybody locally, I won&#x27;t have a proper conversation even once a month. Someone might get in touch very, very occasionally, or I&#x27;ll talk to people when I go back home once or twice a year. It seriously could come down to once every few months.</p>
+<p>Various statistics suggest that loneliness is bad news, but that doesn&#x27;t apply to everybody. I think I&#x27;ve got a pretty high tolerance for solitude. I&#x27;d rather be on my own than listen to people say things that get on my nerves.</p>
+<p>But I&#x27;ve never taken it this far. Am I going to be all right?</p>
+<p>Either way, there&#x27;s no avoiding it now.</p>
+<p>Keeping a part-time job or calling off the move just to stay in touch with people is out of the question. I&#x27;d die before throwing myself into some community, and at my age I doubt there&#x27;s any fixing my lousy personality or my crankiness.</p>
+<p>I figure the practical thing I can do is put more into my hobbies and make sure I&#x27;ve got plenty to keep me occupied.</p></div>
+</article>
+<article class="book-section" id="entry-5510">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.23</span> · <time datetime="2025-09-21">2025-09-21</time> · Asset Management</p>
+    <h3>How I&#x27;ll Draw Down My Assets in Full Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5510.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m working part-time now, but I plan to go into full retirement when I move to Hiroshima in three years.</p>
+<p>My income won&#x27;t go to zero, but I&#x27;ll lose the just under 1 million yen a year I make from part-time work. Naturally, I&#x27;ll be running a deficit. At first I&#x27;ll use my risk-free cash buffer of around 16 million yen in bank deposits, government bonds, and the like. Eventually I&#x27;ll need to sell some investment funds.</p>
+<p>I&#x27;d like to think through <strong>how I&#x27;ll draw down my assets in full retirement</strong> once that happens.</p>
+<p>My answer is to sell what I need when I need it, regardless of what the market is doing. That&#x27;s it.</p>
+<p>Another approach would be to decide in advance to sell a set amount in units of 10,000 yen or a set percentage at regular intervals.</p>
+<p>But if I sell while I still have cash on hand, all I&#x27;m doing is reducing how much I have invested and giving up potential returns. On the flip side, cutting back because I haven&#x27;t sold enough to spend what I want doesn&#x27;t seem right either.</p>
+<p>I also won&#x27;t look at stock prices or exchange rates to try to find the right time to sell.</p>
+<p>I took up index investing in the first place because I can&#x27;t trust my market instincts. It would be odd to suddenly start trying to read the market just because I&#x27;m selling.</p>
+<p>Specifically, I&#x27;ll decide to sell once my risk-free cash buffer drops below ◯ times 10,000 yen. I budget month by month, so if it looks like I&#x27;ll be 500,000 yen short over the next □ months, I&#x27;ll sell 500,000 yen worth of investment funds. I&#x27;ll just sell what I need mechanically, whatever the market is doing.</p>
+<p>My <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">conditions for full retirement</a> give me plenty of leeway so I don&#x27;t run out of money. I&#x27;ll also tweak things to reflect how I&#x27;m doing when I set my budget each year, so a fairly rough rule for selling will be fine.</p>
+<p>It looks like it&#x27;ll be about 10 years before I actually start drawing down the investments, so I haven&#x27;t settled on what goes in for ◯ or □ yet. Still, I think this is roughly how I&#x27;ll go about it.</p></div>
+</article>
+<article class="book-section" id="entry-5556">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.24</span> · <time datetime="2025-11-04">2025-11-04</time> · Semi-Retirement</p>
+    <h3>The Golden Years of Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5556.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m 40 now and semi-retired.</p>
+<p>It&#x27;s a rather sad age, coming into middle age and arguably starting down the far side of the hill... But I see the 10 to 15 years after 40 as the golden years of semi-retirement.</p>
+<p>Think about the typical career salaryman, and the risks get awfully high in middle age.</p>
+<p>At work, you&#x27;re a team leader or a section chief, some kind of middle manager. It&#x27;s a rough spot, caught between your staff and your bosses.</p>
+<p>At home, it&#x27;s about the time your kids hit puberty. It&#x27;s a tricky age in all sorts of ways.</p>
+<p>When things go well, there&#x27;s plenty of joy and a sense of accomplishment. But it&#x27;s also a time when worries can pile up.</p>
+<p>You get handed impossible assignments at work or get dragged into a mess. Your kids might start acting out or stop going to school, and a gloom settles over the whole house.</p>
+<p>You might earn more, but it disappears into things like the kids&#x27; education. You might have little time to yourself, or be too stressed to make anything of the time you do have.</p>
+<p>Your partner loses some of their appeal too, and the nights don&#x27;t have the thrill they used to. Unless you&#x27;re a dashing older guy or a woman who&#x27;s somehow managed to stay ageless, you won&#x27;t be having an affair with someone younger either.</p>
+<p>With semi-retirement, I can steer clear of the risks that come with middle age and live a steady life.</p>
+<p>Nothing about semi-retirement itself really changes from 40 to 55. It&#x27;s just the stretch when I think the advantages grow relative to the typical working life.</p>
+<p>From my twenties through my early thirties, before I semi-retired, I had my share of bitter times. I doubt that old age in semi-retirement has much in store for me either, as far as money or relationships go.</p>
+<p>The golden years of semi-retirement are right now, and this is when I have to make the most of them. It&#x27;s time for a comeback.</p></div>
+</article>
+<article class="book-section" id="entry-5722">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.25</span> · <time datetime="2026-04-23">2026-04-23</time> · Semi-Retirement</p>
+    <h3>How will I feel when my income drops in full retirement?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5722.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>My plan is to move into full retirement when I relocate to Hiroshima a little over 2 years from now.</p>
+<p>My assets have grown more than I expected, and Hiroshima probably won&#x27;t have as much work as Osaka. I&#x27;ll also be over 40, so it might be about time to stop working alongside a bunch of younger people.</p>
+<p>Obviously, when I fully retire, my income from work falls to 0. That&#x27;s 600,000 to 1 million yen a year, or 1/3 of my total income.</p>
+<p class="subhead"><strong>How will that affect me mentally?</strong></p>
+<p><strong>Even with more than enough assets, will it really be that easy to accept?</strong></p>
+<p><strong>After finally making it to full retirement, is there a risk I&#x27;ll lose my enthusiasm or start scrimping too much?</strong></p>
+<p>In practice, I do get a little antsy when I barely have any shifts. Right now I have no work lined up over Golden Week, and I&#x27;m thinking, “Crap, crap, what am I going to do?” Full retirement would hit a lot harder.</p>
+<p>Even so, I&#x27;m convinced that a big drop in income in full retirement won&#x27;t affect me negatively.</p>
+<p>That&#x27;s because I didn&#x27;t feel bad at all when I semi-retired.</p>
+<p>The income drop when I semi-retired was even bigger. I was earning just under 6 million yen a year, and for a while that fell all the way to 0. On top of that, I had to start paying residence tax and health insurance myself. The bills just kept coming.</p>
+<p>But I didn&#x27;t feel down about it. My spending didn&#x27;t change, either.</p>
+<p>That&#x27;s probably because I&#x27;d been able to see it coming.</p>
+<p>Of course the paycheck stopped. The residence tax and National Health Insurance premiums came to what I&#x27;d calculated. Everything that happened was already accounted for, so it wasn&#x27;t a problem.</p>
+<p>I&#x27;m antsy about having no shifts lined up over Golden Week because it looks like I&#x27;ll fall short of the income I budgeted for. But I&#x27;ve already built 0 income from work into my full-retirement budget, so it shouldn&#x27;t make me panic. If anything, I think having more predictable income will make my mood and spending steadier.</p>
+<p>It pays to be prepared. I&#x27;d like to deal with the risks of full retirement one at a time and enjoy retirement when I get there.</p></div>
+</article></section><section class="thematic-part" id="part-5-3"><h2>Chapter 3 · Late 2026 Reality: 85.67M Yen &amp; Welcoming Market Dips</h2><div class="part-bridge prose"><p>By November 2026, with 85.67M JPY in total assets, a 2.22M JPY monthly drawdown felt like welcome progress on his path to spending down.</p></div>
+<article class="book-section" id="entry-5667">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.26</span> · <time datetime="2026-02-26">2026-02-26</time> · Money Philosophy</p>
+    <h3>I Need to Turn Money into Happiness</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5667.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5643.html">my January income and expenses</a>, I came straight out of the gate with a surplus of 140,000 yen over budget. I was feeling unwell in February and could hardly get out and spend, so I will probably come out ahead again. The debts are piling up…</p>
+<p>I semi-retired with 42 million yen in assets, and now I am over 80 million yen. Once I passed 50 million yen, I found the money seriously would not go down as long as I kept living frugally. At the same time, I do not think I can quit my part-time work while I am living in Kansai.</p>
+<p>At this point, my assets could grow all they want and my satisfaction would not rise by a single millimeter.</p>
+<p>So how do I turn money into happiness?</p>
+<p>Then again, 80 million yen only goes so far. I can hardly go wild with it. At the very least, when I have money left over in the budget, I need to push myself to spend it if I can get even a little satisfaction out of it.</p>
+<p>So I made a small change. It is hardly a revolution.</p>
+<p>It is about lunch when I am working a gig. When a meal was not provided, I used to bring homemade rice balls or a sandwich. From now on, I will pick up lunch locally as part of exploring Osaka.</p>
+<p>Depending on where I am and what is going on, I can go out to eat. If there are restrictions, I will buy something somewhere and bring it with me. Convenience stores and chains are off-limits, of course.</p>
+<p>I tried it at my latest gig. I got takeaway from PAINDUCE, where I had bought a loaf of sandwich bread before, and ate it in a plaza.</p>
+<p>The croissant was crisp and just nicely sweet. It was clearly better than my homemade sandwich. I cannot enjoy a meal 100% when I am in the middle of a shift.</p>
+<p>A budget surplus does not move my satisfaction by 1 mm, whereas eating some good bread pushes it up by about 5 cm. There is no need to overthink the cost-effectiveness. Any improvement will do.</p>
+<p>I also worked a gig at a university and tried eating at the student cafeteria. I can count the times I went to the cafeteria as a student on one hand, so it felt new to me.</p>
+<p>I see a budget surplus as money thrown down the drain. With that in mind, I will find a way to spend it. Time to press the accelerator a bit harder.</p></div>
+</article>
+<article class="book-section" id="entry-5948">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.27</span> · <time datetime="2026-12-01">2026-12-01</time> · Monthly Budget</p>
+    <h3>Income &amp; Expenses: November 2026</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5948.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s the start of the month, so here&#x27;s my usual income and spending update.</p>
+<p class="subhead"><strong>Income</strong></p>
+<p>Income was <strong>224,000 yen</strong>, or <strong>144,000 yen above budget</strong>.</p>
+<p>I worked nine days: two days on business trips, three days on business trips as AD, three days running events, and one day running events as AD. That&#x27;s an average number of workdays, but the AD assignments and the travel costs I paid up front on business trips brought the figure up.</p>
+<p>Income outside work was mainly from mystery shopping, or MS. I&#x27;m still doing my best to fit in as many assignments as I can.</p>
+<p>Miscellaneous income came from selling gift certificates.</p>
+<p class="subhead"><strong>Spending</strong></p>
+<p>Spending was <strong>231,000 yen</strong>, or <strong>17,000 yen below budget</strong>.</p>
+<p>For clothing, I stocked up on winter clothes, including a coat.</p>
+<p>Culture and entertainment included two business trips and a round-trip ticket to Singapore next year. I also paid for the gym and went out exploring around Kyoto, Osaka, and Kobe. I&#x27;d planned a trip to Shodoshima too, but between the weather and how I was feeling, I called it off.</p>
+<p>Medical expenses were for dental work. Treatment on the back tooth that had its nerve removed is finished. It still feels odd sometimes, but it isn&#x27;t too bad.</p>
+<p>Utilities broke down to 5,602 yen for electricity in my all-electric home and 3,212 yen for water, which is billed once every two months. I hadn&#x27;t started using the heating yet, but the hot water costs went up. It feels like the all-electric setup is starting to show its teeth. I wonder what it&#x27;ll cost in the dead of winter.</p>
+<p class="subhead"><strong>Balance</strong></p>
+<p>The balance was <strong>−7,000 yen</strong>, or <strong>127,000 yen above budget</strong>.</p>
+<p>In the plan I laid out in the <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5920.html">previous post</a>, I meant to turn my year-to-date surplus of 57,000 yen into a deficit in November.</p>
+<p>But my income came in higher than expected, mainly from part-time work. The trip fell through too, so the result left me in a tight spot.</p>
+<p>I did manage a deficit for the month by doing things like booking airfare for next year&#x27;s trip abroad. That just about kept the plan alive.</p>
+<p class="subhead"><strong>Year to date</strong></p>
+<p>Here are the totals through the end of November.</p>
+<p>Income: <strong>2.930 million yen</strong>, or <strong>1.240 million yen above budget</strong>. Spending: <strong>2.879 million yen</strong>, or <strong>16,000 yen below budget</strong>. Balance: <strong>51,000 yen</strong>, or <strong>1.224 million yen above budget</strong>.</p>
+<p>For better or worse, I&#x27;ve got one month left to spend that whole 51,000-yen surplus.</p>
+<p>But it looks like my December income will still come in at just under 200,000 yen. That means I have to spend 250,000 yen to finish the year with a deficit.</p>
+<p>It&#x27;s enough to make me want to give up, but this is one thing I&#x27;m absolutely going to do!</p></div>
+</article>
+<article class="book-section" id="entry-5949">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.28</span> · <time datetime="2026-12-02">2026-12-02</time> · Asset Updates</p>
+    <h3>Asset Report: November 2026</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5949.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Time for my usual asset update.</p>
+<p>Total assets: <strong>85.67 million yen</strong> (after-tax net worth: <strong>80.02 million yen</strong>) Change from last month: <strong>−2.22 million yen</strong> (risk assets: <strong>−2.22 million yen</strong>, other assets: <strong>±0 yen</strong>)</p>
+<p>Returns on risk assets: <strong>+257.7%</strong> to date and <strong>+4.7%</strong> this year.</p>
+<p>My assets have fallen for 3 months in a row. They were down more than 2 million yen in November.</p>
+<p>That&#x27;s great news for my semi-retirement. Life would be easier if every month looked like this. It won&#x27;t, though, so I&#x27;ll make a point of actually spending my money.</p></div>
+</article>
+<article class="book-section" id="entry-5943">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.29</span> · <time datetime="2026-12-05">2026-12-05</time> · Semi-Retirement</p>
+    <h3>What If My Assets Fall Below the Target After Full Retirement?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5943.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I&#x27;ve written many times before, my asset requirement for full retirement is 2.4 million yen × (75 minus my current age).</p>
+<p>Under my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">Die With Zero plan</a>, I&#x27;ll defer my pension as long as possible. From age 75 onward, I&#x27;ll balance my budget on a pension of about 2 million yen a year. The math is that if I&#x27;ve got enough to spend 2.4 million yen a year, or 200,000 yen a month, until I&#x27;m 75, I can quit working.</p>
+<p>I&#x27;ve already crossed the full retirement threshold, but my part-time work isn&#x27;t bad, so I&#x27;ll stay semi-retired while I live in Kansai. I plan to go into full retirement when I relocate to Hiroshima in about two years.</p>
+<p>That raises one question.</p>
+<p><strong>What if my assets fall below the target after full retirement?</strong></p>
+<p>Stock prices and exchange rates could easily knock my assets down far enough for me to fall below the threshold. In fact, it might be perfectly normal for it to happen several times.</p>
+<p>My answer is to do nothing.</p>
+<p>I won&#x27;t go back to semi-retirement. I won&#x27;t adjust my spending either.</p>
+<p>In full retirement, I&#x27;ll live with an annual deficit of around 2.4 million yen and let it run.</p>
+<p>I&#x27;ll be 43 when I go into full retirement as planned. That leaves a full 32 years until I expect to use up my assets at 75. More than 30 years of investing should give me a shot at substantial returns.</p>
+<p>The Die With Zero plan is conservative. I worked it out so I can get by even if I earn zero income and get zero investment returns after retiring. In practice, there&#x27;ll be some income and some returns. What I need to worry about is having the money grow so much that I can&#x27;t figure out how to spend it.</p>
+<p>Getting spooked by a temporary dip, rushing to cut back, or even going back to semi-retirement… Absolutely out of the question.</p>
+<p>Selling risk assets to cover living expenses while stocks are down or the yen is strong might be a little painful… But compared with how I&#x27;d feel dying with 100 million or 200 million yen still in the bank, I can live with it.</p>
+<p>I&#x27;m going into full retirement with my mind made up!</p></div>
+</article></section>
+<aside class="takeaway"><h3>Found this chronicle valuable? Give it a ★ Star on GitHub</h3><p>Compiled with explicit permission from Keisuke Kanamura as a completely free, non-commercial open-source edition. If this 15-year primary financial log helped your own planning, starring the repository helps more readers discover it.</p><a href="https://github.com/anneheartrecord/time-is-money-fire">Star on GitHub ↗</a></aside>
+<nav class="pager" aria-label="The Seven Volumes"><a href="./vol-4.html" rel="prev"><small>Previous Volume</small>← Volume IV</a><a href="./vol-6.html" rel="next"><small>Next Volume</small>Appendix →</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-4119" data-section="entry-4119">§ 5.1 · My Thoughts on Bill Perkins’s Die With Zero: Getting All You Can from Your Money and Your Life</a></li><li><a href="#entry-4120" data-section="entry-4120">§ 5.2 · My Plan to Die With Zero</a></li><li><a href="#entry-4132" data-section="entry-4132">§ 5.3 · My Spending Plan to Die With Zero</a></li><li><a href="#entry-4191" data-section="entry-4191">§ 5.4 · Q&amp;A: Why Take So Many Gigs When You&#x27;re Planning to Run a Household Deficit?</a></li><li><a href="#entry-4220" data-section="entry-4220">§ 5.5 · Part-time work has gotten better, so I&#x27;m a little more in favor of semi-retirement</a></li><li><a href="#entry-4278" data-section="entry-4278">§ 5.6 · When in Life Is It Best to Spend the Most Money?</a></li><li><a href="#entry-4348" data-section="entry-4348">§ 5.7 · Which Expenses Rise or Fall in Semi-Retirement?</a></li><li><a href="#entry-4410" data-section="entry-4410">§ 5.8 · A Longer National Pension Contribution Period Is Good News</a></li><li><a href="#entry-4493" data-section="entry-4493">§ 5.9 · How I Felt After My Annual Spending Doubled</a></li><li><a href="#entry-4592" data-section="entry-4592">§ 5.10 · Looking Back at What I Spent When I Was Saving Hard</a></li><li><a href="#entry-4799" data-section="entry-4799">§ 5.11 · My Die With Zero Plan, Upgraded</a></li><li><a href="#entry-5067" data-section="entry-5067">§ 5.12 · My Die With Zero Plan Took a Hit</a></li><li><a href="#entry-4314" data-section="entry-4314">§ 5.13 · How to Keep From Losing the Plot in Semi-Retirement</a></li><li><a href="#entry-4714" data-section="entry-4714">§ 5.14 · Freedom Without Responsibility</a></li><li><a href="#entry-4895" data-section="entry-4895">§ 5.15 · My Condition for Full Retirement</a></li><li><a href="#entry-4898" data-section="entry-4898">§ 5.16 · If I&#x27;d Kept Working, I Could Already Be Fully Retired</a></li><li><a href="#entry-5031" data-section="entry-5031">§ 5.17 · Full Retirement Seems Like a Waste</a></li><li><a href="#entry-5051" data-section="entry-5051">§ 5.18 · Do I Ever Regret Not Spending Money?</a></li><li><a href="#entry-5172" data-section="entry-5172">§ 5.19 · The Skill of Splurging</a></li><li><a href="#entry-5222" data-section="entry-5222">§ 5.20 · Spending Money on Comfort</a></li><li><a href="#entry-5371" data-section="entry-5371">§ 5.21 · My Full Retirement Target</a></li><li><a href="#entry-5474" data-section="entry-5474">§ 5.22 · Will I Be All Right If I Have Zero Contact With Other People?</a></li><li><a href="#entry-5510" data-section="entry-5510">§ 5.23 · How I&#x27;ll Draw Down My Assets in Full Retirement</a></li><li><a href="#entry-5556" data-section="entry-5556">§ 5.24 · The Golden Years of Semi-Retirement</a></li><li><a href="#entry-5722" data-section="entry-5722">§ 5.25 · How will I feel when my income drops in full retirement?</a></li><li><a href="#entry-5667" data-section="entry-5667">§ 5.26 · I Need to Turn Money into Happiness</a></li><li><a href="#entry-5948" data-section="entry-5948">§ 5.27 · Income &amp; Expenses: November 2026</a></li><li><a href="#entry-5949" data-section="entry-5949">§ 5.28 · Asset Report: November 2026</a></li><li><a href="#entry-5943" data-section="entry-5943">§ 5.29 · What If My Assets Fall Below the Target After Full Retirement?</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">Original Author: Keisuke Kanamura (Kim) · Source: Time is money キムのセミリタイア日記 · Non-Commercial Open-Source Edition</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="Book Contents">
+  <header><h2>Book Contents</h2><form method="dialog"><button aria-label="Close">×</button></form></header>
+  <nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html" aria-current="page">Volume V</a><ul class="spine-parts"><li><a href="#part-5-1">Chapter 1 · The Die With Zero Blueprint: Age-75 Pension &amp; Intentional Deficits</a></li><li><a href="#part-5-2">Chapter 2 · Toward Full Retirement: Buying Comfort &amp; Threshold Calculations</a></li><li><a href="#part-5-3">Chapter 3 · Late 2026 Reality: 85.67M Yen &amp; Welcoming Market Dips</a></li></ul></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-4119" data-section="entry-4119">§ 5.1 · My Thoughts on Bill Perkins’s Die With Zero: Getting All You Can from Your Money and Your Life</a></li><li><a href="#entry-4120" data-section="entry-4120">§ 5.2 · My Plan to Die With Zero</a></li><li><a href="#entry-4132" data-section="entry-4132">§ 5.3 · My Spending Plan to Die With Zero</a></li><li><a href="#entry-4191" data-section="entry-4191">§ 5.4 · Q&amp;A: Why Take So Many Gigs When You&#x27;re Planning to Run a Household Deficit?</a></li><li><a href="#entry-4220" data-section="entry-4220">§ 5.5 · Part-time work has gotten better, so I&#x27;m a little more in favor of semi-retirement</a></li><li><a href="#entry-4278" data-section="entry-4278">§ 5.6 · When in Life Is It Best to Spend the Most Money?</a></li><li><a href="#entry-4348" data-section="entry-4348">§ 5.7 · Which Expenses Rise or Fall in Semi-Retirement?</a></li><li><a href="#entry-4410" data-section="entry-4410">§ 5.8 · A Longer National Pension Contribution Period Is Good News</a></li><li><a href="#entry-4493" data-section="entry-4493">§ 5.9 · How I Felt After My Annual Spending Doubled</a></li><li><a href="#entry-4592" data-section="entry-4592">§ 5.10 · Looking Back at What I Spent When I Was Saving Hard</a></li><li><a href="#entry-4799" data-section="entry-4799">§ 5.11 · My Die With Zero Plan, Upgraded</a></li><li><a href="#entry-5067" data-section="entry-5067">§ 5.12 · My Die With Zero Plan Took a Hit</a></li><li><a href="#entry-4314" data-section="entry-4314">§ 5.13 · How to Keep From Losing the Plot in Semi-Retirement</a></li><li><a href="#entry-4714" data-section="entry-4714">§ 5.14 · Freedom Without Responsibility</a></li><li><a href="#entry-4895" data-section="entry-4895">§ 5.15 · My Condition for Full Retirement</a></li><li><a href="#entry-4898" data-section="entry-4898">§ 5.16 · If I&#x27;d Kept Working, I Could Already Be Fully Retired</a></li><li><a href="#entry-5031" data-section="entry-5031">§ 5.17 · Full Retirement Seems Like a Waste</a></li><li><a href="#entry-5051" data-section="entry-5051">§ 5.18 · Do I Ever Regret Not Spending Money?</a></li><li><a href="#entry-5172" data-section="entry-5172">§ 5.19 · The Skill of Splurging</a></li><li><a href="#entry-5222" data-section="entry-5222">§ 5.20 · Spending Money on Comfort</a></li><li><a href="#entry-5371" data-section="entry-5371">§ 5.21 · My Full Retirement Target</a></li><li><a href="#entry-5474" data-section="entry-5474">§ 5.22 · Will I Be All Right If I Have Zero Contact With Other People?</a></li><li><a href="#entry-5510" data-section="entry-5510">§ 5.23 · How I&#x27;ll Draw Down My Assets in Full Retirement</a></li><li><a href="#entry-5556" data-section="entry-5556">§ 5.24 · The Golden Years of Semi-Retirement</a></li><li><a href="#entry-5722" data-section="entry-5722">§ 5.25 · How will I feel when my income drops in full retirement?</a></li><li><a href="#entry-5667" data-section="entry-5667">§ 5.26 · I Need to Turn Money into Happiness</a></li><li><a href="#entry-5948" data-section="entry-5948">§ 5.27 · Income &amp; Expenses: November 2026</a></li><li><a href="#entry-5949" data-section="entry-5949">§ 5.28 · Asset Report: November 2026</a></li><li><a href="#entry-5943" data-section="entry-5943">§ 5.29 · What If My Assets Fall Below the Target After Full Retirement?</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="Search the book">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">Search the book</label>
+    <input type="search" id="search-input" placeholder="Search chapters &amp; text…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="Close">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"No matching entries.","load_error":"The index could not load. Reload to try again.","results":"{count} posts · Page {page} of {pages}","badge_in_book":"In Book","meta_comments":"Comments"}}</script>
 </body>
 </html>

@@ -8,19 +8,21 @@ from decimal import Decimal
 from pathlib import Path
 
 if __package__:
+    from .reader_content import strip_reader_qa
     from .scrape_fc2 import MANIFEST_PATH, ROOT, read_json
 else:
+    from reader_content import strip_reader_qa
     from scrape_fc2 import MANIFEST_PATH, ROOT, read_json
 
 
-DIGITS = r"(?:[0-9]{1,3}(?:[,、][0-9]{3})+|[0-9]+)(?:\.[0-9]+)?"
-PERCENT = r"%|per[ -]?cent\b|percentage points?\b"
+DIGITS = r"(?:[0-9]{1,3}(?:,[0-9]{3})+|[0-9]+)(?:\.[0-9]+)?"
+PERCENT = r"%|per[ -]?cent\b|percentage points?\b|[个個]?百分点"
 YEN = r"日[元圆圓]|円|yen\b|jpy\b"
 SCALE = r"万亿|萬億|兆|億|亿|万|萬|man(?:[ -]*yen\b)?|thousand\b|million\b|billion\b|trillion\b"
 FIGURE = re.compile(
     rf"(?P<prefix>百分之|[¥￥]|jpy[ \t]*)?"
     rf"(?P<number>{DIGITS})"
-    rf"(?:[ \t]*(?P<scale>{SCALE}))?"
+    rf"(?:[ \t]*[多餘余幾几]?[ \t]*(?P<scale>{SCALE}))?"
     rf"(?:[ \t]*(?P<unit>{PERCENT}|{YEN}))?",
     re.IGNORECASE,
 )
@@ -63,6 +65,10 @@ TENS_VALUES = {
     word: value * 10 for value, word in enumerate(
         "twenty thirty forty fifty sixty seventy eighty ninety".split(), 2
     )
+} | {
+    word: value * 10 for value, word in enumerate(
+        "twenties thirties forties fifties sixties seventies eighties nineties".split(), 2
+    )
 }
 ONE_TO_NINE = "|".join(list(SMALL_NUMBER_VALUES)[1:10])
 UNDER_HUNDRED = (
@@ -80,8 +86,8 @@ CHINESE_TENS = re.compile(
     rf"(?P<next_ones>[{CHINESE_DIGITS[1:]}])?"
 )
 HALF_YEAR = re.compile(
-    r"(?<![0-9.])(?P<years>[0-9]+)[ \t]*年[ \t]*半"
-    r"|\b(?:(?P<english_years>[0-9]+)[ \t]+and a half years\b|(?:a|1|first) year and a half\b)",
+    r"(?<![0-9.])(?P<years>[0-9]+)[ \t]*年[ \t]*半(?!退)"
+    r"|\b(?:(?P<english_years>[0-9]+)[ \t-]+and[ \t-]+a[ \t-]+half[ \t-]+years?\b|(?:a|1|first) year and a half\b)",
     re.IGNORECASE,
 )
 AFTERNOON = re.compile(
@@ -91,13 +97,18 @@ AFTERNOON = re.compile(
 )
 SALARY_YEAR = re.compile(
     rf"(?m)^[ \t>*#-]*(?:(?P<short_year>[0-9]{{2}})[ \t]*年|(?P<full_year>[0-9]{{4}})(?:[ \t]*年)?)"
-    rf"(?:[ \t]*\([^)\n]*\))?(?:[ \t]*:[ \t]*|[ \t]+)"
-    rf"(?={DIGITS}[ \t]*(?:{SCALE}|{YEN}))",
+    rf"(?:[ \t]*\([^)\n]*\))?(?:[ \t]*:[ \t]*|[ \t\u3000]+)"
+    rf"(?=[+−-]?{DIGITS}[ \t]*(?:{SCALE}|{YEN}|{PERCENT}))",
     re.IGNORECASE,
 )
 SCALED_RANGE = re.compile(
     rf"(?P<low>{DIGITS})[ \t]*(?P<separator>~|-|〜|至|到|\bto\b)[ \t]*"
     rf"(?P<high>{DIGITS})[ \t]*(?P<scale>{SCALE})(?P<unit>[ \t]*(?:{YEN}))?",
+    re.IGNORECASE,
+)
+PERCENT_RANGE = re.compile(
+    rf"(?P<low>{DIGITS})[ \t]*(?P<separator>~|-|〜|至|到|\bto\b)[ \t]*"
+    rf"(?P<high>{DIGITS})[ \t]*(?P<unit>{PERCENT})",
     re.IGNORECASE,
 )
 SCALED_SUM = re.compile(
@@ -159,6 +170,11 @@ def figures(markdown, *, normalize_words=False):
         text = ENGLISH_MONTH.sub(lambda match: str(MONTH_VALUES[match[0].lower()]), text)
         text = ENGLISH_NUMBER.sub(english_number_value, text)
         text = re.sub(r"\b(?:a|1) tenth\b", "1/10", text, flags=re.IGNORECASE)
+        text = re.sub(
+            r"([二三四五六七八])([三四五六七八九])十",
+            lambda m: f"{CHINESE_DIGITS.index(m[1]) * 10} {CHINESE_DIGITS.index(m[2]) * 10}",
+            text,
+        )
         text = CHINESE_TENS.sub(chinese_tens_value, text)
     text = AFTERNOON.sub(
         lambda match: f"{int(match['english'] or match['east_asian']) % 12 + 12}{match['minutes'] or ''}",
@@ -166,6 +182,13 @@ def figures(markdown, *, normalize_words=False):
     )
     text = HALF_YEAR.sub(lambda match: f"{match['years'] or match['english_years'] or '1'}.5年", text)
     text = SCALED_RANGE.sub(scaled_range, text)
+    text = PERCENT_RANGE.sub(
+        lambda m: (
+            m[0] if decimal_value(m["low"]) > decimal_value(m["high"])
+            else f"{m['low']}{m['unit']} {m['separator']} {m['high']}{m['unit']}"
+        ),
+        text,
+    )
     text = SCALED_SUM.sub(scaled_sum, text)
 
     for match in SALARY_YEAR.finditer(text):
@@ -245,7 +268,7 @@ def verify(manifest, content_dir):
             if error:
                 yield f"ID {entry_id} {error}"
             if entry and isinstance(entry.get("body_md"), str) and entry["body_md"].strip():
-                bodies[language] = entry["body_md"]
+                bodies[language] = strip_reader_qa(entry["body_md"])
 
         forbidden = [mark for mark in FORBIDDEN if mark in bodies.get("zh", "")]
         if forbidden:

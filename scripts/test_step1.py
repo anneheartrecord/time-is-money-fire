@@ -471,8 +471,9 @@ class BookTests(unittest.TestCase):
     def test_curation_reserves_pins_and_dynamically_picks_appendix(self):
         manifest = curate_book.curate(self.index)
         self.assertEqual(manifest, curate_book.curate(reversed(self.index)))
-        self.assertEqual(len(manifest), 106)
-        self.assertEqual(len({entry["id"] for entry in manifest}), 106)
+        total_chapters = sum(curate_book.VOLUME_SIZES)
+        self.assertEqual(len(manifest), total_chapters)
+        self.assertEqual(len({entry["id"] for entry in manifest}), total_chapters)
         self.assertEqual([entry["id"] for entry in manifest[:3]], [1, 4, 4678])
         for volume_index, size in enumerate(curate_book.VOLUME_SIZES):
             chapters = [entry for entry in manifest if entry["volume_id"] == f"vol-{volume_index}"]
@@ -480,8 +481,9 @@ class BookTests(unittest.TestCase):
             self.assertEqual([entry["order"] for entry in chapters], list(range(1, size + 1)))
             self.assertEqual(set(chapters[0]), {"id", "volume_id", "order", "title", "date", "category", "comment_count", "url"})
             if volume_index < len(curate_book.PINS):
-                self.assertTrue(set(curate_book.PINS[volume_index]) <= {entry["id"] for entry in chapters})
-        appendix = manifest[-8:]
+                expected_pins = set(curate_book.PINS[volume_index]) | set(curate_book.EXPANSION_PINS[volume_index])
+                self.assertTrue(expected_pins <= {entry["id"] for entry in chapters})
+        appendix = manifest[-len(curate_book.APPENDIX_YEARS):]
         self.assertEqual({entry["category"] for entry in appendix}, {"資産状況"})
         self.assertEqual(
             [scraper.report_month(entry) for entry in appendix],
@@ -489,10 +491,11 @@ class BookTests(unittest.TestCase):
         )
         self.assertEqual(appendix[-1]["date"][:4], "2026")
         for volume, years in ((1, range(2012, 2018)), (3, range(2013, 2027))):
+            excluded = set(curate_book.PINS[volume]) | set(curate_book.EXPANSION_PINS[volume])
             self.assertEqual(
                 {
                     curate_book.posted_year(entry) for entry in manifest
-                    if entry["volume_id"] == f"vol-{volume}" and entry["id"] not in curate_book.PINS[volume]
+                    if entry["volume_id"] == f"vol-{volume}" and entry["id"] not in excluded
                 },
                 set(years),
             )

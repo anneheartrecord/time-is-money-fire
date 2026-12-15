@@ -6,43 +6,304 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>15-Year Primary Financial Ledger Archive</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">Contents</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">Home &amp; Prologue</a><a href="./archive.html">Full 5,383-Post Index</a><a href="./index.html#pdf">Download PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">Search the book</label>
-      <input type="search" id="search-input" placeholder="Search curated chapters &amp; text…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="Search the book" title="Search the book">⌘K</button>
+      <a href="../pdf/time-is-money-en.pdf" title="PDF Edition">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star" title="★ Star">★ Star</a>
+      <nav class="languages" aria-label="Language"><a href="../zh/vol-6.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中</a><a href="../ja/vol-6.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="./vol-6.html" lang="en" hreflang="en" data-lang="en" aria-current="page">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="Language"><a href="../zh/vol-6.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">简体中文</a><a href="../ja/vol-6.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="./vol-6.html" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>Book Contents</summary><nav aria-label="Book Contents"><ul><li><a href="./vol-0.html">Prologue · Introduction &amp; 15-Year Wealth Panorama</a></li><li><a href="./vol-1.html">Volume I · Awakening &amp; Asceticism: Salaried Capital Accumulation</a></li><li><a href="./vol-2.html">Volume II · The Tipping Point: Walking Away at Age 33</a></li><li><a href="./vol-3.html">Volume III · Money Philosophy &amp; The Compounding Engine</a></li><li><a href="./vol-4.html">Volume IV · Life After Leaving: Light Gigs, Low Desires &amp; Multi-City Living</a></li><li><a href="./vol-5.html">Volume V · The Second Half: Die With Zero &amp; The Courage to Spend</a></li><li><a href="./vol-6.html" aria-current="page">Appendix · 15-Year Primary Financial Ledger Archive</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">Book Contents</p><nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html" aria-current="page">Appendix</a><ul class="spine-parts"><li><a href="#part-6-1">Complete Year-End Asset Reports (2012–2025)</a></li></ul></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">Appendix · 2012–2026</p>
   <h1>15-Year Primary Financial Ledger Archive</h1>
 </header>
-<div class="prose volume-intro"><p>Annual and milestone balance-sheet snapshots from 2012 to 2026, each hyperlinked to its original FC2 blog entry for transparent verification.</p></div>
-<section class="content-section" aria-labelledby="annual"><h2 id="annual">15-Year Annual Financial Snapshots</h2><div class="table-scroll ledger-table"><table><thead><tr><th scope="col">Year</th><th scope="col">Snapshot</th><th scope="col">Total Assets (10k JPY)</th><th scope="col">After-Tax (10k JPY)</th><th scope="col">Cum. Return</th><th scope="col">YTD income</th><th scope="col">YTD expenses</th><th scope="col">YoY change</th><th scope="col">Source</th></tr></thead><tbody><tr><td>2012</td><td>2012-10</td><td>1,050</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-316.html" aria-label="FC2 2012">FC2</a></td></tr><tr><td>2013</td><td>2013-12</td><td>1,908</td><td>—</td><td>43.4%</td><td>—</td><td>—</td><td>81.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-845.html" aria-label="FC2 2013">FC2</a></td></tr><tr><td>2014</td><td>2014-12</td><td>2,541</td><td>—</td><td>59.8%</td><td>—</td><td>—</td><td>33.18%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1285.html" aria-label="FC2 2014">FC2</a></td></tr><tr><td>2015</td><td>2015-12</td><td>2,916</td><td>—</td><td>50.7%</td><td>—</td><td>—</td><td>14.76%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1695.html" aria-label="FC2 2015">FC2</a></td></tr><tr><td>2016</td><td>2016-12</td><td>3,413</td><td>—</td><td>50.3%</td><td>—</td><td>—</td><td>17.04%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2100.html" aria-label="FC2 2016">FC2</a></td></tr><tr><td>2017</td><td>2017-12</td><td>4,255</td><td>—</td><td>65.2%</td><td>—</td><td>—</td><td>24.67%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2501.html" aria-label="FC2 2017">FC2</a></td></tr><tr><td>2018</td><td>2018-12</td><td>4,097</td><td>—</td><td>47.9%</td><td>—</td><td>—</td><td>-3.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2918.html" aria-label="FC2 2018">FC2</a></td></tr><tr><td>2019</td><td>2019-12</td><td>4,666</td><td>—</td><td>75.9%</td><td>—</td><td>—</td><td>13.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3338.html" aria-label="FC2 2019">FC2</a></td></tr><tr><td>2020</td><td>2020-12</td><td>4,890</td><td>—</td><td>82.2%</td><td>—</td><td>—</td><td>4.8%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3727.html" aria-label="FC2 2020">FC2</a></td></tr><tr><td>2021</td><td>2021-12</td><td>5,647</td><td>—</td><td>117.1%</td><td>—</td><td>—</td><td>15.48%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4114.html" aria-label="FC2 2021">FC2</a></td></tr><tr><td>2022</td><td>2022-12</td><td>5,484</td><td>—</td><td>105.4%</td><td>—</td><td>—</td><td>-2.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4485.html" aria-label="FC2 2022">FC2</a></td></tr><tr><td>2023</td><td>2023-12</td><td>6,396</td><td>5,953</td><td>149.3%</td><td>—</td><td>—</td><td>16.63%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html" aria-label="FC2 2023">FC2</a></td></tr><tr><td>2024</td><td>2024-12</td><td>7,282</td><td>6,754</td><td>194.3%</td><td>—</td><td>—</td><td>13.85%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5241.html" aria-label="FC2 2024">FC2</a></td></tr><tr><td>2025</td><td>2025-12</td><td>8,271</td><td>7,645</td><td>241.6%</td><td>—</td><td>—</td><td>13.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5615.html" aria-label="FC2 2025">FC2</a></td></tr><tr><td>2026</td><td>2026-11</td><td>8,567</td><td>8,002</td><td>257.7%</td><td>293</td><td>287.9</td><td>3.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5949.html" aria-label="FC2 2026">FC2</a></td></tr></tbody></table></div><p class="note">Amounts are in 10,000 JPY. A dash indicates missing ledger data. Some years have a source link only.</p></section>
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">Chapters</h2><ol class="chapter-list"><li><h3><a href="./entry-391.html">Asset Update for December 2012</a></h3><p class="metadata"><span>Published <time datetime="2012-12-28">2012-12-28</time></span> · <span>Category Asset Updates</span> · <span>Comments 0</span></p><p>My total assets rose by about 1.17 million yen from last month and passed 12 million yen. My risk assets returned 19.7% this year, and my goal for next year is to get total assets above 15 million yen.</p></li><li><h3><a href="./entry-1285.html">Assets at the End of December 2014</a></h3><p class="metadata"><span>Published <time datetime="2014-12-27">2014-12-27</time></span> · <span>Category Asset Updates</span> · <span>Comments 0</span></p><p>My total assets reached a record 25.41 million yen at year-end, up 6.34 million yen for the year. However good the market gets, I still plan to secure my income, keep saving, and get out of work as soon as I can.</p></li><li><h3><a href="./entry-2100.html">My Assets in December 2016</a></h3><p class="metadata"><span>Published <time datetime="2016-12-29">2016-12-29</time></span> · <span>Category Asset Updates</span> · <span>Comments 0</span></p><p>My total assets ended the year at a record 34.13 million yen, up 5 million yen from a year earlier. I caught the unexpected market rally simply by staying invested.</p></li><li><h3><a href="./entry-2501.html">My Assets in December 2017</a></h3><p class="metadata"><span>Published <time datetime="2017-12-29">2017-12-29</time></span> · <span>Category Asset Updates</span> · <span>Comments 0</span></p><p>I closed the books on 2017 with a record 42.55 million yen in total assets, up 8.24 million yen from a year earlier. I&#x27;ve got enough money to go into semi-retirement, but I still have three more months at work.</p></li><li><h3><a href="./entry-3338.html">Asset Update, December 2019</a></h3><p class="metadata"><span>Published <time datetime="2019-12-31">2019-12-31</time></span> · <span>Category Asset Updates</span> · <span>Comments 2</span></p><p>My total assets ended 2019 at a record 46.66 million yen, up 5.69 million yen for the year. I was happier to find that two years of very different markets hadn&#x27;t changed the way I spend.</p></li><li><h3><a href="./entry-4485.html">Asset Update for December 2022</a></h3><p class="metadata"><span>Published <time datetime="2023-01-01">2023-01-01</time></span> · <span>Category Asset Updates</span> · <span>Comments 6</span></p><p>I ended 2022 with 54.84 million yen in total assets, down 1.84 million yen for the month and 1.64 million yen for the year. I left my investments alone all year, but I&#x27;ll need to think about how to use the new NISA.</p></li><li><h3><a href="./entry-5241.html">Asset update (December 2024)</a></h3><p class="metadata"><span>Published <time datetime="2025-01-01">2025-01-01</time></span> · <span>Category Asset Updates</span> · <span>Comments 7</span></p><p>My total assets reached a record 72.82 million yen at the end of 2024, with an after-tax net worth of 67.54 million yen. Total assets rose 8.86 million yen over the year, and my risk assets returned 18.0%.</p></li><li><h3><a href="./entry-5615.html">Asset Update for December 2025</a></h3><p class="metadata"><span>Published <time datetime="2026-01-01">2026-01-01</time></span> · <span>Category Asset Updates</span> · <span>Comments 13</span></p><p>My total assets hit a record 82.71 million yen at the end of 2025. I could cross my full retirement threshold this year, which leaves me thinking about whether to keep working part-time.</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>On This Page</summary><nav aria-label="On This Page"><ul><li><a href="#annual">15-Year Annual Financial Snapshots</a></li><li><a href="#chapters">Chapters</a></li></ul></nav></details></aside>
+<div class="lead prose"><p>Annual and milestone balance-sheet snapshots from 2012 to 2026, each hyperlinked to its original FC2 blog entry for transparent verification.</p></div>
+<nav class="volume-outline" aria-label="Chapters &amp; Sections"><div><a href="#part-6-1">Complete Year-End Asset Reports (2012–2025)</a><ul><li><a href="#entry-391" title="Asset Report: December 2012">§ 6.1</a></li><li><a href="#entry-845" title="Asset Update: December 2013">§ 6.2</a></li><li><a href="#entry-1285" title="Asset Report: December 2014">§ 6.3</a></li><li><a href="#entry-1695" title="Asset Update: December 2015">§ 6.4</a></li><li><a href="#entry-2100" title="Asset Report: December 2016">§ 6.5</a></li><li><a href="#entry-2501" title="Asset Report: December 2017">§ 6.6</a></li><li><a href="#entry-2918" title="Asset Update for December 2018">§ 6.7</a></li><li><a href="#entry-3338" title="Asset Report: December 2019">§ 6.8</a></li><li><a href="#entry-3727" title="Where My Assets Stand (December 2020)">§ 6.9</a></li><li><a href="#entry-4114" title="Asset Report: December 2021">§ 6.10</a></li><li><a href="#entry-4485" title="Asset Report: December 2022">§ 6.11</a></li><li><a href="#entry-4868" title="Asset Report: December 2023">§ 6.12</a></li><li><a href="#entry-5241" title="Asset Report: December 2024">§ 6.13</a></li><li><a href="#entry-5615" title="Asset Report: December 2025">§ 6.14</a></li></ul></div></nav>
+<section class="annual-ledger" id="annual"><h2>15-Year Annual Financial Snapshots</h2><div class="table-scroll ledger-table"><table class="financial"><thead><tr><th scope="col">Year</th><th scope="col">Snapshot</th><th scope="col">Total Assets (10k JPY)</th><th scope="col">After-Tax (10k JPY)</th><th scope="col">Cum. Return</th><th scope="col">YTD income</th><th scope="col">YTD expenses</th><th scope="col">YoY change</th><th scope="col">Source</th></tr></thead><tbody><tr><td>2012</td><td>2012-10</td><td>1,050</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-316.html" aria-label="FC2 2012">FC2</a></td></tr><tr><td>2013</td><td>2013-12</td><td>1,908</td><td>—</td><td>43.4%</td><td>—</td><td>—</td><td>81.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-845.html" aria-label="FC2 2013">FC2</a></td></tr><tr><td>2014</td><td>2014-12</td><td>2,541</td><td>—</td><td>59.8%</td><td>—</td><td>—</td><td>33.18%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1285.html" aria-label="FC2 2014">FC2</a></td></tr><tr><td>2015</td><td>2015-12</td><td>2,916</td><td>—</td><td>50.7%</td><td>—</td><td>—</td><td>14.76%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1695.html" aria-label="FC2 2015">FC2</a></td></tr><tr><td>2016</td><td>2016-12</td><td>3,413</td><td>—</td><td>50.3%</td><td>—</td><td>—</td><td>17.04%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2100.html" aria-label="FC2 2016">FC2</a></td></tr><tr><td>2017</td><td>2017-12</td><td>4,255</td><td>—</td><td>65.2%</td><td>—</td><td>—</td><td>24.67%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2501.html" aria-label="FC2 2017">FC2</a></td></tr><tr><td>2018</td><td>2018-12</td><td>4,097</td><td>—</td><td>47.9%</td><td>—</td><td>—</td><td>-3.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2918.html" aria-label="FC2 2018">FC2</a></td></tr><tr><td>2019</td><td>2019-12</td><td>4,666</td><td>—</td><td>75.9%</td><td>—</td><td>—</td><td>13.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3338.html" aria-label="FC2 2019">FC2</a></td></tr><tr><td>2020</td><td>2020-12</td><td>4,890</td><td>—</td><td>82.2%</td><td>—</td><td>—</td><td>4.8%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3727.html" aria-label="FC2 2020">FC2</a></td></tr><tr><td>2021</td><td>2021-12</td><td>5,647</td><td>—</td><td>117.1%</td><td>—</td><td>—</td><td>15.48%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4114.html" aria-label="FC2 2021">FC2</a></td></tr><tr><td>2022</td><td>2022-12</td><td>5,484</td><td>—</td><td>105.4%</td><td>—</td><td>—</td><td>-2.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4485.html" aria-label="FC2 2022">FC2</a></td></tr><tr><td>2023</td><td>2023-12</td><td>6,396</td><td>5,953</td><td>149.3%</td><td>—</td><td>—</td><td>16.63%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html" aria-label="FC2 2023">FC2</a></td></tr><tr><td>2024</td><td>2024-12</td><td>7,282</td><td>6,754</td><td>194.3%</td><td>—</td><td>—</td><td>13.85%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5241.html" aria-label="FC2 2024">FC2</a></td></tr><tr><td>2025</td><td>2025-12</td><td>8,271</td><td>7,645</td><td>241.6%</td><td>—</td><td>—</td><td>13.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5615.html" aria-label="FC2 2025">FC2</a></td></tr><tr><td>2026</td><td>2026-11</td><td>8,567</td><td>8,002</td><td>257.7%</td><td>293</td><td>287.9</td><td>3.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5949.html" aria-label="FC2 2026">FC2</a></td></tr></tbody></table></div><p class="note">Amounts are in 10,000 JPY. A dash indicates missing ledger data. Some years have a source link only.</p></section>
+<section class="thematic-part" id="part-6-1"><h2>Complete Year-End Asset Reports (2012–2025)</h2><div class="part-bridge prose"><p>Following the 15-year annual summary ledger above, all fourteen year-end asset reports from 2012 through 2025 document every annual inflection point in full.</p></div>
+<article class="book-section" id="entry-391">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.1</span> · <time datetime="2012-12-28">2012-12-28</time> · Asset Updates</p>
+    <h3>Asset Report: December 2012</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-391.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The year’s almost over at last. This is my last asset update of the year. So, how did it turn out?</p>
+<p>For reference, <a href="https://kimyonggyu.blog.fc2.com/blog-entry-354.html">last month’s asset update</a>.</p>
+<p>My total assets are up about 1.17 million yen from last month. They’ve gone straight past 12 million yen. My bonus helped, but it was the sharp rise in stocks and the rapid weakening of the yen that got me this far.</p>
+<p>My risk assets returned 19.7% this year, and their cumulative return is 12.7%.</p>
+<p>As you can see, it turned out to be a really satisfying year.</p>
+<p>I don’t know what the market will do next year. All I have to do is keep the income coming in and have fun saving money. Then I’ll keep putting money into risk assets and into my risk-free cash buffer. That’s it.</p>
+<p>I’ll keep doing the same next year. My goal is to get past 15 million yen.</p></div>
+</article>
+<article class="book-section" id="entry-845">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.2</span> · <time datetime="2013-12-27">2013-12-27</time> · Asset Updates</p>
+    <h3>Asset Update: December 2013</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-845.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m closing the books for the year today. So here&#x27;s my last asset update of the year.</p>
+<p>For reference, here&#x27;s <a href="https://kimyonggyu.blog.fc2.com/blog-entry-808.html">last month&#x27;s asset update</a>.</p>
+<p>My total assets are 19.08 million yen, a new all-time high. That&#x27;s up 870,000 yen from last month.</p>
+<p>My return on risk assets is 43.4% cumulatively and 30.0% for this year.</p>
+<p>The year really flew by, and now it&#x27;s nearly over. Nothing much happened in my personal life or at work, good or bad. But something sure happened with my money!</p>
+<p>My total assets grew by a whopping 6.91 million yen. The market was on such a tear that I made more from my risk assets than I took home in pay. I might never have another year like this one. I&#x27;m glad I got to experience it.</p>
+<p>A lot of people are bullish on next year, too. Seeing all that, I start to think they might be right. Making predictions is fun, so I do it too, but I don&#x27;t change how I invest because of them. I just keep investing mechanically. I stick to my path and keep going straight ahead. I&#x27;m pretty clumsy that way.</p></div>
+</article>
+<article class="book-section" id="entry-1285">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.3</span> · <time datetime="2014-12-27">2014-12-27</time> · Asset Updates</p>
+    <h3>Asset Report: December 2014</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1285.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I closed the books on 2014 yesterday, so here&#x27;s my final asset update of the year.</p>
+<p>For reference, here&#x27;s <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1251.html">last month&#x27;s asset update</a>.</p>
+<p>My total assets are 25.41 million yen, a new record. That&#x27;s up 890,000 yen from last month.</p>
+<p>My risk assets have returned 59.8% cumulatively and 16.7% this year.</p>
+<p>My bonus came in this month too, giving my assets a bump of 890,000 yen and taking them past 25 million yen. My <a href="https://kimyongyu.web.fc2.com/ritaia3p.pdf">early semi-retirement plan</a> sets a target of 15.87 million yen at the end of the year I turn 29, so I&#x27;m 9.5 million yen ahead.</p>
+<p>Since this is my last asset update of the year, I&#x27;ll share how my assets have tracked over time too.</p>
+<p>Stocks did well again after a good year last year, and I ended up 6.34 million yen richer.</p>
+<p>As I said earlier, I&#x27;m more than 9.5 million yen ahead of my original target. If I keep going like this, I start wondering whether I could semi-retire in my mid-to-late 30s. I even think about buying a few things I&#x27;ve been putting off.</p>
+<p>But there&#x27;s no way a market this good will last. I hear people saying the Nikkei could break 20,000 next year thanks to monetary easing from the Bank of Japan and a strong US economy. I&#x27;m making no predictions at all. I&#x27;ll put everything I have into securing my income and saving money, with my mind set on getting out of work as soon as I can.</p></div>
+</article>
+<article class="book-section" id="entry-1695">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.4</span> · <time datetime="2015-12-30">2015-12-30</time> · Asset Updates</p>
+    <h3>Asset Update: December 2015</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1695.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I closed the books on December 28. Here&#x27;s my last asset update for the year.</p>
+<p>My total assets were <strong>29.16 million yen</strong>, <strong>a new all-time high</strong>. That&#x27;s <strong>up 190,000 yen</strong> from last month.</p>
+<p>My return on risk assets was <strong>50.7%</strong> cumulatively and <strong>−1.2%</strong> for the year.</p>
+<p>My total assets topped 29 million yen for the first time.</p>
+<p>Still, I got a bonus this month and ended up at least 700,000 yen ahead on income and expenses. Given that, the gain in assets was pretty sluggish. The reasons were a stronger yen and falling stock prices.</p>
+<p>And my annual return went negative for the first time since 2011... It was −1.2%, or a loss of 290,000 yen.</p>
+<p>Even so, my total assets rose a solid 3.72 million yen. My investments lost money, but the gap between my income and expenses was the biggest it&#x27;s ever been.</p>
+<p>Well, some years are like that. Next year might be even worse...</p>
+<p>What matters is that I keep investing regularly, even through the cold winter. It&#x27;ll bloom in time.</p>
+<p>The reason my investments have earned me nearly 8 million yen is that I kept investing steadily even when the Nikkei average fell below 10,000 yen and the dollar was trading in the 70-yen range.</p>
+<p>Next year&#x27;s asset target is 34.12 million yen. It&#x27;s a high bar, but I&#x27;m going to focus on keeping my income ahead of my expenses and sticking with regular investing!</p></div>
+</article>
+<article class="book-section" id="entry-2100">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.5</span> · <time datetime="2016-12-29">2016-12-29</time> · Asset Updates</p>
+    <h3>Asset Report: December 2016</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2100.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I closed the books on my household finances for 2016 yesterday. Here&#x27;s my last asset update of the year.</p>
+<p>Total assets: <strong>34.13 million yen</strong>. <strong>A new all-time high</strong></p>
+<p>Month over month: <strong>+1.83 million yen</strong>. Year over year: <strong>+5 million yen</strong></p>
+<p>Return on risk assets: <strong>50.3%</strong> cumulatively and <strong>3.6%</strong> this year</p>
+<p>My bonus, rising stocks, and a weaker yen all hit at once and sent my assets sharply higher. My return for the year moved into positive territory for the first and last time this year. What a great month.</p>
+<p>My total assets jumped to 34 million yen. I&#x27;d set my target at 34.12 million yen in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1698.html">my 2016 budget</a>, so I came pretty close to hitting it on the nose.</p>
+<p>An increase of 5 million yen for the year was a good result.</p>
+<p>Stocks had been weak from the start of the year, then took off when the Trump administration was set to come in, of all things. A lot of experts got their predictions spectacularly wrong.</p>
+<p>It reminded me how important it is to stay in the stock market.</p>
+<p>There was uncertainty about where the economy would go under Trump. On top of that, I worked overtime every day in December.</p>
+<p>People make it sound easy: just buy after stocks start trending upward. In the circumstances I just described, I couldn&#x27;t possibly have done that. I benefited from the rise for one reason. I&#x27;d stayed invested. Even when the market is unpredictable and life leaves you no room to think about stock prices, just being in the market means you can catch the big wave when it comes. Even the experts struggle to predict when that will happen. So I figure I can just stay put and be there whenever it comes.</p>
+<p>Who knows what next year will bring? Whatever happens to stock prices, I want to focus on quietly sticking with my investments.</p></div>
+</article>
+<article class="book-section" id="entry-2501">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.6</span> · <time datetime="2017-12-29">2017-12-29</time> · Asset Updates</p>
+    <h3>Asset Report: December 2017</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2501.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m going back to my hometown, so I closed the books on my 2017 household finances yesterday. This is my last asset update of the year.</p>
+<p>My total assets are <strong>42.55 million yen</strong>, <strong>a new all-time high</strong>. That&#x27;s <strong>up 1.56 million yen</strong> from last month and <strong>up 8.24 million yen</strong> from last year.</p>
+<p>My return on risk assets is <strong>65.2%</strong> since I started and <strong>13.8%</strong> this year.</p>
+<p>My bonus gave me a good month for income, and stock prices held up, so I was able to give my assets a big boost this month. I added 1.56 million yen from last month, and a whopping 8.24 million yen over the year. It feels like only yesterday I was yelling &quot;IT&#x27;S HEEERE! (ﾟ∀ﾟ)&quot; after getting past 40 million yen. In no time I&#x27;ve already cleared 42 million yen.</p>
+<p>The market was strong all year. It turned out to be a really good year for steadily building up my assets. I&#x27;ll do a full-year roundup in my year-end financial report at the start of the new year, so stay tuned for that too.</p>
+<p>Money-wise, I&#x27;ve already got plenty to go into semi-retirement. Honestly, I bitterly regret not quitting at the end of the year, even if it would have inconvenienced people. Ha!</p>
+<p>But in reality I&#x27;ve got three more months of work ahead of me. For the sake of my life afterward, I&#x27;ll add as much as I can to my assets from my salary through March and my retirement payout.</p></div>
+</article>
+<article class="book-section" id="entry-2918">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.7</span> · <time datetime="2018-12-31">2018-12-31</time> · Asset Updates</p>
+    <h3>Asset Update for December 2018</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2918.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s the end of the month, so here&#x27;s my asset update.</p>
+<p>Total assets stand at <strong>40.97 million yen</strong>. That&#x27;s <strong>down 1.91 million yen</strong> from last month, with risk assets <strong>down 1.87 million yen</strong> and other assets <strong>down 40,000 yen</strong>.</p>
+<p>My return on risk assets is <strong>47.9%</strong> since I started and <strong>−9.8%</strong> this year.</p>
+<p>Since it&#x27;s the end of the year, I&#x27;ll do a quick recap as well.</p>
+<p>My total assets <strong>fell by 1.58 million yen</strong> this year.</p>
+<p>Risk assets were <strong>down 2.82 million yen</strong>, and other assets were <strong>up 1.24 million yen</strong>. I put another 360,000 yen into risk assets along the way, so the actual drop there was over 3 million yen.</p>
+<p>I might have slipped below 40 million yen briefly in late December, but I ended the year above 40 million yen.</p>
+<p>So it was a fairly rough year for stocks, and the return was −9.8%. There&#x27;s a lot of money at stake, so the drop looks big in yen. As a percentage, though, it didn&#x27;t even reach 10%. Feels like a pretty ordinary year, really.</p>
+<p>You can expect stock prices to rise over the long run. From year to year, of course, they&#x27;ll bounce around.</p>
+<p>Here are my annual returns over the years.</p>
+<ul><li>2009　+2.7%</li><li>2010　+3.9%</li><li>2011　−10.3%</li><li>2012　+19.7%</li><li>2013　+30.0%</li><li>2014　+16.7%</li><li>2015　−1.2%</li><li>2016　+3.6%</li><li>2017　+13.8%</li><li>2018　−9.8%</li></ul>
+<p>I&#x27;ve been investing for nearly 10 years now. Doing it for that long has taught me firsthand how silly it is to get excited or upset over short-term returns.</p>
+<p>With U.S.–China trade issues, the consumption tax increase, and so on, people expect another tough year for stocks. How will it actually turn out? I&#x27;ll enjoy watching it as a bit of entertainment. As for my own portfolio, I plan to leave it completely alone unless it strays far from my target allocation.</p></div>
+</article>
+<article class="book-section" id="entry-3338">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.8</span> · <time datetime="2019-12-31">2019-12-31</time> · Asset Updates</p>
+    <h3>Asset Report: December 2019</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3338.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s the end of the month, so here&#x27;s my asset update.</p>
+<p>Total assets are <strong>46.66 million yen</strong>, <strong>a new all-time high!</strong> That&#x27;s <strong>up 660,000 yen</strong> from last month, with risk assets <strong>up 610,000 yen</strong> and other assets <strong>up 50,000 yen</strong>.</p>
+<p>The cumulative return on my risk assets is <strong>75.9%</strong>, and this year&#x27;s return is <strong>16.8%</strong>.</p>
+<p>Stocks climbed again after last month&#x27;s gains, taking my assets to a record high. My part-time wages also came in, adding to my risk-free cash buffer. Things are going well with my assets.</p>
+<p>Since it&#x27;s also the end of the year, I&#x27;ll sum up the year as well.</p>
+<p>My total assets <strong>increased by 5.69 million yen</strong> this year.</p>
+<p>Risk assets were <strong>up 4.91 million yen</strong>, and other assets were <strong>up 780,000 yen</strong>.</p>
+<p>Last year my risk assets returned −9.8%. It was the first time in my life that my assets had fallen. This year that turned around with a big increase.</p>
+<p>I spent less than I earned, but the big factor was that global stocks did so well. Apart from reinvesting dividends, I left everything completely alone and gained nearly 5 million yen.</p>
+<p>The best thing this year, though, was finding out that market conditions don&#x27;t move my emotions.</p>
+<p>Stocks fell last year and rose this year, and my risk assets moved quite a bit in both directions. My feelings and actions didn&#x27;t change at all.</p>
+<p>A big drop in my assets doesn&#x27;t make me decide to scrap a trip. When they go up, I don&#x27;t start spending like crazy or stop working part-time altogether.</p>
+<p>I was able to think about the value of my risk assets separately from how I manage my household finances.</p>
+<p>What will stocks do in 2020? I have no idea. In fact, I make a point of never predicting it.</p>
+<p>Whatever happens, I just need to keep my income and spending in order without being pushed around by the market. I want to stay on good terms with my money and get on with my semi-retired life.</p>
+<p>That&#x27;s my last blog post for the year.</p>
+<p>Thanks for reading again this year. Happy New Year!</p></div>
+</article>
+<article class="book-section" id="entry-3727">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.9</span> · <time datetime="2021-01-01">2021-01-01</time> · Asset Updates</p>
+    <h3>Where My Assets Stand (December 2020)</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3727.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Happy New Year! Thanks for sticking with me for another year.</p>
+<p>For my 1st post of the new year, here&#x27;s where my assets stood at the end of last year.</p>
+<p>My total assets were <strong>48.90 million yen</strong>, <strong>a new record!</strong> That&#x27;s <strong>up 910,000 yen</strong> from the previous month, with <strong>860,000 yen</strong> of the increase in risk assets and <strong>50,000 yen</strong> in other assets.</p>
+<p>My risk assets returned <strong>82.2%</strong> cumulatively and <strong>3.5%</strong> for the year.</p>
+<p>New coronavirus variants were found in the UK and South Africa, and things just kept getting worse in Japan and abroad… Stocks seemed to ignore all of that and kept going up in December.</p>
+<p>My total assets hit a record for the 2nd month in a row. I&#x27;ve been talking about how I semi-retired on 40 million yen. Now, before I knew it, I was getting close to the 50 million yen threshold for the near-affluent bracket.</p>
+<p>Let&#x27;s look back at 2020 while we&#x27;re at it.</p>
+<p>Stocks plunged at the beginning of the year because of COVID-19. At one point my risk assets were down 3.67 million yen from the end of 2019.</p>
+<p>The pandemic didn&#x27;t let up, but the market recovered, perhaps in part because countries were easing monetary policy. It went on to rise past where it had started.</p>
+<p>I left everything alone. By the end of the year my risk assets had gained 3.5%, or 1.21 million yen. My risk-free cash buffer also grew by 1.03 million yen, so my total assets were up 2.24 million yen.</p>
+<p>Stock prices swung hard in both directions this year and moved out of step with the real economy. It reminded me how limited our ability to predict prices is. As for my own state of mind, I stayed perfectly calm however wildly stocks moved. That gave me more confidence that the mindset behind index investing has sunk in and become second nature to me.</p>
+<p>This year, too, the pandemic and the response to it will probably have a big impact on stock prices. I can&#x27;t see them just going up uninterrupted from here. There&#x27;s every chance they&#x27;ll turn downward again, and I&#x27;m allowing for the possibility that my total assets could fall below 40 million yen.</p>
+<p>This year I&#x27;ll keep paying no mind to stock prices, stay on top of my income and spending, buy what I want, and do what I want to do.</p></div>
+</article>
+<article class="book-section" id="entry-4114">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.10</span> · <time datetime="2022-01-01">2022-01-01</time> · Asset Updates</p>
+    <h3>Asset Report: December 2021</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4114.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Happy New Year! Thanks for sticking with me this year too.</p>
+<p>For my first post of the new year, here&#x27;s where my assets stood at the end of last year.</p>
+<p>Total assets: <strong>56.47 million yen</strong>, <strong>a new all-time high</strong>. Month over month: <strong>up 1.13 million yen</strong> (risk assets <strong>up 1.37 million yen</strong>, other assets <strong>down 240,000 yen</strong>).</p>
+<p>The return on my risk assets was <strong>117.1%</strong> cumulatively and <strong>19.2%</strong> for the year.</p>
+<p>My assets had fallen by more than 1 million yen in November, and I&#x27;ve now made it all back. Total assets reached a new record.</p>
+<p>Looking back at 2021, my total assets grew by <strong>7.57 million yen</strong>. Risk assets were <strong>up 6.80 million yen</strong>, and other assets were <strong>up 770,000 yen</strong>.</p>
+<p>The pandemic was awful while the stock market did almost too well, so I came away from the year with mixed feelings. Still, I tuned out the noise, stuck to the plan, and left everything alone. I kept my peace of mind, and it was nice to spend barely any time thinking about investing.</p>
+<p>This year my goal is to leave my risk assets alone again, keep a handle on income and expenses, and let my assets come down at a comfortable pace.</p></div>
+</article>
+<article class="book-section" id="entry-4485">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.11</span> · <time datetime="2023-01-01">2023-01-01</time> · Asset Updates</p>
+    <h3>Asset Report: December 2022</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4485.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Happy New Year! Thanks for sticking with me for another year.</p>
+<p>For my first post of the new year, here&#x27;s where my assets stood at the end of last year.</p>
+<p>Total assets were <strong>54.84 million yen</strong>. That&#x27;s <strong>down 1.84 million yen</strong> from the previous month, with risk assets <strong>down 1.91 million yen</strong> and other assets <strong>up 70,000 yen</strong>.</p>
+<p>My risk assets returned <strong>105.4%</strong> cumulatively and <strong>−5.4%</strong> for the year.</p>
+<p>Falling stock prices and a stronger yen took a big bite out of my assets. I ended the year below 55 million yen in one fell swoop.</p>
+<p>Looking back at 2022, total assets <strong>fell by 1.64 million yen</strong>. Risk assets were <strong>down 2.28 million yen</strong>, and other assets were <strong>up 640,000 yen</strong>.</p>
+<p>I wouldn&#x27;t quite say all&#x27;s well that ends well, but I wrapped up 2022 with a good result and got to start the new year with a report I feel good about. If every year went like this, none of it would take much effort.</p>
+<p>I left my investments completely alone in 2022, just as before. I got through the whole year without doing or thinking about a thing.</p>
+<p>But the new NISA (Nippon Individual Savings Account) starts next year, so this year I have to think about how to invest from here. I&#x27;ll work out a strategy at my own pace and stick with my basic approach of leaving my investments alone.</p></div>
+</article>
+<article class="book-section" id="entry-4868">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.12</span> · <time datetime="2024-01-01">2024-01-01</time> · Asset Updates</p>
+    <h3>Asset Report: December 2023</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Happy New Year! Thanks for reading again this year.</p>
+<p>For my first post of the new year, here&#x27;s where my assets stood at the end of last year.</p>
+<p>Total assets were <strong>63.96 million yen</strong> (<strong>59.53 million yen in after-tax net worth</strong>), <strong>a new all-time high</strong>. That&#x27;s <strong>up 510,000 yen</strong> from the previous month, with risk assets <strong>up 500,000 yen</strong> and other assets <strong>up 10,000 yen</strong>.</p>
+<p>The return on my risk assets was <strong>+149.3%</strong> cumulatively and <strong>+21.4%</strong> for the year.</p>
+<p>The yen strengthened, so I thought my assets might fall a little, but they edged up. They hit a new high, and my after-tax net worth ended the year within reach of 60 million yen.</p>
+<p>Looking back on 2023, total assets increased by <strong>9.12 million yen</strong>. Risk assets were <strong>up 8.54 million yen</strong> and other assets were <strong>up 580,000 yen</strong>.</p>
+<p>My assets climbed quickly on the back of a strong stock market. Total assets broke through 60 million yen in June. They stalled from summer into fall, then started growing again in winter and set a new record.</p>
+<p>It turned out to be a pretty tough year for semi-retirement, though... When you&#x27;ve got your money in the stock market, you get years like this.</p>
+<p>The new NISA starts this year, and I&#x27;ll be making trades for the first time in a while. It&#x27;s a mechanical job: sell whatever is above its target weight, currently developed-market equities, and use the new NISA allowance to buy the eMAXIS Slim Balanced fund that weights 8 asset classes equally. My default will still be to leave things alone.</p>
+<p>As for my risk-free cash buffer, it looks like I&#x27;ll be running hefty deficits from this year on because my income is down. Even so, I don&#x27;t plan on changing my spending habits much.</p>
+<p>I&#x27;ll manage my assets with the aim of drawing them down gradually.</p></div>
+</article>
+<article class="book-section" id="entry-5241">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.13</span> · <time datetime="2025-01-01">2025-01-01</time> · Asset Updates</p>
+    <h3>Asset Report: December 2024</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5241.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Happy New Year! Here&#x27;s to another good year together.</p>
+<p>For my first post of the new year, here&#x27;s where my assets stood at the end of last year.</p>
+<p>Total assets: <strong>72.82 million yen</strong> (after-tax net worth: <strong>67.54 million yen</strong>), a <strong>new all-time high</strong>. Change from the previous month: <strong>+1.57 million yen</strong> (risk assets <strong>+1.67 million yen</strong>, other assets <strong>−100,000 yen</strong>).</p>
+<p>My return on risk assets was <strong>+194.3%</strong> to date and <strong>+18.0%</strong> for the year.</p>
+<p>Looking back at 2024, total assets rose by <strong>8.86 million yen</strong>. Risk assets accounted for <strong>+8.75 million yen</strong> and other assets for <strong>+110,000 yen</strong>.</p>
+<p>Stocks held up well, with the Nikkei average also reaching an all-time high. There was a brief crash over the summer, but its impact was limited and the market quickly recovered.</p>
+<p>It was a tough year for life in semi-retirement, and I often found myself wondering what to spend my money on. On the investing side I could just leave things alone, so I don&#x27;t think it was a bad year for my portfolio.</p></div>
+</article>
+<article class="book-section" id="entry-5615">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.14</span> · <time datetime="2026-01-01">2026-01-01</time> · Asset Updates</p>
+    <h3>Asset Report: December 2025</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5615.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Happy New Year! Thanks for sticking with me for another year.</p>
+<p>For my first post of the new year, here&#x27;s where my assets stood at the end of last year.</p>
+<p>Total assets are <strong>82.71 million yen</strong>, with <strong>76.45 million yen</strong> in after-tax net worth. <strong>A new all-time high.</strong> That&#x27;s <strong>up 960,000 yen</strong> from the previous month, with risk assets <strong>up 1 million yen</strong> and other assets <strong>down 40,000 yen</strong>.</p>
+<p>Returns on risk assets were <strong>+241.6%</strong> cumulatively and <strong>+16.1%</strong> for the year.</p>
+<p>Looking back at 2025, total assets <strong>rose by 9.89 million yen</strong>. Risk assets were <strong>up 9.21 million yen</strong>, and other assets were <strong>up 680,000 yen</strong>.</p>
+<p>It was another year of big gains after 2024. That means almost 10 million yen was generated. More than once, I found myself grimacing as I logged the numbers.</p>
+<p>Which brings me to the question of when to go into full retirement.</p>
+<p>My <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">condition for full retirement</a> is to <strong>hold assets equal to 2.4 million yen × (75 minus my current age)</strong>.</p>
+<p>I&#x27;m 40 now, so plugging that into the formula gives me 84 million yen. I&#x27;ve come surprisingly close, and I could get there before long.</p>
+<p>And once I turn 41 this year, the full retirement line will be 81.60 million yen. I&#x27;m already above that.</p>
+<p>It depends on the market, but it&#x27;s now possible, maybe even likely, that this year I&#x27;ll get past the amount I&#x27;ve defined as my condition for full retirement.</p>
+<p>If that happens, do I just follow the formula and go into full retirement? Or do I keep going as I am, since it&#x27;s easy enough to make money at part-time jobs?</p>
+<p>It&#x27;s a big decision, so I&#x27;d like to think it through and write another post about it.</p></div>
+</article></section>
+<aside class="takeaway"><h3>Found this chronicle valuable? Give it a ★ Star on GitHub</h3><p>Compiled with explicit permission from Keisuke Kanamura as a completely free, non-commercial open-source edition. If this 15-year primary financial log helped your own planning, starring the repository helps more readers discover it.</p><a href="https://github.com/anneheartrecord/time-is-money-fire">Star on GitHub ↗</a></aside>
+<nav class="pager" aria-label="The Seven Volumes"><a href="./vol-5.html" rel="prev"><small>Previous Volume</small>← Volume V</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-391" data-section="entry-391">§ 6.1 · Asset Report: December 2012</a></li><li><a href="#entry-845" data-section="entry-845">§ 6.2 · Asset Update: December 2013</a></li><li><a href="#entry-1285" data-section="entry-1285">§ 6.3 · Asset Report: December 2014</a></li><li><a href="#entry-1695" data-section="entry-1695">§ 6.4 · Asset Update: December 2015</a></li><li><a href="#entry-2100" data-section="entry-2100">§ 6.5 · Asset Report: December 2016</a></li><li><a href="#entry-2501" data-section="entry-2501">§ 6.6 · Asset Report: December 2017</a></li><li><a href="#entry-2918" data-section="entry-2918">§ 6.7 · Asset Update for December 2018</a></li><li><a href="#entry-3338" data-section="entry-3338">§ 6.8 · Asset Report: December 2019</a></li><li><a href="#entry-3727" data-section="entry-3727">§ 6.9 · Where My Assets Stand (December 2020)</a></li><li><a href="#entry-4114" data-section="entry-4114">§ 6.10 · Asset Report: December 2021</a></li><li><a href="#entry-4485" data-section="entry-4485">§ 6.11 · Asset Report: December 2022</a></li><li><a href="#entry-4868" data-section="entry-4868">§ 6.12 · Asset Report: December 2023</a></li><li><a href="#entry-5241" data-section="entry-5241">§ 6.13 · Asset Report: December 2024</a></li><li><a href="#entry-5615" data-section="entry-5615">§ 6.14 · Asset Report: December 2025</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">Original Author: Keisuke Kanamura (Kim) · Source: Time is money キムのセミリタイア日記 · Non-Commercial Open-Source Edition</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="Book Contents">
+  <header><h2>Book Contents</h2><form method="dialog"><button aria-label="Close">×</button></form></header>
+  <nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html" aria-current="page">Appendix</a><ul class="spine-parts"><li><a href="#part-6-1">Complete Year-End Asset Reports (2012–2025)</a></li></ul></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-391" data-section="entry-391">§ 6.1 · Asset Report: December 2012</a></li><li><a href="#entry-845" data-section="entry-845">§ 6.2 · Asset Update: December 2013</a></li><li><a href="#entry-1285" data-section="entry-1285">§ 6.3 · Asset Report: December 2014</a></li><li><a href="#entry-1695" data-section="entry-1695">§ 6.4 · Asset Update: December 2015</a></li><li><a href="#entry-2100" data-section="entry-2100">§ 6.5 · Asset Report: December 2016</a></li><li><a href="#entry-2501" data-section="entry-2501">§ 6.6 · Asset Report: December 2017</a></li><li><a href="#entry-2918" data-section="entry-2918">§ 6.7 · Asset Update for December 2018</a></li><li><a href="#entry-3338" data-section="entry-3338">§ 6.8 · Asset Report: December 2019</a></li><li><a href="#entry-3727" data-section="entry-3727">§ 6.9 · Where My Assets Stand (December 2020)</a></li><li><a href="#entry-4114" data-section="entry-4114">§ 6.10 · Asset Report: December 2021</a></li><li><a href="#entry-4485" data-section="entry-4485">§ 6.11 · Asset Report: December 2022</a></li><li><a href="#entry-4868" data-section="entry-4868">§ 6.12 · Asset Report: December 2023</a></li><li><a href="#entry-5241" data-section="entry-5241">§ 6.13 · Asset Report: December 2024</a></li><li><a href="#entry-5615" data-section="entry-5615">§ 6.14 · Asset Report: December 2025</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="Search the book">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">Search the book</label>
+    <input type="search" id="search-input" placeholder="Search chapters &amp; text…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="Close">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"No matching entries.","load_error":"The index could not load. Reload to try again.","results":"{count} posts · Page {page} of {pages}","badge_in_book":"In Book","meta_comments":"Comments"}}</script>
 </body>
 </html>

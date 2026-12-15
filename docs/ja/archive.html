@@ -6,31 +6,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ブログ15年間・全5,383記事総目録</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">本文へ移動</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">目次</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">ホーム・序章</a><a href="./archive.html">全5,383記事アーカイブ</a><a href="./index.html#pdf">PDFダウンロード</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">書籍内検索</label>
-      <input type="search" id="search-input" placeholder="収録記事のタイトル・本文を検索…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="書籍内検索" title="書籍内検索">⌘K</button>
+      <a href="../pdf/time-is-money-ja.pdf" title="PDF版">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star" title="★ Star">★ Star</a>
+      <nav class="languages" aria-label="言語"><a href="../zh/archive.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中</a><a href="./archive.html" lang="ja" hreflang="ja" data-lang="ja" aria-current="page">日</a><a href="../en/archive.html" lang="en" hreflang="en" data-lang="en">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="配色を切り替え" title="配色を切り替え" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="配色を切り替え" title="配色を切り替え" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="言語"><a href="../zh/archive.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">简体中文</a><a href="./archive.html" lang="ja" hreflang="ja" data-lang="ja" aria-current="page">日本語</a><a href="../en/archive.html" lang="en" hreflang="en" data-lang="en">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>全7巻目次</summary><nav aria-label="全7巻目次"><ul><li><a href="./vol-0.html">序章 · 導入と15年間の資産全体像</a></li><li><a href="./vol-1.html">第1巻 · 覚醒と蓄財：会社員時代の原資形成</a></li><li><a href="./vol-2.html">第2巻 · 臨界点と決断：33歳のセミリタイア</a></li><li><a href="./vol-3.html">第3巻 · お金の哲学と複利エンジン：労働から資本へ</a></li><li><a href="./vol-4.html">第4巻 · セミリタイア後のリアル：軽労働・低欲望・多拠点生活</a></li><li><a href="./vol-5.html">第5巻 · 後半戦の命題：Die With Zeroと使い切る勇気</a></li><li><a href="./vol-6.html">付録 · 15年間の原典財務アーカイブ</a></li></ul></nav></details></aside>
-<main id="main-content">
+<aside class="sidebar"><p class="rail-heading">全7巻目次</p><nav aria-label="全7巻目次"><ul><li><a href="./index.html">表紙・序章</a></li><li><a href="./vol-1.html">第1巻</a></li><li><a href="./vol-2.html">第2巻</a></li><li><a href="./vol-3.html">第3巻</a></li><li><a href="./vol-4.html">第4巻</a></li><li><a href="./vol-5.html">第5巻</a></li><li><a href="./vol-6.html">付録</a></li></ul><a href="./archive.html" class=archive-link>全5,383記事総目録</a></nav></aside>
+<main class="book-sheet" id="main-content">
 <header class="page-heading">
   <h1 id="archive-title">ブログ15年間・全5,383記事総目録</h1>
   <p>2012年1月から2026年12月までに公開された全5,383記事の完全インデックスです。収録バッジの付いた記事は多言語版をサイト内で直接読めます。</p>
@@ -44,12 +48,26 @@
 <p id="archive-status" class="metadata" role="status"></p>
 <ol id="archive-results" class="archive-list"></ol>
 <nav class="pagination" aria-label="ページ選択" id="archive-pagination" hidden>
-  <button type="button" id="archive-prev">前の章</button>
-  <button type="button" id="archive-next">次の章</button>
+  <button type="button" id="archive-prev">前の巻</button>
+  <button type="button" id="archive-next">次の巻</button>
 </nav></main>
-<aside class="toc"><details data-responsive><summary>このページの目次</summary><nav aria-label="このページの目次"><ul><li><a href="#archive-title">ブログ15年間・全5,383記事総目録</a></li></ul></nav></details></aside>
+
 </div>
 <footer class="site-footer">原著：金村圭介（キム） / Time is money キムのセミリタイア日記 ・ 非商用オープンソース編集版</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="全7巻目次">
+  <header><h2>全7巻目次</h2><form method="dialog"><button aria-label="閉じる">×</button></form></header>
+  <nav aria-label="全7巻目次"><ul><li><a href="./index.html">表紙・序章</a></li><li><a href="./vol-1.html">第1巻</a></li><li><a href="./vol-2.html">第2巻</a></li><li><a href="./vol-3.html">第3巻</a></li><li><a href="./vol-4.html">第4巻</a></li><li><a href="./vol-5.html">第5巻</a></li><li><a href="./vol-6.html">付録</a></li></ul><a href="./archive.html" class=archive-link>全5,383記事総目録</a></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="書籍内検索">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">書籍内検索</label>
+    <input type="search" id="search-input" placeholder="収録章のタイトル・本文を検索…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="閉じる">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","categoryMap":{},"fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"一致する記事がありません。","load_error":"索引を読み込めませんでした。再読み込みしてください。","results":"{count} 件 · {page} / {pages} ページ","badge_in_book":"本書収録","meta_comments":"コメント数"}}</script>
 </body>
 </html>

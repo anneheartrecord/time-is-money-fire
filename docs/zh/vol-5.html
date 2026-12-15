@@ -6,43 +6,697 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>下半场新命题：Die With Zero 与把钱花完的勇气</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">跳到正文</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">目录</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">首页与序卷</a><a href="./archive.html">全站 5,383 篇总目录</a><a href="./index.html#pdf">下载 PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">书内搜索</label>
-      <input type="search" id="search-input" placeholder="搜索书内章节标题与正文…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="书内搜索" title="书内搜索">⌘K</button>
+      <a href="../pdf/time-is-money-zh.pdf" title="下载 PDF">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star 仓库" title="★ Star 仓库">★ Star</a>
+      <nav class="languages" aria-label="语言"><a href="./vol-5.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh" aria-current="page">中</a><a href="../ja/vol-5.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="../en/vol-5.html" lang="en" hreflang="en" data-lang="en">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" title="切换主题" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" title="切换主题" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="语言"><a href="./vol-5.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh" aria-current="page">简体中文</a><a href="../ja/vol-5.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="../en/vol-5.html" lang="en" hreflang="en" data-lang="en">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>全书七卷目录</summary><nav aria-label="全书七卷目录"><ul><li><a href="./vol-0.html">序卷 · 导读与十五年财富全景图</a></li><li><a href="./vol-1.html">第一卷 · 觉醒与苦行：普通上班族的原始积累</a></li><li><a href="./vol-2.html">第二卷 · 临界点与纵身一跃：33 岁的半退休决断</a></li><li><a href="./vol-3.html">第三卷 · 金钱哲学与复利引擎：从人力储蓄到资本驱动</a></li><li><a href="./vol-4.html">第四卷 · 半退休后的真实日常：轻劳动、低欲望与多城游牧</a></li><li><a href="./vol-5.html" aria-current="page">第五卷 · 下半场新命题：Die With Zero 与把钱花完的勇气</a></li><li><a href="./vol-6.html">附录卷 · 十五年原始财务档案汇编</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">全书七卷目录</p><nav aria-label="全书七卷目录"><ul><li><a href="./index.html">封面与序卷</a></li><li><a href="./vol-1.html">第一卷</a></li><li><a href="./vol-2.html">第二卷</a></li><li><a href="./vol-3.html">第三卷</a></li><li><a href="./vol-4.html">第四卷</a></li><li><a href="./vol-5.html" aria-current="page">第五卷</a><ul class="spine-parts"><li><a href="#part-5-1">第一章 · 归零计划蓝图：75 岁延迟年金与主动赤字预算</a></li><li><a href="#part-5-2">第二章 · 迈向完全退休：花钱买舒适与资产门槛推演</a></li><li><a href="#part-5-3">第三章 · 2026 年底实况：8,567 万日元与欢迎市场回撤</a></li></ul></li><li><a href="./vol-6.html">附录</a></li></ul><a href="./archive.html" class=archive-link>全站 5,383 篇总目录</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">第五卷 · 2022–2026</p>
   <h1>下半场新命题：Die With Zero 与把钱花完的勇气</h1>
 </header>
-<div class="prose volume-intro"><p>当一个习惯了节俭半辈子的人，突然发现自己的资产越花越多、突破 8,000 万日元大关时，人生的难题就彻底反转了。2022 年读完《Die With Zero》之后，金村先生开始认真制定在死前把资产归零的计划，包括把国民年金推迟到 75 岁领取以换取 84% 的终身增幅，以及设定年度生活赤字目标。到 2026 年 11 月资产单月回撤 222 万日元时，他甚至由衷感叹这是极好的进展。</p></div>
+<div class="lead prose"><p>当一个习惯了节俭半辈子的人，突然发现自己的资产越花越多、突破 8,000 万日元大关时，人生的难题就彻底反转了。2022 年读完《Die With Zero》之后，金村先生开始认真制定在死前把资产归零的计划，包括把国民年金推迟到 75 岁领取以换取 84% 的终身增幅，以及设定年度生活赤字目标。到 2026 年 11 月资产单月回撤 222 万日元时，他甚至由衷感叹这是极好的进展。</p></div>
+<nav class="volume-outline" aria-label="本卷主题与篇章"><div><a href="#part-5-1">第一章 · 归零计划蓝图：75 岁延迟年金与主动赤字预算</a><ul><li><a href="#entry-4119" title="读比尔·珀金斯的《归零哲学：让人生尽可能丰盈的终极法则》">§ 5.1</a></li><li><a href="#entry-4120" title="我的资产归零计划">§ 5.2</a></li><li><a href="#entry-4132" title="把钱花到归零的收支计划">§ 5.3</a></li><li><a href="#entry-4191" title="问答：都打算让家里入不敷出了，怎么还接那么多兼职？">§ 5.4</a></li><li><a href="#entry-4220" title="现在的兼职条件挺好，我更愿意推荐半退休了">§ 5.5</a></li><li><a href="#entry-4278" title="人生哪个阶段最值得多花钱？">§ 5.6</a></li><li><a href="#entry-4348" title="半退休后，哪些开支会涨，哪些会降">§ 5.7</a></li><li><a href="#entry-4410" title="延长国民年金缴费期是个好消息">§ 5.8</a></li><li><a href="#entry-4493" title="一年花的钱翻倍以后，我有什么感受">§ 5.9</a></li><li><a href="#entry-4592" title="回头看看我拼命省钱那会儿都花了什么">§ 5.10</a></li><li><a href="#entry-4799" title="归零哲学：我的加强版计划">§ 5.11</a></li><li><a href="#entry-5067" title="归零计划里的年金缩水了">§ 5.12</a></li></ul></div><div><a href="#part-5-2">第二章 · 迈向完全退休：花钱买舒适与资产门槛推演</a><ul><li><a href="#entry-4314" title="半退休以后，怎么让自己别钻进牛角尖">§ 5.13</a></li><li><a href="#entry-4714" title="不用担责任的自由">§ 5.14</a></li><li><a href="#entry-4895" title="我完全退休的条件">§ 5.15</a></li><li><a href="#entry-4898" title="要是一直上班，我现在已经能完全退休了">§ 5.16</a></li><li><a href="#entry-5031" title="完全退休，有点可惜">§ 5.17</a></li><li><a href="#entry-5051" title="没花钱，真的会后悔吗？">§ 5.18</a></li><li><a href="#entry-5172" title="痛痛快快花钱，也是一门本事">§ 5.19</a></li><li><a href="#entry-5222" title="为舒服一点花钱">§ 5.20</a></li><li><a href="#entry-5371" title="我的完全退休目标">§ 5.21</a></li><li><a href="#entry-5474" title="和人彻底没了来往，我还能过得好吗？">§ 5.22</a></li><li><a href="#entry-5510" title="完全退休后，我打算怎么花存下来的钱">§ 5.23</a></li><li><a href="#entry-5556" title="半退休的黄金期">§ 5.24</a></li><li><a href="#entry-5722" title="完全退休后收入大减，心态会受影响吗？">§ 5.25</a></li></ul></div><div><a href="#part-5-3">第三章 · 2026 年底实况：8,567 万日元与欢迎市场回撤</a><ul><li><a href="#entry-5667" title="得把钱花成实实在在的快乐">§ 5.26</a></li><li><a href="#entry-5948" title="2026 年 11 月收支决算">§ 5.27</a></li><li><a href="#entry-5949" title="2026 年 11 月资产决算">§ 5.28</a></li><li><a href="#entry-5943" title="完全退休后，资产跌破门槛怎么办？">§ 5.29</a></li></ul></div></nav>
 
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">章节</h2><ol class="chapter-list"><li><h3><a href="./entry-4120.html">我的资产归零计划</a></h3><p class="metadata"><span>发布日期 <time datetime="2022-01-07">2022-01-07</time></span> · <span>分类 资产管理</span> · <span>原帖评论 13</span></p><p>我想试试把年金延迟到75岁再领，在那之前花完手头的资产，往后靠年金过日子。账面上算得过来，可几十年后的制度、税费和身体状况都还说不准。</p></li><li><h3><a href="./entry-4132.html">把钱花到归零的收支计划</a></h3><p class="metadata"><span>发布日期 <time datetime="2022-01-20">2022-01-20</time></span> · <span>分类 资产管理</span> · <span>原帖评论 13</span></p><p>我打算在 50 岁前逐步花掉无风险现金资产，51 到 74 岁靠卖出风险资产生活，75 岁起再领每年将近 200 万日元的年金。</p></li><li><h3><a href="./entry-4191.html">问答：都打算让家里入不敷出了，怎么还接那么多兼职？</a></h3><p class="metadata"><span>发布日期 <time datetime="2022-03-18">2022-03-18</time></span> · <span>分类 读者问答</span> · <span>原帖评论 29</span></p><p>我想在维持收入的同时，多花些钱过日子，最终让家计出现赤字。完全退休对我来说大概只比现在多 5 分，而多花钱带来的改善已经超过了 5 分。</p></li><li><h3><a href="./entry-4220.html">现在的兼职条件挺好，我更愿意推荐半退休了</a></h3><p class="metadata"><span>发布日期 <time datetime="2022-04-15">2022-04-15</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 12</span></p><p>如今的兼职时薪比我上大学时高，做过全职工作以后，再回去打零工也比想象中轻松。这两点让我在完全退休和半退休之间，更倾向于推荐半退休。</p></li><li><h3><a href="./entry-4410.html">延长国民年金缴费期是个好消息</a></h3><p class="metadata"><span>发布日期 <time datetime="2022-10-19">2022-10-19</time></span> · <span>分类 资产管理</span> · <span>原帖评论 16</span></p><p>日本在讨论把国民年金的缴费期从 40 年延到 45 年。对我这种打算 60 岁以后不工作的人来说，多缴几年换取更高的终身给付，是多了一个选择。</p></li><li><h3><a href="./entry-4714.html">不用担责任的自由</a></h3><p class="metadata"><span>发布日期 <time datetime="2023-08-10">2023-08-10</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 27</span></p><p>高中时，老师说有自由就有责任。半退休后，我却过上了相当自由、也几乎不用担责任的日子。</p></li><li><h3><a href="./entry-4799.html">归零哲学：我的加强版计划</a></h3><p class="metadata"><span>发布日期 <time datetime="2023-10-26">2023-10-26</time></span> · <span>分类 资产管理</span> · <span>原帖评论 13</span></p><p>如果国民年金缴费期延长 5 年，按我的情况算，延迟到 75 岁领取后，每年能拿到约 217 万日元。这让我更有底气在 75 岁前花完资产。</p></li><li><h3><a href="./entry-4895.html">我完全退休的条件</a></h3><p class="metadata"><span>发布日期 <time datetime="2024-01-26">2024-01-26</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 13</span></p><p>我把完全退休的门槛定为每年 240 万日元，乘以距离 75 岁还有多少年。按我现在 38 岁算，需要 8,880 万日元，离这个数还差得远。</p></li><li><h3><a href="./entry-5031.html">完全退休，有点可惜</a></h3><p class="metadata"><span>发布日期 <time datetime="2024-06-09">2024-06-09</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 14</span></p><p>又做了一次活动日结兼职，8 小时赚了 8,800 日元，还吃到了工作餐。我打算继续半退休，就算到了 50 岁，也想给这种好活儿留个机会。</p></li><li><h3><a href="./entry-5067.html">归零计划里的年金缩水了</a></h3><p class="metadata"><span>发布日期 <time datetime="2024-07-16">2024-07-16</time></span> · <span>分类 资产管理</span> · <span>原帖评论 12</span></p><p>国民年金缴费期延长 5 年的方案被搁置。我原本指望从 75 岁起每年领 217 万日元，现在只好回到每年 199 万日元的原方案。</p></li><li><h3><a href="./entry-5222.html">为舒服一点花钱</a></h3><p class="metadata"><span>发布日期 <time datetime="2024-12-11">2024-12-11</time></span> · <span>分类 金钱观</span> · <span>原帖评论 14</span></p><p>吃饭时，朋友劝我买台滚筒洗衣机，远途也可以坐新干线。我省钱省惯了，真要花这笔钱还挺难受，可再这么下去，恐怕连让支出超过收入都难。</p></li><li><h3><a href="./entry-5371.html">我的完全退休目标</a></h3><p class="metadata"><span>发布日期 <time datetime="2025-05-06">2025-05-06</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 14</span></p><p>如果维持现在 6894 万日元的资产，我可以在 47 岁完全退休。我也把 43 岁移居广岛当成一个可能的退场时点。</p></li><li><h3><a href="./entry-5510.html">完全退休后，我打算怎么花存下来的钱</a></h3><p class="metadata"><span>发布日期 <time datetime="2025-09-21">2025-09-21</time></span> · <span>分类 资产管理</span> · <span>原帖评论 11</span></p><p>移居广岛并完全退休后，我会先动用大约 1,600 万日元的无风险现金资产。以后需要卖基金时，我会按预算缺口卖出，不去猜行情。</p></li><li><h3><a href="./entry-5722.html">完全退休后收入大减，心态会受影响吗？</a></h3><p class="metadata"><span>发布日期 <time datetime="2026-04-23">2026-04-23</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 12</span></p><p>我打算两年多后移居广岛时完全退休，每年会少掉 60 至 100 万日元的劳动收入。上次半退休的经历让我相信，只要事先把这笔减收算进预算，心态和开支就能稳得住。</p></li><li><h3><a href="./entry-5948.html">收支：2026 年 11 月</a></h3><p class="metadata"><span>发布日期 <time datetime="2026-12-01">2026-12-01</time></span> · <span>分类 月度收支</span> · <span>原帖评论 7</span></p><p>11 月收入 22.4 万日元，支出 23.1 万日元，单月赤字 0.7 万日元。到 11 月底还剩 5.1 万日元的全年结余，我打算在最后 1 个月把它花掉。</p></li><li><h3><a href="./entry-5949.html">资产状况：2026 年 11 月</a></h3><p class="metadata"><span>发布日期 <time datetime="2026-12-02">2026-12-02</time></span> · <span>分类 资产状况</span> · <span>原帖评论 9</span></p><p>11 月总资产减少 222 万日元，降至 8567 万日元。我倒觉得，这对半退休生活是个好消息。</p></li><li><h3><a href="./entry-5943.html">完全退休后，资产跌破门槛怎么办？</a></h3><p class="metadata"><span>发布日期 <time datetime="2026-12-05">2026-12-05</time></span> · <span>分类 提前半退休</span> · <span>原帖评论 7</span></p><p>完全退休后，即便资产跌破当初定的门槛，我也不打算重回半退休或缩减开支。我会照原计划，每年按约 240 万日元的收支缺口来过日子。</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>本页目录</summary><nav aria-label="本页目录"><ul><li><a href="#chapters">章节</a></li></ul></nav></details></aside>
+<section class="thematic-part" id="part-5-1"><h2>第一章 · 归零计划蓝图：75 岁延迟年金与主动赤字预算</h2><div class="part-bridge prose"><p>2022 年起，他的财务命题从如何攒钱彻底变成如何在死前把钱花光：将国民年金延迟至 75 岁领取换取终身 +84% 增幅，倒推出 75 岁前主动制造赤字的消费计划。</p></div>
+<article class="book-section" id="entry-4119">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.1</span> · <time datetime="2022-01-06">2022-01-06</time> · 读书感想</p>
+    <h3>读比尔·珀金斯的《归零哲学：让人生尽可能丰盈的终极法则》</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4119.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>趁着新年假期，我读了这本书。</p>
+<div class="table-scroll "><table><thead><tr><th scope="col"></th><th scope="col"><a href="https://rpx.a8.net/svt/ejp?a8mat=25L9VP+C4ER76+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00q0724.2bo11c45.g00q0724.2bo12179%2Fa13032385508_25L9VP_C4ER76_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbook%252F16433838%252F%26m%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Fbook%252Fi%252F20109362%252F">《归零哲学：让人生尽可能丰盈的终极法则》，比尔·珀金斯著</a></th></tr></thead><tbody></tbody></table></div>
+<p>我早就想看这本书了，可图书馆看样子一时半会儿借不到，我就直接去书店买了。 既然决定<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4089.html">取消娱乐内容只看免费或订阅的限制</a>，以后想读的书就痛快买下来吧。</p>
+<p>这本书想说的是， <strong>“人生最重要的事，是创造回忆。”</strong></p>
+<p>为了多留下一些回忆，作者提出了 <strong>归零哲学</strong> ，也就是走到生命尽头时把钱用完。 书里说， <strong>“趁活着把资产用到该用的地方，尽量把日子过充实。”</strong></p>
+<p>书里讲了不少怎么走向归零的想法和做法。 我最想记下来的是 <strong>回忆的股息</strong> 这个说法。</p>
+<blockquote><p>经历会给我们带来源源不断的“股息”。 想想一次让你特别开心的假期旅行。 你肯定跟朋友聊起过那趟旅行，一个人的时候也回味过，还跟旅伴一起说起过当时的趣事，或是给打算去类似地方旅行的人提过建议。 像这样从最初那次经历中生出来的新体验，就可以叫作回忆的股息。</p></blockquote>
+<p>一件事当时让人高兴，事后想起来还能再高兴一次，这就是回忆的股息。</p>
+<p>书里拿旅行举例，我很有共鸣，前几天就碰上了一件类似的事。</p>
+<p>住在札幌时，我想着尽可能多尝点当地好吃的，尤其是快搬走那阵子，去了不少店。 前几天看香蕉人组合的美食节目《难得来一趟，吃点好的》，正好播到札幌，还去了我吃过的一家拉面店，白桦山庄。 而且日村去的就是真驹内总店，跟我去的是同一家。 “对对对，这儿的煮鸡蛋随便吃。”“啊，我当时坐得比他再往那边一点。”那天的好多细节一下子浮上来，我也跟着兴奋起来。</p>
+<p>这不就是回忆的股息嘛。 去白桦山庄吃拉面，当时吃得香，后来这段经历还额外送了我一份好心情。</p>
+<p>作为实践归零哲学的第1步，我给今年定了个头等目标，收支一定要做成赤字。 这事我已经念叨过好多回了，可稍不留神，就又习惯性惦记着要有结余。</p>
+<p>这样下去，能有的经历就少了。 得相信回忆会派息，该花的钱就得花出去。</p></div>
+</article>
+<article class="book-section" id="entry-4120">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.2</span> · <time datetime="2022-01-07">2022-01-07</time> · 资产管理</p>
+    <h3>我的资产归零计划</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4119.html">比尔·帕金斯的《Die With Zero：让人生更丰盛的终极法则》读后感</a>里说过，我认同书里的归零哲学。</p>
+<p>问题是，谁也不知道自己什么时候会死。这账就很难算。</p>
+<p>如果继续照现在这样交国民年金，也就是日本基础养老金，按<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2903.html">我以前算过的养老金领取金额</a>，从65岁起每月大约能领9 万日元，一年108 万日元。 一年开销我觉得得按200 万日元左右来准备，所以每年差不多还缺90 万日元，这笔钱得自己留着。</p>
+<p>那得留到多少岁呢？ 只准备到平均寿命，往后就不管了，这种计划我还真做不出来。 我想留够到100岁的35年，每年差90 万日元，90 万日元×35年＝3,150 万日元。 可我十有八九活不到100岁，到头来大概率会揣着几千万日元走……</p>
+<p>书里也说，真要一分钱不剩地死去是不可能的，但它接着写道：</p>
+<blockquote><p>把资产归零当作目标，这件事本身就能把你引向正确的方向。 你会改变过去那种不假思索地工作、储蓄、尽可能多攒资产的生活，转而尽力把这一生过好。 因为有了归零的目标，你就会主动去想怎么把日子过得更充实。 所以，追求资产归零这件事本身就很有价值。</p></blockquote>
+<p>这么一想，我也给自己琢磨了个资产归零的计划。</p>
+<p>具体是这3步：</p>
+<ul><li><strong>①把年金延迟到75岁再领</strong></li></ul>
+<ul><li><strong>②在75岁之前花完资产</strong></li></ul>
+<ul><li><strong>③75岁以后，让年金收入和开销打平</strong></li></ul>
+<p>年金可以领一辈子，直到去世。只要领到的年金刚好够花，就用不着特地留存款。</p>
+<p>按现在的金额，光靠年金不够花，不过延迟领取年金可以多拿一些。</p>
+<p>正常是65岁开始领，每延后1个月，领取金额就增加0.7％。 现在最多只能延到70岁，不过已经确定今后会延长到75岁。 如果延迟到75岁，0.7％×120个月＝84％，年金领取金额就能增加这么多。</p>
+<p>套到我自己身上，108 万日元×1.84＝198.72 万日元。这个数应该够我过日子了。</p>
+<p>现在我使劲花，一年也就200 万日元左右。 75岁就不用再交养老金了，应该也不会再移居，娱乐之类的开销也会少些。 就算把医药费上升、各方面更难省钱算进去，一年有200 万日元应该也行吧。</p>
+<p>这样一来，手头的资产在75岁前都可以花掉。</p>
+<p>本来65岁到75岁这段时间是可以领年金的，我得不领年金过完这10年。 不过就算这10年每年花200 万日元，200 万日元×10年＝2,000 万日元。 到65岁时手上有2,000 万日元就够了。 比起刚才按活到100岁算、65岁就要备好3,150 万日元来补年金缺口，这一下少了不少。</p>
+<p>这计划也有几个问题。</p>
+<p>首先，以后养老金制度会变成什么样，谁也不知道。 一年拿108 万日元年金不用交税，可一旦拿到将近200 万日元，就得交税了。 保险费也会变贵。 到时我身体怎么样，身边能有多少人帮忙，也说不准。</p>
+<p>我觉得大方向还行，可毕竟是30年、40年以后的事，没法算准。 不过既然光是朝这个目标努力就有价值，我还是想尽量做到把钱花完再走。</p></div>
+</article>
+<article class="book-section" id="entry-4132">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.3</span> · <time datetime="2022-01-20">2022-01-20</time> · 资产管理</p>
+    <h3>把钱花到归零的收支计划</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4132.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>新年期间，我读了比尔·珀金斯的《Die With Zero：让人生更丰盛的终极法则》，很受触动。 为了实践归零哲学，我定了个计划： <strong>延迟领取年金，在 75 岁前把资产花完，之后靠每年将近 200 万日元的年金生活。</strong></p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4119.html">读比尔·珀金斯的《Die With Zero：让人生更丰盛的终极法则》有感</a></p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">把钱花到归零的计划</a></p>
+<p>这回，我把收支计划做得更细了一点。</p>
+<p>我把剩下的人生分成 3 段： <strong>① 半退休期，到 50 岁为止。② 完全退休期，51 岁至 74 岁。③ 年金生活期，75 岁起。</strong></p>
+<p>下面是每一段的计划。</p>
+<p class="subhead"><strong>① 半退休期，到 50 岁为止</strong></p>
+<p>维持现在打零工的生活，同时逐步动用约 1400 万日元的无风险现金资产。</p>
+<p>我现在 36 岁，离 50 岁还有约 14 年。 1400 万日元 ÷ 14 年＝100 万日元，每年花掉 100 万日元本金就够了。</p>
+<p>不过，没必要每年都一模一样，非得少 100 万日元。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4098.html">预计 3 年后收入会锐减</a>，所以基本按这个来算：收入 100 万日元－支出 200 万日元＝收支负 100 万日元。</p>
+<p>不过，这 3 年还有报税相关的收入，赤字不用做到 100 万日元。 反过来，到了大阪和东京生活，考虑到当地房租和我想住得舒服一点，我希望赤字能到 100 万日元以上。</p>
+<p>每年差多少就看实际情况灵活调整，14 年里把这 1400 万日元用掉。</p>
+<p class="subhead"><strong>② 完全退休期，51 岁至 74 岁</strong></p>
+<p>我会结束打零工的日子，把年金从 65 岁推迟到 75 岁再领，这期间靠卖出风险资产生活。</p>
+<p>现在风险资产约有 4200 万日元，扣掉卖出获利的税，大概是 3850 万日元。 15 年后我满 51 岁，这笔钱会变成多少？</p>
+<p>跟现在一样的话，3850 万日元 ÷ 24 年 ≈ 160 万日元。 也就是每年用掉 160 万日元。</p>
+<p>不过，要是每年能赚 1%，资产就会变成 4470 万日元，每年能用 186 万日元。 如果是 3%，那就是 5998 万日元，每年 250 万日元。</p>
+<p>说实话，现在算也白算。 到时候再看实际情况：资产怎么卖？每年花多少才够生活？还有没有其他收入？兼职能不能彻底停掉？这些都得边看边调整，找个平衡。</p>
+<p class="subhead"><strong>③ 年金生活期，75 岁起</strong></p>
+<p>照之前的计划来。 把年金推迟到 75 岁再领，每年能拿将近 200 万日元。 基本上就靠年金生活，收入多少就花多少。 要是年金条件大幅变差，那也只能在第 ② 阶段多留点钱。</p>
+<p>这样，我就给后半辈子做了一份从 ① 到 ③ 的收支计划。</p>
+<p>第 ② 阶段往后未知数太多，只能算个大概，不过框架应该有了。</p>
+<p>先看 50 岁之前，每年按 100 万日元的速度花掉一点本金就行，挺简单。 这段时间精力和体力应该都还没下滑得那么快，我想把钱用好，多留下一些回忆。</p></div>
+</article>
+<article class="book-section" id="entry-4191">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.4</span> · <time datetime="2022-03-18">2022-03-18</time> · 读者问答</p>
+    <h3>问答：都打算让家里入不敷出了，怎么还接那么多兼职？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4191.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>前指数投资者问了我一个问题。</p>
+<blockquote><p>都打算让家里入不敷出了，怎么还接那么多兼职？ 如果打算一年亏个 100 万日元左右，少接点兼职、少挣点钱，不就轻轻松松达标了吗？ 我觉得你说的和做的有点矛盾。</p></blockquote>
+<p>同样的话我已经听了 100 多次了，隔一阵也会回一下……可还是有人问。 我实在被问烦了，干脆专门写 1 篇。</p>
+<p>可能是我话没说全，解释得不够清楚。 我的家计赤字计划，是维持现有收入，再多花些钱，让支出超过收入。</p>
+<p>从<a href="https://kimyonggyu.blog.fc2.com/blog-entry-3592.html">第一次公布收支赤字计划</a>起，我一直是这个意思。</p>
+<p>有些话是重复的，我也把后来亲身经历的事一起写进去。</p>
+<p>我辞掉公务员的工作后，完全退休过几个月，现在过的是半退休生活。 最近大约 3 年，基本都是每年做 80 天左右的兼职，平均每周 1.5 天，挣大概 60 万日元。</p>
+<p>完全退休肯定比半退休好，不过两者差不了太多。 完全退休算 100 分，全职上班算 0 分，那半退休给我的感觉差不多是 95 分。 也就差 5 分。</p>
+<p>多花些钱，我觉得还有不少空间。 1 年半前定下收支赤字计划后，我慢慢增加开支，生活的满意度肯定提高了 5 分以上。 现在我还在试着多花一点，暂时还没觉得到了头。</p>
+<p>彻底不工作只能多那 5 分。我想继续多花些钱，把收支做成赤字，看看生活还能改善多少。</p>
+<p>为了维持收入，运气好的话还能多挣些，我会继续做兼职。 至少在弄清楚多花钱能让我开心到什么程度之前，我会继续这么做。</p>
+<p>不过，这么多人反复跟我说“兼职还是别做了”，这件事我也得认真对待。 发声的可能确实只是格外响亮的一小群人。 在他们看来，我大概没把兼职挣来的钱用好。 实际情况也是，最后结余多到不做兼职也行，我还真没法拍着胸脯说自己天天都过得开心。</p>
+<p>我会更认真地琢磨怎么花钱。</p></div>
+</article>
+<article class="book-section" id="entry-4220">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.5</span> · <time datetime="2022-04-15">2022-04-15</time> · 提前半退休</p>
+    <h3>现在的兼职条件挺好，我更愿意推荐半退休了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4220.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>是咬牙撑住全职工作，争取完全退休？ 还是接受辞职后也要打零工，早点半退休？</p>
+<p>我以前写过，这得看你讨厌的是工作里的什么。</p>
+<p>如果工作的一切你都讨厌，怎么干都有压力，那就适合完全退休，毕竟总工时更少。如果你只是讨厌工作的一部分，即使总工时更长，只要能自己掌控怎么干，压力也能一下子小很多。这种人更适合半退休。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2866.html">完全退休和半退休，该选哪个？</a></p>
+<p>这个想法我没变。只是我觉得，现在的兼职条件有点被低估了。少算了这一点，得出的结论就容易偏。</p>
+<p>所以我想说说现在兼职好干在哪儿，再多帮半退休说几句话。</p>
+<p>很多人对兼职的印象，应该还停留在学生时代自己打过的工。我想举几个例子，说说现在的条件比那时候好了多少。</p>
+<p>先看客观数据。</p>
+<p>大家都说工资不涨，说了好多年，可影响兼职时薪的最低工资涨得挺快。我 2004 年上大学的时候，全国平均是 665 日元，到 2021 年已经是 930 日元，涨到原来的 1.4 倍了。</p>
+<p>上大学时，我住在最低工资比较高的神奈川。就算在那里，时薪能过 1000 日元的兼职也不多，多半得上夜班，或者到横滨站附近的居酒屋干活。便利店更是只有 700 多日元。可现在就算在札幌或仙台，我也会想：“不到 1000 日元，谁干啊。”时间自由了，能挑的活儿确实多了，不过兼职条件也的确比当年好了不少。</p>
+<p>还有一点，完全是我自己的感受。做过一回正式员工再回来打零工，会觉得特别轻松。</p>
+<p>就像初二时觉得很难的联立方程应用题，到了高中再看，简单得要命。哪怕我在职场混得一塌糊涂，好歹也被社会磨过一回，这差别还真不小。</p>
+<p>再说，当学生时还得上课，再去打工，时间就很紧。可要是没别的事，一周去打 1 至 2 天零工，自己想做的事情照样能做。</p>
+<p>至少我自己半退休后打过的工，比我原来想的要好。考虑到这一点，再说到完全退休和半退休该选哪个，我想给半退休多投一点票。</p></div>
+</article>
+<article class="book-section" id="entry-4278">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.6</span> · <time datetime="2022-06-11">2022-06-11</time> · 金钱观</p>
+    <h3>人生哪个阶段最值得多花钱？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4278.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>人生哪个阶段，最适合多花钱？</p>
+<p>有人觉得趁年轻应该多花点钱，多经历些事，就算踩坑也值。 也有人不想晚景凄凉，觉得养老的钱很重要。</p>
+<p>我的看法是，到了中年，也就是四五十岁，最值得多花点钱。</p>
+<p>因为中年是钱最容易拉开差距的时候。</p>
+<p>读书的时候，或者二十几岁到三十出头，就算基本不花钱，也不至于显得多寒酸。 我记得有人家里有钱，每年全家去夏威夷，也有人跟着单亲妈妈住在破房子里。 印象里，两人也没差那么多。</p>
+<p>可看看四五十岁的人，差别就大了。 说实话，也有一拨人让你看一眼就忍不住想：“哎呀……”</p>
+<p>等到了爷爷奶奶那个岁数，我感觉差距又小了。 看不出有那么大区别。 体力和精神头终究会往下掉，哪怕有钱，也花不了那么多。</p>
+<p>当然，看起来怎么样说明不了一切。 我说的也不光是长相。一个人日子过得充不充实，会从样子和神态里透出来。</p>
+<p>我觉得这种差别，来自手头的钱、能自己支配的时间，还有心里的余裕。 这些在中年人身上体现得最直接。 所以我觉得，到了中年，手头宽裕，舍得把钱花出去，这点很重要。</p>
+<p>该努力就努力，该在自己身上投入就投入，让自己能挣到像样的收入。 提前有计划地攒钱，给自己留点余地。</p>
+<p>路子或许有很多，但要给这一辈子做打算，我觉得最好把最宽裕的那段日子放在中年。</p>
+<p>就我自己来说，能花的钱大概在平均水平以下，但把时间和心态也算上，我的日子应该还算宽裕。 我想用这点余裕，好好过我的中年。</p></div>
+</article>
+<article class="book-section" id="entry-4348">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.7</span> · <time datetime="2022-08-19">2022-08-19</time> · 提前半退休</p>
+    <h3>半退休后，哪些开支会涨，哪些会降</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4348.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>想半退休，总得先估一下辞职以后要花多少钱。 也不知道能不能给大家做个参考，我想逐项看看，半退休前后各笔开支是涨还是降。</p>
+<p>分类就按我平时做预算和结算时的账本来。</p>
+<p><strong>餐饮、衣物、文化娱乐、交通、人情往来、住房、日用品、医疗、保险、水电燃气、通信、税金、社保</strong></p>
+<p>我会结合自己的经历，也想想大多数人的情况，逐项判断是增加、减少，还是持平。</p>
+<p class="subhead"><strong>①餐饮　减少</strong></p>
+<p>时间多了，可以去买便宜食材，也能坚持自己做饭，餐饮开支应该能降。 反过来，有了时间，没准也更容易嘴馋。</p>
+<p class="subhead"><strong>②衣物　减少</strong></p>
+<p>西装这东西性价比不高，以后基本不用买了，这项会降。</p>
+<p class="subhead"><strong>③文化娱乐　增加</strong></p>
+<p>空闲时间多了，这项会涨。 要是只找免费的乐子，也可以维持原样，不过这钱我倒是愿意多花一点。</p>
+<p class="subhead"><strong>④交通　减少</strong></p>
+<p>不用花钱通勤，这项会降。</p>
+<p class="subhead"><strong>⑤人情往来　减少</strong></p>
+<p>跟单位同事的应酬少了，这项会降。</p>
+<p class="subhead"><strong>⑥住房　持平</strong></p>
+<p>准确地说，我觉得涨也可能，降也可能。 在家待得更久，想住得舒服，这笔钱就得往上加。 不过住哪儿不再受工作限制，也能搬去房租普遍便宜的地方，这笔钱就能降下来。 两种情况都有可能。</p>
+<p class="subhead"><strong>⑦日用品　增加</strong></p>
+<p>在家时间长了，东西消耗得也更快，这项会涨。</p>
+<p class="subhead"><strong>⑧医疗　持平</strong></p>
+<p>不用再为了工作硬撑，身体有可能更健康。 也可能反过来，作息变乱，身体更差。或者有了时间，一点小毛病也开始在意，跑医院的次数就多了。 姑且算持平。</p>
+<p class="subhead"><strong>⑨保险　减少</strong></p>
+<p>靠工作挣的钱少了，买保险的必要性也小了很多，这项会降。</p>
+<p class="subhead"><strong>⑩水电燃气　增加</strong></p>
+<p>在家待得更久，这项会涨。</p>
+<p class="subhead"><strong>⑪通信　持平</strong></p>
+<p>上网基本都是固定套餐，所以这项持平。 如果以前工作时经常打电话，这笔钱就能省一点。</p>
+<p class="subhead"><strong>⑫税金　持平</strong></p>
+<p>实际可能会降，不过我想很多人记账时，都没把从工资里直接扣掉的税算进支出。 半退休几年后，享受免税，负担也就变成 0 了。 这样一算，还是持平。</p>
+<p class="subhead"><strong>⑬社保　增加</strong></p>
+<p>这项实际大概也会降，可很多人同样不会把工资里代扣的社保费记成支出。 半退休后，年金一年大概要交 20 万日元，国民健康保险一年要交超过 2 万日元。 年金还能申请减免。国民健康保险这笔负担，除非能作为家属享受别人的医保，否则就躲不掉。 所以这项算增加。</p>
+<p>以上就是这 13 类开支。 有涨有降，也有持平的。影响最大的，大概还是③文化娱乐和⑥住房这两笔怎么花。总开支是涨是降，多半取决于这两项。</p>
+<p>要我说，上班时既没时间，也没多少心力享受，半退休以后花钱更值。所以文化娱乐和住房这两项，我倒希望能多花点。</p></div>
+</article>
+<article class="book-section" id="entry-4410">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.8</span> · <time datetime="2022-10-19">2022-10-19</time> · 资产管理</p>
+    <h3>延长国民年金缴费期是个好消息</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4410.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>听说正在考虑把国民年金的缴费年限从现在的 40 年延长到 45 年。</p>
+<p>参考资料是<a href="https://www.mhlw.go.jp/content/12500000/000955293.pdf">厚生劳动省《年金制度的运行机制与基本思路》</a>第 11 页。</p>
+<p>这事好像普遍被当成坏消息。至少对我这种 60 岁以后没工作的人来说，我倒觉得是个好消息。</p>
+<p>一句话，因为多了个选择。</p>
+<p>大家光说负担会加重，可缴费年限从 40 年延到 45 年，能领到的金额也会增加。</p>
+<p>用取整后的数字粗略说一下现行制度。从 20 岁到 59 岁，每年交 20 万日元，40 年一共交 800 万日元保费。 这样从 65 岁开始，只要人还活着，每年就能领 80 万日元。</p>
+<p>计算方式是按缴费月数成比例增加给付金额。 上面那份参考资料写的是：“按 40 年基础年金相同的每年标准，再加计 5 年的金额。”</p>
+<p>从 40 年延到 45 年，给付金额就是 80 万日元 × 45 年 ÷ 40 年＝90 万日元。 不过，60 岁以后的缴费也有可能不再享受国库承担一半的待遇，那就可能是交 900 万日元，每年领 85 万日元。 保费是 20 万日元 × 45 年＝900 万日元。</p>
+<p>原先的国民年金，最多就是交 800 万日元，每年领 80 万日元。 现在相当于多出一个选择，交 900 万日元，每年领 90 万日元，也可能是 85 万日元。</p>
+<p>没工作、没收入的人可以申请减免保费，不想交就走减免。 愿意多交的话，也可以用追加缴费换来更高的给付。</p>
+<p>可年金给付真能维持在现在的水平吗？</p>
+<p>就算维持不了，交 45 年肯定也比交 40 年领得多。</p>
+<p>假设年金的财务状况恶化，交 45 年、共 900 万日元，每年也只能领 80 万日元。 这种情况下，交 40 年、共 800 万日元的人，每年可能也就领 70 万日元左右。</p>
+<p>要是制度维持原样，就只有交 800 万日元、每年领 70 万日元这一档。延长后就多了交 900 万日元、每年领 80 万日元这一档。</p>
+<p>无论以后是哪种情况，和原来的 40 年相比，交 45 年都能让将来领到的年金多一些。</p>
+<p>靠自己攒资产当然有必要。 但公共年金是终身给付，活多久就领多久，能应对活得比预期久的风险。 考虑养老钱时，重要的是按自己的情况，把存款、风险资产和年金配得合适。</p>
+<p>能把年金领得更足的办法多了一个，对半退休的人来说，应该算是好消息吧？</p></div>
+</article>
+<article class="book-section" id="entry-4493">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.9</span> · <time datetime="2023-01-08">2023-01-08</time> · 金钱观</p>
+    <h3>一年花的钱翻倍以后，我有什么感受</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4493.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>就像我在 <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4484.html">2022 年度结算</a> 里说的，去年一整年，我花了 238 万日元。 扣掉半退休后才有的那笔支出，也就是一次预缴 2 年的国民年金（日本基础养老金），大约花了 200 万日元。</p>
+<p>在职时和刚半退休那阵，我每年大概花 100 万日元。</p>
+<p>粗略一算，花的钱翻了一倍。 虽然还在半路上，但我那套让支出超过收入的计划，算是见效了。</p>
+<p>趁还记得，我想把一年开销翻倍后的感受写下来。</p>
+<p>花的钱翻了倍，足足多了 100 万日元，日子过得当然跟以前不太一样了。</p>
+<ul><li>吃得更好了。以前总挑最便宜的，现在会考虑味道，也更常买水果、下馆子。</li></ul>
+<ul><li>住得更好了，比如地段和房屋结构都有改善。</li></ul>
+<ul><li>身边用的东西更新了，也更好了。衣服换得更勤，买了更好的电饭锅、电视和电脑。</li></ul>
+<ul><li>旅行更频繁了，从一年 2 到 3 次，变成几乎每个月都去。</li></ul>
+<ul><li>也开始舍得在医疗上花钱，定期做各种检查。</li></ul>
+<ul><li>娱乐开销多了，书、电影、视频服务之类的都算在内。</li></ul>
+<p>这么一来，最要紧的生活满意度到底涨了多少？</p>
+<p>我的感觉是，涨了 10% 到 20% 吧。 肯定不止 5% 左右，往多了算也不到 30%。</p>
+<p>开销翻一倍，多花 100 万日元，满意度涨 10% 到 20%。 这笔账该怎么看？</p>
+<p>我觉得，让支出超过收入的计划本身没走错。 花两倍的钱，满意度确实不会跟着翻倍。 不过，钱花下去，满意度的变化确实看得见。</p>
+<p>要是一直按以前的方式过，钱肯定花不完。 眼下靠投资和兼职之类的挣钱方式，我没觉得有什么压力，所以这钱该花就花。</p>
+<p>还有一点，我发现自己还是没那么吃资本主义这一套。</p>
+<p>以前我到处找投资的书来看，有本书说，人的欲望是资本主义的源头。 书里大致是这么说的，“人只要尝过一次好日子，就不想再过回从前，还想过得更富裕。于是就会努力工作，多挣钱。”</p>
+<p>我确实比以前过得宽裕了，可要我为了过得更好，连半退休都放弃，我连一丁点这样的念头都没有。 彻底排除为工作烦心的风险，对我来说最重要。 我没打算为了多花钱再冒这个险。只要能避开这风险，回到一年花 100 万日元的日子，我也不觉得有什么难接受的。</p>
+<p>我爸妈都是节俭的人，我从小跟着他们长大，工作以后也一门心思省钱。 这辈子头一次转过来主动多花钱，确实感受到花钱有花钱的好，可这点好还不足以让我改变对半退休的看法。 到头来，我反倒更确信自己适合过半退休的日子。</p></div>
+</article>
+<article class="book-section" id="entry-4592">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.10</span> · <time datetime="2023-04-15">2023-04-15</time> · 金钱观</p>
+    <h3>回头看看我拼命省钱那会儿都花了什么</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4592.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我现在花钱还算放得开。可就在5年零几个月前，我还在拼命省钱，想着能早1秒实现半退休也好。</p>
+<p>那时一年花100 万日元出头。 这个数没算工资里直接扣掉的税和社保费，不过把通勤月票的钱算进去了。 我每年还出去旅行2、3次。 去掉这些大额开销，平常一个月花不到7 万日元。</p>
+<p>这篇就回头看看，我拼命省钱那会儿都花了些什么。</p>
+<p>我挑了没有大额开销、花得比较平常的<a href="https://kimyonggyu.blog.fc2.com/blog-entry-2272.html">2017年5月</a>。 我是在2018年3月半退休的，这离半退休差不多还有1年。 那时候我还以为自己会再干几年。</p>
+<p>当时的支出如下。</p>
+<p>总共花了大约6.4 万日元。</p>
+<p>和现在比，吃饭，包括在外面吃，买衣服、文教娱乐、住房和通信这些都更便宜。</p>
+<p>房子倒是住得差不多，因为当时住在福冈，租金行情本来就比仙台低。 可别的花销省下来，享受到的东西就明显少一些了。</p>
+<p>吃饭的钱连外食一起算，才8000日元。 食材只管挑便宜的，一个月能在外面吃1回就不错了。</p>
+<p>衣服一年也就花1.5 万日元左右。只要还没穿得实在不像样，我就不换。</p>
+<p>文教娱乐主要是每周去1次市营健身房。 现在我订了DAZN之类的服务，当时一个也没有。 旅行现在大概每月1次，当时几个月才去1趟。</p>
+<p>通信方面，我现在用的是不限流量的高速家用路由器，上网挺舒服。 那时候全靠有点慢的手机热点。 网速估计还不到5 Mbps。</p>
+<p>交际费那个月碰巧跟单位的人喝过一回酒，平时基本是0。 私下也没跟什么人来往。</p>
+<p>总之，我脑子里排在第一位的就是别花钱。</p>
+<p>从刚参加工作到辞职，这种日子我过了10年。 常有人跟我说些类似“你这么活着有什么意思？”的话。我现在回头看，也会这么想。</p>
+<p>可当时的我真没觉得怎么样。 省钱也完全没给我带来什么压力。</p>
+<p>就像旁人看考生每天学10小时，或者看运动员拼命训练，会觉得他们也太克制了。 可对当事人来说，真没那么夸张。</p>
+<p>我已经完全习惯了，每天就自然而然地这么过。</p>
+<p>省钱的人大概都要听上这么一回，有人逮着机会就劝我：“年轻的时候还是该多花点钱，多经历一些事。” 我听得耳朵都快起茧了，还是硬着头皮当没听见。</p>
+<p>我能在32岁半退休，肯定得归功于这段日子。 我也盘算过，觉得自己这个人不值得花钱投资。 再说，工作压力还压在身上，就算花了钱，能有多大效果，我觉得也很有限。</p>
+<p>不过，拼命省钱也可能让我成了个挺无趣的人。 我自己也知道，过来人的话，事后回想起来，经常还真有道理。</p>
+<p>两种人生没法各过一遍，所以这些都只能是假设。 到底怎样，谁也不知道。</p></div>
+</article>
+<article class="book-section" id="entry-4799">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.11</span> · <time datetime="2023-10-26">2023-10-26</time> · 资产管理</p>
+    <h3>归零哲学：我的加强版计划</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4799.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我之前在博客上公布过自己的<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">归零哲学计划</a>。</p>
+<p>大致是这三步。</p>
+<p><strong>①延迟到 75 岁领取年金 ②到 75 岁时把资产花完 ③从 75 岁起，用年金收入覆盖开支，让收支平衡</strong></p>
+<p>照现在这样交下去，我每年能领 108 万日元的年金。 一般从 65 岁开始领，但如果延迟到 75 岁再领，金额会增加 84%，一年大概能拿到 199 万日元。</p>
+<p>一年有 200 万日元的话，生活费应该能应付。 到 75 岁把资产花完，之后就靠年金维持收支平衡。 不过还要交税和保险费，年纪大了也会有新的开销，所以还谈不上万无一失。</p>
+<p>这回，我可以给归零哲学计划做个加强版了。</p>
+<p>契机是 <strong>把年金缴费期延长 5 年的提案</strong> 。</p>
+<p>大概 1 年前就有这种说法，现在好像已经开始正式讨论了。 这事<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4410.html">对老百姓有好处</a>，听说不少人都表示赞成。 我估计早晚会改成交到 65 岁。</p>
+<p>●<a href="https://www3.nhk.or.jp/news/html/20231024/k10014236021000.html">国民年金缴费期拟延长 5 年，审议会上接连有人表示赞成</a></p>
+<p>按现行制度，40 年一共交 800 万日元，从 65 岁起每年能领 80 万日元。 延长 5 年后，缴费和领取金额都会变成原来的 45÷40＝9÷8 倍。 要多交 100 万日元，以后每年能多领 10 万日元。</p>
+<p>按我的情况，原来一年能领 108 万日元，现在能到 118 万日元。 延迟到 75 岁领，增加 84%，一年就能领 217 万日元。 如果 60 岁以后还能缴附加年金，领到的还会更多。</p>
+<p>准备养老的钱，我觉得要在手里的资产和能领到去世的年金之间找个平衡。</p>
+<p>半退休后，参加厚生年金的时间短，最后能领到的钱难免少一些。 少的这部分只能靠多攒些资产来补。可我也不知道自己什么时候死，算账就只能往稳妥的方向算。 这样一来，实际敢花的钱可能变少，心里还总有点不踏实。</p>
+<p>75 岁前的负担也会加重，哪怕一年多拿 20 万日元，也谈不上稳如泰山。 有了这个加强版，我对以后的日子还是更放心了。 75 岁花完资产，走到人生终点时尽量归零，这下又能往前赶一步了。</p></div>
+</article>
+<article class="book-section" id="entry-5067">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.12</span> · <time datetime="2024-07-16">2024-07-16</time> · 资产管理</p>
+    <h3>归零计划里的年金缩水了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5067.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>2 年前，有人提出把国民年金的缴费期延长 5 年。 就像我在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4410.html">延长国民年金缴费期是个好消息</a>里写的那样，多了个可以多缴一点、以后也多领一点的选项，我个人挺看好。</p>
+<p>结果方案被搁置了。</p>
+<p>●<a href="https://www3.nhk.or.jp/news/html/20240704/k10014500611000.html">厚生劳动省拟搁置国民年金保费缴费期延长 5 年的方案</a></p>
+<p>据说很大一部分原因是，女性和老年人更多地参与工作，股价上涨也带动储备金增加，年金财务状况好转了。 我本来以为具体方案都出来了，事情也就八九不离十，所以还挺意外的。</p>
+<p>发年金也要用税收。 延长缴费期以后，大家领到的年金多了，国家的负担自然也会增加。 所以也不是说延长就能延长的。</p>
+<p>这个决定对我个人影响挺大。</p>
+<p>我做了一套按归零哲学花完资产的计划。</p>
+<p>年金推迟到最晚的 75 岁再领，在那之前把资产用完。 75 岁以后，靠延迟领取后增加的年金，让每年收支打平。</p>
+<p>按<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">原来的方案</a>，我从 75 岁起能领 199 万日元的年金。 缴费期要是延长 5 年，我就能用上<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4799.html">加码版方案</a>。 年金能提高到每年 217 万日元，正好弥补年纪轻轻就半退休、以后年金偏少的短板。</p>
+<p>可惜，现在又得退回到 199 万日元的原方案。</p>
+<p>我有信心过下去，可加码版能过得更宽裕，还是挺让人心动的…… 方案也没被彻底废掉，希望下次还能讨论起来。</p></div>
+</article></section><section class="thematic-part" id="part-5-2"><h2>第二章 · 迈向完全退休：花钱买舒适与资产门槛推演</h2><div class="part-bridge prose"><p>当资产越过 7,000 万至 8,000 万日元，他开始练习花钱买体验与舒适，同时反复追问：完全不再打工之后，生活的节奏与心理落差该如何接住。</p></div>
+<article class="book-section" id="entry-4314">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.13</span> · <time datetime="2022-07-16">2022-07-16</time> · 提前半退休</p>
+    <h3>半退休以后，怎么让自己别钻进牛角尖</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4314.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>犯下那起骇人暴行的嫌疑人，有这么几个特点。</p>
+<ul><li>40多岁。</li></ul>
+<ul><li>男性。</li></ul>
+<ul><li>没有工作。</li></ul>
+<ul><li>一个人住。</li></ul>
+<ul><li>社会上没人搭理他。</li></ul>
+<p>可能没多少人知道，就在那起案件的前一天，仙台还发生了一起女初中生被人持刀砍伤的案子。 这起案子的凶手也是个40多岁的无业男性。 看他住处的影像，估计也是一个人住。</p>
+<p>除了我年纪稍微小一点，其他几项都跟我一样。对我来说，这事绝不是别人的事。</p>
+<p>没工作、一个人住、社会上也没人搭理。对中年男人来说，光是处在这样的环境里，就足以让人钻进牛角尖。我得提醒自己这一点。</p>
+<p>我说的钻牛角尖，是指一个人的认识和想法已经跟常识差得很远，还表现在言行上。</p>
+<p>不至于杀人也一样。比如，有人动不动就恶言中伤别人，我觉得这就是钻进去了。 还有些人反复说什么“新冠疫苗对人体有害，现在就别打了”，在我看来也算。</p>
+<p>那半退休的日子里，身处这种容易出问题的环境，怎么才能让自己别越陷越深？</p>
+<p>我觉得，少上网是个有效的办法。</p>
+<p>上网是方便，但也容易把人带偏。</p>
+<p>你可以专挑合自己心意的消息看，想说什么就说什么，还可以只跟合自己心意的人来往。 人就这样一点点偏向某一边，只听进那些片面的消息和意见，越看越觉得自己有道理。</p>
+<p>我的看法是，没工作或者一个人住，上网的时间容易变长，人也就更容易钻牛角尖。</p>
+<p>按 <a href="https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r03/html/nd242510.html">日本总务省的数据</a>，30多岁的男性平均每天上网将近190分钟，40多岁的男性是160分钟。 我想把自己的上网时间控制在这个平均水平以下。</p>
+<p>上网适可而止，我还是想把时间花在运动、买东西、学习、看电视和读书这些事上。</p></div>
+</article>
+<article class="book-section" id="entry-4714">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.14</span> · <time datetime="2023-08-10">2023-08-10</time> · 提前半退休</p>
+    <h3>不用担责任的自由</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4714.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>20 多年前刚上高中时，老师教我们：“自由必然伴随着责任。”</p>
+<p>我们学校的风气之所以自由，是因为老师相信你们能管好自己。 谁都不对自己的行为负责，这份自由就保不住了。老师是这么说的。</p>
+<p>这话没错。按一般人的理解，自由和责任是成套的。 比如在单位，做到部长这一级，时间安排上能自己做主。可一旦出了事，也得第一个站出去扛。</p>
+<p>半退休倒是个例外。自由有了，责任也可以不用跟着来。</p>
+<p>我不用被工作拴住，可以搬到无亲无故的仙台住，工作日大白天去健身房，或者看甲子园的比赛。 前几天，我还挑了个好天气，去三陆海岸玩了一趟。 自由得很。</p>
+<p>那我有没有因此觉得肩上多了责任？一点都没有。</p>
+<p>我没有公司职员那样的收入保障，不过就算收入断了，也不碍事，所以这事压不到我肩上。 谁的脸色都不用看。 每天的日子里，没有非做不可的事。</p>
+<p>只要还在社会上生活，起码的责任总有，但放在成年人里，我担的那点责任已经很轻了。 半退休之后，觉得责任反而重了的人，恐怕没几个。 我甚至觉得，现在的小学生担的责任都比我多吧？</p>
+<p>自由自在，还能活得近乎不负责任，这状态挺特别。 我就喜欢半退休的这种感觉。</p></div>
+</article>
+<article class="book-section" id="entry-4895">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.15</span> · <time datetime="2024-01-26">2024-01-26</time> · 提前半退休</p>
+    <h3>我完全退休的条件</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我现在是半退休，靠兼职和神秘顾客调查之类的活儿，卖点时间赚收入。</p>
+<p>没什么压力，也有足够的时间做自己喜欢的事，所以我没什么大不满。 不过这些活儿实在谈不上好玩，能省掉当然更好。</p>
+<p>那要满足什么条件，我才会完全退休？ 我琢磨了一下。</p>
+<p>我的结论是，只要手里有 <strong>240 万日元 ×（75 岁－当前年龄）</strong> 这么多资产，我就 <strong>完全退休</strong> 。</p>
+<p>按我在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4799.html">归零哲学计划加强版</a>里算的，年金缴到 65 岁，再延迟到 75 岁领取，每年就能拿到 217 万日元。 从那以后，我打算用这 217 万日元把每年的收支打平。 所以，只要备足到 75 岁为止的开销，就能完全退休。</p>
+<p>我把年支出定在 240 万日元。 算下来每月能花 20 万日元。 有些支出是隔几年才来一次，比如移居和缴年金。平均下来有这个数，我感觉自己就能过得还不错。</p>
+<p>所以我给完全退休定的条件，就是手里的资产够 240 万日元乘以离 75 岁还有多少年。</p>
+<p>即使完全退休，应该也还有投资收益和各种零星收入，很难一分钱都不进。 但我希望在完全退休之前，先确认哪怕所有收入都断了，我也能过得还不错，直到死。 要是还达不到，那我觉得继续打打零工，做做神秘顾客调查，挣点钱更好。 反正现在的日子也不差，我还挺喜欢的。</p>
+<p>把具体数字代进去看看。</p>
+<p>比如我现在 38 岁，那么 240 万日元 ×（75 岁－38 岁）＝8,880 万日元。 <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html">最近一次统计的总资产</a>折成税后净资产，不到 6,000 万日元。 差远了。</p>
+<p>既然能把完全退休的条件明明白白写成算式，我就想换几种情况，玩玩数字。</p></div>
+</article>
+<article class="book-section" id="entry-4898">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.16</span> · <time datetime="2024-02-05">2024-02-05</time> · 提前半退休</p>
+    <h3>要是一直上班，我现在已经能完全退休了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4898.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>上个月，我写了一篇<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">完全退休的条件</a>。</p>
+<p>那篇里我给自己定的完全退休门槛，是手头有 240 万日元 × （75 岁－当前年龄）的资产。 我现在 38 岁，算下来需要 8880 万日元。 而<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4900.html">最近一次公布的税后总资产</a>约为 6100 日元，离目标还差大约 2800 万日元。原文这里写的是 6100 日元，按同段差额推测，可能漏了一个“万”字。</p>
+<p>看着这些数字，我想，要是当初一直干下去，现在已经能完全退休了吧。</p>
+<p>我在 2018 年半退休，那时 32 岁，到现在快 6 年了。 我最后一个在职年度是 2017 年，到手收入大约 470 万日元，比半退休以后每年打零工挣的多了约 400 万日元。 6 年就是 2400 万日元，加上投资收益，应该能到 2800 万日元。</p>
+<p>当初要是再咬牙撑个 5 到 6 年，现在大概已经能退休，什么烦人的兼职都不用想了。 我 32 岁就辞了职，所以打零工的日子大概得持续到 50 岁。</p>
+<p>可就算摆着这个事实，我也不会想，当时要是再忍一忍就好了…… 辞职这事，我还是觉得值。 哪怕要一直打零工到 60 岁，我都觉得当初还可以更早一点辞职。</p>
+<p>照我的感受，全职和半退休的差距就是这么大，半退休和完全退休的差距就小多了。</p>
+<p>干活的痛苦并不会随着工作量直线上升。只要没过那个坎，就没多大伤害。 就像拼尽全力跑，200 米就累趴了，按自己的配速来，却能一路跑上大约 10 公里。</p>
+<p>所以我更愿意先过一段长一些的半退休生活，再完全退休。这样能尽早从全职工作里毕业。</p></div>
+</article>
+<article class="book-section" id="entry-5031">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.17</span> · <time datetime="2024-06-09">2024-06-09</time> · 提前半退休</p>
+    <h3>完全退休，有点可惜</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5031.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>继上次<a href="https://kimyonggyu.blog.fc2.com/blog-entry-5024.html">发传单</a>之后，我连续第 2 次被录用，这回去做了活动运营的日结兼职。</p>
+<p>分到的岗位是接驳巴士引导。 活动会场和最近的车站之间有接驳巴士，我就站在站牌旁边给大家指路。</p>
+<p>不过，站牌上写着时刻表，车也就停在眼前，一看就明白。 我只要喊几句：“下一班 11:20 发车，请从前面那辆车开始上车！”</p>
+<p>到岗一共 9 小时，实际工时是 8 小时。 我们 2 人一组，也没多少事做，就多休息了一会儿，差不多休了 2 小时，其中 1 小时照算工资。</p>
+<p>时薪 1,100 日元 × 8 小时 ＝ 8,800 日元。 还有我一直盼着的工作餐，也吃上了。</p>
+<p>找这种日结兼职，我本来都快不指望有人录用了。这笔钱纯属意外收入，索性痛快花掉。 买了本一直想看的新小说，又买了训练服，钱就花完了。</p>
+<div class="table-scroll "><table><thead><tr><th scope="col"></th><th scope="col"><a href="https://rpx.a8.net/svt/ejp?a8mat=25L9VP+C4ER76+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00q0724.2bo11c45.g00q0724.2bo12179%2Fa13032385508_25L9VP_C4ER76_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbook%252F17746572%252F%26amp%3Bm%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Fbook%252Fi%252F21158903%252F">《我们的箱根驿传》上册，池井户润</a></th></tr></thead><tbody></tbody></table></div>
+<div class="table-scroll "><table><thead><tr><th scope="col"></th><th scope="col"><a href="https://rpx.a8.net/svt/ejp?a8mat=25L9VP+C4ER76+2HOM+BWGDT&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2Fg00q0724.2bo11c45.g00q0724.2bo12179%2Fa13032385508_25L9VP_C4ER76_2HOM_BWGDT%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fbook%252F17746573%252F%26amp%3Bm%3Dhttp%253A%252F%252Fm.rakuten.co.jp%252Fbook%252Fi%252F21158902%252F">《我们的箱根驿传》下册，池井户润</a></th></tr></thead><tbody></tbody></table></div>
+<p>干的活儿简单得过头，基本就是站在那儿，还能拿钱，让生活过得好一点。 我又一次体会到了日结兼职的好。</p>
+<p>同时也觉得，要是完全退休，享受不到日结兼职的这些好处，挺可惜的。</p>
+<p>要是钱多到花不完，或者日程排满了有意思的事，连每周腾出 1 天都舍不得，那另说。 可这对我来说不现实。</p>
+<p>至少在我还得省钱的时候，我打算继续半退休。</p>
+<p>就像我在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4896.html">完全退休计划</a>里写的，我打算慢慢朝 50 岁完全退休的目标走。 不过到时候过得像完全退休，我觉得也够了。</p>
+<p>具体来说，固定兼职就不做了，不过还会在日结派遣公司留个登记。 至于多久做一次，说不准。有好活儿就接，用赚来的钱多买点自己想要的东西。</p>
+<p>只要还有这么划算的兼职，我就舍不得眼睁睁放过机会。</p></div>
+</article>
+<article class="book-section" id="entry-5051">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.18</span> · <time datetime="2024-06-29">2024-06-29</time> · 金钱观</p>
+    <h3>没花钱，真的会后悔吗？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5051.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>正如<a href="https://kimyonggyu.blog.fc2.com/blog-entry-5021.html">《2024年5月收支》</a>里算的，我比预算多剩下的钱在一点点变多，到5月底已经有57 万日元以上。 今年就算收支是赤字，应该也没什么问题，可我花起钱来还是放不开。</p>
+<p>我这么花钱，是因为我总觉得，钱花了可能会后悔，没花却几乎不会后悔。</p>
+<p>钱花出去一次，就再也回不来了。 没花的钱，留到以后想怎么花都行。</p>
+<p>确实，有些事错过那个时候就做不成了。 可真错过了，过阵子也会有新想买的东西、新想做的事。 手里还有钱，花在那些事上就行。</p>
+<p>偶尔听人特别强调，年轻的时候花钱有多值。 我倒想问一句，人到了大叔年纪，有那么无聊吗？ 我觉得人年纪大了，花钱能得到的乐趣也不会跟着变少。</p>
+<p>过去我确实挺抠的。 即便那样，我也几乎没因为没花钱而后悔过。 倒是“那笔钱真是白花了……”这种事，多得数不过来。</p>
+<p>真要说的话，我再抠，碰上那种错过了会后悔的机会，也照样会掏钱。 好比有机会和一个我觉得可能有戏的女生吃饭，我可不会为了省钱，忍痛说不去。</p>
+<p>会犹豫的事，本来也就那么回事。 以后随时能补上那笔消费，还不至于后悔。</p>
+<p>照这么想下去，我比预算多剩下的钱恐怕还会越来越多……</p></div>
+</article>
+<article class="book-section" id="entry-5172">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.19</span> · <time datetime="2024-10-24">2024-10-24</time> · 金钱观</p>
+    <h3>痛痛快快花钱，也是一门本事</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5172.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>就像昨天写的，我中了东京地铁的 IPO，赚了 3.4 万日元。</p>
+<p>我平时做兼职，要站上一整天，扯着嗓子喊“发气球啦”，才挣到 1 万日元的日薪。 这回就点了几下，挣了平时一天的好几倍，当然高兴得很。</p>
+<p>不过，这笔收入要花在有用的地方，才算有意义。</p>
+<p>正如我在<a href="https://kimyonggyu.blog.fc2.com/blog-entry-5149.html">《收支：2024 年 9 月》</a>里写的，我比预算多攒下来的钱越来越多了。 之后的收入也大致有了着落，日常开销包括娱乐的钱，都已经留出来了。</p>
+<p>所以这次 IPO 赚的钱，就只能当成额外的一笔花掉了。 痛痛快快地花。</p>
+<p>可要我痛快花钱嘛……</p>
+<p>要是能像某位老兄一样，在网上赌场一口气输掉几千万日元，那倒容易…… 可我又不觉得那样好玩，本来也没那个胆子。</p>
+<p>所谓痛快花钱，大概就是拿钱直接换开心吧。可我真想不出几样这样的事。 顶多就想到去吃顿寿司，再往下就没了。</p>
+<p>我想摸索出一套花钱的办法。大概 100 万日元以内，无论手上有多少钱、当时是什么情况，我都能痛痛快快地花出去。</p></div>
+</article>
+<article class="book-section" id="entry-5222">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.20</span> · <time datetime="2024-12-11">2024-12-11</time> · 金钱观</p>
+    <h3>为舒服一点花钱</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5222.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>前几天，我和 Hanchingu，还有另一位打算半退休的朋友一起吃了顿饭。</p>
+<p>我们聊了不少事，后来聊到怎么花钱。 他们问我， <strong>要不要多花点钱，让自己过得舒服一点？</strong></p>
+<p>说的具体是滚筒洗衣机和新干线。</p>
+<p>用带烘干功能的滚筒洗衣机，就能省掉晾衣服的时间和麻烦。 大夏天、大冬天不用上阳台，虫子飞进屋的机会也少些。 据说衣服烘出来比拿到外面晾还蓬松。</p>
+<p>新干线也是。东京到大阪这一路，他们觉得坐高速巴士或用青春18车票实在吃不消。 听说人累不说，花的时间还太长。</p>
+<p>滚筒洗衣机要15 万日元，新干线比巴士贵1 万日元。 他们说，手里既然有些钱，这点差价就不用计较了。 花点钱让自己舒服一点吧。</p>
+<p>我也会考虑舒不舒服。</p>
+<p>不过这些年省钱省下来，我可能白白练出了一身过头的忍耐力。</p>
+<p>说实话，我不明白坐巴士有什么累的。 有座位，地方也够宽敞，感觉跟新干线没差到哪儿去。</p>
+<p>洗衣服也是，我一点不满都没有。</p>
+<p>至于时间，我完全不在意。 花钱买时间？那可不行。 半退休以后，时间我有的是，尽管拿去。我就想要钱。</p>
+<p>不过照他们这么一说，跟大多数人比，我大概确实太不把舒服当回事了。 要是花钱的习惯改不过来，想让支出超过收入，恐怕还真有点难。</p>
+<p>一下子就买滚筒洗衣机，或者改坐新干线，我确实做不到。 但就算花得肉疼，我可能也得想想怎么花点钱让自己舒服些。</p></div>
+</article>
+<article class="book-section" id="entry-5371">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.21</span> · <time datetime="2025-05-06">2025-05-06</time> · 提前半退休</p>
+    <h3>我的完全退休目标</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5371.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>之前我给自己定过<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">完全退休的条件</a>。</p>
+<p class="subhead"><strong>手里的资产要达到 240 万日元 ×（75 岁－当前年龄）。</strong></p>
+<p>75 岁起，我把年金延迟到最晚再领取，靠它维持收支平衡。 只要在那之前的生活费有了着落，我想就不用再工作了。 定在 240 万日元，是因为一年能花这么多，我自己就能过得挺满意。</p>
+<p>要达到完全退休的条件，各个年龄需要的资产分别是：</p>
+<ul><li><strong>39 岁，8640 万日元</strong></li></ul>
+<ul><li><strong>40 岁，8400 万日元</strong></li></ul>
+<ul><li><strong>41 岁，8160 万日元</strong></li></ul>
+<ul><li><strong>42 岁，7920 万日元</strong></li></ul>
+<ul><li><strong>43 岁，7680 万日元</strong></li></ul>
+<ul><li><strong>44 岁，7440 万日元</strong></li></ul>
+<ul><li><strong>45 岁，7200 万日元</strong></li></ul>
+<ul><li><strong>46 岁，6960 万日元</strong></li></ul>
+<ul><li><strong>47 岁，6720 万日元</strong></li></ul>
+<p>按<a href="https://kimyonggyu.blog.fc2.com/blog-entry-5368.html">最新资产情况</a>，我现在有 6894 万日元。只要维持住，47 岁就能完全退休。</p>
+<p>不过，投资有可能带来收益，我现在也有兼职之类的各种收入，收支不会出现太大的赤字。 具体还要看股价和汇率，但我估计多半不用等到 47 岁。</p>
+<p>那要等到什么时候？我把 43 岁当成一个目标。</p>
+<p>大约 3 年半后，也就是我 43 岁那年的秋天，计划从关西移居广岛。 一搬家，找工作的事就得从头来，我得在广岛重新找。 广岛的城市规模比不上关西，到时我也过了 40 岁，可能会找得挺辛苦。</p>
+<p>所以，从时机上看，到那时候彻底不干活也行。</p>
+<p>从钱上看，离目标还差不到 800 万日元。 照以前的投资成绩，3 年半里资产增加 800 万日元左右，完全有可能。</p>
+<p>我对现在的半退休生活没什么不满，不过完全退休肯定更好。 我现在就是想着，要是移居广岛的时候能完全退休，那该多好啊。</p></div>
+</article>
+<article class="book-section" id="entry-5474">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.22</span> · <time datetime="2025-08-18">2025-08-18</time> · 提前半退休</p>
+    <h3>和人彻底没了来往，我还能过得好吗？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5474.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>再过3年，我就要移居广岛。到时候，我跟人的来往可能会彻底归零。</p>
+<p>我本来就一点都不会社交，也没有朋友。 不过到了单位，怎么说也还会跟同事聊几句。</p>
+<p>半退休以后，这样的机会一下子少了很多。 好在我还打零工。 都是做一次算一次的活，跟人也熟不到哪儿去，不过多少能聊几句。 遇上混了个脸熟的人，就能再放开一点。</p>
+<p>此外，我搬到一个地方，有时会有住在当地的人通过博客或 X 来找我，我也会和他们喝杯茶。 出去旅行时，我也在当地见过人。</p>
+<p>不过，我打算移居广岛时就完全退休。以后也就不会再因为工作见到人了。</p>
+<p>目前通过博客认识的人里，没有一个在广岛。 我也不在 X 上发帖了，加上自己一年比一年古怪，愿意搭理我的人也越来越少。</p>
+<p>要是不打零工，在当地又没有熟人，我恐怕一个月都没一次机会跟人好好聊聊。 也就是极偶尔有人联系我，或者一年回老家那1到2趟的时候。 搞不好真会变成几个月才有一次。</p>
+<p>看各种统计，孤独好像挺糟糕的，不过也得看人。 我觉得自己还挺耐得住孤独。要听别人说些烦人的话，我宁愿一个人待着。</p>
+<p>但少到这个地步，我还真没经历过。 我能行吗？</p>
+<p>话虽如此，这局面也已经躲不开了。</p>
+<p>为了跟人保持来往就继续打零工，或者干脆不搬了，这两件事我都干不出来。 叫我一头扎进什么圈子，打死我也做不到。就我这臭脾气和古怪劲儿，到了这把年纪，大概也改不了了。</p>
+<p>再多找些爱好，把自己的日子安排得扎扎实实的，我想这才是我能做到的事。</p></div>
+</article>
+<article class="book-section" id="entry-5510">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.23</span> · <time datetime="2025-09-21">2025-09-21</time> · 资产管理</p>
+    <h3>完全退休后，我打算怎么花存下来的钱</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5510.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我现在还做兼职，打算 3 年后移居广岛时完全退休。</p>
+<p>到时候收入不至于降到 0，不过每年将近 100 万日元的兼职收入就没了。 收支自然会出现赤字。 起初我会先花那大约 1,600 万日元的无风险现金资产，包括存款和国债等。再往后就得卖投资基金了。</p>
+<p>我想琢磨一下，到那时 <strong>完全退休后该怎么逐步动用资产</strong> 。</p>
+<p>我的办法是，不管行情，什么时候缺钱，就卖掉够用的那部分。 就这么简单。</p>
+<p>还有一种办法，比如事先定好，每隔一段时间固定卖掉几万日元，或者卖掉一定比例。</p>
+<p>可手里还有钱时就卖，只会减少继续投资的金额，白白错过收益机会。 反过来，手里钱不够花就硬省，我也觉得不太对。</p>
+<p>我也不会看股价或者汇率来挑卖出的时机。</p>
+<p>我做指数投资，本来就是因为自己的行情判断靠不住。 等到卖的时候突然开始看行情做决定，怎么看都挺奇怪的。</p>
+<p>具体来说，我会提前定好，无风险现金资产一旦跌破 ◯ 万日元，就卖基金。 我会按月做预算。如果预计往后 □ 个月会短缺 50 万日元，我就卖掉 50 万日元的投资基金。 完全不用管行情，机械地卖掉够用的金额就行。</p>
+<p>我定的<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">完全退休条件</a>留足了余量，免得资金断档。 而且每年做预算时，我会根据实际情况微调，所以卖出规则定得粗一点也没关系。</p>
+<p>真要动用这笔钱，大概还是 10 年以后的事，所以 ◯ 和 □ 具体是多少还没定。 不过大体上，我想就是这么个做法。</p></div>
+</article>
+<article class="book-section" id="entry-5556">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.24</span> · <time datetime="2025-11-04">2025-11-04</time> · 提前半退休</p>
+    <h3>半退休的黄金期</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5556.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我今年40岁，已经半退休了。</p>
+<p>眼看到了中年，说是人生开始走下坡路也行，这个年纪想想还挺让人难过的…… 可在我看来，40岁往后的10到15年，正是半退休的黄金期。</p>
+<p>想想一般上班族走的那条路就明白了，人到中年，要担的风险实在太大。</p>
+<p>工作上，到了当组长、科长这类中层管理的时候。 夹在下属和上司中间，两头都不好应付。</p>
+<p>家里，孩子也差不多到了青春期。 这个年纪，什么事都不好处理。</p>
+<p>一切顺利的话，当然会很开心，也很有成就感，可这个阶段也容易攒下一堆烦心事。</p>
+<p>工作上可能被塞来一堆强人所难的任务，或者被卷进麻烦里。 孩子可能学坏，或者不肯去上学，家里的气氛也跟着沉下去。</p>
+<p>收入也许会涨，但钱转眼就花在孩子的教育费之类的开支上了。 空闲时间可能少得可怜，就算有空，人也可能因为压力太大，根本顾不上好好用。</p>
+<p>另一半也没以前那么有吸引力了，晚上也找不回当年那种兴奋劲。 除非你是个帅大叔，或者保养得像不会老的美女，不然想跟年轻人搞婚外情都没机会。</p>
+<p>半退休的话，可以避开这些中年特有的风险，日子过得稳一些。</p>
+<p>从40岁到55岁，我自己的半退休生活倒没什么本质变化，但跟一般上班族的日子比，这段时间半退休的好处会更明显。</p>
+<p>半退休以前，从20多岁到30出头，我吃过不少苦头。 往后等半退休过到老年，钱也好，人际关系也好，估计也没太多可期待的。</p>
+<p>现在正是半退休的黄金期，想做的事就得趁现在做。 该打个翻身仗了。</p></div>
+</article>
+<article class="book-section" id="entry-5722">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.25</span> · <time datetime="2026-04-23">2026-04-23</time> · 提前半退休</p>
+    <h3>完全退休后收入大减，心态会受影响吗？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5722.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>按计划，我想在 2 年多以后移居广岛时转入完全退休。</p>
+<p>资产比预想的涨得还多，广岛的工作机会应该也没大阪那么多。到时候我也过了 40 岁，跟一群年轻人混在一起干活，差不多该收手了吧。</p>
+<p>完全退休以后，劳动收入当然会变成 0。这笔钱一年有 60 至 100 万日元，占总收入的 1/3。</p>
+<p class="subhead"><strong>这会怎么影响我的心态？</strong></p>
+<p class="subhead"><strong>就算资产已经绰绰有余，我真能那么容易就想开吗？</strong></p>
+<p class="subhead"><strong>好不容易完全退休了，会不会反倒提不起劲，或者省钱省过头？</strong></p>
+<p>说实话，兼职排班要是空荡荡的，我就会有点慌。眼下黄金周没活，我就在想，糟了糟了，怎么办啊……完全退休带来的冲击还要大得多。</p>
+<p>不过我相信，完全退休后就算收入大减，心态也不会因此变差。</p>
+<p>因为当初半退休的时候，我一点负面情绪都没有。</p>
+<p>半退休那次收入减得更多。原本将近 600 万日元的年收入，一度归了 0。居民税和医保也改成自己交，账单一笔接一笔地压过来。</p>
+<p>可我心情也没变差，开支照旧。</p>
+<p>大概是因为这些事我早就想到了。</p>
+<p>工资没了是理所当然的，居民税和国民健康保险要交多少，也跟我算的一样。发生的都是预料中的事，所以没什么问题。</p>
+<p>黄金周的兼职定不下来，我会着急，是因为收入可能达不到预算。但完全退休之后劳动收入会变成 0，这一点已经事先算进预算了，应该不会让我慌起来。我甚至觉得，收入变得更好估算，心态和花销都能更稳。</p>
+<p>有备无患。我想就这么把完全退休的风险一个个解决掉，高高兴兴迎接退休生活。</p></div>
+</article></section><section class="thematic-part" id="part-5-3"><h2>第三章 · 2026 年底实况：8,567 万日元与欢迎市场回撤</h2><div class="part-bridge prose"><p>截至 2026 年 11 月，总资产达 8,567 万日元，单月回撤 222 万日元他反而称之为极好的进展，为十五年半退休实录画下极具反差的现阶段注脚。</p></div>
+<article class="book-section" id="entry-5667">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.26</span> · <time datetime="2026-02-26">2026-02-26</time> · 金钱观</p>
+    <h3>得把钱花成实实在在的快乐</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5667.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5643.html">1 月的收支</a>一上来就比预算多结余了 14 万日元。 2 月身体不舒服，钱也没怎么花出去，估计又得有结余。 这下债都攒了好几笔了……</p>
+<p>半退休的时候，我有 4200 万日元的资产，现在已经超过 8000 万日元。 过了 5000 万日元以后，要是还按原来那样省着过，资产还真就不见少。 话又说回来，住在关西这段时间，我看也没法把兼职辞了。</p>
+<p>到了这个份上，资产再涨，满足感也不会多出 1 毫米。</p>
+<p>那怎么才能把钱变成快乐？</p>
+<p>话说回来，也就 8000 万日元，还没到能随便挥霍的程度。 至少比预算多出来的那部分，只要花了能让我开心一点，就得推自己一把，把它花掉。</p>
+<p>于是我做了个小小的改革，能有多大用还不好说。</p>
+<p>改的是打零工时的午饭。 以前不供饭的时候，我都是自己做饭团或者三明治带过去。 现在就当是探访大阪的一部分，到干活的地方附近买。</p>
+<p>看地点和当时的情况，能出去吃也行。 要是不方便出去，就先找个地方买好带过去。 当然，便利店和连锁店一律禁止。</p>
+<p>最近一次打零工，我立马试了试。我去以前买过吐司的 PAINDUCE 买了外带，拿到广场上吃。</p>
+<p>可颂酥酥脆脆的，甜味也恰到好处。 明显比我自己做的三明治好吃。 毕竟还在上班，没法 100% 享受这顿饭。</p>
+<p>不过，预算就算有结余，我的满足感也不会涨 1 毫米。吃上好吃的面包，满足感大概能涨个 5 厘米。 划不划算也不用算得那么复杂，能涨一点就行。</p>
+<p>还有一次去大学打零工，我试着在学生食堂吃了一顿。 我自己上学时去食堂的次数一只手都数得过来，感觉还挺新鲜。</p>
+<p>我就把预算结余当作扔进水沟的钱。这么一想，怎么也得花掉。 接下来油门还得再踩深一点。</p></div>
+</article>
+<article class="book-section" id="entry-5948">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.27</span> · <time datetime="2026-12-01">2026-12-01</time> · 月度收支</p>
+    <h3>2026 年 11 月收支决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5948.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>月初惯例，晒一下上个月的收支。</p>
+<p class="subhead"><strong>收入</strong></p>
+<p>收入 <strong>22.4 万日元</strong> ，比预算 <strong>高14.4 万日元</strong> 。</p>
+<p>这个月干了 9 天活。普通出差 2 天，AD 出差 3 天，普通活动运营 3 天，AD 活动运营 1 天。 工作天数和平时差不多，不过有 AD 的活，也把出差时垫付的交通费算进去了，所以金额高了些。</p>
+<p>非工作收入主要来自神秘顾客调查 MS。 我还在努力，能排多少单就排多少单。</p>
+<p>杂项收入是卖礼券的钱。</p>
+<p class="subhead"><strong>支出</strong></p>
+<p>支出 <strong>23.1 万日元</strong> ，比预算 <strong>低1.7 万日元</strong> 。</p>
+<p>买衣服的钱，花在置办冬装上了，连大衣也买了。</p>
+<p>文化娱乐开支方面，除了 2 次出差，还买了明年去新加坡的往返机票。 另外还有健身房会费，以及去京都、大阪、神户各地逛逛的钱。 本来还计划去小豆岛玩，可惜天气和身体状态都不合适，没去成。</p>
+<p>医疗费是看牙花的。 那颗抽了牙神经的后槽牙已经治完了。 偶尔会有点不对劲，总体还好。</p>
+<p>水电费里，全电住宅的电费是 5,602 日元，每 2 个月缴 1 次的水费是 3,212 日元。 这段时间还没开暖气，可烧热水的用电多了，感觉全电住宅开始显出它费钱的一面了。 真到数九寒天，电费会涨到多少呢？</p>
+<p class="subhead"><strong>收支差额</strong></p>
+<p>收支差额是 <strong>－0.7 万日元</strong> ，比预算 <strong>高12.7 万日元</strong> 。</p>
+<p>按<a href="https://kimyonggyu.blog.fc2.com/blog-entry-5920.html">上篇文章</a>里的计划，我本想在 11 月把今年累计的 5.7 万日元结余花成赤字。</p>
+<p>可收入比预想的高，主要是零工挣得多了。 旅行也泡汤了，结果离目标还有点悬。</p>
+<p>不过，我还是订了明年出国玩的机票之类的，总算让这个月成了赤字。 勉强算是把事儿接着往前推了一步。</p>
+<p class="subhead"><strong>累计收支</strong></p>
+<p>截至 11 月底的累计数字如下。</p>
+<p>收入 <strong>293.0 万日元</strong> ，比预算 <strong>高124.0 万日元</strong> 。 支出 <strong>287.9 万日元</strong> ，比预算 <strong>低1.6 万日元</strong> 。 结余 <strong>5.1 万日元</strong> ，比预算 <strong>高122.4 万日元</strong> 。</p>
+<p>不管哭还是笑，就剩 1 个月了，我要把这 5.1 万日元结余花光。</p>
+<p>不过，12 月的收入看样子还是能到将近 20 万日元。 也就是说，得花 25 万日元，才能让全年的收支变成赤字。</p>
+<p>都快泄气了，可这件事我一定要做到！</p></div>
+</article>
+<article class="book-section" id="entry-5949">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.28</span> · <time datetime="2026-12-02">2026-12-02</time> · 资产状况</p>
+    <h3>2026 年 11 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5949.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>照例公开一下资产。</p>
+<p>总资产 <strong>8567 万日元</strong> ，税后净资产 <strong>8002 万日元</strong> 。 比上月 <strong>减少 222 万日元</strong> ，其中风险资产 <strong>减少 222 万日元</strong> ，其他资产 <strong>±0 万日元</strong> 。</p>
+<p>风险资产收益率累计 <strong>＋257.7％</strong> ，今年 <strong>＋4.7％</strong> 。</p>
+<p>资产连续 3 个月缩水。 11 月少了 200 万日元以上。</p>
+<p>对半退休来说，这走势相当不错。 要是每个月都这样，我就省心了。可惜没那么简单，还是得提醒自己，该花的钱要花出去。</p></div>
+</article>
+<article class="book-section" id="entry-5943">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 5.29</span> · <time datetime="2026-12-05">2026-12-05</time> · 提前半退休</p>
+    <h3>完全退休后，资产跌破门槛怎么办？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5943.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>以前写过很多次，我给完全退休定的资产门槛是 240 万日元×（75 岁－现在的年龄）。</p>
+<p>按我的<a href="https://kimyonggyu.blog.fc2.com/blog-entry-4120.html">归零哲学计划</a>，我会把领取年金的时间推到最晚。75 岁以后，就靠一年约 200 万日元的年金维持收支平衡。 这么一算，只要手里的资产够我到 75 岁前每年花 240 万日元，也就是每月 20 万日元，那就不用再上班了吧。</p>
+<p>我其实已经过了完全退休这条线，不过兼职干着还行，所以住在关西这段时间，我会继续半退休。 大概 2 年后移居广岛，到时我就打算完全退休。</p>
+<p>这里有个问题。</p>
+<p class="subhead"><strong>完全退休后，资产跌破门槛怎么办？</strong></p>
+<p>受股价和汇率影响，资产完全有可能大幅缩水，跌破这条线。 甚至可以说，出现几次才算正常。</p>
+<p>我的结论是什么都不做。</p>
+<p>我不会退回半退休。 也不会调整开支。</p>
+<p>完全退休后，我就按每年亏空 240 万日元来过日子。</p>
+<p>按计划，完全退休时我 43 岁。 离计划花完资产的 75 岁还有整整 32 年。 投上 30 多年，应该能有一笔不小的投资收益。</p>
+<p>归零哲学计划算得比较保守，预留了以后完全没有收入、也没有投资收益的情况。 可话说回来，收入和投资收益多少还是会有。 我更该担心的是钱越滚越多，最后不知道往哪花。</p>
+<p>资产不过暂时跌一下，就吓得赶紧省钱，甚至退回半退休…… 这可犯了大忌，我绝不干。</p>
+<p>股市下跌或者日元走强时，为了凑生活费卖掉风险资产，心里可能会有点难受…… 可一想到死的时候还剩 1 亿、2 亿日元，那才真难受。比起来，这点事我能接受。</p>
+<p>我已经下定决心，完全退休就不回头了！</p></div>
+</article></section>
+<aside class="takeaway"><h3>觉得这本实录有收获？欢迎点亮一颗 ★ Star</h3><p>本项目经原作者金村圭介先生授权，以完全免费、非商用的形式开源编译并持续维护。如果这套跨越十五年的真实账本对你有所启发，欢迎前往 GitHub 原仓库点亮一颗 Star，让更多中文与英文读者看到这份稀缺的一手记录。</p><a href="https://github.com/anneheartrecord/time-is-money-fire">前往 GitHub 点 Star ↗</a></aside>
+<nav class="pager" aria-label="全书七卷"><a href="./vol-4.html" rel="prev"><small>上一卷</small>← 第四卷</a><a href="./vol-6.html" rel="next"><small>下一卷</small>附录 →</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="本卷篇章"><p class="rail-heading">本卷篇章</p><ul><li><a href="#entry-4119" data-section="entry-4119">§ 5.1 · 读比尔·珀金斯的《归零哲学：让人生尽可能丰盈的终极法则》</a></li><li><a href="#entry-4120" data-section="entry-4120">§ 5.2 · 我的资产归零计划</a></li><li><a href="#entry-4132" data-section="entry-4132">§ 5.3 · 把钱花到归零的收支计划</a></li><li><a href="#entry-4191" data-section="entry-4191">§ 5.4 · 问答：都打算让家里入不敷出了，怎么还接那么多兼职？</a></li><li><a href="#entry-4220" data-section="entry-4220">§ 5.5 · 现在的兼职条件挺好，我更愿意推荐半退休了</a></li><li><a href="#entry-4278" data-section="entry-4278">§ 5.6 · 人生哪个阶段最值得多花钱？</a></li><li><a href="#entry-4348" data-section="entry-4348">§ 5.7 · 半退休后，哪些开支会涨，哪些会降</a></li><li><a href="#entry-4410" data-section="entry-4410">§ 5.8 · 延长国民年金缴费期是个好消息</a></li><li><a href="#entry-4493" data-section="entry-4493">§ 5.9 · 一年花的钱翻倍以后，我有什么感受</a></li><li><a href="#entry-4592" data-section="entry-4592">§ 5.10 · 回头看看我拼命省钱那会儿都花了什么</a></li><li><a href="#entry-4799" data-section="entry-4799">§ 5.11 · 归零哲学：我的加强版计划</a></li><li><a href="#entry-5067" data-section="entry-5067">§ 5.12 · 归零计划里的年金缩水了</a></li><li><a href="#entry-4314" data-section="entry-4314">§ 5.13 · 半退休以后，怎么让自己别钻进牛角尖</a></li><li><a href="#entry-4714" data-section="entry-4714">§ 5.14 · 不用担责任的自由</a></li><li><a href="#entry-4895" data-section="entry-4895">§ 5.15 · 我完全退休的条件</a></li><li><a href="#entry-4898" data-section="entry-4898">§ 5.16 · 要是一直上班，我现在已经能完全退休了</a></li><li><a href="#entry-5031" data-section="entry-5031">§ 5.17 · 完全退休，有点可惜</a></li><li><a href="#entry-5051" data-section="entry-5051">§ 5.18 · 没花钱，真的会后悔吗？</a></li><li><a href="#entry-5172" data-section="entry-5172">§ 5.19 · 痛痛快快花钱，也是一门本事</a></li><li><a href="#entry-5222" data-section="entry-5222">§ 5.20 · 为舒服一点花钱</a></li><li><a href="#entry-5371" data-section="entry-5371">§ 5.21 · 我的完全退休目标</a></li><li><a href="#entry-5474" data-section="entry-5474">§ 5.22 · 和人彻底没了来往，我还能过得好吗？</a></li><li><a href="#entry-5510" data-section="entry-5510">§ 5.23 · 完全退休后，我打算怎么花存下来的钱</a></li><li><a href="#entry-5556" data-section="entry-5556">§ 5.24 · 半退休的黄金期</a></li><li><a href="#entry-5722" data-section="entry-5722">§ 5.25 · 完全退休后收入大减，心态会受影响吗？</a></li><li><a href="#entry-5667" data-section="entry-5667">§ 5.26 · 得把钱花成实实在在的快乐</a></li><li><a href="#entry-5948" data-section="entry-5948">§ 5.27 · 2026 年 11 月收支决算</a></li><li><a href="#entry-5949" data-section="entry-5949">§ 5.28 · 2026 年 11 月资产决算</a></li><li><a href="#entry-5943" data-section="entry-5943">§ 5.29 · 完全退休后，资产跌破门槛怎么办？</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">原作者：金村圭介（キム） · 原博客：Time is money キムのセミリタイア日記 · 本项目为非商用开源学习编译</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="全书七卷目录">
+  <header><h2>全书七卷目录</h2><form method="dialog"><button aria-label="关闭">×</button></form></header>
+  <nav aria-label="全书七卷目录"><ul><li><a href="./index.html">封面与序卷</a></li><li><a href="./vol-1.html">第一卷</a></li><li><a href="./vol-2.html">第二卷</a></li><li><a href="./vol-3.html">第三卷</a></li><li><a href="./vol-4.html">第四卷</a></li><li><a href="./vol-5.html" aria-current="page">第五卷</a><ul class="spine-parts"><li><a href="#part-5-1">第一章 · 归零计划蓝图：75 岁延迟年金与主动赤字预算</a></li><li><a href="#part-5-2">第二章 · 迈向完全退休：花钱买舒适与资产门槛推演</a></li><li><a href="#part-5-3">第三章 · 2026 年底实况：8,567 万日元与欢迎市场回撤</a></li></ul></li><li><a href="./vol-6.html">附录</a></li></ul><a href="./archive.html" class=archive-link>全站 5,383 篇总目录</a></nav><nav class="section-links" aria-label="本卷篇章"><p class="rail-heading">本卷篇章</p><ul><li><a href="#entry-4119" data-section="entry-4119">§ 5.1 · 读比尔·珀金斯的《归零哲学：让人生尽可能丰盈的终极法则》</a></li><li><a href="#entry-4120" data-section="entry-4120">§ 5.2 · 我的资产归零计划</a></li><li><a href="#entry-4132" data-section="entry-4132">§ 5.3 · 把钱花到归零的收支计划</a></li><li><a href="#entry-4191" data-section="entry-4191">§ 5.4 · 问答：都打算让家里入不敷出了，怎么还接那么多兼职？</a></li><li><a href="#entry-4220" data-section="entry-4220">§ 5.5 · 现在的兼职条件挺好，我更愿意推荐半退休了</a></li><li><a href="#entry-4278" data-section="entry-4278">§ 5.6 · 人生哪个阶段最值得多花钱？</a></li><li><a href="#entry-4348" data-section="entry-4348">§ 5.7 · 半退休后，哪些开支会涨，哪些会降</a></li><li><a href="#entry-4410" data-section="entry-4410">§ 5.8 · 延长国民年金缴费期是个好消息</a></li><li><a href="#entry-4493" data-section="entry-4493">§ 5.9 · 一年花的钱翻倍以后，我有什么感受</a></li><li><a href="#entry-4592" data-section="entry-4592">§ 5.10 · 回头看看我拼命省钱那会儿都花了什么</a></li><li><a href="#entry-4799" data-section="entry-4799">§ 5.11 · 归零哲学：我的加强版计划</a></li><li><a href="#entry-5067" data-section="entry-5067">§ 5.12 · 归零计划里的年金缩水了</a></li><li><a href="#entry-4314" data-section="entry-4314">§ 5.13 · 半退休以后，怎么让自己别钻进牛角尖</a></li><li><a href="#entry-4714" data-section="entry-4714">§ 5.14 · 不用担责任的自由</a></li><li><a href="#entry-4895" data-section="entry-4895">§ 5.15 · 我完全退休的条件</a></li><li><a href="#entry-4898" data-section="entry-4898">§ 5.16 · 要是一直上班，我现在已经能完全退休了</a></li><li><a href="#entry-5031" data-section="entry-5031">§ 5.17 · 完全退休，有点可惜</a></li><li><a href="#entry-5051" data-section="entry-5051">§ 5.18 · 没花钱，真的会后悔吗？</a></li><li><a href="#entry-5172" data-section="entry-5172">§ 5.19 · 痛痛快快花钱，也是一门本事</a></li><li><a href="#entry-5222" data-section="entry-5222">§ 5.20 · 为舒服一点花钱</a></li><li><a href="#entry-5371" data-section="entry-5371">§ 5.21 · 我的完全退休目标</a></li><li><a href="#entry-5474" data-section="entry-5474">§ 5.22 · 和人彻底没了来往，我还能过得好吗？</a></li><li><a href="#entry-5510" data-section="entry-5510">§ 5.23 · 完全退休后，我打算怎么花存下来的钱</a></li><li><a href="#entry-5556" data-section="entry-5556">§ 5.24 · 半退休的黄金期</a></li><li><a href="#entry-5722" data-section="entry-5722">§ 5.25 · 完全退休后收入大减，心态会受影响吗？</a></li><li><a href="#entry-5667" data-section="entry-5667">§ 5.26 · 得把钱花成实实在在的快乐</a></li><li><a href="#entry-5948" data-section="entry-5948">§ 5.27 · 2026 年 11 月收支决算</a></li><li><a href="#entry-5949" data-section="entry-5949">§ 5.28 · 2026 年 11 月资产决算</a></li><li><a href="#entry-5943" data-section="entry-5943">§ 5.29 · 完全退休后，资产跌破门槛怎么办？</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="书内搜索">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">书内搜索</label>
+    <input type="search" id="search-input" placeholder="搜索全书章节、标题或正文…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="关闭">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"没有找到匹配的条目。","load_error":"索引加载失败，请刷新后重试。","results":"共 {count} 篇 · 第 {page} / {pages} 页","badge_in_book":"本书收录","meta_comments":"原帖评论"}}</script>
 </body>
 </html>

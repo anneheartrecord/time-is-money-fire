@@ -6,43 +6,849 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Money Philosophy &amp; The Compounding Engine</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">Contents</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">Home &amp; Prologue</a><a href="./archive.html">Full 5,383-Post Index</a><a href="./index.html#pdf">Download PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">Search the book</label>
-      <input type="search" id="search-input" placeholder="Search curated chapters &amp; text…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="Search the book" title="Search the book">⌘K</button>
+      <a href="../pdf/time-is-money-en.pdf" title="PDF Edition">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star" title="★ Star">★ Star</a>
+      <nav class="languages" aria-label="Language"><a href="../zh/vol-3.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中</a><a href="../ja/vol-3.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="./vol-3.html" lang="en" hreflang="en" data-lang="en" aria-current="page">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="Language"><a href="../zh/vol-3.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">简体中文</a><a href="../ja/vol-3.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="./vol-3.html" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>Book Contents</summary><nav aria-label="Book Contents"><ul><li><a href="./vol-0.html">Prologue · Introduction &amp; 15-Year Wealth Panorama</a></li><li><a href="./vol-1.html">Volume I · Awakening &amp; Asceticism: Salaried Capital Accumulation</a></li><li><a href="./vol-2.html">Volume II · The Tipping Point: Walking Away at Age 33</a></li><li><a href="./vol-3.html" aria-current="page">Volume III · Money Philosophy &amp; The Compounding Engine</a></li><li><a href="./vol-4.html">Volume IV · Life After Leaving: Light Gigs, Low Desires &amp; Multi-City Living</a></li><li><a href="./vol-5.html">Volume V · The Second Half: Die With Zero &amp; The Courage to Spend</a></li><li><a href="./vol-6.html">Appendix · 15-Year Primary Financial Ledger Archive</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">Book Contents</p><nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html" aria-current="page">Volume III</a><ul class="spine-parts"><li><a href="#part-3-1">Chapter 1 · Spending Immunity: Budget Discipline &amp; Rejecting Lifestyle Creep</a></li><li><a href="#part-3-2">Chapter 2 · The Compounding Engine: Index Discipline &amp; Doubling Capital</a></li><li><a href="#part-3-3">Chapter 3 · Boundaries of Money: Housing, Parents&#x27; Wealth &amp; the 100M Yen Myth</a></li></ul></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">Volume III · 2012–2026</p>
   <h1>Money Philosophy &amp; The Compounding Engine</h1>
 </header>
-<div class="prose volume-intro"><p>Essays on valuing purchases in hours of freedom, sticking to global index funds through market drawdowns, and watching investment compounding overtake lifetime wage savings as assets climbed past 85M JPY.</p></div>
+<div class="lead prose"><p>Essays on valuing purchases in hours of freedom, sticking to global index funds through market drawdowns, and watching investment compounding overtake lifetime wage savings as assets climbed past 85M JPY.</p></div>
+<nav class="volume-outline" aria-label="Chapters &amp; Sections"><div><a href="#part-3-1">Chapter 1 · Spending Immunity: Budget Discipline &amp; Rejecting Lifestyle Creep</a><ul><li><a href="#entry-840" title="My 2014 Budget">§ 3.1</a></li><li><a href="#entry-1274" title="My 2015 Budget">§ 3.2</a></li><li><a href="#entry-1692" title="The More I Learn About Money, the Harder It Is to Join the Conversation">§ 3.3</a></li><li><a href="#entry-2086" title="However Miserable Work Gets, I Don&#x27;t Treat Myself">§ 3.4</a></li><li><a href="#entry-2895" title="Frugality Is a Legal Loophole">§ 3.5</a></li><li><a href="#entry-2972" title="I Make a Point of Ignoring “Things I’m Glad I Bought” Articles">§ 3.6</a></li><li><a href="#entry-3050" title="Seeing High School Girls Carrying Starbucks Cups">§ 3.7</a></li><li><a href="#entry-3999" title="Frugality Changes the Way You See the World">§ 3.8</a></li><li><a href="#entry-4006" title="Your Hourly Wage Has Nothing to Do with Saving Money">§ 3.9</a></li><li><a href="#entry-4068" title="The Downside of Going All In on Frugality">§ 3.10</a></li><li><a href="#entry-4092" title="Is the Staff Cafeteria Worth It?">§ 3.11</a></li><li><a href="#entry-5178" title="Is Living in a Cheap Apartment Like Going to a Bottom-Tier High School?">§ 3.12</a></li><li><a href="#entry-5477" title="A Sample Budget for Living on 1 Million Yen a Year">§ 3.13</a></li><li><a href="#entry-5601" title="I Really Don’t Need Time-Saving Appliances">§ 3.14</a></li></ul></div><div><a href="#part-3-2">Chapter 2 · The Compounding Engine: Index Discipline &amp; Doubling Capital</a><ul><li><a href="#entry-2488" title="My Passive Income">§ 3.15</a></li><li><a href="#entry-2829" title="I don&#x27;t let dividends sway me">§ 3.16</a></li><li><a href="#entry-2876" title="What I Keep in Mind When Investing">§ 3.17</a></li><li><a href="#entry-2913" title="Single Individual Investors Have an Edge When Stocks Fall">§ 3.18</a></li><li><a href="#entry-3417" title="What Bothers Me About the News Coverage of the Stock Market Crash">§ 3.19</a></li><li><a href="#entry-3454" title="Would I Have Semi-Retired Right After a Once-in-a-Decade Crash?">§ 3.20</a></li><li><a href="#entry-3854" title="Asset Report: April 2021">§ 3.21</a></li><li><a href="#entry-4084" title="A Market Crash Is the Real Test of Semi-Retirement">§ 3.22</a></li><li><a href="#entry-4322" title="Why People Who Excel at Work Can Stumble at Investing">§ 3.23</a></li><li><a href="#entry-4530" title="Thinking Through How I’ll Use the New NISA">§ 3.24</a></li><li><a href="#entry-5035" title="What Happens to My Semi-Retirement if the Market Crashes?">§ 3.25</a></li><li><a href="#entry-5844" title="Why Do People Get Called NISA-Poor?">§ 3.26</a></li><li><a href="#entry-5866" title="Be a Fool">§ 3.27</a></li></ul></div><div><a href="#part-3-3">Chapter 3 · Boundaries of Money: Housing, Parents&#x27; Wealth &amp; the 100M Yen Myth</a><ul><li><a href="#entry-3131" title="This Year&#x27;s Resident Tax and National Health Insurance Premium Are In">§ 3.28</a></li><li><a href="#entry-3225" title="Should I Pay Into the National Pension or Take the Exemption?">§ 3.29</a></li><li><a href="#entry-3443" title="Pay Your Rent Even If It’s Hard. If You Can’t, Move Out.">§ 3.30</a></li><li><a href="#entry-3531" title="Do You Really Need 100 Million Yen?">§ 3.31</a></li><li><a href="#entry-3904" title="What Happens If You Skip Your National Health Insurance Premiums?">§ 3.32</a></li><li><a href="#entry-4295" title="Once You Have 50 Million Yen, the Money Barely Goes Down">§ 3.33</a></li><li><a href="#entry-4755" title="Ungentlemanly Conduct">§ 3.34</a></li><li><a href="#entry-4800" title="Odds and Ends About Renting">§ 3.35</a></li><li><a href="#entry-4913" title="My parents&#x27; assets">§ 3.36</a></li><li><a href="#entry-5056" title="Do I Have to Be Consistent?">§ 3.37</a></li><li><a href="#entry-5561" title="Living Alone With 100 Million Yen Is Embarrassing">§ 3.38</a></li></ul></div></nav>
 
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">Chapters</h2><ol class="chapter-list"><li><h3><a href="./entry-840.html">My 2014 Budget</a></h3><p class="metadata"><span>Published <time datetime="2013-12-23">2013-12-23</time></span> · <span>Category Asset Management</span> · <span>Comments 0</span></p><p>I plan to bring income up to 4.07 million yen, hold spending to 1.09 million yen, and aim for 22.42 million yen in total assets. That would put me a little closer to semi-retirement at 40.</p></li><li><h3><a href="./entry-1274.html">My 2015 Budget</a></h3><p class="metadata"><span>Published <time datetime="2014-12-21">2014-12-21</time></span> · <span>Category Asset Management</span> · <span>Comments 0</span></p><p>I&#x27;m putting what I&#x27;ve learned to work in 2015. I aim to earn 49,000 yen more, spend 59,000 yen less, and bring my total assets to 28.74 million yen.</p></li><li><h3><a href="./entry-1692.html">The More I Learn About Money, the Harder It Is to Join the Conversation</a></h3><p class="metadata"><span>Published <time datetime="2015-12-28">2015-12-28</time></span> · <span>Category Money Philosophy</span> · <span>Comments 0</span></p><p>I overheard two coworkers talking about a mutual fund that pays out monthly and almost jumped in with advice. I kept quiet. The more I learn about money, the harder it gets to talk about it with the people around me.</p></li><li><h3><a href="./entry-2086.html">However Miserable Work Gets, I Don&#x27;t Treat Myself</a></h3><p class="metadata"><span>Published <time datetime="2016-12-18">2016-12-18</time></span> · <span>Category Money Philosophy</span> · <span>Comments 0</span></p><p>Snacks during overtime and shopping on bonus day do nothing for my motivation. I&#x27;d rather spend on things I actually enjoy and put the rest toward early semi-retirement.</p></li><li><h3><a href="./entry-2488.html">My Passive Income</a></h3><p class="metadata"><span>Published <time datetime="2017-12-18">2017-12-18</time></span> · <span>Category Money Philosophy</span> · <span>Comments 0</span></p><p>Come to think of it, my biggest source of passive income is my salary. Sitting at work waiting for time to pass still wears me down, and I&#x27;ve got another 3.5 months before semi-retirement.</p></li><li><h3><a href="./entry-2829.html">I don&#x27;t let dividends sway me</a></h3><p class="metadata"><span>Published <time datetime="2018-10-21">2018-10-21</time></span> · <span>Category Investing</span> · <span>Comments 26</span></p><p>I have more than 30 million yen in risk assets, but I won&#x27;t rearrange my holdings to collect dividends. I plan to live on my risk-free cash buffer and new income in semi-retirement while leaving my risk assets to compound.</p></li><li><h3><a href="./entry-3050.html">Seeing High School Girls Carrying Starbucks Cups</a></h3><p class="metadata"><span>Published <time datetime="2019-04-07">2019-04-07</time></span> · <span>Category Money Philosophy</span> · <span>Comments 25</span></p><p>I often see high school girls carrying Starbucks cups in central Sapporo. If one drink costs a tenth of their allowance, I can’t help wondering how they’ll handle money down the line.</p></li><li><h3><a href="./entry-3443.html">Pay Your Rent Even If It’s Hard. If You Can’t, Move Out.</a></h3><p class="metadata"><span>Published <time datetime="2020-04-06">2020-04-06</time></span> · <span>Category Money Philosophy</span> · <span>Comments 31</span></p><p>I came across an article telling tenants to stay put if they couldn’t pay rent. I disagree, because someone else ends up bearing the cost of unpaid rent.</p></li><li><h3><a href="./entry-3531.html">Do You Really Need 100 Million Yen?</a></h3><p class="metadata"><span>Published <time datetime="2020-06-28">2020-06-28</time></span> · <span>Category Money Philosophy</span> · <span>Comments 21</span></p><p>My own math suggests that working and saving flat out until I hit 100 million yen may be a poor trade. I&#x27;d rather work backward from what I&#x27;d actually enjoy spending.</p></li><li><h3><a href="./entry-3854.html">Asset Update for April 2021</a></h3><p class="metadata"><span>Published <time datetime="2021-05-01">2021-05-01</time></span> · <span>Category Asset Updates</span> · <span>Comments 13</span></p><p>My total assets reached a record 54.22 million yen in April, and the cumulative return on my risk assets topped 100% for the first time. My assets grew by 10 million yen in 3 years of semi-retirement, so I need to think about spending more.</p></li><li><h3><a href="./entry-3904.html">What Happens If You Skip Your National Health Insurance Premiums?</a></h3><p class="metadata"><span>Published <time datetime="2021-06-18">2021-06-18</time></span> · <span>Category Asset Management</span> · <span>Comments 25</span></p><p>My first National Health Insurance payment is due at the end of this month. I go over what can happen if you fall behind and explain why I think the penalties are too lenient.</p></li><li><h3><a href="./entry-4092.html">Is the Staff Cafeteria Worth It?</a></h3><p class="metadata"><span>Published <time datetime="2021-12-13">2021-12-13</time></span> · <span>Category Money Philosophy</span> · <span>Comments 30</span></p><p>Lunch at my part-time job costs 380 yen, and I can pack a comparable meal for less than half that. I&#x27;d rather work a little less and make my own lunch.</p></li><li><h3><a href="./entry-4322.html">Why People Who Excel at Work Can Stumble at Investing</a></h3><p class="metadata"><span>Published <time datetime="2022-07-24">2022-07-24</time></span> · <span>Category Investing</span> · <span>Comments 24</span></p><p>News that Kimoto of the comedy duo TKO left his agency over an investment dispute reminded me of a former coworker who lost money trading currencies. Ability, curiosity, and confidence can take you far at work and trip you up as an investor.</p></li><li><h3><a href="./entry-4755.html">Ungentlemanly Conduct</a></h3><p class="metadata"><span>Published <time datetime="2023-09-14">2023-09-14</time></span> · <span>Category Money Philosophy</span> · <span>Comments 30</span></p><p>At an izakaya in Akita, I ordered the food I&#x27;d come for and skipped the 500-yen drink. It felt like I&#x27;d crossed another line in my stinginess.</p></li><li><h3><a href="./entry-4800.html">Odds and Ends About Renting</a></h3><p class="metadata"><span>Published <time datetime="2023-10-28">2023-10-28</time></span> · <span>Category Asset Management</span> · <span>Comments 17</span></p><p>As I get ready to move to Osaka next summer, I&#x27;ve been thinking about brokerage fees, floors, curtains, and kitchens. If I&#x27;m going to live somewhere for two or three years, those details matter.</p></li><li><h3><a href="./entry-4913.html">My parents&#x27; assets</a></h3><p class="metadata"><span>Published <time datetime="2024-02-15">2024-02-15</time></span> · <span>Category Asset Management</span> · <span>Comments 27</span></p><p>While helping my parents with their tax returns, I found that they had 680 million yen in stocks alone and probably 800 million yen in total. Their money stays out of my financial plans, so tomorrow it&#x27;s back to bad toast and my part-time job.</p></li><li><h3><a href="./entry-5056.html">Do I Have to Be Consistent?</a></h3><p class="metadata"><span>Published <time datetime="2024-07-04">2024-07-04</time></span> · <span>Category Money Philosophy</span> · <span>Comments 34</span></p><p>I want my assets to decline gradually in semi-retirement, but I still like a good deal and an easy part-time job. I’m trying to satisfy those day-to-day wants while getting somewhere I’m happy with overall.</p></li><li><h3><a href="./entry-5178.html">Is Living in a Cheap Apartment Like Going to a Bottom-Tier High School?</a></h3><p class="metadata"><span>Published <time datetime="2024-10-28">2024-10-28</time></span> · <span>Category Money Philosophy</span> · <span>Comments 19</span></p><p>I considered renting a place for 45,000 yen a month and later kept seeing its garbage area in a mess. It reminded me of the cheapest apartment I’ve ever rented and the neighbor who drove me up the wall.</p></li><li><h3><a href="./entry-5561.html">Living Alone With 100 Million Yen Is Embarrassing</a></h3><p class="metadata"><span>Published <time datetime="2025-11-09">2025-11-09</time></span> · <span>Category Money Philosophy</span> · <span>Comments 25</span></p><p>About seven and a half years into semi-retirement, my total assets have climbed to 81 million yen. I live alone, and I need to get serious about spending some of that money where it&#x27;ll improve my life.</p></li><li><h3><a href="./entry-5866.html">Be a Fool</a></h3><p class="metadata"><span>Published <time datetime="2026-09-10">2026-09-10</time></span> · <span>Category Asset Management</span> · <span>Comments 23</span></p><p>My total assets have passed 90 million yen and are heading toward 100 million. I want to raise my monthly spending from around 200,000 yen to 250,000 or 300,000 yen and try buying some things I used to write off.</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>On This Page</summary><nav aria-label="On This Page"><ul><li><a href="#chapters">Chapters</a></li></ul></nav></details></aside>
+<section class="thematic-part" id="part-3-1"><h2>Chapter 1 · Spending Immunity: Budget Discipline &amp; Rejecting Lifestyle Creep</h2><div class="part-bridge prose"><p>Rather than painful deprivation, he built immunity to lifestyle inflation through transparent annual budgets and refusing retail therapy.</p></div>
+<article class="book-section" id="entry-840">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.1</span> · <time datetime="2013-12-23">2013-12-23</time> · Asset Management</p>
+    <h3>My 2014 Budget</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-840.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>There&#x27;s only a little of this year left. The individual days at work feel long, but the whole year goes by awfully fast. Anyway, I&#x27;ve put together next year&#x27;s budget, so here it is.</p>
+<p>Here are the main points.</p>
+<p><strong>① Reach a record income of 4.07 million yen by getting promoted at my main job and bringing in more side income.</strong></p>
+<p><strong>② Allow for higher spending given my circumstances, and save wherever I can to keep expenses at 1.09 million yen.</strong></p>
+<p><strong>③ Split the surplus of 2.98 million yen between my risk-free cash buffer and risk assets.</strong></p>
+<p><strong>④ Target a 3% annual return on risk assets and aim for total assets of 22.42 million yen.</strong></p>
+<p>I&#x27;m sure next year will have its rough patches too, mostly at work. Still, I want to go all out this year for the big payoff of semi-retirement at 40.</p></div>
+</article>
+<article class="book-section" id="entry-1274">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.2</span> · <time datetime="2014-12-21">2014-12-21</time> · Asset Management</p>
+    <h3>My 2015 Budget</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1274.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>There are only about 10 days left this year. This is my last week of work. It&#x27;s finally starting to feel like the year is winding down. So I&#x27;ve put together my budget for next year, 2015, and thought I&#x27;d share it.</p>
+<p>The idea behind my 2015 budget is to put the experience I&#x27;ve built up to use.</p>
+<p>I&#x27;ve been working on saving money since I started living on my own at 18. Since starting the blog at 26, I&#x27;ve gotten even stricter about money.</p>
+<p>This is also my third year at my current workplace. I asked to stay where I am, and it looks like I&#x27;ll get my wish. Next year will be my fourth.</p>
+<p>So I&#x27;ve got a fair amount of experience with both spending and earning by now. The main idea for 2015 is to use that experience to get good results with less effort.</p>
+<p>Here are the specifics.</p>
+<ul><li><strong>① Cut working hours and stress while increasing income by 49,000 yen through my regular raise and by continuing to build up side income.</strong></li></ul>
+<ul><li><strong>② With fewer big expenses coming up, cut out unnecessary spending wherever possible, enjoy life more, and spend 59,000 yen less.</strong></li></ul>
+<ul><li><strong>③ Use ① and ② to improve the balance between income and spending by 108,000 yen compared with last year.</strong></li></ul>
+<ul><li><strong>④ Stick to my investing rules, keep investing diligently, and reach 28.74 million yen in total assets.</strong></li></ul>
+<p>There&#x27;ll be ups and downs, of course, but the goals are clear, so I&#x27;ll work toward them one at a time.</p></div>
+</article>
+<article class="book-section" id="entry-1692">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.3</span> · <time datetime="2015-12-28">2015-12-28</time> · Money Philosophy</p>
+    <h3>The More I Learn About Money, the Harder It Is to Join the Conversation</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1692.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The other day I had work to do at noon, so I took an early lunch in the break room. A couple of women from work were taking an early lunch for the same reason, and they got to talking about investing.</p>
+<p>Coworker A: &quot;Hey, I&#x27;m kind of interested in mutual funds.&quot; Coworker B: &quot;Oh, I&#x27;ve heard of those.&quot; Coworker A: &quot;A friend who works at a bank recommended one. Apparently you get dividends or something every month?&quot; Coworker B: &quot;Wow, nice. But you can lose money too, right?&quot; Coworker A: &quot;Sure, but my friend said this one&#x27;s fairly stable.&quot; Coworker B: &quot;Yeah, we do have to think about this stuff. Who knows if we&#x27;ll even get a pension.&quot;</p>
+<p>It sounded like A&#x27;s friend at the bank had pointed her toward a monthly-distribution mutual fund and she&#x27;d gotten interested. B seemed to give money some thought too, since she was worried about getting by in old age.</p>
+<p>A lot of us index investors probably wouldn&#x27;t even consider a monthly-distribution fund. Getting a payout feels like making money, but plenty of these funds are just handing back part of your principal. That&#x27;s something to watch out for. On top of that, any portion of the payout that represents a gain gets taxed each time. You&#x27;re better off deferring tax as long as possible when you&#x27;re building up assets. That&#x27;s why I have no intention of buying one of these funds.</p>
+<p>Halfway through the conversation, I thought about saying, &quot;That&#x27;s why I wouldn&#x27;t buy it if I were you,&quot; and explaining all that. I didn&#x27;t say anything. I was almost certain it would make things awkward.</p>
+<p>When I&#x27;d just started learning to invest, I probably wanted to show off what I knew. For a while I&#x27;d jump in and explain things whenever anyone so much as mentioned money. All I ever got back was a baffled look and an &quot;Oh... I see...&quot; It got painfully awkward.</p>
+<p>Maybe people who talk like this are looking for someone who feels the same way about being in the same boat. I get the impression women in particular tend to do that... So when someone who knows the subject pipes up, they may just think, &quot;We&#x27;re having a good time talking about something neither of us understands. Why barge in?&quot;</p>
+<p>If I&#x27;d known nothing about investing this time, I could&#x27;ve said something like, &quot;Huh, getting paid every month sounds pretty stable for an investment.&quot; I might have joined the conversation and gotten to know them a little better. Of course I can&#x27;t put on that kind of act, and waving my knowledge around isn&#x27;t a good idea either, so I just kept quiet.</p>
+<p>In my experience, the more I learn about money, the harder it is to join in when people around me talk about it. Throw in how socially awkward I am and I just get more and more isolated.</p>
+<p>So let me talk about money all I want on the blog. Hear me out, won&#x27;t you?</p></div>
+</article>
+<article class="book-section" id="entry-2086">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.4</span> · <time datetime="2016-12-18">2016-12-18</time> · Money Philosophy</p>
+    <h3>However Miserable Work Gets, I Don&#x27;t Treat Myself</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2086.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I&#x27;ve been grumbling on the blog, I&#x27;ve been working overtime day after day. Of course, my coworkers are all staying late too.</p>
+<p>They eat chocolate and snacks quite often when they&#x27;re working late. As they put it, “I can&#x27;t get through this without a snack.”</p>
+<p>On bonus day the other day, someone also said, “Work is so miserable that hitting the sales is the only thing I look forward to ♪”</p>
+<p>It seems like a lot of people reward themselves for sticking with a hard job.</p>
+<p>As for me, I almost never give myself a treat.</p>
+<p>Sometimes I&#x27;ll buy a boxed meal to make time for blogging, exercise, and sleep, but I don&#x27;t have fancy dinners. And of course, I invest my entire bonus. I don&#x27;t do anything special just because work stress is piling up.</p>
+<p>One reason, as I keep saying, is that spending on half-hearted treats delays retirement and makes things worse for me in the end.</p>
+<p>The other reason, and the one I want to talk about today, is that no reward makes me want to try any harder at work. I think I hate work so much that a treat doesn&#x27;t do a damn thing for me.</p>
+<p>Sometimes someone shares a snack with me when we&#x27;re working late. Eating it doesn&#x27;t bring back my focus and make me think, “Right, let&#x27;s get to it!” I go on trips now and then, but my motivation for work is just as low before a trip as after. I once got all giddy because things looked like they might go somewhere with a woman who worked in finance. Naturally, that gave me precisely zero motivation at work.</p>
+<p>A treat seems to help plenty of people shift gears at work. Mine are so rusted up that no amount of oil will make them budge. So the most sensible thing is to give up and stop pouring on the oil. Doing more of something that doesn&#x27;t work is just a waste.</p>
+<p>Experience has proved it well enough. However much I treat myself, I never get any more motivated to work. There&#x27;s no doubt about it. So I won&#x27;t spend money on rewards to boost or maintain my motivation at work.</p>
+<p>I want to spend on things I actually enjoy and put everything else toward one big, lasting reward: early semi-retirement.</p></div>
+</article>
+<article class="book-section" id="entry-2895">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.5</span> · <time datetime="2018-12-12">2018-12-12</time> · Money Philosophy</p>
+    <h3>Frugality Is a Legal Loophole</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2895.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In an earlier post, <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2452.html">Estimating My Taxes and Social Insurance Costs After Semi-Retirement</a>, I calculated what I&#x27;d be paying down the road.</p>
+<p>Right now I pay 250,000 yen a year in resident tax and 420,000 yen a year in premiums to stay on my old health insurance voluntarily. As I worked out in that post, starting next fiscal year I&#x27;ll pay 5,000 yen a year in resident tax and switch to National Health Insurance at 190,000 yen a year. The fiscal year after that, I expect to be exempt from resident tax and to pay only about 20,000 yen a year for National Health Insurance.</p>
+<p>When I saw the numbers, my honest reaction was, “What a deal!”</p>
+<p>Taxes and social insurance premiums are based on what each person can afford to pay, and the system treats ability to pay as simply a matter of income.</p>
+<p>I have at least 40 million yen in assets. I take 6 days off a week. I go to the sports club and sit in the sauna in the middle of the day, and I take trips on regular weekdays 5 or 6 times a year. I&#x27;m living like a very minor man of leisure.</p>
+<p>But my income this year is 1.5 million yen. Next year it&#x27;ll be 1 million yen or less, which puts me in a tax-exempt household. That gets me classified as socially disadvantaged, so I pay zero tax and can get social insurance for a very low premium.</p>
+<p>Someone doing odd jobs for 2 million yen a year with practically no savings has it a whole lot tougher, if you ask me... But the system is kind enough to treat me as the more vulnerable one.</p>
+<p>Why does it work this way? Probably because people don&#x27;t really appreciate how powerful frugality can be.</p>
+<p>The thinking goes that an ordinary person earning around 5 million yen a year can scrimp and save all they want and still only put away so much. Add investing to the mix and you can build up enough assets in your 30s to barely have to work anymore. Well, I doubt anyone factored that in.</p>
+<p>If someone quits and ends up making 1 million yen a year, how could they possibly afford taxes or social insurance premiums? You can&#x27;t make the poor thing pay. We&#x27;ve all got to help them out.</p>
+<p>In practice, very few people take saving money seriously enough to really commit to it, so treating income as a proxy for ability to pay probably works fine.</p>
+<p>Society just doesn&#x27;t take frugality seriously.</p>
+<p>That&#x27;s why it never really gains acceptance and has such a lousy reputation.</p>
+<p>And because nobody takes it seriously, frugality works a bit like a legal loophole.</p>
+<p>Develop your earning power and bring in an extra 100,000 yen, and some of it gets taken away. Save 100,000 yen, and every yen of it is yours.</p>
+<p>Throw in investing, and you can become one of the pretend disadvantaged, with low income and plenty of assets. I can&#x27;t think of a better position to be in.</p>
+<p>I&#x27;ve heard talk of taxing assets by linking them to Japan&#x27;s My Number identification system, but the discussion hasn&#x27;t gotten concrete or practical so far. Besides, you could argue that people have worked hard and gone without to build up their savings, so it would be unfair to tax those savings. I haven&#x27;t exactly worked that hard or gone without all that much, though.</p></div>
+</article>
+<article class="book-section" id="entry-2972">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.6</span> · <time datetime="2019-02-11">2019-02-11</time> · Frugality</p>
+    <h3>I Make a Point of Ignoring “Things I’m Glad I Bought” Articles</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2972.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Every so often online I come across an article along the lines of “Things I&#x27;m Glad I Bought.” TV shows do segments on handy gadgets all the time, too.</p>
+<p>Affiliate pitches, undisclosed ads, and cozy arrangements with sponsors are out of the question. I&#x27;m sure plenty of people do recommend things out of genuine kindness, though. With a few exceptions like books and good food, I make a point of ignoring them completely.</p>
+<p>The thinking behind it is simple. If I&#x27;m happy with things as they are, I don&#x27;t need to go out of my way to find something to spend money on.</p>
+<p>Say you find washing dishes a huge pain or it&#x27;s leaving your hands rough. You&#x27;ll go and look for a solution yourself. You might end up deciding a dishwasher looks promising, buy one, and be delighted with it.</p>
+<p>If nothing&#x27;s bothering you, though, why go out of your way to let someone dig up a need you didn&#x27;t know you had? With that little reason to buy something, there are plenty of times it won&#x27;t turn out to be that great a purchase. Imagine spending tens of thousands of yen only to find it was just okay. That&#x27;s painful.</p>
+<p>Sure, you might happen on some incredibly handy gadget that you&#x27;d be missing out on if you didn&#x27;t use it. But when a product appeals to most people, it tends to get popular enough that you&#x27;ll hear about it whether you like it or not. Smartphones are the classic example. People love shopping so much they can hardly help themselves. If something&#x27;s good, word gets around fast. There&#x27;s no need to worry about being out of the loop when it comes to shopping.</p>
+<p>Dishwashers, AI speakers, and smartwatches, when it comes down to it, are products that only some people will be happy with. Once you know about them, there&#x27;s a decent chance you&#x27;ll buy one you don&#x27;t need, or end up stewing over wanting it when money&#x27;s tight.</p>
+<p>Ignorance is bliss, as they say.</p></div>
+</article>
+<article class="book-section" id="entry-3050">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.7</span> · <time datetime="2019-04-07">2019-04-07</time> · Money Philosophy</p>
+    <h3>Seeing High School Girls Carrying Starbucks Cups</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3050.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I hesitated to write this because I figured I&#x27;d sound like a cranky old nuisance, but I can&#x27;t hold it in any longer, so here goes.</p>
+<p>When I go into central Sapporo, I keep seeing high school girls walking around with Starbucks cups. I think I saw even more of them the last time I went to Tokyo.</p>
+<p>Every time I see one, I think, “Come on! Seriously?!”</p>
+<p>How much do high school girls get for an allowance, anyway? Something like 5,000 yen? Let&#x27;s say 5,000 yen.</p>
+<p>And how much is Starbucks? I don&#x27;t know, maybe 500 yen for something like a Frappuccino? Let&#x27;s call it 500 yen.</p>
+<p>Sure, it&#x27;s sweet and tasty, and walking around with one looks stylish.</p>
+<p>But come on. They carry it around like it&#x27;s nothing, and that&#x27;s a tenth of their income. I could just about see paying for a seat and the atmosphere if they drank it in the shop. But this is takeout.</p>
+<p>Do they have any sense of money? Aren&#x27;t they going to have a hard time with money later? I can&#x27;t help thinking about it.</p>
+<p>Here&#x27;s where I picture those high school girls walking around with Starbucks cups ending up.</p>
+<p>They take out big student loans to continue their education without really thinking it through. They get office jobs, earn 200,000 yen, and buy one 20,000-yen outfit after another on revolving credit. When they have kids, they try to send them to private school even though the family isn&#x27;t particularly well-off and the kids aren&#x27;t especially bright.</p>
+<p>Then the student loan payments, revolving credit payments, and tuition squeeze the household budget.</p>
+<p>I think the root of all this is the kind of attitude toward money that lets you buy a luxury like Starbucks without a second thought. There&#x27;s still time to do something about it.</p>
+<p>This old guy feels like sitting them down and saying, “Take it from me: just buy a stylish Starbucks tumbler and fill it with coffee or tea from home.”</p></div>
+</article>
+<article class="book-section" id="entry-3999">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.8</span> · <time datetime="2021-09-14">2021-09-14</time> · Money Philosophy</p>
+    <h3>Frugality Changes the Way You See the World</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3999.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3995.html">I appeared on the TV show Good! Morning.</a> As I mentioned before, the video went up on YouTube, so I had a look at the comments.</p>
+<p>They featured two other people, and I was more of a supporting act, so there weren&#x27;t all that many comments about me. Even so, just like before, a few said things like, “Semi-retiring at 32 with 42 million yen is risky.”</p>
+<blockquote><p>FIRE on 42 million yen? I wonder how many years that&#x27;s supposed to last...</p></blockquote>
+<blockquote><p>Honestly, 42 million yen is low... If I were planning to FIRE myself, I&#x27;d look at living expenses, taxes, and National Health Insurance. With unexpected expenses to think about, I&#x27;d want 200 million yen in my twenties or at least 100 million yen even in my thirties.</p></blockquote>
+<blockquote><p>I have 40 million yen in assets myself, and I think that&#x27;s too little to FIRE... Is 40 million yen really enough to FIRE on?</p></blockquote>
+<blockquote><p>I&#x27;d be too worried about the future to FIRE on 42 million yen. I&#x27;d need at least 50 million yen in savings in case something happens (and I wouldn&#x27;t invest that), plus enough invested separately to live off the gains and dividends. So I&#x27;d want at least another 50 million yen [written as 5000 yen-man] on top of the savings.</p></blockquote>
+<blockquote><p>Don&#x27;t retire at 32 with 42 million yen in savings lol</p></blockquote>
+<blockquote><p>I respect anyone who can FIRE. It means you&#x27;ve got the talent to earn that kind of money. But can you really retire on 42 million yen? I could see it with 100 million.</p></blockquote>
+<blockquote><p>42 million (written as 4,200) is too little.</p></blockquote>
+<blockquote><p>What kind of life plan has you retiring at 32 with only 40 million yen?</p></blockquote>
+<p>42 million yen at 32. To me, that&#x27;s playing on super easy mode.</p>
+<p>With the frugal habits I&#x27;ve picked up, 1.2 million yen a year is enough for me to live a healthy life with room for culture. Even with no income at all, that would last me 35 years, until I&#x27;m 67.</p>
+<p>Plus, there are more easy part-time gigs than I could ever take, I have other income, and of course there&#x27;s a pension.</p>
+<p>It&#x27;d be the height of stupidity to keep working under stress with all that going for me. If anything, I&#x27;m at the point where I have to think about how to make myself spend the money.</p>
+<p>Yet other people see 42 million yen at 32 as so financially worrying that semi-retirement is out of the question.</p>
+<p>Of course, the segment was only about two minutes long, so there was no way viewers could get an accurate picture of my circumstances. If they read the blog, some of them might think I&#x27;ve taken a pretty cautious approach.</p>
+<p>Still, I think a big reason for this nearly 180-degree difference in how we see things is the habit of living frugally.</p>
+<p>If you can live comfortably on 1.2 million yen a year, 42 million yen puts you on very solid ground. If life on 1.2 million yen sounds boring as hell and you need 3 to 4 million yen a year, then semi-retiring on 42 million yen won&#x27;t work.</p>
+<p>The world can look that different depending on whether you&#x27;ve built the habit of living frugally.</p>
+<p>That habit is how I managed to make the floor under my living standards so secure. Even factoring in what I gave up, I&#x27;m really glad I made it a habit early on.</p></div>
+</article>
+<article class="book-section" id="entry-4006">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.9</span> · <time datetime="2021-09-20">2021-09-20</time> · Money Philosophy</p>
+    <h3>Your Hourly Wage Has Nothing to Do with Saving Money</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4006.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In response to <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4003.html#comment34291">“Don’t Just Decide for Me That This Is a Bad Way to Save Money”</a>, which I wrote the day before yesterday, a reader named Hana to Ojisan left this comment.</p>
+<blockquote><p>I think going from supermarket to supermarket is a bad idea because the payoff is clearly too small for the time it takes. Unless you’re unemployed with time to kill, there’s no point doing it if you save less than you’d earn in wages over that time.</p></blockquote>
+<p>I generally avoid arguing with commenters because it can get ugly. But as a blogger, I cannot let this one pass. I have written about this before, but I doubt many people have read every post, so I will go over it again.</p>
+<p>There is no point if you save less than you would earn in wages over that time.</p>
+<p>I hear this every so often. What I would like you to do is think about how it actually plays out.</p>
+<p>Suppose you skipped the saving. Would you spend that time working and earning money?</p>
+<p>Take the example of going from supermarket to supermarket. People usually do this sort of thing after work or on days off, when no one is paying them an hourly wage. It would be a different story if you were going to pick up a shift, but I doubt many people do that. Most of the time, you would probably just be looking at your phone or something.</p>
+<p>The wage is there because you are working. Using your free time to save money costs you none of that wage. It makes no difference whether you earn 2,000 yen an hour or 5,000.</p>
+<p>Your income stays the same. Whatever you save comes straight out of your expenses and goes into your savings, which give you more freedom down the road.</p>
+<p>Keep it to what you can do without straining yourself, of course. I think it makes sense to take any real opportunity to keep even 1 yen in your pocket. The hypothetical calculation about hourly wages is beside the point.</p></div>
+</article>
+<article class="book-section" id="entry-4068">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.10</span> · <time datetime="2021-11-20">2021-11-20</time> · Money Philosophy</p>
+    <h3>The Downside of Going All In on Frugality</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4068.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In the <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3959.html">revised budget</a> I put together in the summer, I&#x27;d planned on 30,000 yen in income and 340,000 yen in expenses for November, a deficit of at least 300,000 yen.</p>
+<p>November is now two-thirds over, and my income is running ahead of expectations. It looks like it&#x27;ll be around 100,000 yen. In other words, I now get to spend 400,000 yen.</p>
+<p>I bought a computer and a coat, and I went to Akiu Onsen. I&#x27;m also about to buy a pressure induction rice cooker.</p>
+<p>Even so, I&#x27;m nowhere near 400,000 yen. In fact, I probably won&#x27;t even reach my original spending budget of 340,000 yen.</p>
+<p>I thought I&#x27;d take a trip to Tokyo to watch the Japan Series, but I couldn&#x27;t get tickets and gave up on it. At this time of year, there&#x27;s nowhere else I particularly want to go. The computer and the coat both came in under budget. My room and the things I use every day are pretty well sorted out now. I can&#x27;t think of anything I&#x27;d be itching to buy. I don&#x27;t feel like going out at night either. I&#x27;d rather stay home and eat something I cooked myself.</p>
+<p>I&#x27;ve completely given up. I&#x27;m past caring. Whatever happens, happens.</p>
+<p>I&#x27;m glad that going all in on saving money got me to semi-retirement. Or rather, it was the only way I could get by, so I didn&#x27;t really have a choice. But one side effect of being that frugal is that it&#x27;s made me a pretty boring person.</p>
+<p>I thought I was just being frugal as a strategy and that I&#x27;d be able to adjust once I could afford to spend. Turns out your instincts about money don&#x27;t change that easily. It really hits me how small-minded I am and how bad I am at having fun.</p>
+<p>I&#x27;m allowed to spend 400,000 yen. At this point I practically have to spend it, and I still can&#x27;t find anything to spend it on. That wouldn&#x27;t happen to a normal person, would it?</p>
+<p>What if the guy at the boat races who&#x27;s missing about three teeth had 400,000 yen to spend? What if the young guy who carries a revolving credit card balance had 400,000 yen to spend? They&#x27;d probably be delighted to spend every last yen and still feel it wasn&#x27;t enough.</p>
+<p>I&#x27;ve gotten a little better at this, but how many more years will it take before I can be like the guy at the boat races or the kid with the revolving balance... Actually, maybe I&#x27;ll never get there...</p></div>
+</article>
+<article class="book-section" id="entry-4092">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.11</span> · <time datetime="2021-12-13">2021-12-13</time> · Money Philosophy</p>
+    <h3>Is the Staff Cafeteria Worth It?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4092.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>There&#x27;s a staff cafeteria where I work part-time now.</p>
+<p>Lunch Set A is 380 yen. I looked at the menu one day. It was rice, ginger pork, shredded cabbage, and miso soup.</p>
+<p>Is there any point in eating there?</p>
+<p>I haven&#x27;t tried it, so I can&#x27;t say for sure, but it probably doesn&#x27;t taste much different from what I&#x27;d make myself. The number and kinds of dishes are about what I&#x27;d put in a packed lunch. I can make a lunch of the same standard for less than half the price.</p>
+<p>So if I pay 380 yen for lunch there, I&#x27;ll come away with practically no memories and no story to tell. All I&#x27;m buying is the time and trouble of making lunch myself.</p>
+<p>Anyone can pack a lunch if they put in the time, and nobody complains if you cut a few corners. It can be a pain, but it&#x27;s a minor one compared with the hassles at work.</p>
+<p>Spending on something I can easily do myself that gives me no story to tell comes dead last on my list. I try to avoid it as much as possible. I&#x27;d rather cut the working time it takes to earn that money than pay to save time making lunch.</p>
+<p>I&#x27;m definitely never using the staff cafeteria.</p></div>
+</article>
+<article class="book-section" id="entry-5178">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.12</span> · <time datetime="2024-10-28">2024-10-28</time> · Money Philosophy</p>
+    <h3>Is Living in a Cheap Apartment Like Going to a Bottom-Tier High School?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5178.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>There&#x27;s another place near my current apartment that I considered renting.</p>
+<p>It was fairly central in Osaka, the building was no more than 30 years old, and there was space for a washing machine indoors. Pretty decent as far as amenities go. Two transit lines were within a 10-minute walk, and the rent was 45,000 yen a month. By the time I went for a viewing, every unit had been rented, so I gave up on it.</p>
+<p>But when I pass by, I often see that the garbage area is a mess. I figure people aren&#x27;t following the rules. They put their trash out at the wrong time and leave it sitting there for ages, or they don&#x27;t put the net over it properly.</p>
+<p>You can almost feel the correlation between rent and how considerate the residents are.</p>
+<p>I&#x27;ve lived alone for 20 years and gone through 7 rentals. I had trouble with another resident once. Some guy on my floor used to blast music and sing at the top of his lungs. I could hear him with the windows shut. I spoke to the management company and to him directly, and it went on for days with no improvement. Maybe he moved out. At some point it stopped, and that was the end of it.</p>
+<p>That was in Sapporo. At 30,000 yen a month, it was the cheapest place I&#x27;d ever rented. It even came with free internet. It was a pretty good deal.</p>
+<p>But when a place is that cheap, there&#x27;s a higher chance someone crazy and inconsiderate will end up there.</p>
+<p>What score would a rent of 30,000 yen in Sapporo get on the standardized scale used to rank schools in Japan? I&#x27;d put it below 45, maybe even below 40. That would make it a bottom-tier school.</p>
+<p>I think of the bottom-tier schools nearby and how much I&#x27;d hate to be stuck with that crowd... You&#x27;d get dragged into one hell of a mess.</p>
+<p>Living in a cheap apartment is like spending your days with creatures like that.</p>
+<p>Sure, a rental building is different from a school. Even if someone weird lives there, you rarely have much to do with them. But their talent for causing trouble is beyond anything you can imagine. It&#x27;s as if they spend every day thinking up ways to make life harder for other people. That would explain how they act.</p>
+<p>Maybe signing up for a cheap apartment takes about as much resolve as enrolling in a bottom-tier high school.</p></div>
+</article>
+<article class="book-section" id="entry-5477">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.13</span> · <time datetime="2025-08-21">2025-08-21</time> · Frugality</p>
+    <h3>A Sample Budget for Living on 1 Million Yen a Year</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5477.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I spent 10 years in the workforce and semi-retired at 32. I just couldn&#x27;t handle work and spent all my time thinking about how to get out a moment sooner.</p>
+<p>If you want to semi-retire young, you have to get serious about cutting expenses. As a rule of thumb, start with 100,000 yen a month, or 1.2 million yen a year. Ideally, you live on 1 million yen a year and put everything else into savings and investments.</p>
+<p>If you can somehow hang on at work and keep your expenses way down from your 20s onward, you can definitely semi-retire by your early 30s. I&#x27;ve experienced firsthand just how much that&#x27;s worth.</p>
+<p>So I drew up a sample budget for living on 1 million yen a year.</p>
+<p>I&#x27;d really like that 1 million yen to include commuting, but people&#x27;s circumstances vary too much, so I left it out. I also left out taxes and social insurance, assuming those are deducted from your pay.</p>
+<p>Divide 1 million yen by 12 months and you get about 83,000 yen. But a monthly budget of 83,000 yen won&#x27;t work.</p>
+<p>Every so often, you&#x27;ll have to spend tens of thousands of yen in one go to replace furniture, appliances, a computer, or a phone. You might like to take a trip once or twice a year, too. You need something set aside for those occasions.</p>
+<p>So let&#x27;s set the monthly baseline at 70,000 yen. Multiply that by 12 months and you get 840,000 yen. Set aside the remaining 160,000 yen as a reserve.</p>
+<p>With that in mind, here&#x27;s the sample monthly budget I came up with.</p>
+<p>Here&#x27;s how each expense breaks down.</p>
+<p class="subhead"><strong>■ Food: 8,000 yen</strong></p>
+<p>Cook every meal and take a packed lunch to work. That&#x27;s the only way to go. I used mystery shopping (MS) to cut my food costs.</p>
+<p class="subhead"><strong>■ Clothing: 2,000 yen</strong></p>
+<p>Buy cheap clothes and make them last.</p>
+<p class="subhead"><strong>■ Learning and entertainment: 3,000 yen</strong></p>
+<p>Build up a set of free pastimes you actually like. I went to the library, jogged and cycled, watched TV, did creative work like writing this blog, and sat in on court proceedings.</p>
+<p class="subhead"><strong>■ Transportation: 0 yen</strong></p>
+<p>Walk or ride a bike and it costs nothing.</p>
+<p class="subhead"><strong>■ Socializing: 2,000 yen</strong></p>
+<p>I skip outings that revolve around drinking. Coffee shops and family restaurants are plenty.</p>
+<p class="subhead"><strong>■ Housing: 38,000 yen</strong></p>
+<p>In cities up to roughly the size of Osaka, like Nagoya, Sapporo, and Fukuoka, you can easily get a place for under 40,000 yen if you go a little outside the center. Even if you live in central Tokyo, keep it down as much as you can. This is the big one.</p>
+<p class="subhead"><strong>■ Household supplies: 1,000 yen</strong></p>
+<p>Just the bare necessities, like detergent and toothbrushes. You can do without appliances you buy for convenience. The more you buy, the longer you put off semi-retirement. That&#x27;s the real inconvenience.</p>
+<p class="subhead"><strong>■ Medical expenses: 2,000 yen</strong></p>
+<p>Get the basic medical care you need.</p>
+<p class="subhead"><strong>■ Insurance: 0 yen</strong></p>
+<p>You don&#x27;t need it.</p>
+<p class="subhead"><strong>■ Utilities and TV: 10,000 yen</strong></p>
+<p>Think around 3,000 yen for electricity, 3,500 yen for gas, 1,700 yen for water, and 1,800 yen for NHK. You can probably bring this down if you have city gas instead of propane.</p>
+<p class="subhead"><strong>■ Phone and internet: 4,000 yen</strong></p>
+<p>Use just Rakuten Mobile for internet, at about 3,300 yen. If your apartment has free Wi-Fi, you can trim this further.</p>
+<p>That comes to 70,000 yen a month, or 840,000 yen a year. From there, adjust as you go depending on how much of the 160,000-yen reserve you&#x27;ve spent.</p>
+<p>Of course, before I semi-retired, living roughly like this was just normal for me.</p>
+<p>People ask, “What&#x27;s fun about living like that?” For me, there&#x27;s no fun to be had while I&#x27;m still working in the first place.</p>
+<p>First you&#x27;ve got to quit the job. Everything starts there. If you manage to semi-retire in your early 30s, you&#x27;ll still have plenty of energy. You&#x27;re hardly too late.</p>
+<p>I won&#x27;t ask for a thing until we&#x27;ve won!</p></div>
+</article>
+<article class="book-section" id="entry-5601">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.14</span> · <time datetime="2025-12-20">2025-12-20</time> · Frugality</p>
+    <h3>I Really Don’t Need Time-Saving Appliances</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5601.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>At the very top of my list of ways to waste money are time-saving appliances.</p>
+<p>By time-saving appliances I mean gadgets whose main purpose is to save you time. I really don&#x27;t see the need.</p>
+<p>The little scraps of time you save with these appliances just aren&#x27;t worth much.</p>
+<p>Take the dishwasher, the classic example of a time-saving appliance.</p>
+<p>A sponge and some dish soap will get the grease off your dishes just fine. What a dishwasher saves you is the time and trouble of doing the washing up.</p>
+<p>How much time do you save each time? Maybe 10 minutes? And what are you going to do with those 10 minutes, exactly?</p>
+<p>Some people say even 10 minutes adds up to an incredible amount of time. Sounds like the sort of thing a self-styled productivity guru who&#x27;s missed the point would say...</p>
+<p>Say you wash dishes twice a day. That&#x27;s 20 minutes saved. Over 1 year, that&#x27;s 20 minutes × 365 days = 7,300 minutes. In days, that&#x27;s 7,300 minutes ÷ 60 minutes ÷ 24 hours ≈ 5 days. “You&#x27;ve just gained 5 days of free time!”</p>
+<p>But add up a bunch of 10-minute scraps into 5 days and you still have scraps. Forget taking a trip. You can&#x27;t even focus on much in 10 minutes. You&#x27;re doing well if you get a bit more sleep. Most likely, you&#x27;ll just spend a little longer looking at your phone.</p>
+<p>Small amounts of money can pile up into something substantial. Pile up scraps of time and you&#x27;ve still got scraps.</p>
+<p>Besides, those 10 minutes don&#x27;t disappear when you wash the dishes by hand. You can think things over or at least listen to whatever&#x27;s on TV.</p>
+<p>Buy the appliance, though, and your money is definitely gone. Does a dishwasher cost something like 30,000 yen? Then there&#x27;s the electricity.</p>
+<p>Keep that money and maybe someday you can work one fewer day. A single day off with 10 uninterrupted hours is worth far more than 5 days of 10-minute scraps, or even a whole month of them.</p>
+<p>Then there are robot vacuums, front-loading washers, and so on. “Alexa, turn off the lights.” Talk about something I could do without.</p>
+<p>Let&#x27;s not get taken in by these so-called time-saving appliances.</p></div>
+</article></section><section class="thematic-part" id="part-3-2"><h2>Chapter 2 · The Compounding Engine: Index Discipline &amp; Doubling Capital</h2><div class="part-bridge prose"><p>Skipping dividend traps and market timing, his portfolio hit 54.22M JPY in April 2021 (+101.0% cumulative return), letting compounding take over.</p></div>
+<article class="book-section" id="entry-2488">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.15</span> · <time datetime="2017-12-18">2017-12-18</time> · Money Philosophy</p>
+    <h3>My Passive Income</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2488.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>This is terribly rude of me, but I&#x27;m guessing a lot of my readers are pretty hopeless. So the words “passive income” sound awfully good to you, right?</p>
+<p>I&#x27;m doing my best day and night to get some passive income, too. I get some from my investments and from my dad&#x27;s stock dealings. With Google AdSense, someone will click an ad even when I&#x27;m out having fun. Rewards sites give you a few thousand yen just for getting a credit card, so that might count as passive income in the broad sense, too.</p>
+<p>But when I really think about it, my biggest source of passive income is my day job.</p>
+<p>I have absolutely no motivation to do anything beyond what I absolutely have to. I meet my deadlines, but I don&#x27;t read any of the documents circulated to me and I never do anything extra. My policy is that if even one person gets away with leaving something undone, I&#x27;ll leave it undone, too.</p>
+<p>So I have less work than other people and spend a lot of my time on the job zoning out or thinking about other things. I take pointless trips to the bathroom, too.</p>
+<p>I&#x27;ve been there just under 10 years, but if you squeeze out the dead time, I probably only worked for about five. And even when I think I&#x27;m working, a lot of the time I&#x27;m probably just spinning my wheels.</p>
+<p>I&#x27;ve earned around 40 million yen in pay so far, and I definitely haven&#x27;t done enough work to earn it. My employer spends money on more than just my paycheck. Just having me there costs them their share of social insurance contributions, supplies, training, and all the rest. I probably don&#x27;t even do enough to cover that, so being a salaryman is pretty much passive income for me. Objectively, I&#x27;m getting paid without doing the work.</p>
+<p>That doesn&#x27;t make it a sweet deal, though.</p>
+<p>I don&#x27;t put in much effort, but I still suffer, and it wears me down. The hours during the day go by so, so slowly. It&#x27;s probably easier when you&#x27;re at least halfway decent at your job.</p>
+<p>Another 3.5 months until semi-retirement. I&#x27;ll hold my head high and keep collecting my passive income.</p></div>
+</article>
+<article class="book-section" id="entry-2829">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.16</span> · <time datetime="2018-10-21">2018-10-21</time> · Investing</p>
+    <h3>I don&#x27;t let dividends sway me</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2829.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>According to <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2803.html">my end-of-September asset update</a>, I have more than 30 million yen in risk assets. Some ETFs and individual stocks pay dividends or distributions, but most of my holdings pay none.</p>
+<p>Suppose I held all my risk assets in investments that pay dividends. A 2% yield sounds realistic enough, right? That would be 600,000 yen a year. My blog income and sales of gift vouchers would bring in another 600,000 yen or so, for 1.2 million yen a year. I can live perfectly well on 100,000 yen a month. And we&#x27;d all live happily ever after.</p>
+<p>Yeah, right!</p>
+<p>Here&#x27;s what matters most: owning stock means owning a piece of the company. The stock price puts a number on what the company is worth.</p>
+<p>The CEO doesn&#x27;t pay dividends out of their own pocket. The money doesn&#x27;t spring up out of nowhere. It comes straight out of the company you own a share of.</p>
+<p>When a 1,000-yen dividend is paid, the value of your shares drops by 1,000 yen and your bank balance goes up by 1,000 yen. The assets have simply moved from one place to another.</p>
+<p>So getting a dividend doesn&#x27;t make me happy at all. Nobody gets excited about withdrawing their own money from an ATM, either.</p>
+<p>If anything, getting dividends means paying tax each time, when you&#x27;d be better off deferring it. Mailing the paperwork costs money, and so do the people who have to handle it. That&#x27;s why investment funds that make monthly distributions have such high fees across the board.</p>
+<p>When I need money, I can sell as much as I need, when I need it. Getting little payments here and there is a hassle, and there are financial downsides, as I&#x27;ve said.</p>
+<p>Right now I have more than 30 million yen in risk assets and more than 10 million yen in my risk-free cash buffer. For the next 20 to 30 years or so of semi-retirement, I plan to leave those risk assets completely alone. I&#x27;ll get by on what I draw from the cash buffer and whatever new income I earn.</p>
+<p>If I collected dividends and spent them during that time, I&#x27;d be spending my retirement funds ahead of schedule. To me, dividends are simply a drawdown of assets rather than income.</p>
+<p>Monthly distribution funds, high-dividend stocks, stocks with shareholder perks: I&#x27;m not going to be swayed by any of them. I&#x27;ll leave my assets alone and make the most of them by letting global economic growth and compounding do their work.</p></div>
+</article>
+<article class="book-section" id="entry-2876">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.17</span> · <time datetime="2018-11-29">2018-11-29</time> · Investing</p>
+    <h3>What I Keep in Mind When Investing</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2876.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I started investing in my second year of working, so it&#x27;s been about nine years now. In those nine years, there&#x27;s one thing I&#x27;ve always kept in mind.</p>
+<p>With investing, what matters is avoiding failure. You don&#x27;t have to be a huge success.</p>
+<p>One big difference between investing and other pursuits is that you can get an average result without doing anything. As everyone knows, index investing gives you the market average. For an individual investor, getting the historical market average of around 5% a year would already count as a success.</p>
+<p>And yet, even though people have a good shot at succeeding if they leave things alone, there&#x27;s no end to those who shoot for spectacular success and fail. People who burn through their money trading forex, day trading, buying crypto, or concentrating their investments in individual stocks are classic examples.</p>
+<p>Honestly, isn&#x27;t that soooo lame?</p>
+<p>In most fields, unless you work hard at succeeding, maybe even succeeding in a big way, you won&#x27;t manage an average result. So even if all you want is stability, sometimes you have to take on a challenge, and sometimes you&#x27;ll fail. People say that standing still means falling behind and that the real failure is never trying.</p>
+<p>You can&#x27;t look at investing the same way, though. Even if you do nothing, you can still earn a return that&#x27;s more than good enough for most people.</p>
+<p>The worst thing you can do in investing is meddle and drag down your own returns. You get blinded by money, go out of your way to waste time and effort, and end up losing money on top of it all.</p>
+<p>Say you marry someone cute, and you could have a happy life together if you just left well enough alone. But you take a shot at a gorgeous woman you have almost no chance with, your perfectly cute wife finds out, and she divorces you. Something like that, maybe?</p>
+<p>If you tell me that&#x27;s every man&#x27;s fantasy, then fair enough. Still, it&#x27;s pretty dumb...</p>
+<p>The market is full of sweet temptations. I make a point of keeping my distance so I don&#x27;t mess things up.</p>
+<p>Whatever the market is doing, I just try to stick to my portfolio. I don&#x27;t try to time my investments. I don&#x27;t listen to stories about how much someone made. I don&#x27;t jump on trends like crypto, U.S. stocks, or high-dividend stocks. I invest in stocks, bonds, and real estate diversified around the world.</p></div>
+</article>
+<article class="book-section" id="entry-2913">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.18</span> · <time datetime="2018-12-28">2018-12-28</time> · Investing</p>
+    <h3>Single Individual Investors Have an Edge When Stocks Fall</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2913.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Stocks have clawed their way back a bit, but they fell hard from last week into the start of this one.</p>
+<p>People say it was because the Fed tightened monetary policy and interest rates went up. U.S.–China trade friction and the consumption tax increase aren&#x27;t exactly helping stocks go up, either. The market might stay weak next year too. What do I know, though?</p>
+<p>What I always think when stocks fall like this is how nice it is to be an individual investor.</p>
+<p>Shinobu Naito makes the same point in his book Asset Building School.</p>
+<blockquote><p>Individual investors have advantages too</p>
+<p>Individual investors can invest over a longer period than institutional investors. Long-term investors in particular, like those reading this book, can think about investing in terms of 10 years at a time. Institutional investors have to report to their clients regularly.</p></blockquote>
+<p><br></p>
+<p>Just watch the uproar whenever Japan&#x27;s Government Pension Investment Fund, the GPIF, takes a loss on its pension investments. There&#x27;s a certain kind of person who wastes money left and right in everyday life but somehow gets hypersensitive the minute an investment loses money.</p>
+<p>Markets are bad. These things happen, and you can take a long view. But you can explain it all you want and they&#x27;ll just get worked up and refuse to understand. You can&#x27;t have a conversation with them. There&#x27;s no getting through.</p>
+<p>When investing is your job, I suppose you have to deal politely with people like that too. Having to second-guess what some idiot wants and change your investment policy to keep them happy would be the worst. I feel for anyone who has to do that. Seriously.</p>
+<p>When you&#x27;re an individual investor, you can sit on an unrealized loss and nobody will complain.</p>
+<p>Single people have it especially good. If you&#x27;ve got a spouse who doesn&#x27;t understand investing, you might say, “Our assets fell by 2 million yen this month,” and they&#x27;d go absolutely ballistic. In a way, that&#x27;s more trouble than the clients institutional investors have to deal with. You might not be able to keep investing at all.</p>
+<p>If you&#x27;re single, of course, you don&#x27;t have to worry about any of that.</p>
+<p>Single individual investors have an overwhelming advantage. Even when stock prices temporarily fall, you can calmly stick to your own investments for the long haul.</p>
+<p>You might as well take advantage of it.</p>
+<p>Unfortunately, I don&#x27;t earn enough to put fresh money into the market. No matter how big the sale, all I can do is look on longingly.</p>
+<p>If you&#x27;re still building your assets, stick to your portfolio and keep investing steadily!</p></div>
+</article>
+<article class="book-section" id="entry-3417">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.19</span> · <time datetime="2020-03-14">2020-03-14</time> · Investing</p>
+    <h3>What Bothers Me About the News Coverage of the Stock Market Crash</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3417.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Stock prices have been plunging lately, and the news is giving it a lot of airtime. Here&#x27;s a typical report.</p>
+<p>Something always feels off when I watch these reports.</p>
+<p>It&#x27;s the interviews with retail investors that get me. The person in this one said, “I&#x27;m worried about how long this is going to last. I&#x27;m really hesitant to spend money at all.”</p>
+<p>When the market crashes and retail investors are interviewed, all you hear is anxiety, fear, dejection, and disappointment. But is that really how people feel?</p>
+<p>If someone interviewed me during a crash, for instance, I&#x27;d say, “This is something I expect as an investor. I think the market will grow over the long run, so I&#x27;ll just keep investing as usual.” On Twitter, some people are even getting excited because they think it&#x27;s a good time to buy.</p>
+<p>I&#x27;ve never seen anyone like that on the news, though. It makes me wonder if they&#x27;ve already decided on the story—“The stock market crash is taking a terrible toll on retail investors”—and only use the comments that fit.</p>
+<p>I don&#x27;t know what share of people are dejected, calm, or delighted when the market crashes. I&#x27;d guess the dejected ones are the majority, but surely there are some calm and delighted people too.</p>
+<p>If you know nothing about stocks and all you see are interviews with dejected investors, it&#x27;s easy to come away thinking, “So stocks really are scary. If a crisis hits, things can go horribly wrong.” In fact, that&#x27;s exactly what I thought before I started investing in stocks.</p>
+<p>Some people deride the media as trash. I trust TV news to be far more accurate and impartial than what I see online. When fake news is causing public confusion, news programs urge people to “act calmly.”</p>
+<p>So when stocks crash, I&#x27;d like the news to give airtime to people who say, “You can build wealth effectively over the long run by continuing to invest even through a crash.” Coverage that only stirs up anxiety just makes investing look worse.</p>
+<p>As society gradually shifts from saving to investing, isn&#x27;t it the media&#x27;s job to show people the different sides of investing?</p></div>
+</article>
+<article class="book-section" id="entry-3454">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.20</span> · <time datetime="2020-04-18">2020-04-18</time> · Semi-Retirement</p>
+    <h3>Would I Have Semi-Retired Right After a Once-in-a-Decade Crash?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3454.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I make regular rounds of the semi-retirement blogs, and I came across this interesting post on tanner&#x27;s Synergetic LifeStyle Blog.</p>
+<p><a href="https://synergeticlifestyle.blog.fc2.com/blog-entry-226.html">Would I Really Have Retired Early Right After a Once-in-a-Decade Crash?</a></p>
+<p>He asks, &quot;Would I really have retired early in a year like this one, when the market crashed and my assets took a big hit?&quot;</p>
+<p>His answer is <strong>&quot;How should I know? It didn&#x27;t happen!! (laughs)&quot;</strong>. He does add, though, <strong>&quot;Even if I&#x27;d retired when the crash hit, I probably wouldn&#x27;t have regretted it.&quot;</strong></p>
+<p>It was an interesting angle, so I asked myself the same question.</p>
+<p>My answer is that <strong>given how things unfolded, my semi-retirement was already in motion.</strong></p>
+<p>I told my boss I was quitting in October of the previous year and started the paperwork in January. COVID was just emerging at that point and the market hadn&#x27;t crashed yet. It was nowhere near enough to affect the decision. By mid-February, when things started looking really bad and stocks began to plunge, I&#x27;d already handed in my resignation. I might have been able to get it withdrawn if I&#x27;d pleaded, but I doubt I&#x27;d have gone that far.</p>
+<p>That would be a pretty boring place to leave it, so what if COVID and the crash had hit around August or September, before I&#x27;d told my boss I was leaving?</p>
+<p>In that case, I think <strong>I would have semi-retired as planned.</strong></p>
+<p>My plan was to leave my risk assets entirely alone during semi-retirement and get by on withdrawals from my risk-free cash buffer and other income.</p>
+<p>I wasn&#x27;t planning to cash out my stocks for another 20 to 30 years, so even a plunge in my risk assets wouldn&#x27;t affect my immediate semi-retirement plans. A downturn might affect part-time work and the like, but assuming things picked up in a few years, it wouldn&#x27;t upend the whole plan.</p>
+<p>So I&#x27;d have been a little uneasy, but I probably would have pushed ahead with semi-retirement anyway.</p>
+<p>After thinking it through, I&#x27;d say it&#x27;s safer to make a semi-retirement plan that doesn&#x27;t depend on stock prices.</p>
+<p>In my case, the crash came a month and a half before I left my job. Most people give their notice a few months in advance, so by then it&#x27;s too late for regrets. Feeling miserable on the big day when you finally get to semi-retire would spoil the whole thing.</p>
+<p>And if a crash came before you&#x27;d filed the paperwork and forced you to push back your original plans, it&#x27;s easy to imagine how upsetting and demoralizing that would be. It&#x27;s like running 40 kilometers of a full marathon, getting to just over 2 kilometers from the finish, and hearing, &quot;We&#x27;re adding another 10 kilometers.&quot; No no no no no no no. That&#x27;s about how it would feel.</p>
+<p>Especially if you hate your job as much as I do, I&#x27;d strongly suggest making a plan that lets you semi-retire even if the market crashes at the last minute.</p></div>
+</article>
+<article class="book-section" id="entry-3854">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.21</span> · <time datetime="2021-05-01">2021-05-01</time> · Asset Updates</p>
+    <h3>Asset Report: April 2021</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3854.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It’s the first of the month, time for my regular asset update.</p>
+<p>Total assets are <strong>54.22 million yen</strong>, <strong>a new all-time high!</strong> That’s <strong>up 1.11 million yen</strong> from last month, with risk assets <strong>up 570,000 yen</strong> and everything else <strong>up 540,000 yen</strong>.</p>
+<p>My risk assets have returned <strong>+101.0%</strong> to date and <strong>+10.4%</strong> this year.</p>
+<p>Stock prices held steady at elevated levels in April. A large deposit after I got an IPO allocation also helped push my total assets past 54 million yen.</p>
+<p>The standout is that my cumulative return, from when I started investing through the end of April, crossed 100% for the first time. In other words, my investment has more than doubled. Roughly speaking, I put in 19.5 million yen and have gained almost that much again.</p>
+<p>I started investing in earnest in May 2010. Over 11 years, my investment has roughly doubled.</p>
+<p>By the rule of 72, that works out to an average annual return of about 6.5%.</p>
+<p>There were no huge crashes over that period, and my assets shot up during the Abenomics and COVID periods. I certainly never imagined they’d grow this much during COVID in particular. I’m glad I stuck with buying mechanically and leaving it alone without overthinking things.</p>
+<p>At the same time, I’ve drifted a little from my target portfolio. Developed-market equities are more than 5 percentage points above target, so it might make sense to rebalance by selling some of those equities and buying Japanese bonds.</p>
+<p>My risk-free cash buffer has also swollen, and some of the money is just sitting there idle. Maybe I should find a better place to put it to work.</p>
+<p>My asset management has been on autopilot for so long that I’m pretty reluctant to get up and do anything about it... I’ll think about it in due course.</p>
+<p>More to the point, good market or no, adding 10 million yen to my assets in 3 years of semi-retirement is overdoing it. I’ll see what I can do about that too.</p></div>
+</article>
+<article class="book-section" id="entry-4084">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.22</span> · <time datetime="2021-12-06">2021-12-06</time> · Semi-Retirement</p>
+    <h3>A Market Crash Is the Real Test of Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4084.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s been nearly 10 years since I published <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1.html">my first blog post</a>. I was already talking about my goal of semi-retiring back then. Especially in the last few years, more blogs and Twitter accounts have started talking about semi-retirement and FIRE.</p>
+<p>It&#x27;s probably become fashionable in some circles. I think another reason is that markets have been doing well.</p>
+<p>In most years, both Japanese and global stocks have gone up. There hasn&#x27;t been a crash, or even a slump in stock prices that lasted several years. Plenty of people who invest must be feeling pretty good watching their assets grow.</p>
+<p>Under these conditions, semi-retirement is incredibly easy. Even with 10 million yen or less, you can quit your job, do a little work to break even, and keep investing. As long as your risk assets keep growing steadily, you have less to worry about down the road.</p>
+<p>I guess it&#x27;s a good time to semi-retire. But it might be so easy to semi-retire right now that it&#x27;s hard to tell what it&#x27;s really worth.</p>
+<p>What if stocks crash, your risk assets lose half their value, and things stay that way for years? It wouldn&#x27;t be odd for that to happen once or twice over a long lifetime. Hell, it&#x27;s normal. Could you still maintain the quality of your life in semi-retirement, either as it is now or with some modest cutbacks?</p>
+<p>I often hear stories about people who&#x27;d been holding forth right up until the Lehman shock, then stopped updating their blogs and vanished. Maybe they couldn&#x27;t bear to look at their accounts, maybe they got scared and quit investing, or maybe their results were too ugly to share.</p>
+<p>If the market crashes, people might find it too hard, financially and emotionally, to keep living the way they do now. The blogs and Twitter accounts about semi-retirement and FIRE might go quiet the same way.</p>
+<p>A crash is when semi-retirement really gets put to the test. If you&#x27;re still having just as much fun when the market tanks, that&#x27;s real semi-retirement.</p>
+<p>I don&#x27;t know when the next crash will come, but when it does, I&#x27;ll be watching the semi-retirement crowd closely.</p></div>
+</article>
+<article class="book-section" id="entry-4322">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.23</span> · <time datetime="2022-07-24">2022-07-24</time> · Investing</p>
+    <h3>Why People Who Excel at Work Can Stumble at Investing</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4322.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Kimoto of the comedy duo TKO is in the news for leaving his talent agency amid an investment dispute.</p>
+<p>● <a href="https://news.yahoo.co.jp/articles/265382def81d09e88d4f815bf1572df4f00f3cb4">Effectively a contract termination: TKO&#x27;s Kimoto announces departure from Shochiku Geino amid investment dispute exceeding 700 million yen. &quot;Someone I trusted betrayed me.&quot;</a></p>
+<p>He&#x27;s a popular entertainer, so he could have lived perfectly well without investing at all. What a waste.</p>
+<p>I&#x27;m going by my own limited experience here, but I get the feeling people who excel at work often stumble at investing.</p>
+<p>I heard about a capable former coworker who got interested in investing and started trading currencies. They lost money and got out.</p>
+<p>I think one reason is that the skills you need at work are quite different from the ones you need for investing.</p>
+<p>At work, putting in time, energy, and effort pays off. I also think it&#x27;s important to stay curious, take in new information, and try things out.</p>
+<p>But luck plays a big part in investing, and plenty of things go wrong even when you put in the hours researching them. People say &quot;the dead had the best performance,&quot; and sometimes sitting still instead of buying and selling all the time really does work. Maybe people who&#x27;ve gained confidence from their success at work feel that settling for average returns with index investing is just too tame.</p>
+<p>Nobody gets all the gifts. Ability, curiosity, and confidence might help you succeed at work, then turn around and work against you when you invest.</p>
+<p>Meanwhile, someone like me can be incompetent, conservative, and full of insecurities, make a mess of work, and still get decent returns by following the index investing textbook without giving it much thought. I guess there&#x27;s hope after all.</p></div>
+</article>
+<article class="book-section" id="entry-4530">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.24</span> · <time datetime="2023-02-16">2023-02-16</time> · Investing</p>
+    <h3>Thinking Through How I’ll Use the New NISA</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4530.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The new NISA (Nippon Individual Savings Account) starts next year. The annual investment allowance is 3.6 million yen, with 2.4 million yen in the growth investment allowance and 1.2 million yen in the regular investment allowance. The total tax-free holding limit is 18 million yen. There&#x27;s no end date to the tax exemption, either. They&#x27;re offering quite a lot.</p>
+<p>Since I semi-retired, I haven&#x27;t had money to invest on top of what I already have. If I do have extra money, I think it&#x27;s better to spend it. Fussing around buying and selling isn&#x27;t going to get me better results, so I&#x27;ve made a point of leaving everything alone. To be honest, I also find it a hassle.</p>
+<p>The new NISA is a different story.</p>
+<p>I&#x27;m still young at 37, and I&#x27;ve got more than 20 years before I start drawing down my risk assets. It wouldn&#x27;t be at all surprising if 18 million yen in risk assets roughly doubled in that time.</p>
+<p>Say they double. If I do nothing, the 18 million yen in gains would be taxed at about 20%, or 3.6 million yen. In the new NISA, there&#x27;d be no tax taken out at all.</p>
+<p>Even if the investment only grows to 1.5 times its value, I&#x27;d save 1.8 million yen. If it triples, I&#x27;d save 7.2 million yen.</p>
+<p>In my case, I&#x27;ll have to sell some risk assets first and use the proceeds to invest in the new NISA. My holdings are all sitting on sizable gains right now, so I&#x27;ll owe tax when I sell, and the amount I have invested will drop for a while. Even so, the tax break is powerful. If it can make a difference of several million yen, I can&#x27;t pass up the new NISA.</p>
+<p>Starting next year, I plan to invest the annual maximum of 3.6 million yen and fill the entire 18 million yen allowance in 5 years, the shortest time possible.</p>
+<p>I&#x27;m thinking of putting it all in the <strong>eMAXIS Slim Balanced Fund (8 Equal-Weight Asset Classes)</strong>.</p>
+<p>It&#x27;s a balanced mutual fund that invests 12.5% in each of 8 asset classes: Japanese stocks, developed-market stocks, emerging-market stocks, Japanese bonds, developed-market bonds, emerging-market bonds, Japanese real estate, and developed-market real estate. The management fee is pretty low, too, at 0.154%.</p>
+<p>One fund gives me exposure to stocks, bonds, and real estate in Japan and abroad. I don&#x27;t have to rebalance it myself. Best of all, it&#x27;ll be very easy to deal with when it&#x27;s time to sell.</p>
+<p>I&#x27;ve decided to make full use of the new NISA with the proceeds from selling risk assets, and I&#x27;ve settled on what to invest in.</p>
+<p>I still have a few decisions to make.</p>
+<p>I have quite a few risk assets. What rules should I use to decide how to sell them? And should I also use my individual defined-contribution pension (iDeCo), which I&#x27;ve stopped contributing to for now?</p>
+<p>These decisions matter, so I&#x27;m going to think them through a little longer.</p></div>
+</article>
+<article class="book-section" id="entry-5035">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.25</span> · <time datetime="2024-06-13">2024-06-13</time> · Investing</p>
+    <h3>What Happens to My Semi-Retirement if the Market Crashes?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5035.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5022.html">May 2024 asset report</a>, I wrote that my total assets had reached 70 million yen. I got this comment on the post.</p>
+<blockquote><p>The worrying thing is that your assets could be cut in half, like during the Lehman crisis.</p></blockquote>
+<p>It wouldn&#x27;t be surprising if something like that happened again, and it&#x27;s important to think through the worst case. I touched on it in my reply, but I&#x27;d like to run the numbers in a little more detail.</p>
+<p><strong>What happens to my semi-retirement if the market crashes?</strong></p>
+<p>Of my 70 million yen in total assets, 54 million yen is in risk assets such as investment funds, and 16 million yen is in my risk-free cash buffer, which includes government bonds and bank deposits.</p>
+<p>The 54 million yen in risk assets is the part that would take the hit in a crash. I have bonds and real estate alongside stocks, so even a crash like the one after Lehman failed probably wouldn&#x27;t have cut that part in half. If I assume an even worse outcome and it does get cut in half, I&#x27;m down to 27 million yen. After a fall that big, there&#x27;d probably be almost no investment gains left, so I wouldn&#x27;t need to account for taxes. I&#x27;d still have 27 million yen if I cashed out.</p>
+<p>Add the 16 million yen risk-free cash buffer and I get 43 million yen.</p>
+<p>I thought 43 million yen sounded familiar. It turns out it&#x27;s almost exactly what I had <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2637.html">in April 2018</a>, just after I semi-retired.</p>
+<p>In other words, a crash would put my assets back where they were when I first semi-retired.</p>
+<p>At the time, I expected my assets to decline gradually from 43 million yen. If I&#x27;m still at 43 million yen more than six years later, that&#x27;s hardly bad. In fact, I&#x27;d be doing quite well.</p>
+<p>It&#x27;s today&#x27;s 70 million yen that&#x27;s out of the ordinary. My income held steady, the stock market did almost too well, and before I knew it, here I was.</p>
+<p>My conclusion is that even a major crash wouldn&#x27;t get in the way of my semi-retirement.</p>
+<p>Right now I&#x27;m in the odd position of trying to spend more than I earn and racking my brain over what to spend it on. A crash would probably take me back to the frugal semi-retirement I started out with.</p></div>
+</article>
+<article class="book-section" id="entry-5844">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.26</span> · <time datetime="2026-08-19">2026-08-19</time> · Investing</p>
+    <h3>Why Do People Get Called NISA-Poor?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5844.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Yahoo News ran an article asking why people end up NISA-poor. NISA stands for Nippon Individual Savings Account. Apparently the piece originally came from the Asahi Shimbun.</p>
+<ul><li><a href="https://news.yahoo.co.jp/articles/20fab91e3eeca1043806eb4b2399f084a7f5d1a7">Why do people end up NISA-poor? They started investing for future peace of mind... Rethinking our relationship with investing</a></li></ul>
+<p>The article defines being NISA-poor as putting so much money into investments that you can barely cover your day-to-day expenses.</p>
+<p>Anxiety about the future is among the reasons it gives.</p>
+<p>The way I see it, NISA poverty exists because some people can&#x27;t mind their own business.</p>
+<p>Before semi-retirement, I was investing 100,000 yen a month, plus 300,000 yen when I got my bonus. I spent no more than 100,000 yen a month, or around 1 million yen a year. That&#x27;s serious penny-pinching, below the level of public assistance benefits. We didn&#x27;t have the term back then, but I suppose I&#x27;d qualify as a textbook case of being NISA-poor.</p>
+<p>And when you live that frugally, people take it upon themselves to say things like, &quot;You&#x27;re giving up the things you enjoy...&quot;</p>
+<p>But I don&#x27;t feel like I&#x27;m going without. I watch what I spend, but it isn&#x27;t painful, and when there&#x27;s something I want to spend money on, I do.</p>
+<p>I&#x27;ve got something I want to do in the future. In my case it was semi-retirement, so I kept my expenses down and invested 100,000 yen a month. I&#x27;m doing fine, yet somehow other people have decided for me that I&#x27;m making sacrifices.</p>
+<p>It&#x27;s way off the mark. And frankly, it&#x27;s none of their business. I&#x27;m working to build up my assets for the future. What gives anyone the right to pity me or call me poor? I resent it.</p>
+<p>They look at how much you spend, make up a story about how you must feel, and tell you to pay more attention to enjoying your life now.</p>
+<p>There&#x27;s nothing poor about the way you&#x27;re living in the first place. It&#x27;s busybodies like that who come up with silly phrases like NISA-poor.</p></div>
+</article>
+<article class="book-section" id="entry-5866">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.27</span> · <time datetime="2026-09-10">2026-09-10</time> · Asset Management</p>
+    <h3>Be a Fool</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5866.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I wrote in my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5858.html">August 2026 asset update</a>, my total assets have passed 90 million yen. At this rate, hitting 100 million yen is only a matter of time.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5561.html">It’s embarrassing to have 100 million yen in assets when you live alone</a>. Honestly, I suspect I might not be able to avoid it... but I have to fight it as best I can. To do that, I need to get my spending from around 200,000 yen a month up to 250,000 or 300,000 yen.</p>
+<p>Ultimately, the question is what I spend it on and how much I spend on each thing. But the idea at the heart of it, I think, is <strong>be a fool</strong>.</p>
+<p>All my life I’ve thought about how to spend smarter.</p>
+<p>Do I really need this? If I do, how can I get it cheap? I’ve always done my homework on those questions before spending.</p>
+<p>But if I’m going to spend 250,000 or 300,000 yen, I won’t get there without making some dumb purchases.</p>
+<p>Anyone who lives alone and spends 300,000 yen a month is bound to have something in their spending you could pick holes in. “Come on, you don’t need that,” or “You could’ve gotten it cheaper this way.”</p>
+<p>Still, some of the things that look wasteful can turn out to be surprisingly good buys. Buying something quickly can save time and effort too. Taking it all together, it hardly counts as waste.</p>
+<p>The biggest waste of all would be to end up with 100 million yen in assets. That’s the truly foolish thing. You couldn’t find a bigger pile of dead money.</p>
+<p>I’d put the money to better use by making some seemingly foolish purchases. Even if 90% flop and only 10% turn out well, I’d call that a better use of the money.</p></div>
+</article></section><section class="thematic-part" id="part-3-3"><h2>Chapter 3 · Boundaries of Money: Housing, Parents&#x27; Wealth &amp; the 100M Yen Myth</h2><div class="part-bridge prose"><p>Why chasing 100 million yen is unnecessary for a single semi-retiree, how to view parents&#x27; wealth, and prioritizing inner peace over appearances.</p></div>
+<article class="book-section" id="entry-3131">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.28</span> · <time datetime="2019-06-19">2019-06-19</time> · Asset Management</p>
+    <h3>This Year&#x27;s Resident Tax and National Health Insurance Premium Are In</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3131.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>After filing my tax return, I estimated <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2993.html">my resident tax and National Health Insurance premium</a>. The notices came the other day, so now I know what I actually owe.</p>
+<p>My annual resident tax is <strong>5,000 yen</strong>.</p>
+<p>That&#x27;s exactly what I estimated. All I owe is the flat per-capita levy of 5,000 yen. I&#x27;ll pay it in June and be done with it.</p>
+<p>My annual National Health Insurance premium is <strong>140,920 yen</strong>. I estimated 134,770 yen, so the actual bill is more than 6,000 yen higher.</p>
+<p>My assessed income is 911,918 yen, just as I reported on my tax return. I used the rates from fiscal year Heisei 30 in my estimate, but the premium went up this year...</p>
+<p>I&#x27;ll pay that amount in 10 installments from June through March. The first installment alone includes the odd amount, making it 14,920 yen. From the second payment onward, it&#x27;s 14,000 yen each time.</p>
+<p>Last year&#x27;s bills were based on my earnings from when I was still working full-time before semi-retirement. Compared with last year, my resident tax is down 242,500 yen and my National Health Insurance premium is down 281,240 yen. That&#x27;s <strong>a decrease of 523,740 yen</strong> in all.</p>
+<p>Now it&#x27;s really starting to look like semi-retirement!</p>
+<p>I noticed this even when I was a civil servant. Since semi-retiring and seeing my income plunge, I&#x27;ve felt it more keenly. Society really does treat people on low incomes kindly. I feel lucky to get this kind of help.</p>
+<p>On a low income, I get to use public services for this tiny amount in taxes and premiums. I pay 30% of my medical bills across the board, and there&#x27;s a benefit for high medical expenses too. I&#x27;m practically getting a free ride. Of course, neither the national government nor the city of Sapporo has had anything to say about it. On a personal level, nobody scolds me, steers clear of me, or gives me the cold shoulder. If anything, I get <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3115.html">older ladies worrying about me</a>.</p>
+<p>Some people blame their circumstances on society, the government, or someone else. With the breaks we get, talk like that is just asking for bad karma. They&#x27;re a disgrace to the rest of us low-income folks. I wouldn&#x27;t even sleep with my feet pointed toward the people I owe so much to.</p>
+<p>Still, by quitting my job as a useless civil servant and easing the burden on taxpayers, I like to think I&#x27;ve made what little contribution I can. Going forward, I want to keep work to the bare minimum so I can stay out of other people&#x27;s way as much as possible.</p></div>
+</article>
+<article class="book-section" id="entry-3225">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.29</span> · <time datetime="2019-09-16">2019-09-16</time> · Asset Management</p>
+    <h3>Should I Pay Into the National Pension or Take the Exemption?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3225.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>After semi-retiring, I switched from the Employees&#x27; Pension to the National Pension. I could claim the initial payment as a social insurance contribution deduction, so I prepaid 2 years&#x27; worth. Next year, the contributions will be due again.</p>
+<p>You can pay into the National Pension, but if your income is low like mine, you can also take an exemption. Even without any dependents, you qualify for a full exemption if your previous year&#x27;s income was 570,000 yen or less. I clear that bar easily.</p>
+<p>Someone asked me in the comments before, “Wouldn&#x27;t you be better off taking the exemption?” I answered offhand that I planned to pay to protect against the risk of living a long time. But with the due date creeping closer, I decided to run the numbers on paying versus taking the exemption.</p>
+<p>I worked out how much I&#x27;d have to put in for each year I pay and how much more pension income I&#x27;d get than with the exemption. That tells me how many years it takes to break even. Then I can decide whether that wait is worth paying for.</p>
+<p class="subhead"><strong>If I pay</strong></p>
+<p>With the biggest discount, prepaying 2 years by automatic bank debit, and including the supplementary pension, I&#x27;d pay 388,860 yen. That works out to 194,430 yen a year.</p>
+<p>The full National Pension benefit is 780,100 yen a year. The full supplementary pension benefit is 96,000 yen a year. That adds up to 876,100 yen a year. The contribution period is 40 years, so 876,100 yen ÷ 40 years ≈ 21,902 yen.</p>
+<p><strong>Paying 194,430 yen buys me 21,902 yen in annual pension benefits.</strong></p>
+<p class="subhead"><strong>If I take the exemption</strong></p>
+<p>My income qualifies me for a full exemption, so I pay 0. Even with the exemption, I still receive half the benefit.</p>
+<p>Using the full National Pension benefit of 780,100 yen a year and the 40-year contribution period from above: 780,100 yen ÷ 40 years ÷ 2 ≈ 9,751 yen.</p>
+<p><strong>With the exemption for 1 year, I pay 0 and get 9,751 yen a year.</strong></p>
+<p class="subhead"><strong>Comparing payments and the exemption</strong></p>
+<p>The difference in annual benefits is 21,902 yen − 9,751 yen = 12,151 yen.</p>
+<p>In short, <strong>paying for 1 year costs me 194,430 yen and gets me 12,151 yen more in pension income each year than the exemption would.</strong></p>
+<p>194,430 yen ÷ 12,151 yen ≈ 16.001, so <strong>I break even in about 16 years</strong>.</p>
+<p>There&#x27;s a catch with the supplementary pension, though. The National Pension is indexed to prices. The supplementary pension isn&#x27;t. So 16 years might be a little optimistic.</p>
+<p>I ran the same calculation without the supplementary pension. Using the 2-year prepayment of 379,640 yen by automatic bank debit, I found I&#x27;d <strong>break even in about 19.5 years</strong>.</p>
+<p>So, 16 years and 19.5 years. Benefits start at 65, so <strong>I think the break-even age is somewhere between 81 and 84.5</strong>. Men&#x27;s average life expectancy is about 81, so the odds aren&#x27;t great.</p>
+<p>What do I make of those numbers? I can see people coming down on different sides, but I&#x27;m going to pay.</p>
+<p>I expect the pension rules to get less generous, of course. But as I wrote in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2908.html">my review of Masayuki Tamura&#x27;s <em>Pension Strategies for the Age of 100-Year Lives</em></a>, the real value of pension benefits doesn&#x27;t fall as much as the income replacement rate does. The replacement rate is a relative measure and will go down, but my impression is that the pension&#x27;s purchasing power holds up surprisingly well once you account for price changes.</p>
+<p>I also expect the age at which payments start to be pushed back, though that would be offset if the number of years we spend collecting a pension increases.</p>
+<p>For someone like me who can&#x27;t use the income deduction, paying is a slight loss in expected-value terms. But as long as I&#x27;m alive, the payments keep coming, adjusted for prices.</p>
+<p>It&#x27;s basically lifetime insurance against the risk of living a long time.</p>
+<p>It&#x27;s hard to get a price-indexed lifetime benefit anywhere else. Besides, I built my semi-retirement plan on the assumption that I&#x27;d pay, so I can afford it.</p>
+<p>In the end I&#x27;ve come back to my original plan. I&#x27;ll pay so I&#x27;m better covered if I live a long time.</p>
+<p>By the way, I used automatic bank debit above because it gets the best discount, but I plan to pay by credit card. The contribution is higher, but the reward points make the card the better deal. I&#x27;ll make sure I remember the paperwork deadline.</p></div>
+</article>
+<article class="book-section" id="entry-3443">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.30</span> · <time datetime="2020-04-06">2020-04-06</time> · Money Philosophy</p>
+    <h3>Pay Your Rent Even If It’s Hard. If You Can’t, Move Out.</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3443.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I was reading Yahoo! News the other day when this article caught my eye.</p>
+<p><a href="https://news.yahoo.co.jp/byline/fujitatakanori/20200328-00170227/">If you can’t pay your rent, don’t strain to pay it. Don’t give up and move out, either.</a></p>
+<p>In a recent post, <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3429.html">What Makes Me Mad About the Real Estate Industry</a>, I wrote about how angry it makes me to have to pay guarantor fees because other people don&#x27;t pay their rent. I can&#x27;t let this article slide when it practically encourages tenants to stop paying.</p>
+<p>Here are the points that bothered me most and what I have to say about them.</p>
+<p><strong>“What matters is that this is an emergency where people want to pay but can’t. You could call it a natural disaster that’s nobody’s fault.”</strong></p>
+<p class="subhead"><strong>→ The tenants who don’t pay are at fault</strong></p>
+<p>It&#x27;s only been a month or two since COVID-19 pushed the economy into a downturn. If that&#x27;s enough to leave you unable to pay rent, you haven&#x27;t managed your own risk very well. If you&#x27;d saved some money, you&#x27;d be fine.</p>
+<p><strong>“I’d like real estate agents and landlords to seek compensation from the government instead of demanding payment from tenants or debtors as usual.”</strong></p>
+<p class="subhead"><strong>→ Don’t push the burden onto landlords</strong></p>
+<p>I doubt the government will compensate landlords that easily when the rent doesn&#x27;t come in. And I don&#x27;t think taxpayers should be covering it in the first place. Telling landlords to bear the burden while giving tenants in arrears a pass strikes me as all kinds of wrong.</p>
+<p><strong>“You can tell people to pay all you want, but they don’t have enough money. You can’t ask them to do the impossible.”</strong></p>
+<p><strong>→ Rent is paid in advance. If you can’t pay, don’t live there next month</strong></p>
+<p>Get another job, borrow money, apply for public assistance, and so on. There are plenty of ways to come up with the money. Normally you pay near the end of the month for the right to live there the following month. If you really can&#x27;t pay, you move out. Staying in arrears is generally deliberate.</p>
+<p><strong>“I want us to be a society that’s more tolerant of rent arrears and missed loan payments.”</strong></p>
+<p><strong>→ I’d like people to get angrier about unpaid rent and loans</strong></p>
+<p>If being more tolerant of tenants who don&#x27;t pay made everybody happy, that would be fine. But if we let people get away with not paying rent, somebody has to pick up the tab. Landlords take the hit first. Then it gets passed on to tenants who do pay, through rents, security deposits, key money, and guarantor fees.</p>
+<p>Right now, most people come up with the rent even when it&#x27;s hard. People who really can&#x27;t pay go back to their parents&#x27; place, stay with someone they know, or move somewhere cheaper. Then there are the few who take advantage of strong tenant protections to stay put without paying.</p>
+<p>It&#x27;s a classic case of honest people getting taken for suckers, and it&#x27;s rotten. I think we could stand to get a lot angrier with those people.</p>
+<p>However bad the economy gets, there&#x27;s no excuse for justifying unpaid rent and making honest people clean up the mess.</p>
+<p><strong>Pay your rent even if it’s hard. If you can’t, move out.</strong></p></div>
+</article>
+<article class="book-section" id="entry-3531">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.31</span> · <time datetime="2020-06-28">2020-06-28</time> · Money Philosophy</p>
+    <h3>Do You Really Need 100 Million Yen?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3531.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Every so often I see the term “100-million-yen club” in a personal finance magazine. It refers to people who&#x27;ve built up at least 100 million yen in assets.</p>
+<p>Whenever I see it, I wonder, “Do I really need 100 million yen?”</p>
+<p>Sure, I&#x27;d love to have 100 million yen. What I really mean is, “Is building up a full 100 million yen a good use of my time and effort?”</p>
+<p>Unless you hit the jackpot somehow, you&#x27;ll probably be at least 40 by the time you&#x27;ve saved 100 million yen. The rule of thumb for retirement savings is 20 million yen. Let&#x27;s give ourselves some room and say 30 million yen at age 60. If you have 100 million yen at age 40, that leaves 70 million yen to spend over the 20 years until age 60, or an average of 3.5 million yen a year. Doesn&#x27;t that seem excessive?</p>
+<p>With tens of millions of yen, you can also expect some investment returns. Besides, anyone who can save 100 million yen by 40 can probably enjoy a frugal life and doesn&#x27;t need 3.5 million yen a year. Or they&#x27;re pretty capable and can expect to earn some income one way or another.</p>
+<p>In that case, I think it makes more sense to downshift on work and saving before you reach the 100-million-yen club. Staying that disciplined all the way to 100 million yen strikes me as a pretty inefficient way to go.</p>
+<p>The 100-million-yen club has an enviable ring to it. It makes you want to get there yourself. But the 50-million-yen club gives you more bang for your buck. For that matter, the 25-million-yen club might be the best of all.</p>
+<p>Then there are the people who make it to 100 million yen on one big investment win. You heard about them all the time during the Bitcoin boom.</p>
+<p>I&#x27;ve never done it, so I can&#x27;t say for sure. But as someone who dabbles in investing, I&#x27;d guess you&#x27;re taking on a lot of risk on the way to 100 million yen. I wonder if 100 million yen is worth going after at that level of risk. Even if the bet goes your way, wouldn&#x27;t it be fine to cash out a little sooner?</p>
+<p>Either way, I&#x27;ll take a life that works over a label that sounds good.</p>
+<p>I&#x27;d like to set my target by working backward from a level of spending I&#x27;d be happy with. Then I can keep the work, the belt-tightening, and the investment risk in proportion to that target.</p></div>
+</article>
+<article class="book-section" id="entry-3904">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.32</span> · <time datetime="2021-06-18">2021-06-18</time> · Asset Management</p>
+    <h3>What Happens If You Skip Your National Health Insurance Premiums?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3904.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I wrote earlier that my National Health Insurance premium notice had arrived. The first installment is due at the end of this month. What happens if I don&#x27;t pay?</p>
+<p>It&#x27;s on the Labor and Social Security Attorney (Sharoushi) exam, so I&#x27;ll write it down to help it stick.</p>
+<p>First, if you&#x27;re more than a year behind, you have to hand back your insurance card. You&#x27;re issued a certificate of eligibility in its place.</p>
+<p>Ordinarily, you show your insurance card at the hospital, pay 30% yourself, and the city pays the hospital the other 70%. With a certificate of eligibility, you pay the hospital the entire bill up front and get the 70% back later.</p>
+<p>If you&#x27;re more than a year and a half behind, apparently they can take tougher steps, such as suspending benefit payments altogether.</p>
+<p>At the same time, they can look into assets like bank deposits and life insurance policies, ask your employer about your pay, and seize property or garnish wages.</p>
+<p>What do you make of all that?</p>
+<p>My reaction is that it&#x27;s awfully lenient...</p>
+<p>I don&#x27;t know when they&#x27;d actually seize anything. It probably depends on the amount overdue, what assets you have, and how competent and motivated the ward office and the person handling your case are.</p>
+<p>At any rate, as long as nothing gets seized, you can pay zero yen in premiums for a year and still get medical care at a 30% copay.</p>
+<p>Isn&#x27;t that absurd?</p>
+<p>Premiums are based on income to begin with, and there are all kinds of reductions and exemptions. There may be a tiny minority I genuinely feel sorry for, but by and large I think people have themselves to blame. They&#x27;re probably in debt up to their ears, putting fun ahead of bills, or just too cheap to pay.</p>
+<p>It seems wrong to me that people like that can get medical care without paying any premiums.</p>
+<p>I&#x27;d like hospitals to share a system that checks payments. If the front desk finds you&#x27;re even one yen behind, meaning you missed the deadline on the first reminder, you&#x27;d have to cover the whole bill to get treatment. Paying up later would only restore coverage going forward. There&#x27;d be no retroactive benefits. And of course I&#x27;d make no exceptions, whether someone was gravely ill or a child.</p>
+<p>These people figure they can get away with it because health is involved and no one&#x27;s going to abandon them, even if they haven&#x27;t paid. I can&#x27;t stand that rotten attitude. Measures like these seem only fair to me.</p>
+<p>Honestly, I think a lifetime ban from public insurance after a year or more in arrears would be fine.</p>
+<p>Depending on how you go about it, you could probably avoid having anything seized altogether. And once I go to Sendai it won&#x27;t concern me. But I&#x27;m a rule follower at heart, and getting payment reminders over and over would bother me. It rankles that someone clever can save 20,000 yen this way, but I&#x27;ll go pay up, however much it hurts.</p></div>
+</article>
+<article class="book-section" id="entry-4295">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.33</span> · <time datetime="2022-06-28">2022-06-28</time> · Money Philosophy</p>
+    <h3>Once You Have 50 Million Yen, the Money Barely Goes Down</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4295.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I went into semi-retirement with total assets of 42 million yen, and I currently have around 56 million yen.</p>
+<p>Sometimes when I&#x27;m interviewed by the media, someone tells me, “I&#x27;d go through 50 million yen in no time. I&#x27;d be too scared to quit my job.” In my experience, though, once you&#x27;ve saved 50 million yen, the money barely goes down.</p>
+<p>First, there&#x27;s the earning power of the assets themselves. I hold about 40 million yen in risk assets. If they return 3% a year, that&#x27;s 1.2 million yen. Of course, the return varies, but over the long run it&#x27;s perfectly reasonable to expect it to average out around there. If it came down to it, I could live on that alone.</p>
+<p>The even bigger thing is the intangible assets I picked up along the way to saving 50 million yen.</p>
+<p>To build up several times the average assets of people my age, I worked hard at my job, built up multiple streams of income, learned how to save money and made a habit of it, and learned how to invest.</p>
+<p>So doing a little part-time work is easy for me, I&#x27;ve got income coming from several places, and living frugally is no hardship.</p>
+<p>People can needle me with, “What&#x27;s supposed to be fun about living like that?” It won&#x27;t change how I live. I don&#x27;t get reckless thoughts like, “If I grow my money with Bitcoin, I can live it up a little more,” either. I learned to get past that kind of distracting thought while I was building my savings.</p>
+<p>After putting myself through all that training, keeping 50 million yen takes no hardship or effort and causes me no stress.</p>
+<p>The same 50 million yen can mean two very different things. Having 50 million yen dropped in your lap feels completely different from working to save up 50 million yen. With a windfall, the money might disappear as fast as people say. When you save it yourself and have those intangible assets, it doesn&#x27;t work that way.</p>
+<p>50 million yen is a lot of money in itself, and the intangible assets you earn getting there are worth a hell of a lot too. Put the 50 million yen and the intangible assets together, and I think they&#x27;re easily worth more than 100 million yen.</p></div>
+</article>
+<article class="book-section" id="entry-4755">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.34</span> · <time datetime="2023-09-14">2023-09-14</time> · Money Philosophy</p>
+    <h3>Ungentlemanly Conduct</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4755.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m on a trip right now. This happened in Akita on the first day.</p>
+<p>I wanted to try the local specialty, kiritanpo, so I went to an izakaya. I&#x27;d have preferred a good lunch deal, but I couldn&#x27;t find a suitable place, so I went for dinner.</p>
+<p>I know the usual thing at an izakaya is to order at least one drink. But I don&#x27;t like alcohol. The soft drinks, like oolong tea and Calpis, were about 500 yen a glass. Even the cover charge for the little appetizer adds up, so I decided I wasn&#x27;t ordering a drink.</p>
+<p>The server came over, and I ordered the kiritanpo and the iburigakko, a smoked pickled daikon, that I&#x27;d come for. When they asked, “What would you like to drink?” I held firm and said, “No, I&#x27;m good, thanks.” The server went, “Oh… I see.” There was a slightly awkward moment before they went back.</p>
+<p>Apparently the server who took my order was new. I was sitting near the kitchen, so I could hear this exchange.</p>
+<blockquote><p>“Table so-and-so says they don&#x27;t want a drink…” “Hmm. All right, that&#x27;s fine.”</p></blockquote>
+<p>A grown-up would normally sip some local Akita sake, I suppose. Or at least have a beer or a lemon sour. Even if you don&#x27;t drink, you&#x27;d order a glass of oolong tea when you go to an izakaya.</p>
+<p>I saved myself 500 yen and committed an act of ungentlemanly conduct. If being a gentleman means throwing away 500 yen, I found myself thinking I&#x27;d rather pass.</p>
+<p>In the past I&#x27;d at least grudgingly order a drink when I went to an izakaya. Last year in Akita, when I had shottsuru hot pot, I ordered oolong tea.</p>
+<p>It feels like I&#x27;ve finally crossed a line. I don&#x27;t want to spend even one yen if I can help it. I&#x27;m spending more than I used to, but I&#x27;ve gotten even more tightfisted about money.</p>
+<p>Will I end up taking it so far that I refuse the appetizer, say no even when they ask me to order a drink, and refuse to order one even if I go with someone else?</p></div>
+</article>
+<article class="book-section" id="entry-4800">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.35</span> · <time datetime="2023-10-28">2023-10-28</time> · Asset Management</p>
+    <h3>Odds and Ends About Renting</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4800.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Not long ago I wrote about <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4792.html">moving to Osaka next summer</a>, and I&#x27;ve been daydreaming about my new life. I&#x27;ve had a few thoughts and noticed a few things along the way, so I figured I&#x27;d gather these odds and ends about renting in one post.</p>
+<p class="subhead"><strong>■ Can I Get the Brokerage Fee Waived?</strong></p>
+<p>When you sign a lease, there&#x27;s a brokerage fee to pay. I&#x27;ve paid it every time so far.</p>
+<p>But looking at listings on sites like SUUMO, I&#x27;ve seen real estate agencies advertise, “We don&#x27;t charge a brokerage fee.”</p>
+<p>The going rate is one month&#x27;s rent, so bringing it down to zero would be a big deal. I doubt they&#x27;d do a slapdash cleaning job before handing over the keys just because the fee is zero.</p>
+<p>The question is whether they waive the fee only on specific properties or on anything they can broker. Just about any agency can arrange a lease for most properties listed online, so it&#x27;d be great if it were the latter.</p>
+<p>I&#x27;ll look into it some more and try to sign a lease without paying a brokerage fee if I can.</p>
+<p><strong>■ Low-Rise Apartments Have Their Advantages</strong></p>
+<p>Japanese rental listings generally distinguish between larger apartment buildings, called manshon, and smaller walk-ups, called apāto. My impression is that the larger buildings cost more but are more comfortable. They look nicer, the views are better, and reinforced-concrete construction offers better insulation.</p>
+<p>Still, when I think about how I live, the smaller buildings have their advantages.</p>
+<p>I&#x27;ve been coming and going much more often since I semi-retired.</p>
+<p>Before, I&#x27;d usually go to work in the morning, come home at night, and stay in.</p>
+<p>These days, I go out first thing in the morning to take out the trash. I head to the gym a little before 10 and come back at noon. In the afternoon, I go out again to the library, for a bike ride, or to do some shopping, and come back around evening. After 9 at night, I go to the gym to take a bath.</p>
+<p>Wouldn&#x27;t it get old having to take the elevator every time I came or went if I lived on, say, the fifth floor? Getting out the door looks a whole lot easier from the first or second floor of a walk-up.</p>
+<p class="subhead"><strong>■ Curtains Matter</strong></p>
+<p>I&#x27;ve been staying in business hotels a lot lately, and one thing I&#x27;ve noticed is just how good the curtains are.</p>
+<p>I use blackout curtains at home, but I can still tell whether it&#x27;s light or dark outside. In some hotels, once you close the curtains, you can&#x27;t tell what time it is or what&#x27;s going on outside at all.</p>
+<p>When I touch them, they&#x27;re way thicker than mine. The light blocking and the fabric must be a notch or two better.</p>
+<p>I like it dark when I sleep. If my new place has different-sized windows, I&#x27;ll have to replace the curtains. I&#x27;d like to be a bit choosy when I do.</p>
+<p><strong>■ Why Isn&#x27;t There Anywhere to Dry the Dishes?</strong></p>
+<p>Here&#x27;s the kitchen in my current place.</p>
+<p>The shelf at the top of the photo is there for wet dishes after washing up. Every walk-up I&#x27;ve lived in has had one. There&#x27;s not enough space on it, so I also use the basket at the bottom right of the photo.</p>
+<p>Looking at listings, though, a lot of kitchens don&#x27;t come with a drying shelf. That&#x27;s fine if there&#x27;s room for a drying basket, but some places don&#x27;t even have that. You can put a basket in the sink area, but it gets in the way of washing up, and often the sink is too narrow for it in the first place. I can&#x27;t get my head around it.</p>
+<p>Apparently they don&#x27;t expect people living alone to cook much. There are so many places with sorry excuses for kitchens. Electric hot plates are a prime example. You can&#x27;t even boil water properly on them.</p>
+<p>However cheap the rent, a place where I can&#x27;t cook a decent meal is out of the question.</p>
+<p>Those are the things that have been on my mind. I&#x27;ll be living there for two or three years, so I&#x27;d like to find a place I&#x27;m happy with.</p></div>
+</article>
+<article class="book-section" id="entry-4913">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.36</span> · <time datetime="2024-02-15">2024-02-15</time> · Asset Management</p>
+    <h3>My parents&#x27; assets</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4913.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I help my parents with their tax returns, which gave me a chance to find out how much they own.</p>
+<p>Until now I&#x27;d had it roughly pegged at 500 million yen. Their stocks alone are now worth 680 million yen, thanks to the recent rise in share prices.</p>
+<p>Of course, there&#x27;s more than stock. They probably have tens of millions of yen in cash and bank deposits. They own the land and house where I grew up, plus several plots of land, since the family farmed for generations. On top of that, they have several old Japanese koban gold coins worth 1 million yen or more apiece.</p>
+<p>All told, I&#x27;d guess they have 800 million yen.</p>
+<p>They also bring in around 20 million yen a year from dividends and pensions. My grandmother, who&#x27;s now 88, probably has a decent amount of money herself, and they&#x27;ll eventually inherit it. Even so, my parents live extremely modestly.</p>
+<p>It depends on share prices, but their assets should eventually pass 1 billion yen. They&#x27;re fairly well off.</p>
+<p>Apparently, when my parents got married, my grandfather built them a house on what used to be a field. Having practically no housing costs was a big deal. They both worked, lived frugally, and started investing when they were young. That seems to be how they ended up with so much.</p>
+<p>I don&#x27;t count on my parents&#x27; assets in my financial plan. Realistically, though, if I live to the average life expectancy, I&#x27;m almost certain to inherit several hundred million yen.</p>
+<p>I have one sibling, a younger sister. I get along well with my parents and my sister, so I can hardly see it ending in “You&#x27;re not getting even 1 yen.” It seems reasonable to at least count the shares in my name, currently worth about 100 million yen.</p>
+<p>Put that together with the 60 million yen I have now and I&#x27;d have 160 million yen. At that point, it feels a little ridiculous to be working for 1,000 yen an hour and eating dry, miserable sliced bread.</p>
+<p>But my parents are both around 65 and in good health. Any inheritance is a long way off, and I have no idea exactly when it would happen. It&#x27;s neither something I can plan for nor something I ought to. Finding out they have 800 million yen doesn&#x27;t really let me change how I live.</p>
+<p>I feel like I&#x27;m not making much use of my good luck, but tomorrow I&#x27;ll eat some lousy bread and head off to work again.</p></div>
+</article>
+<article class="book-section" id="entry-5056">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.37</span> · <time datetime="2024-07-04">2024-07-04</time> · Money Philosophy</p>
+    <h3>Do I Have to Be Consistent?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5056.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I got this comment on my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5054.html">asset update</a>.</p>
+<blockquote><p>You moan that you don&#x27;t have enough money, then moan that your assets are going up. You keep taking part-time jobs and getting gift certificates from your parents as pocket money. Nothing you&#x27;re doing adds up.</p></blockquote>
+<p>I often get comments like this pointing out that I&#x27;m contradicting myself, so I want to put down how I see it.</p>
+<p>One big goal I set for semi-retirement was to let my assets go down gradually. Having more money at this point won&#x27;t make me especially happy. I may as well put what I have to good use.</p>
+<p>Still, I don&#x27;t want to spend needlessly, and I don&#x27;t want to pay more for the same thing. If there&#x27;s an easy part-time job, I want to take it. If there&#x27;s no work at all, I get antsy. If someone offers me money, I&#x27;ll gratefully accept it.</p>
+<p>All of that pulls against the goal of drawing down my assets, but each is something I genuinely want.</p>
+<p>It&#x27;s like wanting to live a healthy life while still wanting grilled meat and sweets, or wanting to watch the Olympics and the World Cup even if it costs me sleep.</p>
+<p>What matters is satisfying each of those wants to a reasonable extent and still being happy with where I end up overall.</p>
+<p>It&#x27;s complete nonsense to go through life trying to keep every action consistent and free of contradictions.</p>
+<p>I could ignore what I actually want and spend excessively or swear off part-time work altogether just to make my actions line up with my target. That would be pointless, if not downright counterproductive.</p>
+<p>Looking at where I am now, I think I&#x27;ve tilted a bit too far toward satisfying those individual wants.</p>
+<p>Even allowing for how well stocks have done, 70 million yen is too much for me to be sitting on. There&#x27;s still plenty of room to turn assets into happiness.</p>
+<p>It&#x27;s the balance that matters to me. That&#x27;s what I&#x27;ll pay attention to as I go.</p></div>
+</article>
+<article class="book-section" id="entry-5561">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 3.38</span> · <time datetime="2025-11-09">2025-11-09</time> · Money Philosophy</p>
+    <h3>Living Alone With 100 Million Yen Is Embarrassing</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5561.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5553.html">October 2025 Assets Update</a>, I wrote that my total assets had reached 80 million yen.</p>
+<p>Then Cowper Yoshioka left me this comment.</p>
+<blockquote><p>Congratulations on passing 80 million yen in total assets. At this rate, you look set to reach 100 million yen before 2030.</p></blockquote>
+<p>It&#x27;s been about seven and a half years since I semi-retired. My total assets have grown from 42 million yen at the start to 81 million yen.</p>
+<p>Stock prices and exchange rates can move the numbers around, so there&#x27;s no telling for sure. But as the commenter says, at this pace I could have 100 million yen in assets before too long.</p>
+<p>A hundred million yen is a figure people associate with being rich. Some may even have it as a goal.</p>
+<p>But I think having 100 million yen when you live alone is embarrassing.</p>
+<p>Special circumstances might be a different story. Maybe a big income comes in without any trouble, or your pension is zero yen and you need the assets. Otherwise, it&#x27;s a waste to sit on that much money.</p>
+<p>It&#x27;s like announcing that I&#x27;m somebody who has no idea how to use money meaningfully.</p>
+<p>Unless you&#x27;ve reached some extraordinary state of contentment, spending more could still improve your quality of life. It hardly seems smart to keep piling up money you&#x27;ll never get around to spending before you die.</p>
+<p>Frankly, 80 million yen already feels a little embarrassing. I need to get serious about drawing it down before I make it worse.</p></div>
+</article></section>
+<aside class="takeaway"><h3>Found this chronicle valuable? Give it a ★ Star on GitHub</h3><p>Compiled with explicit permission from Keisuke Kanamura as a completely free, non-commercial open-source edition. If this 15-year primary financial log helped your own planning, starring the repository helps more readers discover it.</p><a href="https://github.com/anneheartrecord/time-is-money-fire">Star on GitHub ↗</a></aside>
+<nav class="pager" aria-label="The Seven Volumes"><a href="./vol-2.html" rel="prev"><small>Previous Volume</small>← Volume II</a><a href="./vol-4.html" rel="next"><small>Next Volume</small>Volume IV →</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-840" data-section="entry-840">§ 3.1 · My 2014 Budget</a></li><li><a href="#entry-1274" data-section="entry-1274">§ 3.2 · My 2015 Budget</a></li><li><a href="#entry-1692" data-section="entry-1692">§ 3.3 · The More I Learn About Money, the Harder It Is to Join the Conversation</a></li><li><a href="#entry-2086" data-section="entry-2086">§ 3.4 · However Miserable Work Gets, I Don&#x27;t Treat Myself</a></li><li><a href="#entry-2895" data-section="entry-2895">§ 3.5 · Frugality Is a Legal Loophole</a></li><li><a href="#entry-2972" data-section="entry-2972">§ 3.6 · I Make a Point of Ignoring “Things I’m Glad I Bought” Articles</a></li><li><a href="#entry-3050" data-section="entry-3050">§ 3.7 · Seeing High School Girls Carrying Starbucks Cups</a></li><li><a href="#entry-3999" data-section="entry-3999">§ 3.8 · Frugality Changes the Way You See the World</a></li><li><a href="#entry-4006" data-section="entry-4006">§ 3.9 · Your Hourly Wage Has Nothing to Do with Saving Money</a></li><li><a href="#entry-4068" data-section="entry-4068">§ 3.10 · The Downside of Going All In on Frugality</a></li><li><a href="#entry-4092" data-section="entry-4092">§ 3.11 · Is the Staff Cafeteria Worth It?</a></li><li><a href="#entry-5178" data-section="entry-5178">§ 3.12 · Is Living in a Cheap Apartment Like Going to a Bottom-Tier High School?</a></li><li><a href="#entry-5477" data-section="entry-5477">§ 3.13 · A Sample Budget for Living on 1 Million Yen a Year</a></li><li><a href="#entry-5601" data-section="entry-5601">§ 3.14 · I Really Don’t Need Time-Saving Appliances</a></li><li><a href="#entry-2488" data-section="entry-2488">§ 3.15 · My Passive Income</a></li><li><a href="#entry-2829" data-section="entry-2829">§ 3.16 · I don&#x27;t let dividends sway me</a></li><li><a href="#entry-2876" data-section="entry-2876">§ 3.17 · What I Keep in Mind When Investing</a></li><li><a href="#entry-2913" data-section="entry-2913">§ 3.18 · Single Individual Investors Have an Edge When Stocks Fall</a></li><li><a href="#entry-3417" data-section="entry-3417">§ 3.19 · What Bothers Me About the News Coverage of the Stock Market Crash</a></li><li><a href="#entry-3454" data-section="entry-3454">§ 3.20 · Would I Have Semi-Retired Right After a Once-in-a-Decade Crash?</a></li><li><a href="#entry-3854" data-section="entry-3854">§ 3.21 · Asset Report: April 2021</a></li><li><a href="#entry-4084" data-section="entry-4084">§ 3.22 · A Market Crash Is the Real Test of Semi-Retirement</a></li><li><a href="#entry-4322" data-section="entry-4322">§ 3.23 · Why People Who Excel at Work Can Stumble at Investing</a></li><li><a href="#entry-4530" data-section="entry-4530">§ 3.24 · Thinking Through How I’ll Use the New NISA</a></li><li><a href="#entry-5035" data-section="entry-5035">§ 3.25 · What Happens to My Semi-Retirement if the Market Crashes?</a></li><li><a href="#entry-5844" data-section="entry-5844">§ 3.26 · Why Do People Get Called NISA-Poor?</a></li><li><a href="#entry-5866" data-section="entry-5866">§ 3.27 · Be a Fool</a></li><li><a href="#entry-3131" data-section="entry-3131">§ 3.28 · This Year&#x27;s Resident Tax and National Health Insurance Premium Are In</a></li><li><a href="#entry-3225" data-section="entry-3225">§ 3.29 · Should I Pay Into the National Pension or Take the Exemption?</a></li><li><a href="#entry-3443" data-section="entry-3443">§ 3.30 · Pay Your Rent Even If It’s Hard. If You Can’t, Move Out.</a></li><li><a href="#entry-3531" data-section="entry-3531">§ 3.31 · Do You Really Need 100 Million Yen?</a></li><li><a href="#entry-3904" data-section="entry-3904">§ 3.32 · What Happens If You Skip Your National Health Insurance Premiums?</a></li><li><a href="#entry-4295" data-section="entry-4295">§ 3.33 · Once You Have 50 Million Yen, the Money Barely Goes Down</a></li><li><a href="#entry-4755" data-section="entry-4755">§ 3.34 · Ungentlemanly Conduct</a></li><li><a href="#entry-4800" data-section="entry-4800">§ 3.35 · Odds and Ends About Renting</a></li><li><a href="#entry-4913" data-section="entry-4913">§ 3.36 · My parents&#x27; assets</a></li><li><a href="#entry-5056" data-section="entry-5056">§ 3.37 · Do I Have to Be Consistent?</a></li><li><a href="#entry-5561" data-section="entry-5561">§ 3.38 · Living Alone With 100 Million Yen Is Embarrassing</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">Original Author: Keisuke Kanamura (Kim) · Source: Time is money キムのセミリタイア日記 · Non-Commercial Open-Source Edition</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="Book Contents">
+  <header><h2>Book Contents</h2><form method="dialog"><button aria-label="Close">×</button></form></header>
+  <nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html" aria-current="page">Volume III</a><ul class="spine-parts"><li><a href="#part-3-1">Chapter 1 · Spending Immunity: Budget Discipline &amp; Rejecting Lifestyle Creep</a></li><li><a href="#part-3-2">Chapter 2 · The Compounding Engine: Index Discipline &amp; Doubling Capital</a></li><li><a href="#part-3-3">Chapter 3 · Boundaries of Money: Housing, Parents&#x27; Wealth &amp; the 100M Yen Myth</a></li></ul></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-840" data-section="entry-840">§ 3.1 · My 2014 Budget</a></li><li><a href="#entry-1274" data-section="entry-1274">§ 3.2 · My 2015 Budget</a></li><li><a href="#entry-1692" data-section="entry-1692">§ 3.3 · The More I Learn About Money, the Harder It Is to Join the Conversation</a></li><li><a href="#entry-2086" data-section="entry-2086">§ 3.4 · However Miserable Work Gets, I Don&#x27;t Treat Myself</a></li><li><a href="#entry-2895" data-section="entry-2895">§ 3.5 · Frugality Is a Legal Loophole</a></li><li><a href="#entry-2972" data-section="entry-2972">§ 3.6 · I Make a Point of Ignoring “Things I’m Glad I Bought” Articles</a></li><li><a href="#entry-3050" data-section="entry-3050">§ 3.7 · Seeing High School Girls Carrying Starbucks Cups</a></li><li><a href="#entry-3999" data-section="entry-3999">§ 3.8 · Frugality Changes the Way You See the World</a></li><li><a href="#entry-4006" data-section="entry-4006">§ 3.9 · Your Hourly Wage Has Nothing to Do with Saving Money</a></li><li><a href="#entry-4068" data-section="entry-4068">§ 3.10 · The Downside of Going All In on Frugality</a></li><li><a href="#entry-4092" data-section="entry-4092">§ 3.11 · Is the Staff Cafeteria Worth It?</a></li><li><a href="#entry-5178" data-section="entry-5178">§ 3.12 · Is Living in a Cheap Apartment Like Going to a Bottom-Tier High School?</a></li><li><a href="#entry-5477" data-section="entry-5477">§ 3.13 · A Sample Budget for Living on 1 Million Yen a Year</a></li><li><a href="#entry-5601" data-section="entry-5601">§ 3.14 · I Really Don’t Need Time-Saving Appliances</a></li><li><a href="#entry-2488" data-section="entry-2488">§ 3.15 · My Passive Income</a></li><li><a href="#entry-2829" data-section="entry-2829">§ 3.16 · I don&#x27;t let dividends sway me</a></li><li><a href="#entry-2876" data-section="entry-2876">§ 3.17 · What I Keep in Mind When Investing</a></li><li><a href="#entry-2913" data-section="entry-2913">§ 3.18 · Single Individual Investors Have an Edge When Stocks Fall</a></li><li><a href="#entry-3417" data-section="entry-3417">§ 3.19 · What Bothers Me About the News Coverage of the Stock Market Crash</a></li><li><a href="#entry-3454" data-section="entry-3454">§ 3.20 · Would I Have Semi-Retired Right After a Once-in-a-Decade Crash?</a></li><li><a href="#entry-3854" data-section="entry-3854">§ 3.21 · Asset Report: April 2021</a></li><li><a href="#entry-4084" data-section="entry-4084">§ 3.22 · A Market Crash Is the Real Test of Semi-Retirement</a></li><li><a href="#entry-4322" data-section="entry-4322">§ 3.23 · Why People Who Excel at Work Can Stumble at Investing</a></li><li><a href="#entry-4530" data-section="entry-4530">§ 3.24 · Thinking Through How I’ll Use the New NISA</a></li><li><a href="#entry-5035" data-section="entry-5035">§ 3.25 · What Happens to My Semi-Retirement if the Market Crashes?</a></li><li><a href="#entry-5844" data-section="entry-5844">§ 3.26 · Why Do People Get Called NISA-Poor?</a></li><li><a href="#entry-5866" data-section="entry-5866">§ 3.27 · Be a Fool</a></li><li><a href="#entry-3131" data-section="entry-3131">§ 3.28 · This Year&#x27;s Resident Tax and National Health Insurance Premium Are In</a></li><li><a href="#entry-3225" data-section="entry-3225">§ 3.29 · Should I Pay Into the National Pension or Take the Exemption?</a></li><li><a href="#entry-3443" data-section="entry-3443">§ 3.30 · Pay Your Rent Even If It’s Hard. If You Can’t, Move Out.</a></li><li><a href="#entry-3531" data-section="entry-3531">§ 3.31 · Do You Really Need 100 Million Yen?</a></li><li><a href="#entry-3904" data-section="entry-3904">§ 3.32 · What Happens If You Skip Your National Health Insurance Premiums?</a></li><li><a href="#entry-4295" data-section="entry-4295">§ 3.33 · Once You Have 50 Million Yen, the Money Barely Goes Down</a></li><li><a href="#entry-4755" data-section="entry-4755">§ 3.34 · Ungentlemanly Conduct</a></li><li><a href="#entry-4800" data-section="entry-4800">§ 3.35 · Odds and Ends About Renting</a></li><li><a href="#entry-4913" data-section="entry-4913">§ 3.36 · My parents&#x27; assets</a></li><li><a href="#entry-5056" data-section="entry-5056">§ 3.37 · Do I Have to Be Consistent?</a></li><li><a href="#entry-5561" data-section="entry-5561">§ 3.38 · Living Alone With 100 Million Yen Is Embarrassing</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="Search the book">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">Search the book</label>
+    <input type="search" id="search-input" placeholder="Search chapters &amp; text…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="Close">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"No matching entries.","load_error":"The index could not load. Reload to try again.","results":"{count} posts · Page {page} of {pages}","badge_in_book":"In Book","meta_comments":"Comments"}}</script>
 </body>
 </html>

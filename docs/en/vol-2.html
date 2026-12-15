@@ -6,43 +6,824 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Tipping Point: Walking Away at Age 33</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">Contents</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">Home &amp; Prologue</a><a href="./archive.html">Full 5,383-Post Index</a><a href="./index.html#pdf">Download PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">Search the book</label>
-      <input type="search" id="search-input" placeholder="Search curated chapters &amp; text…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="Search the book" title="Search the book">⌘K</button>
+      <a href="../pdf/time-is-money-en.pdf" title="PDF Edition">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star" title="★ Star">★ Star</a>
+      <nav class="languages" aria-label="Language"><a href="../zh/vol-2.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中</a><a href="../ja/vol-2.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="./vol-2.html" lang="en" hreflang="en" data-lang="en" aria-current="page">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="Language"><a href="../zh/vol-2.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">简体中文</a><a href="../ja/vol-2.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="./vol-2.html" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>Book Contents</summary><nav aria-label="Book Contents"><ul><li><a href="./vol-0.html">Prologue · Introduction &amp; 15-Year Wealth Panorama</a></li><li><a href="./vol-1.html">Volume I · Awakening &amp; Asceticism: Salaried Capital Accumulation</a></li><li><a href="./vol-2.html" aria-current="page">Volume II · The Tipping Point: Walking Away at Age 33</a></li><li><a href="./vol-3.html">Volume III · Money Philosophy &amp; The Compounding Engine</a></li><li><a href="./vol-4.html">Volume IV · Life After Leaving: Light Gigs, Low Desires &amp; Multi-City Living</a></li><li><a href="./vol-5.html">Volume V · The Second Half: Die With Zero &amp; The Courage to Spend</a></li><li><a href="./vol-6.html">Appendix · 15-Year Primary Financial Ledger Archive</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">Book Contents</p><nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html" aria-current="page">Volume II</a><ul class="spine-parts"><li><a href="#part-2-1">Chapter 1 · Pre-Exit Math: Taxes, Social Insurance &amp; Severance</a></li><li><a href="#part-2-2">Chapter 2 · The Countdown: Paid Leave Negotiations &amp; Final Day</a></li><li><a href="#part-2-3">Chapter 3 · Unaffiliated for the First Time: 41.89M Yen &amp; Month One</a></li></ul></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">Volume II · 2017–2018.04</p>
   <h1>The Tipping Point: Walking Away at Age 33</h1>
 </header>
-<div class="prose volume-intro"><p>The tense months leading up to March 2018: locking in 41.89M JPY with a 10.90M JPY risk-free cash buffer, negotiating paid leave, delivering his farewell speech, and navigating apartment rentals as an unemployed freelancer.</p></div>
+<div class="lead prose"><p>The tense months leading up to March 2018: locking in 41.89M JPY with a 10.90M JPY risk-free cash buffer, negotiating paid leave, delivering his farewell speech, and navigating apartment rentals as an unemployed freelancer.</p></div>
+<nav class="volume-outline" aria-label="Chapters &amp; Sections"><div><a href="#part-2-1">Chapter 1 · Pre-Exit Math: Taxes, Social Insurance &amp; Severance</a><ul><li><a href="#entry-2400" title="If I Quit My Job, What About Recognition and Contributing to Society?">§ 2.1</a></li><li><a href="#entry-2432" title="I Told My Unit Supervisor I Planned to Resign">§ 2.2</a></li><li><a href="#entry-2435" title="Why I Can Semi-Retire Without Hesitation, No Matter How Many People Object">§ 2.3</a></li><li><a href="#entry-2445" title="I Told My Parents I Was Going to Semi-Retire">§ 2.4</a></li><li><a href="#entry-2452" title="What I Expect to Pay in Taxes and Social Insurance After Semi-Retirement">§ 2.5</a></li><li><a href="#entry-2463" title="I Ran the Numbers on My Severance Pay">§ 2.6</a></li><li><a href="#entry-2464" title="Working After Semi-Retirement">§ 2.7</a></li><li><a href="#entry-2472" title="How Should I Use Up My Paid Leave?">§ 2.8</a></li><li><a href="#entry-2474" title="I should see more of the bright side once I semi-retire">§ 2.9</a></li><li><a href="#entry-2491" title="What I’m Looking Forward to Before Semi-Retirement">§ 2.10</a></li></ul></div><div><a href="#part-2-2">Chapter 2 · The Countdown: Paid Leave Negotiations &amp; Final Day</a><ul><li><a href="#entry-2512" title="My First Trip Home After Telling My Parents I Was Going to Semi-Retire">§ 2.11</a></li><li><a href="#entry-2515" title="The Myth That Every Day in Semi-Retirement Is a Sunday">§ 2.12</a></li><li><a href="#entry-2520" title="I&#x27;ve Handed In My Resignation Request. Now to Fight for the Paid Leave!">§ 2.13</a></li><li><a href="#entry-2529" title="I Told My Coworkers I Was Leaving. How Did They React?">§ 2.14</a></li><li><a href="#entry-2546" title="Are Semi-Retirement Blues a Thing?">§ 2.15</a></li><li><a href="#entry-2558" title="I’ve Never Regretted Running Away">§ 2.16</a></li><li><a href="#entry-2568" title="After a Tug-of-War Over Paid Leave, My Last Day at Work Is Set">§ 2.17</a></li><li><a href="#entry-2579" title="The Ceiling on a Salaryman’s Happiness">§ 2.18</a></li><li><a href="#entry-2580" title="My Final Farewell Speech at Work, Open for Edits">§ 2.19</a></li><li><a href="#entry-2582" title="Four Things I Especially Hated About Work">§ 2.20</a></li><li><a href="#entry-2583" title="My Last Day at Work Is Over. Semi-Retirement Begins.">§ 2.21</a></li></ul></div><div><a href="#part-2-3">Chapter 3 · Unaffiliated for the First Time: 41.89M Yen &amp; Month One</a><ul><li><a href="#entry-2586" title="Thank You for Celebrating My Semi-Retirement, and How I Plan to Give Back">§ 2.22</a></li><li><a href="#entry-2590" title="My First Week Out of Work">§ 2.23</a></li><li><a href="#entry-2596" title="The responsibility that comes with work scares the hell out of me">§ 2.24</a></li><li><a href="#entry-2599" title="A Social Misfit Is Well Suited to Unemployment">§ 2.25</a></li><li><a href="#entry-2603" title="Asset Report: March 2018">§ 2.26</a></li><li><a href="#entry-2609" title="Can You Sign a Lease Without a Job? An Apartment Search Update">§ 2.27</a></li><li><a href="#entry-2613" title="Unaffiliated for the First Time in My Life">§ 2.28</a></li><li><a href="#entry-2617" title="Is It Embarrassing to Be Unemployed?">§ 2.29</a></li><li><a href="#entry-2621" title="Pension and Health Insurance Paperwork Is Done">§ 2.30</a></li><li><a href="#entry-2623" title="My Apartment Application Was Approved">§ 2.31</a></li><li><a href="#entry-2665" title="No Fixed Address, No Job">§ 2.32</a></li><li><a href="#entry-2689" title="Semi-Retirement Has Already Paid for Itself">§ 2.33</a></li><li><a href="#entry-2715" title="The Downsides of Semi-Retirement">§ 2.34</a></li></ul></div></nav>
 
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">Chapters</h2><ol class="chapter-list"><li><h3><a href="./entry-2452.html">What I Expect to Pay in Taxes and Social Insurance After Semi-Retirement</a></h3><p class="metadata"><span>Published <time datetime="2017-11-14">2017-11-14</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>I worked out rough monthly estimates for resident tax, pension contributions, and health insurance after I leave work. In the first two years, those bills will exceed what I save on commuting by about 700,000 yen.</p></li><li><h3><a href="./entry-2463.html">I Ran the Numbers on My Severance Pay</a></h3><p class="metadata"><span>Published <time datetime="2017-11-25">2017-11-25</time></span> · <span>Category Asset Management</span> · <span>Comments 0</span></p><p>If I leave my job next March, I expect to take home 1.425 million yen in severance. After taxes, social insurance and the move to Sapporo, I should still have about 400,000 yen left.</p></li><li><h3><a href="./entry-2464.html">Working After Semi-Retirement</a></h3><p class="metadata"><span>Published <time datetime="2017-12-05">2017-12-05</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>My cash reserves may come in higher than expected. Between drawing them down, earning money from my blog, and bringing in a little elsewhere, I might be able to get by in semi-retirement without a job.</p></li><li><h3><a href="./entry-2474.html">I should see more of the bright side once I semi-retire</a></h3><p class="metadata"><span>Published <time datetime="2017-12-07">2017-12-07</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>When I heard that Japan&#x27;s emperor would abdicate at the end of April 2019, I found I could simply look forward to the new era. If I were still working, I&#x27;d probably be thinking about all the paperwork and systems that would need changing.</p></li><li><h3><a href="./entry-2491.html">What I’m Looking Forward to Before Semi-Retirement</a></h3><p class="metadata"><span>Published <time datetime="2017-12-24">2017-12-24</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>With a little over three months to go before semi-retirement, I thought about taking a trip to give myself something to look forward to. Then I realized that daydreaming about life in Sapporo might be the best part.</p></li><li><h3><a href="./entry-2558.html">I’ve Never Regretted Running Away</a></h3><p class="metadata"><span>Published <time datetime="2018-02-18">2018-02-18</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>After spending high school mostly alone, I tried hard to fit in at university. I was happier once I quit forcing myself to stick with groups that made me miserable.</p></li><li><h3><a href="./entry-2568.html">After a Tug-of-War Over Paid Leave, My Last Day at Work Is Set</a></h3><p class="metadata"><span>Published <time datetime="2018-02-24">2018-02-24</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>I asked for my final three weeks off as paid leave. In the end I agreed to work one extra day and come back for the March 30 farewell ceremony.</p></li><li><h3><a href="./entry-2579.html">The Ceiling on a Salaryman’s Happiness</a></h3><p class="metadata"><span>Published <time datetime="2018-03-06">2018-03-06</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 0</span></p><p>Mornings generally agree with me, and even I hate getting out of bed on workdays. As long as you have to be at the office at a set time, even being great at your job won’t save you from that.</p></li><li><h3><a href="./entry-2580.html">My Final Farewell Speech at Work, Open for Edits</a></h3><p class="metadata"><span>Published <time datetime="2018-03-10">2018-03-10</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 0</span></p><p>I have one day of work left before I use up my paid leave and go into semi-retirement. Here is the full draft of my farewell speech, and I would love to hear what readers would change.</p></li><li><h3><a href="./entry-2582.html">Four Things I Especially Hated About Work</a></h3><p class="metadata"><span>Published <time datetime="2018-03-12">2018-03-12</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 0</span></p><p>I&#x27;ve finally made it to semi-retirement. Looking back, the worst parts of office life were drinking parties, reporting everything up the chain, coworkers wearing their emotions on their sleeves, and being left to figure out new assignments on my own.</p></li><li><h3><a href="./entry-2583.html">My Last Day at Work Is Over. Semi-Retirement Begins.</a></h3><p class="metadata"><span>Published <time datetime="2018-03-13">2018-03-13</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>I finished my last day at work on March 12 and finally reached the semi-retirement I&#x27;d dreamed of. Taking a walk in my pajamas the next morning, it really sank in that I didn&#x27;t have to go to work anymore.</p></li><li><h3><a href="./entry-2586.html">Thank You for Celebrating My Semi-Retirement, and How I Plan to Give Back</a></h3><p class="metadata"><span>Published <time datetime="2018-03-16">2018-03-16</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>After my last day at work on March 12, readers sent me congratulations and gifts. I want to give back by writing about my semi-retired life and trying out ways to earn money firsthand.</p></li><li><h3><a href="./entry-2590.html">My First Week Out of Work</a></h3><p class="metadata"><span>Published <time datetime="2018-03-19">2018-03-19</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>In my first week of semi-retirement, I did mystery shopping, went running, watched sports, and started a blog about attending court hearings. The best part was waking up and going to bed without thinking about work.</p></li><li><h3><a href="./entry-2596.html">The responsibility that comes with work scares the hell out of me</a></h3><p class="metadata"><span>Published <time datetime="2018-03-25">2018-03-25</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 0</span></p><p>The media pile-on over altered approval documents in the Moritomo Gakuen scandal got me thinking about what can happen when something goes wrong at work. I&#x27;m relieved that, in semi-retirement, I&#x27;ll only be picking up the odd day job.</p></li><li><h3><a href="./entry-2599.html">A Social Misfit Is Well Suited to Unemployment</a></h3><p class="metadata"><span>Published <time datetime="2018-03-28">2018-03-28</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 0</span></p><p>Being a social misfit made my life as a salaryman miserable. Once I quit, the same traits that made work so hard turned out to make unemployment a pretty good fit.</p></li><li><h3><a href="./entry-2603.html">Asset Update: March 2018</a></h3><p class="metadata"><span>Published <time datetime="2018-03-31">2018-03-31</time></span> · <span>Category Asset Updates</span> · <span>Comments 0</span></p><p>My total assets fell for the second month in a row, to 41.89 million yen. My risk-free cash buffer grew by 270,000 yen to 10.90 million yen.</p></li><li><h3><a href="./entry-2609.html">Can You Sign a Lease Without a Job? An Apartment Search Update</a></h3><p class="metadata"><span>Published <time datetime="2018-04-06">2018-04-06</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>I found two promising apartments in Sapporo, and both agents said I had a chance of signing a lease while unemployed. I&#x27;m hoping to secure a place after the viewings and move in June.</p></li><li><h3><a href="./entry-2613.html">Unaffiliated for the First Time in My Life</a></h3><p class="metadata"><span>Published <time datetime="2018-04-10">2018-04-10</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 0</span></p><p>I officially left my job on March 31. For the first time in my life, I belong to neither a school nor a company, and I love how that feels.</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>On This Page</summary><nav aria-label="On This Page"><ul><li><a href="#chapters">Chapters</a></li></ul></nav></details></aside>
+<section class="thematic-part" id="part-2-1"><h2>Chapter 1 · Pre-Exit Math: Taxes, Social Insurance &amp; Severance</h2><div class="part-bridge prose"><p>Four months before quitting, he modeled post-exit taxes, pension premiums, severance pay, and light-work boundaries down to the yen.</p></div>
+<article class="book-section" id="entry-2400">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.1</span> · <time datetime="2017-10-05">2017-10-05</time> · Work &amp; Career</p>
+    <h3>If I Quit My Job, What About Recognition and Contributing to Society?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2400.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>People say we work for money, for recognition, and for the chance to contribute to society. We&#x27;re social animals. It feels good to be appreciated or to think we&#x27;re doing someone some good. Even someone as contrary as I am can understand that feeling.</p>
+<p>Work is one way to satisfy those needs. It can be painful and a pain in the neck, but maybe that&#x27;s part of why people go to work anyway.</p>
+<p>When I say the money should work out before too long and I&#x27;m going to retire, some people who are against the idea bring up recognition and contributing to society. “You&#x27;d be better off staying at your job,” they tell me. There&#x27;s no need to worry.</p>
+<p>Ordinary salarymen probably won&#x27;t understand this, but for lousy salarymen like us, quitting work is a way to get those needs met.</p>
+<p>Let me explain what things are like for me now.</p>
+<p>I&#x27;m a lousy salaryman. I don&#x27;t understand how to go about the work, so I make a lot of mistakes and cause trouble for people inside and outside the office. Most people are pretty kind, so I almost never get yelled at. I still leave everyone at a loss by getting things wrong or talking without getting to the point.</p>
+<p>At work I often think, “I&#x27;m useless. They&#x27;d be better off without me.” The longer I&#x27;m there, the less appreciated or useful I feel. On the other hand, I make a little money from side gigs and sometimes someone compliments my blog. That just about makes up for the negative and lets me live with myself. Call it minus 100 at work, plus 100 outside work, and just barely breaking even at zero.</p>
+<p>I don&#x27;t know if other lousy salarymen like me get any points on the plus side, but I&#x27;m sure we have the negatives at work in common.</p>
+<p>So quitting should make it a lot easier to feel recognized and to feel that I&#x27;m contributing to society. I&#x27;ll have no more reason to beat myself up over work or cause trouble for other people there. Those negatives go away.</p>
+<p>When a lousy salaryman retires, the thing to worry about is money. Maybe the ability to enjoy having free time, too.</p>
+<p>Quitting can actually help with recognition and the desire to contribute to society. There&#x27;s no need to worry about either of those.</p></div>
+</article>
+<article class="book-section" id="entry-2432">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.2</span> · <time datetime="2017-10-28">2017-10-28</time> · Semi-Retirement</p>
+    <h3>I Told My Unit Supervisor I Planned to Resign</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2432.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I wrote in my earlier post, <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2422.html">“It&#x27;s Finally Time to Say I Want to Semi-Retire”</a>, last Friday I wrote on my review form that I wanted to resign and handed it in.</p>
+<p>On Wednesday I saw my boss looking at the form. Afterward my unit supervisor said, “Kanamura, you really surprised me. I&#x27;m in shock. Let&#x27;s have a chat about it.” But we never did on Wednesday. The longer I sat waiting without being called in, the more on edge I got. On Thursday he started meeting with my coworkers, and at last he called me in.</p>
+<p>Here&#x27;s how the meeting went.</p>
+<p>Supervisor: Wow, I was surprised. Are you sure you&#x27;ve made up your mind? Kanamura: Yes, I have. Supervisor: I don&#x27;t want to pry, but what made you decide? Kanamura: I feel like I&#x27;m not up to the job. Supervisor: Come on, I wouldn&#x27;t say you&#x27;re unsuited to it. Kanamura: I&#x27;m glad to hear you say that, but a lot of it comes down to how I feel myself. Supervisor: Will you move back in with your parents after you quit? Kanamura: No, there are other places I&#x27;d like to live. I&#x27;m thinking of moving to one of those. Supervisor: Where, if you don&#x27;t mind my asking? Kanamura: Sapporo or Osaka. Supervisor: What about Sendai? (Laughs.) Still, the job is steady in all kinds of ways. Seems like a pretty good deal to me. Kanamura: It probably is, but I find it hard to keep doing it. Supervisor: So you won&#x27;t be a cog in some organization anymore? Kanamura: I don&#x27;t think I&#x27;ll work full-time again. Supervisor: But how&#x27;s that going to go? Can you really get by like that? Kanamura: I think I&#x27;ll manage somehow. Supervisor: I don&#x27;t really know how this works. Do you mean living off stocks or something? Kanamura: No, I&#x27;m not counting on that much. I&#x27;ll do a bit of part-time work and draw down my assets for the rest. I can live on just over 1 million yen a year. Supervisor: Really? Just over 1 million yen a year is enough if you live alone? Kanamura: It&#x27;s what I&#x27;ve been living on. Supervisor: The other thing is... sure, working 5 days a week is tough, but you hear retirees say they&#x27;ve run out of things to do, right? Kanamura: Even during the long breaks at university, I always wanted more time off. I think I&#x27;ll be fine, though I won&#x27;t know for sure until I try it. Supervisor: I&#x27;m sure you&#x27;ve thought it through, Kanamura, but I still mostly feel worried about you. Kanamura: About money, you mean? Supervisor: That too, but more about what will give your life purpose. Kanamura: I&#x27;ve got hobbies and things. If I really want to work again, I can. Supervisor: I wonder what kind of work there&#x27;d be. Kanamura: True, I don&#x27;t think I&#x27;d find anything with much responsibility. Supervisor: Something outside regular employment, maybe... From the unit&#x27;s point of view, next year would be your 3rd year here. I&#x27;d been thinking you&#x27;d take on a central role. Kanamura: Right. I&#x27;m sorry. Supervisor: Part of me wishes you&#x27;d give it one more go. Kanamura: I&#x27;ve already set my finish line, so it&#x27;s hard to find the motivation. If I kept going like this, I&#x27;d probably screw something up. Supervisor: You mean you&#x27;d make mistakes if you kept going with no motivation? Kanamura: Yes. Another whole year would be too much... Supervisor: I wonder how you actually go about filing for resignation. Kanamura: I&#x27;m a bit hazy on that too... I found a list of what to return, but I couldn&#x27;t find a template for a resignation letter. Supervisor: Maybe there&#x27;s no required format. I spoke briefly to the section chief yesterday. He was surprised too. He might call you in for another meeting. Kanamura: Okay, understood.</p>
+<p>That was the end of the meeting for the time being. It took about 20 minutes. Then, after the other meetings were over, he called me back. “Have you got another minute?”</p>
+<p>Supervisor: One other thing came to mind. Do your parents know? Kanamura: I&#x27;ve told them some of it. I haven&#x27;t told them exactly when I&#x27;m leaving. In any case, talking to them wouldn&#x27;t change my decision. Supervisor: Maybe so... I just want you to have no regrets later. Did you talk to anyone about it? Kanamura: I met some people who&#x27;ve semi-retired and heard what they had to say. Supervisor: So you&#x27;ve done that before coming to this decision, then. Kanamura: At least that much, yes. Thank you for looking out for me.</p>
+<p>And that was it for the meeting.</p>
+<p>It went more or less like the conversation I&#x27;d rehearsed. My supervisor is a good guy. He didn&#x27;t put much pressure on me to stay for the organization&#x27;s sake or try to impose his idea of common sense on me. Of course, I got the impression he didn&#x27;t see the appeal of semi-retirement in the slightest, but he heard me out and we could talk normally. That made it easier for me to be more candid than I&#x27;d planned.</p>
+<p>He seemed more puzzled about what would give my life purpose than about the money, so we didn&#x27;t go into the financial details. If he&#x27;d pressed me about money, I think I&#x27;d have just told him I had 40 million yen.</p>
+<p>I&#x27;d worried things might turn sour in the meeting and make my last few months at work difficult, with just under half a year still to go. It turned out I&#x27;d worried for nothing. I was really glad about that. As long as I don&#x27;t cause any major disasters at work, it looks like I&#x27;ll be able to slip into semi-retirement fairly peacefully.</p>
+<p>Of course, since he&#x27;s such a good guy, it&#x27;s going to be harder to dump my work on other people and take paid leave for that last month or so...</p>
+<p>That leaves how to tell my coworkers, or how word will get around. Anyone hoping for a transfer might be annoyed and think, “The bastard went and quit, and now I can&#x27;t get transferred.” There&#x27;s no need to go out of my way to make people dislike me, so I think I&#x27;ll keep it to myself.</p></div>
+</article>
+<article class="book-section" id="entry-2435">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.3</span> · <time datetime="2017-10-30">2017-10-30</time> · Semi-Retirement</p>
+    <h3>Why I Can Semi-Retire Without Hesitation, No Matter How Many People Object</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2435.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>When I talk about semi-retirement, 99% of people have something negative to say.</p>
+<p>For all their talk about hating work, people are reluctant about semi-retirement. Money is an obvious worry, but so are a sense of purpose, creditworthiness, and the like.</p>
+<p>When I sat down with my section chief the other day, he kept saying things to the effect of, “What a waste. Are you really sure about this?”</p>
+<p>But no matter how many people tell me it&#x27;s a bad idea, it doesn&#x27;t shake my resolve at all.</p>
+<p>One reason is that I have a rough handle on the money. Another is that I&#x27;ve found more and more hobbies I can enjoy for free. On top of that, there&#x27;s one other big reason: my health.</p>
+<p>My blood pressure tends to run high, so I&#x27;ve been taking it regularly for the past year.</p>
+<p>Blood pressure is complicated, with so many things affecting it that even after a year I can&#x27;t tell what brings it down.</p>
+<p>I&#x27;ve lost count of how many times I&#x27;ve been disappointed to find it high after eating plenty of vegetables, exercising moderately, and getting a good night&#x27;s sleep... Then I eat salty junk food and barely sleep, and it turns out to be lower. It really is hard to figure out...</p>
+<p>There is one clear pattern, though: my blood pressure is noticeably lower on days off than on workdays. It runs around 130–150 on workdays and around 110–140 on days off. On days off it&#x27;s in the normal range. I&#x27;m told 140 or above counts as high blood pressure, and I almost never reach 140 on a day off.</p>
+<p>The other Thursday it was 154/92 and I thought, oh, crap... By Saturday it was 121/75. That&#x27;s a huge difference.</p>
+<p>The reason seems obvious. At work I&#x27;m tense, stressed, under pressure, rushed, and irritated. It all puts a strain on my body, and I figure that&#x27;s what sends my blood pressure up. On days off I&#x27;m calm and relaxed, and my blood pressure is fine. The numbers show exactly how hard I&#x27;m pushing myself at work.</p>
+<p>What happens if I keep putting my body under that kind of strain for decades? I&#x27;m not exaggerating. This is a matter of life and death.</p>
+<p>Money, purpose, creditworthiness, a social life, security, friends... I&#x27;m confident about my decision, but maybe everyone is right that I&#x27;ll lose a lot by leaving the company.</p>
+<p>Still, being alive and healthy matters far more than any of it. If I can protect my health, I can live with losing the rest. I&#x27;m certain my health will improve once I semi-retire, and that&#x27;s another reason I&#x27;m so sure about doing it.</p>
+<p>I&#x27;m going to semi-retire to protect my own life.</p></div>
+</article>
+<article class="book-section" id="entry-2445">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.4</span> · <time datetime="2017-11-09">2017-11-09</time> · Semi-Retirement</p>
+    <h3>I Told My Parents I Was Going to Semi-Retire</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2445.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>After telling my section chief and department manager, I told my parents about my semi-retirement on Friday night. It was a public holiday.</p>
+<p>First, a little about my mom and dad.</p>
+<p>My dad is 60 and has already retired at the standard retirement age. I gather he changed jobs when he was young, but for as long as I can remember, he worked for the same manufacturer. The company went public along the way, and apparently his annual pay peaked at about 9 million yen. He was never a workaholic. He was home by 8 p.m. and hardly ever went out for work drinks or anything like that. Apparently he could have stayed on under the company&#x27;s reemployment program for workers aged 60 and up, but he made a clean break.</p>
+<p>My mom is 58 and doesn&#x27;t work. She was a nurse at a private hospital, which shut down when she was around 50. She got another hospital job, but it apparently wasn&#x27;t a good fit, so she quit after about six months. She hasn&#x27;t worked since. She was never a workaholic either. She says that since quitting, she&#x27;s never felt the urge to find something else to do.</p>
+<p>Work has never been the center of my parents&#x27; lives. They&#x27;re fairly conventional people, though, and in the past they were dead set against me quitting. When I said I wanted out in my first year on the job, my mom spent a lot of time talking me out of it. When I actually handed in my resignation in my fourth year, my dad weighed in as well. Even my grandmother sent me a letter urging me to reconsider.</p>
+<p>They told me that switching jobs would mean worse working conditions and that I&#x27;d definitely have a harder time. I was already pretty torn, and with my family coming down on me that hard, I managed to hold off. I later ended up taking leave because of an adjustment disorder. Still, my parents were right that changing jobs would plainly have meant worse conditions, and looking back, I think staying was the sensible choice.</p>
+<p>This time, though, I&#x27;m quitting with a decent idea of how I&#x27;ll cover my expenses. I expect some pushback, but they don&#x27;t have the same strong reasons to object as last time. I&#x27;d also told them before that I didn&#x27;t plan to stay at this job for long.</p>
+<p>The other times I wanted to quit, it was 100% about running away. This time I&#x27;ve prepared carefully. I&#x27;m quitting with confidence. Even if my parents are completely against it, I&#x27;m going to semi-retire. If that damages my relationship with them, so be it. That&#x27;s how firmly I&#x27;d made up my mind when I sent the message on LINE. Incidentally, my dad read it on the smartphone I used to use and passed on to him.</p>
+<p>Friday, November 3</p>
+<p>20:34 Kanamura: Just letting you know. I&#x27;ve more or less figured out how to cover my living expenses, so I&#x27;ve decided to quit at the end of March next year. After that, I&#x27;m planning to move to Sapporo around June.</p>
+<p>20:36 Dad: I see.</p>
+<p>20:38 Dad: Have you told your mom?</p>
+<p>20:38 Kanamura: Can you tell her?</p>
+<p>20:38 Dad: Got it.</p>
+<p>20:44 Dad: What are you going to do with yourself?</p>
+<p>20:45 Kanamura: Have fun.</p>
+<p>20:46 Dad: Got the money for that?</p>
+<p>20:48 Kanamura: I&#x27;ve got about 40 million yen now. I&#x27;ll do a part-time shift once a week and make a little money online and here and there. There&#x27;s plenty of fun stuff that costs nothing, so I&#x27;ll be fine. Some of it might even turn into work.</p>
+<p>20:50 Dad: Only 4,000 (40 million), huh. Well, enjoy yourself.</p>
+<p>20:51 Kanamura: To me, that&#x27;s the result of a lot of hard work. Stop by when you come to Hokkaido.</p>
+<p>20:52 Dad: All right.</p>
+<p>I figured I&#x27;d at least get a phone call, but that was that. My mom hasn&#x27;t had any particular reaction.</p>
+<p>My younger sister apparently heard from Dad on Sunday and messaged me on LINE to check. That was pretty straightforward too.</p>
+<p>They&#x27;re people who&#x27;ve never found all that much meaning in work. Maybe once they saw I could probably make the money side work, they didn&#x27;t feel much need to object. Or maybe they held back because I&#x27;m already over 30. It&#x27;s also possible they just don&#x27;t care that much.</p>
+<p>Still, I can tell from the exchange that they don&#x27;t exactly approve. They sent me from the countryside all the way to university in the Kanto region, saw me land a proper job, and then, out of nowhere, I tell them I&#x27;m quitting, just past 30. Here I am, still unmarried, suddenly talking about moving to Hokkaido for reasons that make no sense to them. Of course they&#x27;re disappointed.</p>
+<p>Self-help books often say that what your parents think doesn&#x27;t matter. You won&#x27;t be happy if you live your life for them.</p>
+<p>That&#x27;s absolutely right in theory... But when I told my parents and felt how disappointed they seemed, it honestly hurt a little. What an ungrateful son I am, I thought...</p>
+<p>Still, I&#x27;m not going to rethink semi-retirement because my parents are upset. My mind is made up. That isn&#x27;t going to shake it.</p>
+<p>Even if stocks crash and my risk assets lose half their value, even if the whole world objects, even if my parents cut me off. I&#x27;m going to semi-retire. There&#x27;s no going back now.</p>
+<p>The best I can do for my parents now is to enjoy the life I&#x27;ve chosen as much as I can. I&#x27;ve got 5 months left to get everything ready, and then I&#x27;m going to have myself a happy retirement!</p></div>
+</article>
+<article class="book-section" id="entry-2452">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.5</span> · <time datetime="2017-11-14">2017-11-14</time> · Semi-Retirement</p>
+    <h3>What I Expect to Pay in Taxes and Social Insurance After Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2452.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>A while back I wrote a post called <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2390.html">Six Months Until I Leave My Job: Things to Take Care Of</a>.</p>
+<p>One item was the paperwork I&#x27;d have to do after leaving. I looked up how taxes and social insurance work and made a rough estimate of what I&#x27;d be paying.</p>
+<p class="subhead"><strong>Taxes</strong></p>
+<p>The two main taxes on income are income tax and resident tax, the latter made up of municipal and prefectural taxes. Income tax is withheld as the money comes in, so I&#x27;ll leave it aside here. Resident tax is based on the previous calendar year&#x27;s income and is billed from June through May of the following year.</p>
+<p>Right now I pay 235,300 yen a year in resident tax on last year&#x27;s salary, Google AdSense income, and so on. Monthly amount = 235,300 yen ÷ 12 months ≈ <strong>19,608 yen</strong>.</p>
+<p>My salary income is expected to rise a little this year. But my Google AdSense income will fall, and things like defined-contribution pension contributions and life insurance should help offset the increase.</p>
+<p>So after I leave, I&#x27;ll budget the same <strong>19,608 yen</strong> for April and May. I&#x27;ll also assume <strong>19,608 yen</strong> from June 2018 through May 2019, after the tax year rolls over.</p>
+<p>Then in June the year after next, in 2019, it should drop sharply. I expect to earn about 1.2 million yen in salary, mostly from January to March. Even with Google AdSense and other part-time income, I&#x27;ll pay quite a bit in social insurance, so I think I&#x27;ll owe only the flat portion of Sapporo&#x27;s resident tax. Monthly amount = 5,000 yen ÷ 12 months ≈ <strong>417 yen</strong>.</p>
+<p>From June 2020, I expect to be <strong>fully exempt from resident tax</strong>.</p>
+<p class="subhead"><strong>Pension</strong></p>
+<p>As a salaryman I&#x27;m enrolled in the Employees&#x27; Pension. When I leave my job, I&#x27;ll switch to the National Pension.</p>
+<p>National Pension contributions are a flat amount regardless of income. It&#x27;s 16,490 yen a month.</p>
+<p>You do get a discount for paying National Pension contributions upfront. Paying two years in advance by direct debit saves 15,640 yen. Monthly amount = 16,490 yen − (15,640 yen ÷ 24 months) ≈ <strong>15,838 yen</strong>.</p>
+<p>There&#x27;s also an exemption if your previous year&#x27;s income was low. That naturally cuts the pension you&#x27;ll receive later, though, so for now I plan to pay the usual amount.</p>
+<p class="subhead"><strong>Health insurance</strong></p>
+<p>I&#x27;m on my employer&#x27;s health insurance now. When I leave, I&#x27;ll switch to National Health Insurance, which is run by municipalities. Premiums are based on the previous calendar year&#x27;s income and are billed from April through March of the following year.</p>
+<p>Since municipalities administer it themselves, the premiums vary. I estimated mine using the closest example in Sapporo&#x27;s premium guide. It comes to 44,696 yen a month.</p>
+<p>Another option is to voluntarily continue my current insurance for two years. The premium is based on my standard monthly remuneration at the time I leave. While I&#x27;m employed, the company and I split it down the middle. If I continue the coverage voluntarily, I pay the whole thing myself.</p>
+<p>I don&#x27;t know what my standard monthly remuneration will be when I leave, so I made a rough estimate by doubling my current premium. Monthly amount = 18,061 yen × 2 = <strong>36,122 yen</strong>. That stays the same for two years.</p>
+<p>It&#x27;s more than 5,000 yen cheaper than National Health Insurance, so I&#x27;ll go with voluntary continuation.</p>
+<p>Incidentally, starting in April of the year after next, in 2019, National Health Insurance premiums will be calculated using next year&#x27;s income. I checked Sapporo&#x27;s guide against my projected salary of 1.5 million yen next year, plus Google AdSense and other income. It comes to <strong>15,699 yen</strong> a month.</p>
+<p>If you stop paying for the voluntarily continued insurance, you lose your coverage. It looks like my best bet is to keep it through March 2019 and switch to National Health Insurance from April.</p>
+<p>Then from April 2020, when premiums are based on my 2019 income, it looks like I can get by on the minimum of <strong>1,638 yen</strong> a month.</p>
+<p class="subhead"><strong>Total</strong></p>
+<p>That covers the estimates for taxes, pension, and health insurance. I added up the three monthly amounts to see what I&#x27;ll actually have to pay.</p>
+<p>April 2018 through March 2019 19,608 yen (tax) + 15,838 yen (pension) + 36,122 yen (insurance) = <strong>71,568 yen</strong></p>
+<p>April through May 2019 19,608 yen (tax) + 15,838 yen (pension) + 15,699 yen (insurance) = <strong>51,145 yen</strong></p>
+<p>June 2019 through March 2020 417 yen (tax) + 15,838 yen (pension) + 15,699 yen (insurance) = <strong>31,954 yen</strong></p>
+<p>April through May 2020 417 yen (tax) + 15,838 yen (pension) + 1,638 yen (insurance) = <strong>17,893 yen</strong></p>
+<p>From June 2020 0 yen (tax) + 15,838 yen (pension) + 1,638 yen (insurance) = <strong>17,476 yen</strong></p>
+<p>Leaving my job means I won&#x27;t need the roughly 240,000 yen a year I spend on commuting. In its place, taxes and social insurance will cost me 640,000 yen in the first year, starting in April, and 540,000 yen in the second. That&#x27;s <strong>700,000 yen</strong> in extra costs over two years. Health insurance is pricier than I expected... I finally break even in year three, and from year four it should be cheaper.</p>
+<p>I&#x27;m expecting a retirement payout of a little over 1 million yen, but between the bills above and the cost of moving to Sapporo, I reckon it&#x27;ll pretty much disappear. Social insurance costs will probably keep rising, too, which will make things tighter. Still, I&#x27;ve got 40 million yen now and this is within the range I expected, so I&#x27;m not panicking.</p>
+<p>I&#x27;ll think it through and earn as much as I can now, so I don&#x27;t lose my head after I go into semi-retirement.</p></div>
+</article>
+<article class="book-section" id="entry-2463">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.6</span> · <time datetime="2017-11-25">2017-11-25</time> · Asset Management</p>
+    <h3>I Ran the Numbers on My Severance Pay</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2463.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The other day I couldn&#x27;t summon any motivation to work… So I looked up my company&#x27;s severance pay policy.</p>
+<p>Once I understood the basics, I worked out what I&#x27;d get if I quit next March.</p>
+<p>My company&#x27;s severance pay depends on your base salary at the time you leave and your years of service. There&#x27;s a multiplier for each length of service, which you apply to your base salary. Even with the same years of service, the multiplier varies depending on whether you resign voluntarily, reach retirement age, or leave for some other reason. Naturally, the multiplier for quitting voluntarily is lower.</p>
+<ul><li>Base salary at departure: about 280,000 yen.</li><li>Years-of-service multiplier for voluntary resignation: a little over 5.</li></ul>
+<p>That works out to about <strong>1.46 million yen</strong>.</p>
+<p>Now for the deductions.</p>
+<p>First, taxes. Income tax and resident tax are both calculated separately from other income. The deduction is quite large. If you&#x27;ve worked for 20 years or less, you subtract 400,000 yen times your years of service before calculating the tax. I have 10 years of service, so my deduction is 4 million yen. The deduction is bigger than my severance, so the payment itself is exempt from both income tax and resident tax.</p>
+<p>Next comes the outstanding resident tax. For resident tax, the payment year runs from June through May of the following year. I&#x27;m leaving at the end of March, so my April and May installments won&#x27;t have been withheld by then. Under company policy, both will come out of my severance in one go. My monthly resident tax this year is 17,500 yen. I expect the two months, totaling 35,000 yen, to be deducted from the payout.</p>
+<p>Apparently, the company also withholds any remaining balance if you&#x27;ve taken out a loan through its employee lending program. Naturally, I don&#x27;t owe anything there.</p>
+<p>So my expected take-home severance is 1.46 million yen minus 35,000 yen, or <strong>1.425 million yen</strong>.</p>
+<p>That&#x27;s my parting gift from the company. Or should I call it breakup money?</p>
+<p>As I wrote in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2452.html">Estimating Taxes and Social Insurance Costs After Semi-Retirement</a>, my relatively high income before I leave means I&#x27;ll probably owe about 700,000 yen in taxes and social insurance. On top of that, I&#x27;ll need 300,000 yen for upfront apartment costs and moving expenses when I relocate to Sapporo.</p>
+<p>Even then, I should have around 400,000 yen left over.</p>
+<p>Time for an overseas trip! Yeah, that&#x27;s not happening.</p>
+<p>Obviously, I&#x27;m using this money so I don&#x27;t have to work.</p></div>
+</article>
+<article class="book-section" id="entry-2464">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.7</span> · <time datetime="2017-12-05">2017-12-05</time> · Semi-Retirement</p>
+    <h3>Working After Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2464.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I previously shared the latest version of my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2389.html">early semi-retirement plan</a>:</p>
+<ul><li><strong>① By the end of March 2018, I expect to have 40 million yen in total assets: 30 million yen in risk assets and 10 million yen in my risk-free cash buffer and emergency fund combined.</strong></li><li><strong>② Over 25 years of semi-retirement, I&#x27;ll draw down the 10 million yen at 400,000 yen a year and cover the rest with work and other income. I&#x27;ll leave my risk assets untouched and keep them invested in my current portfolio.</strong></li><li><strong>③ Once I reach full retirement, I&#x27;ll live on my risk assets, pension, and whatever other income I have.</strong></li></ul>
+<p>It looks as though the risk-free cash buffer and emergency fund will add up to quite a bit more than the projected 10 million yen.</p>
+<p>For starters, there was already 9.98 million yen as of the end of November.</p>
+<p>Over the five months from December through March, I should be able to add 200,000 yen a month even after living expenses and the 100,000 yen I invest in risk assets. So, 200,000 yen × 4 months = 800,000 yen.</p>
+<p>I&#x27;m also expecting a December bonus of around 500,000 yen. After investing 300,000 yen in risk assets, that&#x27;ll leave 200,000 yen.</p>
+<p>I should also have about 400,000 yen of my severance pay left after various deductions.</p>
+<p>That adds up to 9.98 million + 800,000 + 200,000 + 400,000 = <strong>11.38 million yen</strong>.</p>
+<p>As in ②, I&#x27;ll draw this down over 25 years of semi-retirement, so 11.27 million yen ÷ 25 ≈ 450,000 yen. With my assets coming in above forecast, it looks like I can draw down 450,000 yen a year.</p>
+<p>On the income side, I&#x27;m aiming for 50,000 yen a month from blogging, or 600,000 yen a year. I might run out of things to write about after quitting, but I plan to start a blog about attending court hearings and write more about what I do as a semi-retirement adviser.</p>
+<p>I&#x27;m budgeting 100,000 yen a year from mystery shopping, taking into account that assignments may dry up after I move to Sapporo.</p>
+<p>On top of that, selling gift certificates and the like should bring in 150,000 yen a year.</p>
+<p>Altogether that&#x27;s 450,000 + 600,000 + 100,000 + 150,000 = <strong>1.3 million yen</strong>.</p>
+<p>My current living expenses are about 1.2 million yen. I&#x27;ll have to pay pension contributions and a small National Health Insurance premium myself, but that should be offset by the 240,000 yen I spend annually on commuting dropping to almost zero. I&#x27;m also thinking of joining a gym, but 1.3 million yen a year looks like enough to live on. That includes trips and visits back home, of course.</p>
+<p>It&#x27;s looking possible to get by in semi-retirement with zero income from a job. I wanted to semi-retire in the first place because I&#x27;m completely unsuited to working and hate it to death.</p>
+<p>I&#x27;m going to treat taking a job as pretty much admitting defeat and do my best to live without an employer. If I work at all, I&#x27;d like to stick to one-off gigs like proctoring exams or staffing events. I won&#x27;t take a regular gig, even if it&#x27;s only once a week. That&#x27;s my semi-retirement pride!</p>
+<p>I don&#x27;t know how long I&#x27;ll manage to stick to it ... For now, I&#x27;ll see how far I can take it after moving to Sapporo.</p>
+<p>There&#x27;s also the cost of moving every three to four years. I&#x27;ll need around 300,000 yen per move. I might try a seasonal resort job or put some IPO profits toward it.</p></div>
+</article>
+<article class="book-section" id="entry-2472">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.8</span> · <time datetime="2017-12-06">2017-12-06</time> · Semi-Retirement</p>
+    <h3>How Should I Use Up My Paid Leave?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2472.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Once again this fiscal year, I&#x27;ve only managed to take paid leave about once a month. That leaves me with about 34 days.</p>
+<p>I&#x27;m leaving at the end of March next year. If I use all my paid leave, I can stop coming in by the middle of February.</p>
+<p>If I tell them I&#x27;m taking the entire last month and a half off, I imagine they&#x27;ll push back. My replacement won&#x27;t arrive until the mid-April staff transfers, and I do have my own set of responsibilities. People would be picking up the slack for two months, so I can see them balking at that.</p>
+<p>Then again, I&#x27;m leaving the company anyway. If it inconveniences them, what do I care at this point?</p>
+<p>Besides, paid leave is a worker&#x27;s right. It&#x27;s up to management to figure out how to cover for me. I don&#x27;t need to feel responsible for that. Even if they push back a little, I could probably use it all if I just stuck to, “I&#x27;ll be taking my paid leave.”</p>
+<p>So what am I going to do?</p>
+<p>Honestly, I probably won&#x27;t be able to stand my ground.</p>
+<p>I barely have anything against the people around me, so I genuinely feel guilty about leaving them with the work. I also have a hard time being forceful when it matters. If they try to talk me around, I&#x27;ll probably go, “Well, okay...” and cave. The worst would be going in ready to stand my ground and getting talked around anyway. It&#x27;d be awkward, and I&#x27;d still have to work.</p>
+<p>There&#x27;s one other thing I&#x27;m scared of: buried land mines. There are actually a few cases I dealt with without being all that sure what I was doing. Nothing malicious or serious enough to turn into a major problem, though.</p>
+<p>Once I&#x27;ve left, I can just say, “That&#x27;s out of my hands now.” That won&#x27;t fly while I&#x27;m still using up my paid leave. If I&#x27;m away for more than a month, of course I&#x27;ll have to do something about anything that comes up.</p>
+<p>Ideally those land mines will only be discovered after I&#x27;ve quit. I&#x27;d like them to stay buried until then. Put that way, I need to keep a certain amount of the work in my own hands until I leave.</p>
+<p>Still, it would be a huge waste to keep coming in right up to the end of March. My realistic plan is to aim for two weeks, get three if I can, and hang on to at least one in the worst case.</p>
+<p>If it&#x27;s only one or two weeks, the land mines might go undiscovered. Even if someone finds one, I can probably get away with a “Sorry about that.”</p>
+<p>When it&#x27;s finally time to start the paperwork around February, I&#x27;ll open negotiations with the aim of taking the last two weeks as paid leave.</p></div>
+</article>
+<article class="book-section" id="entry-2474">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.9</span> · <time datetime="2017-12-07">2017-12-07</time> · Semi-Retirement</p>
+    <h3>I should see more of the bright side once I semi-retire</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2474.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The other day, the news came out that the emperor would abdicate at the end of April 2019. In other words, in May of the year after next, we&#x27;ll switch from Heisei to a new era name.</p>
+<p>Come May of the year after next, I should be enjoying a leisurely life in semi-retirement. But how would I feel if I were still due to be working then, as I would have been under my old semi-retirement plan?</p>
+<p>I&#x27;d probably click my tongue in annoyance.</p>
+<p>All the documents I&#x27;m preparing right now use the format “Heisei year XX,” so those will have to change. The system specifications will need changing, too, though that&#x27;s outside my direct responsibilities. I&#x27;m such a useless salaryman that I can&#x27;t think of what else, but I bet there&#x27;s plenty more tedious admin coming.</p>
+<p>There&#x27;s talk of a 10-day holiday around the enthronement, but I&#x27;d probably spend it in a foul mood worrying about work. I&#x27;d hardly be in a position to enjoy the new era.</p>
+<p>Now all that trouble is somebody else&#x27;s problem. I was in kindergarten when we went from Showa to Heisei and don&#x27;t remember a thing, so I&#x27;m genuinely curious how it will all unfold.</p>
+<ul><li>What will the new era name be?</li><li>What will it feel like when the name changes?</li><li>What kinds of changes will there be?</li><li>Ha, those poor corporate drones are going to have a rough time.</li></ul>
+<p>The abdication should be good news, really. The emperor is getting on in years and still keeps up a punishing schedule. It&#x27;s also the start of a new era.</p>
+<p>And yet I keep looking at it through the lens of work and turning it into something negative.</p>
+<p>From here on, I won&#x27;t have to. I can just enjoy seeing the world change and get excited about a new era.</p>
+<p>I think semi-retirement will bring days when I&#x27;m curious about more things and can see the bright side of them.</p></div>
+</article>
+<article class="book-section" id="entry-2491">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.10</span> · <time datetime="2017-12-24">2017-12-24</time> · Semi-Retirement</p>
+    <h3>What I’m Looking Forward to Before Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2491.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In my recent post <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2467.html">I Might Go Abroad in May</a>, I shared my plans for after I semi-retire.</p>
+<p>Quit in March and go apartment hunting in Sapporo in April. A trip to Shanghai in May, still under consideration. Finally relocate to Sapporo in June. Watch a ton of World Cup matches and go exploring around Sapporo. I&#x27;m ridiculously excited.</p>
+<p>But I can&#x27;t think of much to look forward to in the three-plus months until then. I&#x27;ll do a little sightseeing in Osaka when I go home over New Year&#x27;s, but that&#x27;s about the only big thing. From January through March, I&#x27;ve got nothing planned.</p>
+<p>This is the hardest stretch on the way to semi-retirement, so it&#x27;d be rough to have nothing to look forward to. I was thinking of going to a pro baseball training camp or taking a quick trip to Busan around February.</p>
+<p>But the more I thought about it, the more I realized that in a way this might be the most fun I&#x27;ll ever have. My semi-retirement daydreams are about to hit their peak.</p>
+<p>I&#x27;ve already been looking at listings in Sapporo. When I come across a place that looks good, I picture what life there would be like. I&#x27;d go jogging in that park, shop at this supermarket, and hey, there&#x27;s a gym nearby too. I have so much fun doing that, two hours go by before I know it.</p>
+<p>Once I&#x27;ve got less than three months left, semi-retirement will start to feel real, and the daydreams will get that much sharper and more detailed. That&#x27;ll make it twice as much fun. When I can have this much fun so easily and for free, I&#x27;ve got no business paying good money to go on a trip.</p>
+<p>People often say getting ready for a festival is the most fun part. Semi-retirement might be the same. Maybe daydreaming about it is as good as it gets. If so, January through March, when the daydreaming reaches its peak, might be the high point of my life.</p>
+<p>I want to enjoy every bit of this precious, precious time I have left to daydream before semi-retirement. It&#x27;d be nice if it all went by in a flash.</p></div>
+</article></section><section class="thematic-part" id="part-2-2"><h2>Chapter 2 · The Countdown: Paid Leave Negotiations &amp; Final Day</h2><div class="part-bridge prose"><p>Through February and March 2018, he negotiated his remaining paid leave, drafted his farewell speech, and walked out on March 13.</p></div>
+<article class="book-section" id="entry-2512">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.11</span> · <time datetime="2018-01-06">2018-01-06</time> · Semi-Retirement</p>
+    <h3>My First Trip Home After Telling My Parents I Was Going to Semi-Retire</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2512.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I went home for the New Year holidays. It was my first visit since I <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2445.html">officially told my parents I was going to semi-retire</a>. They seemed to accept it when I told them over LINE, although Dad was the only one I actually talked to. I worried they might come out strongly against it once we were face to face, and that things could get ugly.</p>
+<p>I got home on the evening of the 30th, but semi-retirement never came up. I finally got tired of waiting. As I handed over the souvenirs, I tried bringing it up myself. “I think these will be the last things I bring you from Fukuoka.” They did not say much. In fact, in the two or three days I was home, I heard nothing that sounded like an objection.</p>
+<p>“Around when are you heading to Sapporo?” “We haven’t told Grandma, you know.” “Sapporo was a pretty compact city, as I remember it.” It sounded as though they had already taken it all in. In the end, the visit felt exactly like any other trip home.</p>
+<p>When I got back to Fukuoka, I found this New Year’s card waiting for me.</p>
+<p>“It’s your life. Live it your own way, so you don’t have any regrets.” My parents never said it to my face, but that seems to be how they feel.</p>
+<p>I can tell they are still a long way from cheering me on with both hands in the air.</p>
+<p>My sister had brought my niece over during the visit, and my parents were completely taken with their granddaughter. Dad never came to a single sports day or graduation ceremony of ours, but there he was, enthusiastically teaching my niece words. My sister went to the local national university and now works as a nurse at its teaching hospital. She married a coworker and seems to be working hard at her job while her daughter goes to daycare.</p>
+<p>Watching how happy my parents were with their granddaughter, I wondered if they had hoped I would end up with a life like that too. They would never say so, of course. I felt this when I told them on LINE, too. The truth is, I felt a little guilty.</p>
+<p>It reminded me of a scene from a drama I watched years ago, <em>Yamato Nadeshiko</em>.</p>
+<p>Sakurako, played by Nanako Matsushima, was born into a fishing family and felt ashamed of being poor. She moves to Tokyo to change her life, becomes a flight attendant, and sets her sights on using her looks to marry a rich man. It works well enough for her to get engaged to Higashijujo, the heir to a hospital, played by Mikihisa Azuma. In the end, she marries the man she really loves, a poor fishmonger named Osuke, played by Shinichi Tsutsumi. But the scene where Higashijujo meets her parents really gets me. If you are interested, try searching YouTube for episode 9 of <em>Yamato Nadeshiko</em>.</p>
+<p>So Higashijujo will never find out how poor her family is, Sakurako tells him her father captains a luxury liner. Her father balks at the lie and they have a fight, but when the moment comes, he plays the part all the way through. He pulls it off and is about to take the overnight bus home when Sakurako catches up with him. She says nothing, her eyes welling up a little. Her father says, “We might never see each other again. Don’t make that face. If things get too hard, you can always come home.” Sakurako, who has been quiet the whole time, finally says, “I’m sorry, Dad.” Then they part.</p>
+<p>I am in the same position Sakurako was in then. My parents understand and support me, and I am going after my own happiness even if it means disappointing them. That is how much semi-retirement means to me.</p>
+<p><strong>I’m sorry, Dad and Mom. I’m going to semi-retire, and I’ll make sure I’m happy.</strong></p></div>
+</article>
+<article class="book-section" id="entry-2515">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.12</span> · <time datetime="2018-01-10">2018-01-10</time> · Semi-Retirement</p>
+    <h3>The Myth That Every Day in Semi-Retirement Is a Sunday</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2515.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>After I announced I was going to semi-retire, I <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2438.html">went for a drink with my section chief</a>, and he said this to me.</p>
+<p>“So every day&#x27;s going to be Sunday for you now, eh, Kanamura?”</p>
+<p>I imagine a lot of people see it that way. I remember hearing people say much the same thing when they retired at the usual age.</p>
+<p>But as someone who&#x27;s proud to be semi-retiring, let me set the record straight.</p>
+<p><strong>In semi-retirement, every day isn&#x27;t Sunday. It&#x27;s Saturday. No, every day is the first day of Golden Week.</strong></p>
+<p>On Sunday, you&#x27;ve got work the next day. There&#x27;s a Japanese name for it, Sazae-san syndrome. Once evening rolls around, you start thinking about work tomorrow, and your mood sinks. Even if there&#x27;s something good on late-night TV, you can&#x27;t watch it with the next day looming. And you go to bed still stewing over it.</p>
+<p>My days in semi-retirement will be nothing like those unsatisfying Sundays. They&#x27;re closer to Saturdays. You&#x27;ve got tomorrow off too, so there&#x27;s no sense of dread, and you can stay up as late as you like.</p>
+<p>Even on Saturdays, though, you might think about work because the weekend is so short. That&#x27;s why I&#x27;d say it&#x27;s the first day of Golden Week. On the first day of a long holiday, you can finally shake off that gloomy feeling about work and breathe a little easier. Sure, when you&#x27;re always off, the excitement might wear off, but the lightness should still feel like day one of Golden Week.</p>
+<p>The life I&#x27;ll have in semi-retirement is so much more than the little bit of happiness you get from a Sunday. If there&#x27;s one thing I&#x27;d like to say loud and clear, it&#x27;s that this is something much, much bigger.</p></div>
+</article>
+<article class="book-section" id="entry-2520">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.13</span> · <time datetime="2018-01-13">2018-01-13</time> · Semi-Retirement</p>
+    <h3>I&#x27;ve Handed In My Resignation Request. Now to Fight for the Paid Leave!</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2520.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The other day, my section manager asked me again if I was sure about quitting. I told him I hadn&#x27;t changed my mind, and on Thursday he emailed me what I&#x27;d been told was a resignation notice form.</p>
+<p>When I opened it, the form turned out to be a resignation request. It read, “For the reason stated below, I hereby request your approval to resign effective on the <strong>__ day of </strong><strong> in the </strong>__ year of Heisei.” There was a space below to write the reason.</p>
+<p>Why do I have to ask permission to quit? I still wanted to hand in a unilateral notice... I filled in March 31, Heisei 30 (2018) as my resignation date. For the reason, I just put “personal circumstances.”</p>
+<p>I saved it in Evernote and handed it in first thing the next morning, Friday. I&#x27;d meant to give it to the section manager, but when I gave my team leader a heads-up, he took it off my hands for some reason. He stared at it for a bit, then started working on something else. He didn&#x27;t pass it along to the section manager right away.</p>
+<p>I had a chance to talk to the section manager about something else, so I told him, “I spoke to the team leader about the form, and he&#x27;s holding on to it for now.” He told me, “You can still withdraw it. Any time.”</p>
+<p>It seems the team leader reported it to the section manager later. Looks like there&#x27;ll be a meeting at the start of next week.</p>
+<p>Getting a job took me 1 year, prep time included, and it wasn&#x27;t particularly hard. Quitting took 10 years and nearly killed me.</p>
+<p>It hit me again how easy it is to join a company and how hard it is to leave.</p>
+<p>Having finally handed in the request, though, I feel fantastic. It&#x27;s a little early for this, but all those painful memories are already flashing before my eyes. Right now I&#x27;m overwhelmed. All I have to do now is make it to my last day without dying or causing any major trouble.</p>
+<p>The next fight is over how much paid leave I can take. At the upcoming meeting, I plan to make it clear that my decision is final and tell them I want to take my paid leave in one block.</p>
+<p>Naturally, nobody will be brought in to cover for me while I&#x27;m off, so I imagine they want me working right up until I leave. There isn&#x27;t a chance in hell they&#x27;ll say, “Why don&#x27;t you take all your paid leave at the end?” I have to come right out and say it myself.</p>
+<p>If I used up every day, I could go on leave from mid-February. But I might step on a land mine, and I can&#x27;t bring myself to push that hard. I&#x27;m aiming for 2 weeks. My bosses will want to keep it as short as possible, so I&#x27;m expecting a compromise. I&#x27;ll start by asking for a month or something closer to 3 weeks. The question is how to say it.</p>
+<p><strong>① I&#x27;m taking the last 3 weeks as paid leave.</strong></p>
+<p><strong>② Could I take the last 3 weeks or so as paid leave?</strong></p>
+<p><strong>③ I was hoping you might let me take the last 3 weeks as paid leave...</strong></p>
+<p><strong>④ I&#x27;m planning to take the last 3 weeks as paid leave.</strong></p>
+<p>① feels a bit too forceful. I can&#x27;t quite say that. ② and ③ are too timid. I can see them shooting either down without a second thought. Realistically, I think it&#x27;s ④.</p>
+<p>For now I&#x27;ll go with ④, take everyone&#x27;s comments into account, and head into battle at the start of next week.</p>
+<p>As for my coworkers, I&#x27;ll keep it to myself for now. That leaves a sliver of a chance at an office romance, and something to jerk off to at night.</p></div>
+</article>
+<article class="book-section" id="entry-2529">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.14</span> · <time datetime="2018-01-21">2018-01-21</time> · Semi-Retirement</p>
+    <h3>I Told My Coworkers I Was Leaving. How Did They React?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2529.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>At my Tuesday meeting with the section chief, he told me he&#x27;d let the team know I was resigning at our next staff meeting. That meeting took place on Friday.</p>
+<p>I&#x27;d been told the day before that it would be in the evening, but I was fidgeting from the moment I got in. What if they got mad at me for quitting out of the blue and taking paid leave? How much should I tell them if they started prying? Maybe they&#x27;d actually try to talk me into staying? All sorts of things went through my head.</p>
+<p>At 17:15 the section chief called us together. I got a shock when I looked at the handout. There it was in plain sight on the agenda, “Mr. Kanamura&#x27;s resignation.” It was the last item, too. Everyone must have seen it when they looked at the handout, yet nobody brought it up.</p>
+<p>The meeting got under way and people gave updates and discussed things, but honestly, none of it registered with me. Everyone else seemed completely unfazed by the resignation on the agenda and chipped in with their opinions as usual.</p>
+<p>After about 15 minutes we&#x27;d finished all the other items, and the section chief made his announcement.</p>
+<p>“Next up, I&#x27;m not sure this is the sort of thing you announce in a couple of sentences here… Kanamura is leaving at the end of this fiscal year. It sounds like he&#x27;d like to take his remaining paid leave all at once at the end, so I&#x27;ve asked him to put together handover notes and the like for when the new person arrives. We&#x27;ll talk through the details in due course. We&#x27;d discussed his resignation earlier, but I thought he might change his mind, so we waited until now. He seems to have made up his mind.”</p>
+<p>The room went from relaxed and friendly to dead quiet. One of my coworkers asked, “Huh? Are you changing jobs or something?” I said, “No, I&#x27;m just quitting.” And that was that. Nobody asked anything else, and the meeting ended.</p>
+<p>Back at our desks after leaving the meeting booth, everyone chatted as if nothing had happened. Then a coworker I&#x27;d talked to a bit about semi-retirement came over with a question.</p>
+<p>Coworker: “Are you still planning to move around the country?” Kanamura: “I think I&#x27;ll go to Sapporo first.” Coworker: “Oh, nice.” Kanamura: “Though I don&#x27;t know if I&#x27;ll be able to rent an apartment without a job.” Coworker: “Oh, right. Good point.” Kanamura: “And then you get hit with all these bills for insurance premiums and things. It&#x27;s a pain.” Coworker: “Oh, I see.”</p>
+<p>That was the end of the conversation. I didn&#x27;t have anything in particular left to do, so I hurried home.</p>
+<p>I&#x27;d been wondering how I&#x27;d respond if people got angry, pried, or worried about me. All that fretting came to nothing. I was the only one fussing over it. They didn&#x27;t seem the least bit interested. Where I&#x27;d go, what I&#x27;d do, whether I could get by, how much I&#x27;d saved. I doubt any of it mattered to them. She&#x27;s probably got nothing but her date with her boyfriend tonight on her mind. The “Oh, nice” from my coworker above sounded so thoroughly unmeant that it reminded me of Jun Natsukawa in her heyday.</p>
+<p>When I go in after the weekend, it&#x27;ll probably feel as if nothing happened. I expect it&#x27;ll be like that right up to my last day. I&#x27;ll give the standard “Thank you for everything,” and that&#x27;ll be it. I can imagine it ending with about as much fuss as the last day before New Year&#x27;s break. There might be drinks sometime before I leave. Even there, I&#x27;ll say a few words, sit quietly through the idle chatter, and call it a night. No one&#x27;s going to invite me along for a second round.</p>
+<p>I&#x27;ve worked with these people for 2 years, so I do feel a little sad, but this suits me fine. I should be able to take about 2 weeks of paid leave at the end without any trouble. All that&#x27;s left is to get on with the job, hand over the essentials, and make a smooth exit.</p></div>
+</article>
+<article class="book-section" id="entry-2546">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.15</span> · <time datetime="2018-02-06">2018-02-06</time> · Semi-Retirement</p>
+    <h3>Are Semi-Retirement Blues a Thing?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2546.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>You&#x27;ve heard of the pre-wedding blues, right?</p>
+<p>Someone who&#x27;s about to get married starts to have second thoughts or feels down. They&#x27;re unsure about their new life or the person they&#x27;re marrying, and all the paperwork is a hassle. Apparently even people who&#x27;ve always dreamed of getting married can get nervous when it&#x27;s right in front of them.</p>
+<p>HR has started sending me my resignation paperwork, and semi-retirement is slowly starting to feel real. Have I got the semi-retirement blues?</p>
+<p>The short answer is that I haven&#x27;t got them at all.</p>
+<p>I&#x27;ve spent plenty of time facing up to all my worries, so there&#x27;s nothing left to fuss over at this point.</p>
+<p>What I&#x27;m honestly thinking now is, can I really have it this good? There hasn&#x27;t been some mistake, has there?</p>
+<p>Most people in the world are better than me. They&#x27;re smart, good at their jobs, good-looking, and good with people. Most of them could probably do the things I can do if they put their minds to it.</p>
+<p>Yet even those people go to work every day grumbling about what a drag it is. Everyone seems to have problems, frustrations, and worries of one size or another.</p>
+<p>I&#x27;m way behind them, and I haven&#x27;t had that hard a time of it outside work, yet here I am about to pull off the life I want. Can I really be getting this good a deal?</p>
+<p>Imagine lots of cute, lovely girls who either don&#x27;t have a boyfriend or are going out with some dud. Meanwhile, I&#x27;m ugly and have nothing going for me, and somehow I&#x27;m engaged to a handsome, decent guy who makes good money. I&#x27;d be asking myself over and over if there&#x27;d been some kind of mistake.</p>
+<p>But no matter how much I think it over, there hasn&#x27;t been a mistake.</p>
+<p>With 43 million yen in assets, I can get by just fine without grinding away at a full-time job. I&#x27;ve also got the move to Sapporo to look forward to, which I&#x27;m ridiculously excited about. There&#x27;s so much free entertainment that I won&#x27;t run out of things I want to do after semi-retirement. I don&#x27;t have friends, but through the blog, Twitter, and so on, I&#x27;ve kept up some connections that feel comfortable. Never managing to get laid is a big regret of mine… I doubt staying at work would have helped with that anyway, so it is what it is.</p>
+<p>For someone with my abilities and circumstances, semi-retirement is the best option I&#x27;ve got. One thing I&#x27;m absolutely sure of is that staying in my current job is out of the question.</p>
+<p>Now all I&#x27;ve got to do is go live a great life in Sapporo.</p></div>
+</article>
+<article class="book-section" id="entry-2558">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.16</span> · <time datetime="2018-02-18">2018-02-18</time> · Semi-Retirement</p>
+    <h3>I’ve Never Regretted Running Away</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2558.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I was a loner in high school, so when I got to university I wanted a proper social life.</p>
+<ul><li>I joined a club that had a decent number of girls.</li><li>I signed up for a volunteer class where we worked together.</li><li>I made a point of going out drinking with my classmates.</li><li>I got a part-time restaurant job with lots of young coworkers.</li></ul>
+<p>The plan was to put myself out there, make friends, find a girlfriend, and get the most out of university life.</p>
+<p>But I was serious and socially awkward, and I couldn&#x27;t keep up with the banter. It was painful just being there. I wanted to go home and be on my own.</p>
+<p>Still, if I left those groups, I&#x27;d be a loner again, just like in high school. I figured I had to get more practice and get used to it, so I hung on for dear life until around summer break.</p>
+<p>By fall I&#x27;d had enough. I pulled the plug on everything.</p>
+<p>I quietly stopped going to the club and the volunteer class. I skipped every class drinking party. I quit the restaurant and got a part-time job as a one-on-one tutor at a cram school.</p>
+<p>After that, I went straight home after class and spent my days gaming, browsing the internet, and watching TV. I&#x27;d gone right back to having no social life whatsoever. I was a loner again, just like in high school.</p>
+<p>And whichever way I look at it, I enjoyed that life more than forcing myself to fit in before summer break.</p>
+<p>Maybe if I&#x27;d kept socializing, however much I hated it, I&#x27;d have racked up enough experience points to get a bit of a life. I don&#x27;t know which path was better. I can say for sure that I have no regrets. I&#x27;m genuinely glad I got out of a painful situation and took the easier route.</p>
+<p>I&#x27;ve run away from plenty of other things. I transferred after just 1 year on the job, went to exactly 1 group date and turned down every invitation after that, and flat-out refused to join groups. I don&#x27;t regret any of it.</p>
+<p>I can talk around it all I want, but my real reason for pursuing semi-retirement was to escape being a lousy salaryman.</p>
+<p>I wanted to go to Sapporo, enjoy my hobbies every day, try new things, and spread the word about semi-retirement. I tacked all that on later. I was sick of being bad at everything and wanted out of work. It was about as unambitious a reason as you can get.</p>
+<p>I often hear that you&#x27;ll regret it if you run away... Is that really true?</p>
+<p>I&#x27;ve never once regretted walking away from something painful. More often, I&#x27;ve been glad I had the guts to leave.</p>
+<p>In a way, running away is also a way of looking for a better place to be. There&#x27;s initiative in that. Isn&#x27;t it far more passive to keep putting up with something miserable out of sheer inertia?</p>
+<p>I&#x27;ll keep running away from things I hate, as fast and as far as I can. That&#x27;s how I get by.</p></div>
+</article>
+<article class="book-section" id="entry-2568">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.17</span> · <time datetime="2018-02-24">2018-02-24</time> · Semi-Retirement</p>
+    <h3>After a Tug-of-War Over Paid Leave, My Last Day at Work Is Set</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2568.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In my recent post, <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2525.html">Confirming My Resignation Plans and the Tug-of-War Over Paid Leave</a>, I wrote that I&#x27;d told work I wanted to take two or three weeks of paid leave before I left.</p>
+<p>But my boss hadn&#x27;t said anything concrete, even about who would take over my work. If I kept quiet, I&#x27;d probably end up working through the end of March by default. I&#x27;d scraped together the courage to bring it up, and it was as if the conversation had never happened.</p>
+<p>So on Monday I gave my section chief a specific date.</p>
+<p>Kanamura: &quot;I&#x27;d like to talk about the paid leave I mentioned taking at the end.&quot; Section chief: &quot;Oh, right. Now?&quot; Kanamura: &quot;Yes. I&#x27;d like March 9 to be my last day at work and to take the last three weeks as paid leave.&quot; Section chief: &quot;Oh… three weeks…&quot; Kanamura: &quot;Yes.&quot; Section chief: &quot;Let me talk to the department head, and we&#x27;ll get you an answer as soon as possible.&quot;</p>
+<p>If I used up all my paid leave, I&#x27;d be off already. I almost felt they ought to thank me for still coming in… There was none of that. I could practically hear them thinking, &quot;You&#x27;re really taking three whole weeks off?&quot;</p>
+<p>I took paid leave the next day. When I came in on Wednesday, the department head and section chief called me in.</p>
+<p>Department head: &quot;I heard about your paid leave. Of course you have every right to take it, and we can&#x27;t tell you otherwise. I&#x27;d just like you to hear this as a request.&quot; Kanamura: &quot;Oh, sure.&quot; Section chief: &quot;The outcome of those arrangements for so-and-so will come through on March 12. Could you see it through until you&#x27;ve confirmed the result, so we can wrap it up neatly?&quot; Kanamura: &quot;Ah, right… Okay. I&#x27;ll see it through to that point.&quot; Section chief: &quot;Thanks. I don&#x27;t know if that&#x27;ll take two days or three. It depends on how quickly you make progress.&quot; Kanamura: &quot;Sure, but I can finish that in one day.&quot; Department head: &quot;We&#x27;re also gathering the people who are leaving for a little ceremony on the last day, March 30. Could you come in for that?&quot; Kanamura: &quot;Does everybody go to that?&quot; Department head: &quot;Well, people usually do. It&#x27;s a way to close things out… I think it&#x27;ll give you some closure too, Kanamura, so please come.&quot; Kanamura: &quot;Okay. I&#x27;ll take my leave and come in just for those things.&quot;</p>
+<p>It seems nobody was particularly concerned about giving me a pleasant send-off. I&#x27;d worked up the courage to ask, and I could tell they wanted to squeeze even one more day of work out of me. It was pretty disappointing.</p>
+<p>I could&#x27;ve stuck to the three weeks I proposed, but I caved, figuring one extra day at work was a small price for a peaceful exit. I&#x27;ll probably screw something up at least one more time or have to ask someone to show me how to do something… Worrying about things like that and giving in is exactly how I got to be such a lousy salaryman.</p>
+<p>There&#x27;s also going to be a drinks party on Friday, March 9. I said, &quot;You really don&#x27;t have to,&quot; but they overruled me with, &quot;Come on, it&#x27;s your last one.&quot;</p>
+<p>Then I happened to be walking home the same way as someone from my old department. When I told them I was quitting, they insisted on having a farewell party. So on Friday, March 2, I&#x27;m going out for drinks with my old coworkers too. Apparently they invited 13 people and 10 have said yes.</p>
+<p>They&#x27;re going out of their way to throw me a party, and that many people can make it on a Friday less than two weeks away… Maybe I&#x27;m surprisingly well liked after all. Ha.</p>
+<p>Honestly, I&#x27;m not all that keen to go… But some pretty cute girls are coming, it looks like I can get a free meal, and I probably won&#x27;t get another chance like this… I&#x27;ll treat it as blog material and see if I can have a little fun.</p>
+<p>Whatever happens, I&#x27;ve got just <strong>11 workdays</strong> left. It&#x27;s finally starting to feel real. A little part of me is starting to believe I might actually get out of here in one piece.</p>
+<p>Still, there are about two big unresolved issues left. I have to hand things over, there are documents I&#x27;d rather nobody saw, there are land mines all over the place, and I&#x27;ll probably get calls nonstop while I&#x27;m on leave… Plenty to be miserable about.</p>
+<p>I&#x27;ve got to make it to 5:30 p.m. on Monday, March 12, alive somehow. Come on, miracle!</p></div>
+</article>
+<article class="book-section" id="entry-2579">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.18</span> · <time datetime="2018-03-06">2018-03-06</time> · Work &amp; Career</p>
+    <h3>The Ceiling on a Salaryman’s Happiness</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2579.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I’m actually pretty good with mornings.</p>
+<p>I wake up feeling alert and have an appetite first thing. Lately, if anything, I’ve been waking up annoyingly early. Maybe it’s my age.</p>
+<p>Even so, it feels pretty good to doze under the covers until around 8 on a day off. I drift back to sleep, check my phone, and sometimes have a little fumble under the covers. By “sometimes,” I mean practically every Saturday and Sunday.</p>
+<p>Weekdays, by comparison, are miserable. I have to get out of bed before 7. There’s no chance of lying around looking at my phone. And in winter, the misery...</p>
+<p>If it’s this bad for me, and I’m pretty good in the mornings, I feel for anyone who struggles to get up early.</p>
+<p>There are plenty of people at work who are in a whole different league from me.</p>
+<p>Executives, people who are ridiculously good at their jobs, guys who’ve found girlfriends, handsome guys, cute girls... From where I’m standing, these people look like they don’t have a worry in the world.</p>
+<p>Mornings must still be rough for them. Even that guy who’s handsome, great at his job, a shoo-in for promotion, sharp-looking, and genuinely nice probably thinks, “What a fucking drag. I don’t wanna go,” as he gets out of bed. I’m sure the executives and the really cute girls feel the same way.</p>
+<p>As long as you’re a salaried employee who has to show up at a set time, you can be as brilliant as you like and you still won’t escape the pain of getting up in the morning. That alone puts a ceiling on how happy I think you can be.</p>
+<p>You can have all the talent in the world, work hard, and get results, and still lie under the covers in the morning thinking, “What a fucking drag. I don’t wanna go”... It feels a bit pointless.</p>
+<p>If you’re a NEET and can doze under the covers as long as you like in the morning, there’s no ceiling on how happy you might be.</p></div>
+</article>
+<article class="book-section" id="entry-2580">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.19</span> · <time datetime="2018-03-10">2018-03-10</time> · Work &amp; Career</p>
+    <h3>My Final Farewell Speech at Work, Open for Edits</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2580.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Just one more day and I&#x27;ll be using up my paid leave before semi-retirement! A week ago it honestly didn&#x27;t feel real, but now I&#x27;m finally getting excited.</p>
+<p>Next Monday is my last day at work, and I expect I&#x27;ll be asked to say a few words. There was a farewell party yesterday and another one a week before that. I went into both speeches without a plan. I mumbled some half-hearted thanks I didn&#x27;t altogether mean, and it came out a mess.</p>
+<p>For Monday, I want to think it through properly and say how I really feel. That&#x27;s my way of showing I mean it.</p>
+<p>Here&#x27;s the full draft as it stands. I&#x27;d like suggestions for additions and edits. Then I&#x27;ll settle on the final version myself and give the speech on Monday.</p>
+<blockquote><p>Thanks for all your hard work, everyone. My official resignation date is March 31, but I&#x27;ll be using up my paid leave, so today is my last day at work.</p>
+<p>On occasions like this, people usually thank everyone for what they&#x27;ve done for them over the years. I am grateful, of course, but there&#x27;s something else I especially want to tell you today, so I&#x27;m going to say that.</p>
+<p>I made this choice because I&#x27;d rather spend my days taking it easy and enjoying my hobbies than working. It may be a small, silly dream, but it was my big goal for the past few years, and I managed to do what I set out to do. What strikes me now is that we live in a time when we can do the things we want to do. It seems a real waste to let that chance go by.</p>
+<p>I say that for two main reasons.</p>
+<p>The first is that finding information has become vastly easier.</p>
+<p>To retire early, I had to save money. Useful information used to be in the hands of smart people, specialists, and people in positions of authority. Now you can find it with a quick search online. For example, I pay about 1,000 yen a month for my phone because I use a low-cost SIM card. I&#x27;m terrible with gadgets, but there are mountains of sites that break things down so clearly that even I can follow along with no trouble. And when you share what you know online, you meet people who are doing something similar. You encourage each other, and more and more information comes in that helps you both. Information that used to be known to a handful of people is now open to everyone, and you can look up as much as you like. If you can find useful information and put it into practice, you can get where you want to go a whole lot faster.</p>
+<p>The second reason is that people are more accepting of different ways to live.</p>
+<p>At Friday&#x27;s drinks, I said I was going to retire early and live as an unemployed layabout. A while back, people might have frowned on someone giving up a stable job, staying unmarried, and drifting along. But some people were interested and asked me all kinds of questions. Others cheered me on and called it a brave decision. Even when a way of life sounds a little ridiculous or downright dumb, a lot of people will say, “Sure, you can live that way too.” With that kind of acceptance, I can say openly what I want to do and go after it with everything I&#x27;ve got.</p>
+<p>We live in a time when you can easily find out how to do something and the people around you can accept your choice. To keep putting up with things and never give it a try would be a real shame and a waste of time.</p>
+<p>Today I&#x27;ve fulfilled my dream of retiring early. My next dream is to show people who are as bad at work and romance as I am that there are ways to enjoy life anyway. I&#x27;m moving to Sapporo next. After that, I&#x27;d like to move around Japan, have a good time, and share what I learn in the hope that it helps someone who&#x27;s struggling the way I used to.</p>
+<p>I&#x27;m sure all of you have something you&#x27;d like to try too. I&#x27;ll say it again. We&#x27;re lucky to have been born in an age with this much freedom, and it would be a shame to leave those things untried. Look things up, take the first step, and actually do something. You might be surprised by what you can pull off.</p>
+<p>I&#x27;ve caused you trouble at work time and again, and you&#x27;ve all looked after me. As someone who got to work with you, I sincerely hope you&#x27;ll do what you want to do and have a happy life. Thank you for taking care of me these two years. Thank you very much.</p></blockquote>
+<p>That&#x27;s the draft of my final speech. Now that I&#x27;ve achieved my goal of semi-retirement, I&#x27;ve tried my best to put what I want to say into words.</p>
+<p>I&#x27;m sure people will wonder where a lousy salaryman like me gets off saying such earnest, high-minded stuff. They might laugh and ask why I&#x27;m taking a little farewell speech at work so seriously. Still, I&#x27;ve caused my coworkers plenty of trouble, and I&#x27;d like to tell them how I honestly feel, at least this once. So I&#x27;ve decided to give it a proper go.</p>
+<p>Readers, please fire away in the comments if you have any thoughts.</p></div>
+</article>
+<article class="book-section" id="entry-2582">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.20</span> · <time datetime="2018-03-12">2018-03-12</time> · Work &amp; Career</p>
+    <h3>Four Things I Especially Hated About Work</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2582.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Today&#x27;s the day I finally made it to the semi-retirement I&#x27;d been dreaming about! I&#x27;m hard at work on an account of how the day went and how I&#x27;m feeling, so please give me until tomorrow.</p>
+<p>Today I want to look back on my miserable salaryman years and list four things I especially hated about work.</p>
+<p class="subhead"><strong>■ Drinking parties</strong></p>
+<p>I&#x27;m socially awkward, but I can make small talk at work just fine. Sometimes I even crack a joke and make people laugh. I don&#x27;t mind chatting at all.</p>
+<p>But I could never bring myself to like drinking parties. Why is it that at a drinking party you have to roar with laughter at nothing and act like such an idiot?</p>
+<p>With two or three people, you can have all sorts of worthwhile conversations. In a crowd, the minute you give a slightly serious answer, someone makes a joke of it... It&#x27;s no fun whatsoever. Then everyone roars at some mind-numbingly dull story that doesn&#x27;t matter in the slightest... I couldn&#x27;t stand the atmosphere, and I hated myself for having to be there.</p>
+<p>The worst was when I was practically dragged to karaoke and made to shake maracas. It was humiliating. I gritted my teeth and endured it.</p>
+<p class="subhead"><strong>■ Reporting, informing, and consulting</strong></p>
+<p>In new-hire training, we were taught that the basics of working life were reporting, informing, and consulting, known collectively in Japanese as hōrensō. You share information so the organization can deal with things together. Some people said the great thing about being an employee was that you didn&#x27;t have to shoulder the responsibility alone.</p>
+<p>But I hated hōrensō. Nothing good ever came of it.</p>
+<p>Say something goes wrong and I consult my boss. If I got a quick decision and could stop stewing over it by myself, hōrensō would be brilliant.</p>
+<p>But once I&#x27;d explained it to my immediate supervisor, I had to explain it to the section manager and sometimes get the department head involved, too. Along the way I&#x27;d have to repeat the same explanation over and over while they harped on everything I&#x27;d handled badly. After all that, we&#x27;d usually end up without much of a decision.</p>
+<p>Given that, I&#x27;d much rather face the problem and solve it myself whenever possible. The part that really wore me down was sitting with my bosses, arguing heatedly about everything I&#x27;d done wrong while getting nowhere on a solution.</p>
+<p class="subhead"><strong>■ Emotions out in the open</strong></p>
+<p>Before I started working, I thought adults kept their feelings to themselves at work and went about things calmly. The reality was nothing like that. Apart from hopeless salarymen and the genuinely amazing employees, people made no effort to hide how they felt.</p>
+<p>Ask the smallest question and you get a look that says, “I&#x27;m busy too, you know.” Ask about something outside their remit, or fumble the explanation so they can&#x27;t follow you, and their faces practically say, “Huh? What the hell are you talking about?” Pointing out someone else&#x27;s mistake was especially delicate. Put a foot wrong and you&#x27;d have to listen to an endless stream of excuses like “It&#x27;s not my fault” or “My predecessor did that, so it&#x27;s got nothing to do with me.”</p>
+<p>I guess you do need to defend yourself a bit. If you just smile and play nice, people take advantage and try to put you in your place... But couldn&#x27;t they handle things a little more calmly?</p>
+<p class="subhead"><strong>■ Being left to fend for myself</strong></p>
+<p>This one was by far the worst.</p>
+<p>On my first assignment and again when I transferred, I was amazed at just how thoroughly they left me on my own. They&#x27;d assign work the day I arrived without much explanation. Then I&#x27;d have to get on with it like normal, digging through documents and asking people questions as I went. Even people who seemed kind wouldn&#x27;t show you anything up front. All you got was, “Ask if there&#x27;s anything you don&#x27;t understand.” And I&#x27;d be thinking, “Hang on, I don&#x27;t even know where to start...” If I missed something I was supposed to do or got it wrong, it was entirely on me. Saying nobody had shown me wouldn&#x27;t fly, and whoever hadn&#x27;t bothered to teach me never got blamed.</p>
+<p>So the first month or two of a new assignment was pure hell. I&#x27;d be frantic about absolutely everything, and thinking about what lay ahead made me so anxious I&#x27;d get depressed. I never want to go through that a second time.</p>
+<p>Even now, just remembering these things is painful. I can say for sure that nothing in the rest of my life will be worse than that. It really was awful...</p>
+<p class="subhead"><strong>Well done, me. You made it!</strong></p></div>
+</article>
+<article class="book-section" id="entry-2583">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.21</span> · <time datetime="2018-03-13">2018-03-13</time> · Semi-Retirement</p>
+    <h3>My Last Day at Work Is Over. Semi-Retirement Begins.</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2583.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;d dreamed of semi-retirement. Yesterday, March 12, I finished my last day at work. I finally, finally, finally made it.</p>
+<p>I spent the morning putting together handover notes and gradually clearing the work I had left. At lunch I passed out a few snacks. By around 3 p.m. I&#x27;d finished the handover and told everyone who needed to know that I was leaving. Then I threw out a pile of paperwork, cleaned up around my desk, and that was it.</p>
+<p>It mostly went smoothly, though a couple of things caught me off guard.</p>
+<p>First, what&#x27;s still on the calendar. I thought I&#x27;d just have to pop in on Friday, March 30, for a sort of farewell ceremony... But I also have to come in the day before, Thursday, March 29, for some paperwork. Couldn&#x27;t they do it all in one day?</p>
+<p>So I kept today&#x27;s goodbye short. The <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2580.html">farewell speech</a> I&#x27;d revised to death will have to wait. It drew a brutal amount of criticism, so I&#x27;m going to give it some thought before the 30th.</p>
+<p>One other thing. A-ko, who&#x27;d found my blog as I mentioned in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2576.html">an earlier post</a>, came to say goodbye. She&#x27;d given me some snacks, and I was going to return the favor toward the end of the day, but she came to me first. Of course she didn&#x27;t bring up the blog in front of everyone. She just thanked me for my work and handed me a note.</p>
+<p>She put my mind at ease by telling me the other coworker had been flat-out lying the other day about being in touch with her. That was thoughtful of A-ko, as usual. Apparently she was also impressed that <a href="https://shisan-investment.net/">kaoru</a> and I link to each other&#x27;s blogs!</p>
+<p>And A-ko&#x27;s handwriting is so cute ♡ Naturally I saved the note in Evernote, and I keep going back to look at it. I&#x27;m a grown man and here I am getting butterflies. Ha!</p>
+<p>Anyway, enough looking back.</p>
+<p>When it was all over and I was on the train home, I let myself enjoy the feeling. I finally did it! I was overwhelmed.</p>
+<p>For my first three months on the job, I couldn&#x27;t make sense of the work at all and went around in a funk. In my fourth year I transferred to an elite department, developed adjustment disorder, and had to take leave. I&#x27;ve struggled with new work over these past two years, too, and things got pretty bad at times.</p>
+<p>Those ten years were one painful thing after another... Looking back now, even those times are starting to feel like good memories.</p>
+<p>Making it to semi-retirement is one of the best moments of my life. I&#x27;m genuinely happy. I&#x27;m so calm I keep thinking, &quot;I had no idea I could feel this peaceful!&quot;</p>
+<p>At 7:30 in the morning, I went outside for a walk to get some sun. I was walking in my pajamas while salarymen hurried past me toward the station. I took my time and looked up at the sky. I don&#x27;t have to work anymore. Just thinking that, I could feel the happiness welling up inside me.</p>
+<p>Semi-retirement is the best.</p>
+<p>To everyone working toward semi-retirement, I hope you get to feel this for yourselves. I&#x27;m rooting for you.</p></div>
+</article></section><section class="thematic-part" id="part-2-3"><h2>Chapter 3 · Unaffiliated for the First Time: 41.89M Yen &amp; Month One</h2><div class="part-bridge prose"><p>Closing March 2018 at 41.89M JPY, he savored his first work-free week and immediately confronted apartment rental screening without an employer.</p></div>
+<article class="book-section" id="entry-2586">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.22</span> · <time datetime="2018-03-16">2018-03-16</time> · Semi-Retirement</p>
+    <h3>Thank You for Celebrating My Semi-Retirement, and How I Plan to Give Back</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2586.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Monday, March 12 was my last day at work. For all practical purposes, I&#x27;d made it to semi-retirement. On my way out of the office and toward the station, I was so eager to tell everyone that I sent this tweet.</p>
+<blockquote><p>It&#x27;s over!</p>
+<p>Keisuke Kanamura (김 용규) (@kimyonggyu1985), <a href="https://twitter.com/kimyonggyu1985/status/973116636570906624?ref_src=twsrc%5Etfw">March 12, 2018</a></p></blockquote>
+<p>On the train, the comments congratulating me on semi-retirement just kept coming. The likes were right up there with my all-time best, too.</p>
+<p>In the end, there were 21 comments, 3 retweets, and 39 likes.</p>
+<p>My posts about reaching semi-retirement <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2582.html">on the day</a> and <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2583.html">the following day</a> also drew close to 80 congratulatory comments between them.</p>
+<p>Then the other day, I got gifts from my <a href="https://www.amazon.co.jp/gp/registry/wishlist/KOV9BPEX0MLS">Amazon wish list</a> to mark the occasion. Two of them, no less!</p>
+<p>Nobody in real life congratulated me at all… It hit me again how many people had been following along.</p>
+<p>It sounds like a cliché, and I feel a little awkward saying it… But because my readers backed me, I could keep my eyes ahead and charge straight toward semi-retirement without wavering! I&#x27;m honestly overwhelmed with gratitude.</p>
+<p>I&#x27;ve received so much from you all. I&#x27;ve got to give something back.</p>
+<p>Going forward, I want to help you reach semi-retirement even a little sooner. I&#x27;ll write more about what&#x27;s fun about semi-retirement and how to line up sources of income.</p>
+<p>The first part goes without saying. I&#x27;ll share my semi-retired days on Twitter and the blog, leaving nothing out. Once I relocate to Sapporo, I plan to show you what a wonderful city it is. I hope reading about it gives you more motivation to get to semi-retirement yourself.</p>
+<p>As for the second part, every additional source of income you can find after semi-retiring makes it possible to leave full-time work sooner. I&#x27;ll try things myself and tell you what it was like.</p>
+<p>Specifically, around April and May I plan to try one-off day jobs, clinical trials, resort jobs and the like. I&#x27;ll also keep trying ways to make money by clicking around online. I want to give you an honest account of whether even a hopeless case like me can do these things.</p>
+<p>Of course, I&#x27;ll keep writing about ways to save and how I think about money, just as I always have.</p>
+<p>Once again, thank you so much for commenting on the blog and on Twitter. I&#x27;ll keep putting out enough to get on your nerves. I hope you&#x27;ll stick around.</p></div>
+</article>
+<article class="book-section" id="entry-2590">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.23</span> · <time datetime="2018-03-19">2018-03-19</time> · Semi-Retirement</p>
+    <h3>My First Week Out of Work</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2590.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Last Monday, I finally made it to semi-retirement. It&#x27;s been exactly one week today, so I want to write down how I spent it and how I&#x27;m feeling now.</p>
+<p class="subhead"><strong>Tuesday, March 13</strong></p>
+<p>My momentous first day out of work. I dozed in bed until around 7:30 a.m. Somehow I&#x27;d booked four mystery-shopping assignments. I did one in the morning and another over lunch. I did one more in the afternoon, then went to McDonald&#x27;s to write my reports.</p>
+<p>I spent about two hours on reports and blogging, then wrapped up with one last mystery-shopping job in the evening. I&#x27;d made around 6,000 yen right off the bat. That&#x27;s a little too much hustle for a guy who just quit working, but I can handle work like this just fine.</p>
+<p class="subhead"><strong>Wednesday, March 14</strong></p>
+<p>Another packed day. Besides three mystery-shopping assignments, I had court hearings to sit in on and a Giants–SoftBank preseason game at Yafuoku Dome starting at 6 p.m. I still got in a jog first thing in the morning. The hearing I attended was for a violation of the Child Welfare Act. It was a really interesting case. I ate a boxed lunch in Ohori Park and went back to court in the afternoon. I knocked out the evening mystery-shopping work and headed to the ballgame.</p>
+<p>I&#x27;ve been getting into soccer lately, but baseball is still my favorite. I made around 4,000 yen that day, too.</p>
+<p class="subhead"><strong>Thursday, March 15</strong></p>
+<p>I took it easy in the morning, writing the reports from the previous day&#x27;s mystery-shopping jobs. A little after noon, I found out I&#x27;d gotten an allocation in a discounted share offering I&#x27;d thought I&#x27;d missed out on. I&#x27;d made just under 3,000 yen, and I was absolutely buzzing. In the evening, I went all out at Kappa Sushi&#x27;s all-you-can-eat deal. I ended up eating 24 plates of sushi and eight sides, for 32 plates in total.</p>
+<p>I ate so much I couldn&#x27;t do anything afterward ... I really need to grow out of stuff like this.</p>
+<p class="subhead"><strong>Friday, March 16</strong></p>
+<p>I went to the municipal gym in the morning and lifted hard.</p>
+<p>Everywhere is empty on weekdays. It&#x27;s great. When I got back home, I switched into take-it-easy mode. I read a book, did some blogging, fooled around under the covers ... There&#x27;s an irresistible feeling of guilt when I&#x27;m under the covers fooling around and picturing all the corporate drones at work on a weekday.</p>
+<p class="subhead"><strong>Saturday, March 17</strong></p>
+<p>I went to the library in the morning. Being out of work and going to the library go perfectly together. I usually borrow a book and head straight home, but this time I tried reading on the library sofa.</p>
+<p><br></p>
+<p>In the afternoon, I went to the airport lounge as usual. I concentrated on getting my court-watch blog up and running and even wrote a post.</p>
+<p>I went home feeling pretty pleased about ticking off one of my goals.</p>
+<p class="subhead"><strong>Sunday, March 18</strong></p>
+<p>I went to a nearby park in the morning and read in the sunshine.</p>
+<p>Taking my time like this is one of the luxuries of being out of work. I went jogging in the park in the afternoon. I had a lovely 10 km run. Then I dozed for a bit and watched the Grampus match on TV that night. They lost, but there were some good moments. I&#x27;m looking forward to seeing how they do.</p>
+<p class="subhead"><strong>Monday, March 19</strong></p>
+<p>I&#x27;d planned on one mystery-shopping assignment and a court hearing, but it rained. I changed my plans and decided to mostly stay in. I was excited that morning when I got an allocation in a discounted share offering, but to my surprise it traded below the offer price ... The price kept falling before I knew what was happening, and I ended up down a little over 2,000 yen ... Combined with the last allocation, that left me with only about 700 yen in profit. I picked myself up and spent the afternoon reading, going to the library, and doing some shopping. Another peaceful day.</p>
+<p>So that&#x27;s how I spent the week. Honestly, all I can think is <strong>Mmmmmm, this is sooooo much fun!</strong></p>
+<p>Especially when I wake up and when I go to bed. I used to think about work and get depressed. That&#x27;s completely gone now.</p>
+<p>I&#x27;m ridiculously excited just thinking about what to do today. I don&#x27;t have a worry or a bit of stress. When I think about how I won&#x27;t have to go to work tomorrow, or the day after, or for as long as I like, I&#x27;m almost surprised anyone can feel this calm.</p>
+<p>I haven&#x27;t had a call from work yet, either. Maybe I handed things over well, or maybe my colleagues are being considerate. I&#x27;m grateful either way.</p>
+<p>My routine hasn&#x27;t fallen apart. I haven&#x27;t gotten sick of having nothing to do. I haven&#x27;t felt lonely.</p>
+<p>If anything, I get more excited thinking about officially leaving at the end of March, the pro baseball season starting, finding an apartment in Sapporo, and trying out a few part-time gigs. Honestly, I&#x27;m having so much fun I almost wonder if I&#x27;m allowed to. It&#x27;s just as good as I expected, or better, even. Semi-retirement is the best! That&#x27;s how I honestly feel right now.</p>
+<p>The novelty is bound to fade, so I don&#x27;t expect it to be this much fun forever. Still, I&#x27;ve got plenty coming up, so I should be having a pretty good time until at least a couple of months after I move to Sapporo.</p>
+<p>More than anything, the sheer fact that I don&#x27;t have a job is enough to make this wonderful for me.</p></div>
+</article>
+<article class="book-section" id="entry-2596">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.24</span> · <time datetime="2018-03-25">2018-03-25</time> · Work &amp; Career</p>
+    <h3>The responsibility that comes with work scares the hell out of me</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2596.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Who was it that altered the approval documents in the Moritomo Gakuen scandal? It&#x27;s been all over the TV talk shows day after day.</p>
+<p>Watching the news, I thought: the responsibility that comes with a job is scary as hell.</p>
+<p>The people who gave the order to alter the documents. The people who actually did it. The people who knew and covered it up, or lied about it.</p>
+<p>Are they really such terrible people that it warrants all this uproar and a full-on media pile-on?</p>
+<p>I don&#x27;t think so at all.</p>
+<p>Nobody wanted to alter those documents. They did it to protect themselves or their organization, because they felt they had no choice or because of a momentary lapse in judgment.</p>
+<p>If we&#x27;re talking about who&#x27;s worse, most of the defendants I see when I go to court to watch trials are far worse. The place is full of hopeless thugs, organized crime members and people with 5 prior convictions. Those are the people I&#x27;d like to see get dragged over the coals.</p>
+<p>Compared with them, I have a lot more sympathy for the people who altered the documents. I feel like saying, “What else were they going to do? Give them a break.”</p>
+<p>But screw up on a big assignment and happen to come under scrutiny, and this is how badly you can get hammered. People say a mistake at work won&#x27;t cost you your life, but it absolutely can. How are you supposed to go on living under that kind of pressure? In fact, someone has already died by suicide.</p>
+<p>It isn&#x27;t just Moritomo. Corporate scandals come up every so often, and some cause a huge fuss. If you mess up in your personal life, people generally won&#x27;t pile on unless you do something as serious as murder. At work, the scale is bigger and more people are involved, so even something that isn&#x27;t all that bad can easily turn into a huge problem.</p>
+<p>I&#x27;ve already semi-retired. From now on, the most I&#x27;ll do is pick up a day&#x27;s work here and there, so it&#x27;s got nothing to do with me. It&#x27;s hard to say how much lighter I feel knowing I no longer have to carry the enormous risk that comes with being responsible for things at work.</p></div>
+</article>
+<article class="book-section" id="entry-2599">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.25</span> · <time datetime="2018-03-28">2018-03-28</time> · Work &amp; Career</p>
+    <h3>A Social Misfit Is Well Suited to Unemployment</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2599.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m a social misfit, and that made my days as a salaryman genuinely miserable.</p>
+<p>Since I&#x27;ve been unemployed, though, that same trait has let me have a hell of a good time. That&#x27;s because social misfits are exceptionally well suited to unemployment.</p>
+<p>Here&#x27;s why.</p>
+<p class="subhead"><strong>■ I&#x27;m bad at my job</strong></p>
+<p>Most people can do their jobs just fine. They may hate working, but for them it&#x27;s something like a necessary evil. Take it away and they lose their sense of purpose and find themselves at a loose end.</p>
+<p>For a social misfit who&#x27;s so bad at work that it makes him miserable, having no job is sheer happiness. I never got any sense of purpose from work in the first place, so there&#x27;s no void to fill.</p>
+<p class="subhead"><strong>■ I&#x27;m socially awkward</strong></p>
+<p>Unemployment is lonely. I&#x27;ve barely spoken to anyone since I quit. A lot of people seem unable to stand loneliness, but for someone as socially awkward as me, it&#x27;s welcome.</p>
+<p>There are a handful of people I can have a good chat with because we share interests or are on the same wavelength… Most of the time, though, I get ignored, made fun of, or stuck making pointless small talk in an awkward silence. When I&#x27;m unemployed and on my own, I don&#x27;t have to go through any of that anymore. The stress drops dramatically.</p>
+<p class="subhead"><strong>■ I can&#x27;t drink</strong></p>
+<p>Once you&#x27;re in the working world, it&#x27;s booze, booze, booze. Even someone who never has a damn thing worth saying can get by if he can drink and make a racket. I can&#x27;t hold my liquor. My face goes red right away, people tease me about it, and that kills the mood for me. Just thinking that I don&#x27;t have to drink anymore is a real relief.</p>
+<p class="subhead"><strong>■ I don&#x27;t play well with others</strong></p>
+<p>Getting along with people matters if you&#x27;re going to make it in society. At work, everybody has to cooperate.</p>
+<p>I don&#x27;t play well with others, which made things hard in my salaryman days… Once you&#x27;re unemployed, though, that becomes a strength.</p>
+<p>Most people may prefer being normal and fear stepping off the beaten path. For someone like me who doesn&#x27;t fit in, being different is exactly what&#x27;s interesting, and I take pride in it.</p>
+<p>The 95% of people who fit into society may well go on to live ordinary, happy lives. Still, whether they work or quit, they&#x27;ll probably feel unfulfilled to some degree.</p>
+<p>What about social misfits? Life as a salaryman really is pretty brutal for a misfit. But unemployment and being a misfit go remarkably well together, and there&#x27;s a real chance of being happy from here on out.</p>
+<p>Once we quit, we can be happier than the people who fit in. As someone who&#x27;s been there, I can vouch for it: the future looks pretty bright for social misfits.</p></div>
+</article>
+<article class="book-section" id="entry-2603">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.26</span> · <time datetime="2018-03-31">2018-03-31</time> · Asset Updates</p>
+    <h3>Asset Report: March 2018</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2603.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s the end of the month, so here&#x27;s my usual asset update.</p>
+<p>Total assets: <strong>41.89 million yen</strong> Change from last month: <strong>−290,000 yen</strong></p>
+<p>Returns on risk assets: <strong>56.5%</strong> to date and <strong>−4.6%</strong> this year.</p>
+<p>Stocks fell and the yen strengthened this month, partly because of U.S.–China relations. There was a small recovery in the latter part of the month, but my assets still fell for the second month in a row.</p>
+<p>My risk-free cash buffer, including my emergency fund, reached <strong>10.90 million yen</strong>, <strong>up 270,000 yen</strong> from last month. I&#x27;ll be leaving my risk assets alone for about 25 years, so that cash buffer matters. It&#x27;s growing steadily, so I&#x27;m fine on that front.</p>
+<p>My assets should go up next month when I get my separation payout. After that, I&#x27;ll be entering the years when they go down. The worst thing I could do is get scared and take on too much work. I&#x27;ll make a solid plan for my assets and stick to my decision to stay out of work.</p></div>
+</article>
+<article class="book-section" id="entry-2609">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.27</span> · <time datetime="2018-04-06">2018-04-06</time> · Semi-Retirement</p>
+    <h3>Can You Sign a Lease Without a Job? An Apartment Search Update</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2609.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>This is a follow-up to my earlier post, <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2595.html">Getting Serious About Finding an Apartment in Sapporo</a>.</p>
+<p>As I wrote last time, I&#x27;d searched and found two promising places.</p>
+<p>Both are within reach of my recreational spots: the courthouse, the fitness club, the library, and the jogging route. Both rent for 35,000 yen a month or less. Internet is free, and they come with BS satellite dishes. The buildings are about 20 years old.</p>
+<p>I searched for the properties by name and booked viewings right away through a site that offers cash back. In the remarks field, I asked whether I&#x27;d be able to rent without a job.</p>
+<blockquote><p>I&#x27;m currently unemployed and plan to find work after relocating to Sapporo. My younger sister has a steady job and can act as my guarantor. If necessary, I can also provide proof of savings or pay several months to about a year&#x27;s rent in advance.</p>
+<p>If I&#x27;d be eligible to sign a lease on those terms, I&#x27;d like to view the apartment. Could you please check for me?</p></blockquote>
+<p>I got a call after applying.</p>
+<p>The agent had checked with the property manager, who said a lease was possible. I&#x27;d have to use a rent guarantee company, though, and pay a separate fee of about half a month&#x27;s rent.</p>
+<p>I got an email from the other agent. They&#x27;d checked with the property manager too. Even unemployed, I could sign if I passed the guarantee company&#x27;s screening. I asked about my chances of passing. They said it could take a little time, but having a guarantor meant I had a chance.</p>
+<p>Neither agent could promise anything, but both responses were encouraging.</p>
+<p>One of the two apartments is closer to my recreational spots, and it&#x27;s a 1K, meaning one room plus a separate kitchen. The other is a split-level unit about 500 meters farther away and costs 1,000 yen more a month. Right now the split-level place is my first choice. I&#x27;ve arranged to see the first one on the day I arrive and the second one on the morning of day two.</p>
+<p>It sounds like they&#x27;ll pull a few similar listings for me as well, so I&#x27;d like to sign a lease on the afternoon of day two. If I fail the screening, I&#x27;ll try to secure my second choice by phone and mail.</p>
+<p>At any rate, being unemployed hasn&#x27;t gotten me turned away at the door, and it sounds like I have a decent chance of signing. I&#x27;ll make sure they know I can pay the rent and do what it takes to get a lease, so I can start the Sapporo life I&#x27;ve been dreaming of in June.</p></div>
+</article>
+<article class="book-section" id="entry-2613">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.28</span> · <time datetime="2018-04-10">2018-04-10</time> · Semi-Retirement</p>
+    <h3>Unaffiliated for the First Time in My Life</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2613.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I officially left my job on March 31 and am now enjoying life without a job.</p>
+<p>Come to think of it, this is the first time in my life I haven’t belonged anywhere. I got into university straight out of high school and landed a job right away. I never changed jobs after that and worked for the same company for 10 years. I always had a label, a student at such-and-such school or an employee of such-and-such company, and I belonged to that community.</p>
+<p>Now I’ve quit and I’m unemployed. Being unaffiliated feels fantastic.</p>
+<p>Apparently people have a need to belong. They want to be part of something. Maybe it helps give them a sense of who they are?</p>
+<p>Honestly, I don’t get that feeling at all. If anything, I feel a need to stay unaffiliated.</p>
+<p>Once I started working, I found there were words and abbreviations that only made sense in that workplace or industry, and everybody used them like it was the most natural thing in the world. I hated using those words. It felt like I was letting the place take me over, body and soul, and I really resisted that.</p>
+<p>Around town, I see people in company uniforms walking along with their coworkers or going into a cafeteria together. I’d hate that.</p>
+<p>There are also students riding the train in tracksuits with their university’s name on them. Salarymen who hang around in front of the izakaya after drinks, getting in everybody’s way. People who act like their organization’s weird rules are just common sense.</p>
+<p>Maybe all of that comes from the need to belong... I can’t see the appeal.</p>
+<p>Nothing rubs off on me. Nothing influences me. Free and unencumbered.</p>
+<p>Being unaffiliated feels so good that I’m planning to keep it that way.</p></div>
+</article>
+<article class="book-section" id="entry-2617">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.29</span> · <time datetime="2018-04-15">2018-04-15</time> · Work &amp; Career</p>
+    <h3>Is It Embarrassing to Be Unemployed?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2617.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>An anonymous reader left this comment on my recent post, <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2613.html">On My Own for the First Time in My Life</a>.</p>
+<blockquote><p>I think Kim would fit in better abroad. More people can relate to semi-retirement there, and plenty of semi-retirees of all ages and genders are actually enjoying life. In Japan, ordinary people just end up treating you like an oddball or a lunatic. Japan is contaminated by corporate drone culture, and until that changes at the root, I doubt anyone there will relate to Kim.</p></blockquote>
+<p>According to this reader, being unemployed in Japan means feeling like you can&#x27;t hold your head up.</p>
+<p>I&#x27;ve actually been unemployed for a month now, so I thought I&#x27;d share how it&#x27;s felt so far.</p>
+<p>The short answer is that so far, I haven&#x27;t felt particularly ashamed of being unemployed. I felt far more embarrassed back when I was a lousy salaryman.</p>
+<p>For starters, when you&#x27;re unemployed, you get to be a consumer 100% of the time. In Japan the customer is treated like a god, so even a bum like me gets very courteous service. As long as I&#x27;m paying, my employment status is irrelevant.</p>
+<p>Signing a lease might look a little dicey when you&#x27;re unemployed, but it seems like a bank balance certificate would get you through just fine. The real estate agent treated me just as well as when I signed a lease while employed.</p>
+<p>I might feel the disadvantages of unemployment if I were networking, going to family gatherings, or looking for someone to marry. But I have no plans to do any of that, and as long as I go about my everyday life, unemployment hasn&#x27;t brought me any unpleasantness. At least, it hasn&#x27;t in this first month.</p>
+<p>So what was it like when I was a lousy salaryman? I wanted the ground to swallow me up.</p>
+<p>I&#x27;d make a mistake and have to get someone else to clean up after me. I wouldn&#x27;t understand the work and would have to ask about it over and over. I couldn&#x27;t answer a question on the phone, and the person on the other end would be like, “Huh?” Then there was the awkward atmosphere at work drinks because I was so bad at talking to people.</p>
+<p>I couldn&#x27;t see what good I was doing. Just being there was painful, miserable, unbearable... It may sound a bit extreme, but I felt too ashamed to show my face in broad daylight.</p>
+<p>Compared with that, look how freely I can live when I&#x27;m unemployed. For a lousy salaryman, embarrassment is greater when employed than when unemployed. That&#x27;s how it is for me.</p></div>
+</article>
+<article class="book-section" id="entry-2621">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.30</span> · <time datetime="2018-04-16">2018-04-16</time> · Asset Management</p>
+    <h3>Pension and Health Insurance Paperwork Is Done</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2621.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I previously wrote a post called <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2452.html">“Estimating My Taxes and Social Security Costs After Semi-Retirement”</a>. Now the pension and health insurance paperwork is done and the bills have arrived.</p>
+<p class="subhead"><strong>■ Pension</strong></p>
+<p>Until now I was enrolled in the Employees&#x27; Pension, with contributions deducted from my paycheck every month. Now that I&#x27;ve quit, starting in April I&#x27;ll pay the National Pension contributions myself.</p>
+<p>If you have a low income, you can also apply for an exemption. Even with a full exemption, you still get half the benefit. I did a rough comparison of paying the contributions myself and taking the exemption. Paying comes out even at age 85. To protect against the risk of living a long time, I&#x27;m going to pay as usual for now.</p>
+<p>You can pay monthly or prepay for 6 months, 1 year, or 2 years. Naturally, paying for 2 years gets the biggest discount. I didn&#x27;t start the paperwork until April, so I thought I might have missed the chance to pay for 2 years. It went through without a hitch.</p>
+<p>I also signed up for the supplementary pension. For every extra 400 yen I pay each month, my annual pension benefit goes up by 200 yen. There are things like inflation to consider, but on the simple arithmetic, I get my money back in 2 years.</p>
+<p>The paperwork went through and the bill arrived. The amount due is <strong>387,830 yen</strong>.</p>
+<p>Apparently, if you apply by the end of February you can pay by credit card or get a bigger discount with an automatic bank debit. Once I factor in the reward points, the credit card is the better deal, so I&#x27;ll remember to do the paperwork next time. I put it straight into my calendar app.</p>
+<p>For reference, see <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2544.html">Keeping Track of Money Deadlines</a>.</p>
+<p class="subhead"><strong>■ Health insurance</strong></p>
+<p>There are 2 options after leaving work. You can join the National Health Insurance scheme run by your municipality or voluntarily continue your old employer&#x27;s health coverage. Going by the numbers for Sapporo, the latter was cheaper, so I filed to continue my coverage.</p>
+<p>The premium is <strong>35,180 yen</strong> a month. While I was employed, my employer paid half, with correspondingly lower pay for me, so the premium is simply double what I paid then. Each premium has to be paid by the end of the preceding month. April is the one exception. I&#x27;ll pay for April and May together, then pay one month at a time after that.</p>
+<p>But on the subject of premiums, a reader named trm left me this comment.</p>
+<blockquote><p>Mr. Kanamura, since you&#x27;ll continue to be unemployed, you may qualify for a premium reduction because of the sharp drop in income. It could be cheaper than continuing your old coverage. It might be worth asking at city hall.</p></blockquote>
+<p>I asked whether resigning voluntarily meant I wouldn&#x27;t qualify, and they replied again.</p>
+<blockquote><p>Some municipalities won&#x27;t grant the reduction. In Fukuoka, by the way, you can get it even if you quit voluntarily. Keep your current coverage for now and ask when you register your move to Sapporo.</p></blockquote>
+<p>The details probably vary a bit by municipality. I&#x27;ll do what the comment suggests and continue my old coverage for now, then ask about the reduction and get an estimate.</p>
+<p>So the pension and health insurance paperwork is now complete. I&#x27;d got a few details wrong, like being able to prepay the pension for 2 years and having to pay the insurance by the end of the previous month. I&#x27;ve adjusted my budget accordingly.</p>
+<p><a href="https://kimyongyu.web.fc2.com/yosann18b.pdf">2018 Monthly Budget, Revised</a></p>
+<p>Honestly, it does feel expensive... For the benefits I&#x27;m getting, though, it&#x27;s probably a bargain.</p>
+<p>It&#x27;s the foundation for a semi-retired life with some peace of mind, so I&#x27;ll make sure I keep paying.</p></div>
+</article>
+<article class="book-section" id="entry-2623">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.31</span> · <time datetime="2018-04-19">2018-04-19</time> · Semi-Retirement</p>
+    <h3>My Apartment Application Was Approved</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2623.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I wrote in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2618.html">Applying for an Apartment in Sapporo</a>, I applied for the apartment on Wednesday, April 11.</p>
+<p>Both the property management company and the guarantor company got in touch by Sunday, April 15. They asked for my date of birth and some other details to verify my identity, asked why I was moving, and checked that I was looking for work. When they asked why I was moving, I told them the truth: “I want to live in Sapporo.”</p>
+<p>It sounds like my sister got a call too, to check that she really was my guarantor.</p>
+<p>Then, on Tuesday, April 17, the rental agent got in touch to say I&#x27;d been approved.</p>
+<p>I paid the insurance premium and submitted my residence certificate, a copy of my passport, and my sister&#x27;s details as guarantor, including her contact information, employer, and annual income. They didn&#x27;t ask for anything extra, like proof of savings. It all went through without a hitch.</p>
+<p>Maybe it helped that I&#x27;m in my early thirties and have a decent chance of finding work, and that my sister, who has a steady job, agreed to be my guarantor?</p>
+<p>I&#x27;d been warned over and over that no job meant no lease... Turns out those comments really were just mean-spirited and baseless. I&#x27;ll take blog comments even less seriously from now on, ha.</p>
+<p>For the record, even if you&#x27;re unemployed, you can sometimes sign a lease if you have decent job prospects, can answer the questions clearly, and have someone willing to be your guarantor.</p>
+<p>I set my move-in date for <strong>Friday, June 1</strong>. Apparently the rent and common-area fees can be prorated, but the other charges are for a full month even if I move in partway through. So I figured the first made sense.</p>
+<p>All that&#x27;s left is to sign and stamp the lease and pick up the keys. My dream of moving to Sapporo is finally coming true.</p>
+<p>A couple of small problems have cropped up, though.</p>
+<p>As soon as the move-in date was set, I had movers come over to give me quotes... Both of the two big companies quoted 200,000 yen or more. Are they taking me for a sucker? I&#x27;m furious.</p>
+<p>I got the impression there wasn&#x27;t much room to negotiate either. Business is good and they&#x27;re short on workers, so they can afford to drive a hard bargain. They wouldn&#x27;t budge.</p>
+<p>I can&#x27;t pay 200,000 yen, so I&#x27;m looking into cheaper options, like a moving package for one person. I&#x27;ve got a bicycle and a few things like that, but I&#x27;d like to keep it within 100,000 yen somehow.</p>
+<p>It also sounds like getting my stuff to Sapporo will take at least 2–3 days between pickup and delivery.</p>
+<p>Where am I supposed to stay in the meantime? Sleeping on bare flooring in an empty apartment is a bit much... A capsule hotel? An internet café? Or should I leave a few things with someone and go back to my parents&#x27; place?</p>
+<p>I&#x27;ll write up the details of the move and the upfront costs in another blog post.</p>
+<p>Anyway, I&#x27;m moving to Sapporo!</p>
+<p>I hear June is the best time of year in Sapporo, with none of that muggy rainy season. Stay tuned for the Sapporo relocation posts.</p></div>
+</article>
+<article class="book-section" id="entry-2665">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.32</span> · <time datetime="2018-05-28">2018-05-28</time> · Semi-Retirement</p>
+    <h3>No Fixed Address, No Job</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2665.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I moved out of my Fukuoka apartment on May 24. Until my things go into the new place on June 1, I&#x27;ll be staying at my parents&#x27; house. In the meantime, I have no fixed address. I also quit my job at the end of March, so I&#x27;m unemployed.</p>
+<p>In other words, my current status is no fixed address, no job.</p>
+<p>Compared with people my age who have proper jobs and families, I&#x27;m a total loser... And yet having no fixed address and no job feels unbelievably good.</p>
+<p>On my way back to my parents&#x27; place after leaving the apartment, I was in Osaka. Everything I had with me fit in my backpack. I was taking my time over breakfast at McDonald&#x27;s and watching the world outside. I&#x27;d never felt so unencumbered.</p>
+<p>I didn&#x27;t belong anywhere, I wasn&#x27;t anybody, I had no responsibilities weighing me down, I had nothing, and I didn&#x27;t have to do anything. Nothing at aaall. I really love it this way! Happy or fun doesn&#x27;t quite cover it. It just feels right for me.</p>
+<blockquote><p>Current status: no fixed address, no job. Man, it feels good to travel this light!</p>
+<p>Keisuke Kanamura (김 용규), planning a move to Sapporo, @kimyonggyu1985, <a href="https://twitter.com/kimyonggyu1985/status/1000181486501347328?ref_src=twsrc%5Etfw">May 26, 2018</a></p></blockquote>
+<p>Whatever people may say, stability is popular. To me, stability means being tied down, and I don&#x27;t find that appealing.</p>
+<p>I&#x27;m sure life will leave me with plenty of decisions to make. When I&#x27;m torn, one thing I want to ask is which choice leaves me freer to move and keeps me from getting tied down. And when I&#x27;m carrying so much I can&#x27;t move anymore, I&#x27;ll let it go without fuss.</p>
+<p>I won&#x27;t forget how good I felt in that McDonald&#x27;s in Osaka.</p></div>
+</article>
+<article class="book-section" id="entry-2689">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.33</span> · <time datetime="2018-06-19">2018-06-19</time> · Semi-Retirement</p>
+    <h3>Semi-Retirement Has Already Paid for Itself</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2689.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>We&#x27;re right in the middle of the World Cup! The other night, from Sunday into Monday, I watched Germany vs. Mexico and Brazil vs. Switzerland live on TV, starting at midnight. I went to bed at 5 a.m., got up around 10, and had a late breakfast that doubled as lunch.</p>
+<p>If I were working a regular job, there&#x27;d be no way I could watch like this. Even if I forced myself to stay up, I&#x27;d be dragging myself through work the next day. Now that I don&#x27;t have a job, my thoughts go more like this: “Maybe I&#x27;ll hit the gym, lift some weights, sit in the sauna, then take my time reading the paper in the lounge.” “Oh, and I can&#x27;t wait for the South Korea match at 9 p.m. tonight.”</p>
+<p>That&#x27;s when it hit me. Semi-retirement had already paid for itself.</p>
+<p>In three months of semi-retirement, all these good things have happened.</p>
+<ul><li>My stress is completely gone.</li><li>My blood pressure is down into the 120s.</li><li>I can spend weekdays however I like, whether that&#x27;s watching the World Cup or going to the gym.</li><li>I no longer feel inferior for being a hopeless salaryman.</li><li>I finally moved to Sapporo, something I&#x27;d long wanted to do, and every day has been exciting.</li><li>I took weekday trips to Sapporo, Tokuyama, Hagi, Seoul, and Otaru and had a blast.</li><li>I got to start a blog about sitting in on court hearings.</li></ul>
+<p>I have no idea how things will go for me from here.</p>
+<p>All that free time, money, dealing with other people, keeping up appearances: any of it could start to get hard. I doubt it&#x27;ll happen, but in the worst case I might decide my old life was better and go back to being a salaryman.</p>
+<p>If that happens, nine times out of ten I&#x27;d expect the terms to be worse than when I went into the civil service straight out of school. Pay, hours, working conditions, people&#x27;s reactions: I&#x27;d be going back to work with all of it worse than before.</p>
+<p>Still, these past three months have been so good that they&#x27;d make it worth it whatever happens. Especially after moving to Sapporo, spending my weekdays doing whatever I wanted without a worry was something I absolutely couldn&#x27;t have done without semi-retiring. With an experience this good under my belt, I can say with confidence that semi-retirement has already been a success.</p>
+<p>I once wrote a post called <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2314.html">“It&#x27;s Not Just My Semi-Retirement Anymore”</a>, and I think I&#x27;ve done my bit for all the people aiming for semi-retirement. I hope I&#x27;ve shown them just how much fun I&#x27;ve been having.</p>
+<p>In just three months, semi-retirement has already paid for itself! I&#x27;m in the bonus round already. I hope I can have even more fun and keep telling people how great it is in my capacity as a self-appointed semi-retirement adviser.</p></div>
+</article>
+<article class="book-section" id="entry-2715">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 2.34</span> · <time datetime="2018-07-15">2018-07-15</time> · Semi-Retirement</p>
+    <h3>The Downsides of Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2715.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I am always going on about how great semi-retirement is on this blog. I mean it, of course, but I am hardly a preacher. I would like to tell you what semi-retirement is actually like and let you judge the good and bad for yourselves. So here are the downsides I have run into in about four months of semi-retirement.</p>
+<p>① I have nobody to make small talk with. ② I no longer get to see my cute female coworkers. ③ My chances of meeting women have dropped dramatically. ④ My stock on matchmaking sites has plummeted. ⑤ When people ask me what I do for a living, I have no good answer and things get awkward. ⑥ I lied to my relatives and told them I was still a civil servant. ⑦ My relationship with my parents has gotten a little worse. ⑧ Sometimes I wonder if my parents are sad about it, and I feel guilty. ⑨ Conversations with relatives and acquaintances who know I quit are awkward. ⑩ Days off no longer feel precious. ⑪ I lost my regular income. ⑫ Health insurance and pension contributions are way too expensive. ⑬ I gave up the privileges of being hired straight out of school and working my way up by seniority, and threw 200 million yen down the drain. ⑭ I cannot get a credit card, so I miss out on cash back. ⑮ I have no fresh money to invest, and I have lost interest in investing. ⑯ Sometimes I feel inferior when I see people who have their lives together. ⑰ I cannot live it up. ⑱ Even with less stress, I am still going bald and getting gray hair. ⑲ I have lost some of my tolerance for people who work. ⑳ My thinking gets extreme sometimes. ㉑ I thought I would go watch court proceedings all the time, but there are fewer interesting cases than you would think. ㉒ I get a little bored when it rains and I cannot go anywhere. ㉓ Fewer people envy my semi-retirement than I expected, and I get a lot of critical comments on the blog. ㉔ Even with more time, I have not managed to write particularly good blog posts. ㉕ Getting a rental agreement took some effort. ㉖ For all the time I have, I have surprisingly little to show for it. ㉗ I have fewer chances to use my brain, and I feel like I might go senile early. ㉘ I have fewer occasions to practice patience, and I have become more self-centered. ㉙ Part-time gigs are not all that easy. ㉚ I could have watched a fair amount of the World Cup in Russia even if I had kept working.</p>
+<p>There were more downsides than I expected. I ended up listing 30 of them, which made me laugh.</p>
+<p>My top three would probably be ② in first place, ④ in second, and ⑧ in third.</p>
+<p>I only realized how good I had it when I lost the chance to chat with my cute coworkers. I should have talked to them more or asked them out for a meal…</p>
+<p>Those 30 are my own impressions. Someone a little better at their job than I was might feel a bit of a void, even if they disliked working to some degree.</p>
+<p>What should you make of these downsides? That is up to you.</p></div>
+</article></section>
+<aside class="takeaway"><h3>Found this chronicle valuable? Give it a ★ Star on GitHub</h3><p>Compiled with explicit permission from Keisuke Kanamura as a completely free, non-commercial open-source edition. If this 15-year primary financial log helped your own planning, starring the repository helps more readers discover it.</p><a href="https://github.com/anneheartrecord/time-is-money-fire">Star on GitHub ↗</a></aside>
+<nav class="pager" aria-label="The Seven Volumes"><a href="./vol-1.html" rel="prev"><small>Previous Volume</small>← Volume I</a><a href="./vol-3.html" rel="next"><small>Next Volume</small>Volume III →</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-2400" data-section="entry-2400">§ 2.1 · If I Quit My Job, What About Recognition and Contributing to Society?</a></li><li><a href="#entry-2432" data-section="entry-2432">§ 2.2 · I Told My Unit Supervisor I Planned to Resign</a></li><li><a href="#entry-2435" data-section="entry-2435">§ 2.3 · Why I Can Semi-Retire Without Hesitation, No Matter How Many People Object</a></li><li><a href="#entry-2445" data-section="entry-2445">§ 2.4 · I Told My Parents I Was Going to Semi-Retire</a></li><li><a href="#entry-2452" data-section="entry-2452">§ 2.5 · What I Expect to Pay in Taxes and Social Insurance After Semi-Retirement</a></li><li><a href="#entry-2463" data-section="entry-2463">§ 2.6 · I Ran the Numbers on My Severance Pay</a></li><li><a href="#entry-2464" data-section="entry-2464">§ 2.7 · Working After Semi-Retirement</a></li><li><a href="#entry-2472" data-section="entry-2472">§ 2.8 · How Should I Use Up My Paid Leave?</a></li><li><a href="#entry-2474" data-section="entry-2474">§ 2.9 · I should see more of the bright side once I semi-retire</a></li><li><a href="#entry-2491" data-section="entry-2491">§ 2.10 · What I’m Looking Forward to Before Semi-Retirement</a></li><li><a href="#entry-2512" data-section="entry-2512">§ 2.11 · My First Trip Home After Telling My Parents I Was Going to Semi-Retire</a></li><li><a href="#entry-2515" data-section="entry-2515">§ 2.12 · The Myth That Every Day in Semi-Retirement Is a Sunday</a></li><li><a href="#entry-2520" data-section="entry-2520">§ 2.13 · I&#x27;ve Handed In My Resignation Request. Now to Fight for the Paid Leave!</a></li><li><a href="#entry-2529" data-section="entry-2529">§ 2.14 · I Told My Coworkers I Was Leaving. How Did They React?</a></li><li><a href="#entry-2546" data-section="entry-2546">§ 2.15 · Are Semi-Retirement Blues a Thing?</a></li><li><a href="#entry-2558" data-section="entry-2558">§ 2.16 · I’ve Never Regretted Running Away</a></li><li><a href="#entry-2568" data-section="entry-2568">§ 2.17 · After a Tug-of-War Over Paid Leave, My Last Day at Work Is Set</a></li><li><a href="#entry-2579" data-section="entry-2579">§ 2.18 · The Ceiling on a Salaryman’s Happiness</a></li><li><a href="#entry-2580" data-section="entry-2580">§ 2.19 · My Final Farewell Speech at Work, Open for Edits</a></li><li><a href="#entry-2582" data-section="entry-2582">§ 2.20 · Four Things I Especially Hated About Work</a></li><li><a href="#entry-2583" data-section="entry-2583">§ 2.21 · My Last Day at Work Is Over. Semi-Retirement Begins.</a></li><li><a href="#entry-2586" data-section="entry-2586">§ 2.22 · Thank You for Celebrating My Semi-Retirement, and How I Plan to Give Back</a></li><li><a href="#entry-2590" data-section="entry-2590">§ 2.23 · My First Week Out of Work</a></li><li><a href="#entry-2596" data-section="entry-2596">§ 2.24 · The responsibility that comes with work scares the hell out of me</a></li><li><a href="#entry-2599" data-section="entry-2599">§ 2.25 · A Social Misfit Is Well Suited to Unemployment</a></li><li><a href="#entry-2603" data-section="entry-2603">§ 2.26 · Asset Report: March 2018</a></li><li><a href="#entry-2609" data-section="entry-2609">§ 2.27 · Can You Sign a Lease Without a Job? An Apartment Search Update</a></li><li><a href="#entry-2613" data-section="entry-2613">§ 2.28 · Unaffiliated for the First Time in My Life</a></li><li><a href="#entry-2617" data-section="entry-2617">§ 2.29 · Is It Embarrassing to Be Unemployed?</a></li><li><a href="#entry-2621" data-section="entry-2621">§ 2.30 · Pension and Health Insurance Paperwork Is Done</a></li><li><a href="#entry-2623" data-section="entry-2623">§ 2.31 · My Apartment Application Was Approved</a></li><li><a href="#entry-2665" data-section="entry-2665">§ 2.32 · No Fixed Address, No Job</a></li><li><a href="#entry-2689" data-section="entry-2689">§ 2.33 · Semi-Retirement Has Already Paid for Itself</a></li><li><a href="#entry-2715" data-section="entry-2715">§ 2.34 · The Downsides of Semi-Retirement</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">Original Author: Keisuke Kanamura (Kim) · Source: Time is money キムのセミリタイア日記 · Non-Commercial Open-Source Edition</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="Book Contents">
+  <header><h2>Book Contents</h2><form method="dialog"><button aria-label="Close">×</button></form></header>
+  <nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html" aria-current="page">Volume II</a><ul class="spine-parts"><li><a href="#part-2-1">Chapter 1 · Pre-Exit Math: Taxes, Social Insurance &amp; Severance</a></li><li><a href="#part-2-2">Chapter 2 · The Countdown: Paid Leave Negotiations &amp; Final Day</a></li><li><a href="#part-2-3">Chapter 3 · Unaffiliated for the First Time: 41.89M Yen &amp; Month One</a></li></ul></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html">Volume IV</a></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-2400" data-section="entry-2400">§ 2.1 · If I Quit My Job, What About Recognition and Contributing to Society?</a></li><li><a href="#entry-2432" data-section="entry-2432">§ 2.2 · I Told My Unit Supervisor I Planned to Resign</a></li><li><a href="#entry-2435" data-section="entry-2435">§ 2.3 · Why I Can Semi-Retire Without Hesitation, No Matter How Many People Object</a></li><li><a href="#entry-2445" data-section="entry-2445">§ 2.4 · I Told My Parents I Was Going to Semi-Retire</a></li><li><a href="#entry-2452" data-section="entry-2452">§ 2.5 · What I Expect to Pay in Taxes and Social Insurance After Semi-Retirement</a></li><li><a href="#entry-2463" data-section="entry-2463">§ 2.6 · I Ran the Numbers on My Severance Pay</a></li><li><a href="#entry-2464" data-section="entry-2464">§ 2.7 · Working After Semi-Retirement</a></li><li><a href="#entry-2472" data-section="entry-2472">§ 2.8 · How Should I Use Up My Paid Leave?</a></li><li><a href="#entry-2474" data-section="entry-2474">§ 2.9 · I should see more of the bright side once I semi-retire</a></li><li><a href="#entry-2491" data-section="entry-2491">§ 2.10 · What I’m Looking Forward to Before Semi-Retirement</a></li><li><a href="#entry-2512" data-section="entry-2512">§ 2.11 · My First Trip Home After Telling My Parents I Was Going to Semi-Retire</a></li><li><a href="#entry-2515" data-section="entry-2515">§ 2.12 · The Myth That Every Day in Semi-Retirement Is a Sunday</a></li><li><a href="#entry-2520" data-section="entry-2520">§ 2.13 · I&#x27;ve Handed In My Resignation Request. Now to Fight for the Paid Leave!</a></li><li><a href="#entry-2529" data-section="entry-2529">§ 2.14 · I Told My Coworkers I Was Leaving. How Did They React?</a></li><li><a href="#entry-2546" data-section="entry-2546">§ 2.15 · Are Semi-Retirement Blues a Thing?</a></li><li><a href="#entry-2558" data-section="entry-2558">§ 2.16 · I’ve Never Regretted Running Away</a></li><li><a href="#entry-2568" data-section="entry-2568">§ 2.17 · After a Tug-of-War Over Paid Leave, My Last Day at Work Is Set</a></li><li><a href="#entry-2579" data-section="entry-2579">§ 2.18 · The Ceiling on a Salaryman’s Happiness</a></li><li><a href="#entry-2580" data-section="entry-2580">§ 2.19 · My Final Farewell Speech at Work, Open for Edits</a></li><li><a href="#entry-2582" data-section="entry-2582">§ 2.20 · Four Things I Especially Hated About Work</a></li><li><a href="#entry-2583" data-section="entry-2583">§ 2.21 · My Last Day at Work Is Over. Semi-Retirement Begins.</a></li><li><a href="#entry-2586" data-section="entry-2586">§ 2.22 · Thank You for Celebrating My Semi-Retirement, and How I Plan to Give Back</a></li><li><a href="#entry-2590" data-section="entry-2590">§ 2.23 · My First Week Out of Work</a></li><li><a href="#entry-2596" data-section="entry-2596">§ 2.24 · The responsibility that comes with work scares the hell out of me</a></li><li><a href="#entry-2599" data-section="entry-2599">§ 2.25 · A Social Misfit Is Well Suited to Unemployment</a></li><li><a href="#entry-2603" data-section="entry-2603">§ 2.26 · Asset Report: March 2018</a></li><li><a href="#entry-2609" data-section="entry-2609">§ 2.27 · Can You Sign a Lease Without a Job? An Apartment Search Update</a></li><li><a href="#entry-2613" data-section="entry-2613">§ 2.28 · Unaffiliated for the First Time in My Life</a></li><li><a href="#entry-2617" data-section="entry-2617">§ 2.29 · Is It Embarrassing to Be Unemployed?</a></li><li><a href="#entry-2621" data-section="entry-2621">§ 2.30 · Pension and Health Insurance Paperwork Is Done</a></li><li><a href="#entry-2623" data-section="entry-2623">§ 2.31 · My Apartment Application Was Approved</a></li><li><a href="#entry-2665" data-section="entry-2665">§ 2.32 · No Fixed Address, No Job</a></li><li><a href="#entry-2689" data-section="entry-2689">§ 2.33 · Semi-Retirement Has Already Paid for Itself</a></li><li><a href="#entry-2715" data-section="entry-2715">§ 2.34 · The Downsides of Semi-Retirement</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="Search the book">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">Search the book</label>
+    <input type="search" id="search-input" placeholder="Search chapters &amp; text…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="Close">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"No matching entries.","load_error":"The index could not load. Reload to try again.","results":"{count} posts · Page {page} of {pages}","badge_in_book":"In Book","meta_comments":"Comments"}}</script>
 </body>
 </html>

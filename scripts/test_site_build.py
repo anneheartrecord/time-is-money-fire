@@ -19,10 +19,14 @@ class HTMLReferences(HTMLParser):
     def __init__(self, document):
         super().__init__()
         self.targets = set()
+        self.sections = []
         self.links = []
         self.feed(document)
 
     def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "article" and attributes.get("class") == "book-section":
+            self.sections.append(attributes["id"])
         for key, value in attrs:
             if key == "id":
                 self.targets.add(value)
@@ -58,21 +62,42 @@ class SiteBuildTest(unittest.TestCase):
         self.assertEqual((self.docs / ".nojekyll").read_bytes(), b"")
         redirect = (self.docs / "index.html").read_text()
         manifest = rc.read_json(ROOT / "data" / "book" / "manifest.json")
+        structure = rc.read_json(ROOT / "data" / "book" / "structure.json")
         for lang in rc.LANGUAGES:
             with self.subTest(lang=lang):
                 directory = self.docs / lang
                 self.assertIn(f'./{lang}/index.html', redirect)
                 for name in ("index", "archive", *(f"vol-{i}" for i in range(7))):
                     self.assertTrue((directory / f"{name}.html").is_file())
-                for entry in manifest:
-                    self.assertTrue((directory / f'entry-{entry["id"]}.html').is_file())
-                sample_id = manifest[0]["id"]
-                chapter = (directory / f"entry-{sample_id}.html").read_text()
-                for target in rc.LANGUAGES:
-                    relative = f"./entry-{sample_id}.html" if lang == target else f"../{target}/entry-{sample_id}.html"
-                    self.assertIn(f'href="{relative}"', chapter)
+                editorial = rc.read_json(ROOT / "content" / "editorial" / f"{lang}.json")
+                cover = (directory / "index.html").read_text()
+                self.assertIn(rc.esc(editorial["ui"]["preface_heading"]), cover)
+                self.assertIn(editorial["book"]["repo_url"], cover)
+                self.assertIn('href="./vol-1.html" class="btn-primary"', cover)
+                self.assertIn('class="exec-summary prose"', cover)
+                for volume, group in structure.items():
+                    document = (directory / f"{volume}.html").read_text()
+                    expected = [f"entry-{entry_id}" for part in group["parts"] for entry_id in part["entry_ids"]]
+                    self.assertEqual(HTMLReferences(document).sections, expected)
+                    for entry in expected:
+                        stub = (directory / f"{entry}.html").read_text()
+                        href = f"./{volume}.html#{entry}"
+                        self.assertIn(f'content="0; url={href}"', stub)
+                        self.assertIn(f'location.replace("{href}")', stub)
+                        self.assertIn(f'href="{href}"', stub)
+                        self.assertNotIn('class="book-section"', stub)
+                first_volume = (directory / "vol-1.html").read_text()
+                self.assertEqual(len(HTMLReferences(first_volume).sections), 36)
+                self.assertIn("§ 1.36", first_volume)
+                self.assertNotIn('class="reader-qa"', first_volume)
+                self.assertNotIn("作者评论区答疑", first_volume)
+                self.assertNotIn("著者コメント返信", first_volume)
+                self.assertNotIn("Comment Replies", first_volume)
                 search = json.loads((directory / "search-index.json").read_text())
                 self.assertEqual(len(search), 7 + len(manifest))
+                targets = {row[0] for row in search}
+                self.assertEqual(targets, {f"vol-{i}.html#top" for i in range(7)} |
+                                 {f'{entry["volume_id"]}.html#entry-{entry["id"]}' for entry in manifest})
                 self.assertTrue((directory / "search-index.js").is_file())
                 appendix = (directory / "vol-6.html").read_text()
                 self.assertEqual(appendix.count('<th scope="col">'), 9)
@@ -115,16 +140,22 @@ class SiteBuildTest(unittest.TestCase):
                 editorial = rc.read_json(ROOT / "content" / "editorial" / f"{lang}.json")
                 self.assertIn(rc.esc(editorial["book"]["permission_notice"]), document)
                 self.assertIn(rc.AUTHOR, document)
+                self.assertIn("TsangerJinKai02", document)
+                self.assertIn(rc.esc(editorial["ui"]["preface_heading"]), document)
+                self.assertIn(editorial["book"]["repo_url"], document)
+                self.assertEqual(len(HTMLReferences(document).sections), 200)
+                self.assertIn('href="#part-1-1"', document)
+                self.assertIn('href="#entry-3"', document)
                 self.assertIn('<svg class="wealth-svg"', document)
                 self.assertIn('class="chart-net"', document)
                 self.assertIn('href="#vol-6"', document)
                 self.assertIn("3,569", document)
+                self.assertNotIn('class="reader-qa"', document)
                 self.assertNotIn("{{", document)
         self.assertFalse((self.docs / "pdf" / "time-is-money-ja.pdf").exists())
 
     def test_pdf_checks_report_missing_and_invalid_files(self):
         errors = "\n".join(check_pdfs(self.docs, self.build))
-        self.assertIn("outside 300 KB–45 MB", errors)
         self.assertIn("missing PDF bookmarks", errors)
         self.assertIn("time-is-money-en.pdf: missing PDF", errors)
         self.assertNotIn("unresolved template token", errors)

@@ -6,43 +6,303 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>15年間の原典財務アーカイブ</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">本文へ移動</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">目次</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">ホーム・序章</a><a href="./archive.html">全5,383記事アーカイブ</a><a href="./index.html#pdf">PDFダウンロード</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">書籍内検索</label>
-      <input type="search" id="search-input" placeholder="収録記事のタイトル・本文を検索…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="書籍内検索" title="書籍内検索">⌘K</button>
+      <a href="../pdf/time-is-money-ja.pdf" title="PDF版">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star" title="★ Star">★ Star</a>
+      <nav class="languages" aria-label="言語"><a href="../zh/vol-6.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中</a><a href="./vol-6.html" lang="ja" hreflang="ja" data-lang="ja" aria-current="page">日</a><a href="../en/vol-6.html" lang="en" hreflang="en" data-lang="en">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="配色を切り替え" title="配色を切り替え" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="配色を切り替え" title="配色を切り替え" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="言語"><a href="../zh/vol-6.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">简体中文</a><a href="./vol-6.html" lang="ja" hreflang="ja" data-lang="ja" aria-current="page">日本語</a><a href="../en/vol-6.html" lang="en" hreflang="en" data-lang="en">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>全7巻目次</summary><nav aria-label="全7巻目次"><ul><li><a href="./vol-0.html">序章 · 導入と15年間の資産全体像</a></li><li><a href="./vol-1.html">第1巻 · 覚醒と蓄財：会社員時代の原資形成</a></li><li><a href="./vol-2.html">第2巻 · 臨界点と決断：33歳のセミリタイア</a></li><li><a href="./vol-3.html">第3巻 · お金の哲学と複利エンジン：労働から資本へ</a></li><li><a href="./vol-4.html">第4巻 · セミリタイア後のリアル：軽労働・低欲望・多拠点生活</a></li><li><a href="./vol-5.html">第5巻 · 後半戦の命題：Die With Zeroと使い切る勇気</a></li><li><a href="./vol-6.html" aria-current="page">付録 · 15年間の原典財務アーカイブ</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">全7巻目次</p><nav aria-label="全7巻目次"><ul><li><a href="./index.html">表紙・序章</a></li><li><a href="./vol-1.html">第1巻</a></li><li><a href="./vol-2.html">第2巻</a></li><li><a href="./vol-3.html">第3巻</a></li><li><a href="./vol-4.html">第4巻</a></li><li><a href="./vol-5.html">第5巻</a></li><li><a href="./vol-6.html" aria-current="page">付録</a><ul class="spine-parts"><li><a href="#part-6-1">14年間すべての年末資産状況アーカイブ（2012–2025）</a></li></ul></li></ul><a href="./archive.html" class=archive-link>全5,383記事総目録</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">付録 · 2012–2026</p>
   <h1>15年間の原典財務アーカイブ</h1>
 </header>
-<div class="prose volume-intro"><p>2012年から2026年までの年次資産スナップショット一覧と、節目となる年末の資産状況記事を収録したデータアーカイブです。</p></div>
-<section class="content-section" aria-labelledby="annual"><h2 id="annual">15年間の年次資産スナップショット</h2><div class="table-scroll ledger-table"><table><thead><tr><th scope="col">年</th><th scope="col">基準月</th><th scope="col">総資産（万円）</th><th scope="col">税引き後（万円）</th><th scope="col">累積リターン</th><th scope="col">年初来収入</th><th scope="col">年初来支出</th><th scope="col">資産前年比</th><th scope="col">元記事リンク</th></tr></thead><tbody><tr><td>2012</td><td>2012-10</td><td>1,050</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-316.html" aria-label="FC2 2012">FC2</a></td></tr><tr><td>2013</td><td>2013-12</td><td>1,908</td><td>—</td><td>43.4%</td><td>—</td><td>—</td><td>81.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-845.html" aria-label="FC2 2013">FC2</a></td></tr><tr><td>2014</td><td>2014-12</td><td>2,541</td><td>—</td><td>59.8%</td><td>—</td><td>—</td><td>33.18%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1285.html" aria-label="FC2 2014">FC2</a></td></tr><tr><td>2015</td><td>2015-12</td><td>2,916</td><td>—</td><td>50.7%</td><td>—</td><td>—</td><td>14.76%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1695.html" aria-label="FC2 2015">FC2</a></td></tr><tr><td>2016</td><td>2016-12</td><td>3,413</td><td>—</td><td>50.3%</td><td>—</td><td>—</td><td>17.04%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2100.html" aria-label="FC2 2016">FC2</a></td></tr><tr><td>2017</td><td>2017-12</td><td>4,255</td><td>—</td><td>65.2%</td><td>—</td><td>—</td><td>24.67%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2501.html" aria-label="FC2 2017">FC2</a></td></tr><tr><td>2018</td><td>2018-12</td><td>4,097</td><td>—</td><td>47.9%</td><td>—</td><td>—</td><td>-3.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2918.html" aria-label="FC2 2018">FC2</a></td></tr><tr><td>2019</td><td>2019-12</td><td>4,666</td><td>—</td><td>75.9%</td><td>—</td><td>—</td><td>13.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3338.html" aria-label="FC2 2019">FC2</a></td></tr><tr><td>2020</td><td>2020-12</td><td>4,890</td><td>—</td><td>82.2%</td><td>—</td><td>—</td><td>4.8%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3727.html" aria-label="FC2 2020">FC2</a></td></tr><tr><td>2021</td><td>2021-12</td><td>5,647</td><td>—</td><td>117.1%</td><td>—</td><td>—</td><td>15.48%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4114.html" aria-label="FC2 2021">FC2</a></td></tr><tr><td>2022</td><td>2022-12</td><td>5,484</td><td>—</td><td>105.4%</td><td>—</td><td>—</td><td>-2.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4485.html" aria-label="FC2 2022">FC2</a></td></tr><tr><td>2023</td><td>2023-12</td><td>6,396</td><td>5,953</td><td>149.3%</td><td>—</td><td>—</td><td>16.63%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html" aria-label="FC2 2023">FC2</a></td></tr><tr><td>2024</td><td>2024-12</td><td>7,282</td><td>6,754</td><td>194.3%</td><td>—</td><td>—</td><td>13.85%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5241.html" aria-label="FC2 2024">FC2</a></td></tr><tr><td>2025</td><td>2025-12</td><td>8,271</td><td>7,645</td><td>241.6%</td><td>—</td><td>—</td><td>13.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5615.html" aria-label="FC2 2025">FC2</a></td></tr><tr><td>2026</td><td>2026-11</td><td>8,567</td><td>8,002</td><td>257.7%</td><td>293</td><td>287.9</td><td>3.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5949.html" aria-label="FC2 2026">FC2</a></td></tr></tbody></table></div><p class="note">金額は万円。ダッシュは台帳にデータがない項目です。元記事へのリンクのみ掲載した年もあります。</p></section>
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">収録記事</h2><ol class="chapter-list"><li><h3><a href="./entry-391.html">資産状況（２０１２年１２月）</a></h3><p class="metadata"><span>公開日 <time datetime="2012-12-28">2012-12-28</time></span> · <span>カテゴリ 資産状況</span> · <span>コメント数 0</span></p><p>今年もいよいよ終わりです。</p></li><li><h3><a href="./entry-1285.html">資産状況（２０１４年１２月）</a></h3><p class="metadata"><span>公開日 <time datetime="2014-12-27">2014-12-27</time></span> · <span>カテゴリ 資産状況</span> · <span>コメント数 0</span></p><p>昨日で２０１４年の会計を締めたので、今年最後の資産状況を公開します。</p></li><li><h3><a href="./entry-2100.html">資産状況（２０１６年１２月）</a></h3><p class="metadata"><span>公開日 <time datetime="2016-12-29">2016-12-29</time></span> · <span>カテゴリ 資産状況</span> · <span>コメント数 0</span></p><p>昨日で、２０１６年の家計締め。</p></li><li><h3><a href="./entry-2501.html">資産状況（２０１７年１２月）</a></h3><p class="metadata"><span>公開日 <time datetime="2017-12-29">2017-12-29</time></span> · <span>カテゴリ 資産状況</span> · <span>コメント数 0</span></p><p>帰省のため、昨日で２０１７年の家計を〆ました。</p></li><li><h3><a href="./entry-3338.html">資産状況（２０１９年１２月）</a></h3><p class="metadata"><span>公開日 <time datetime="2019-12-31">2019-12-31</time></span> · <span>カテゴリ 資産状況</span> · <span>コメント数 2</span></p><p>月末なので、資産状況公開です。</p></li><li><h3><a href="./entry-4485.html">資産状況（２０２２年１２月）</a></h3><p class="metadata"><span>公開日 <time datetime="2023-01-01">2023-01-01</time></span> · <span>カテゴリ 資産状況</span> · <span>コメント数 6</span></p><p>あけましておめでとうございます！</p></li><li><h3><a href="./entry-5241.html">資産状況（２０２４年１２月）</a></h3><p class="metadata"><span>公開日 <time datetime="2025-01-01">2025-01-01</time></span> · <span>カテゴリ 資産状況</span> · <span>コメント数 7</span></p><p>あけましておめでとうございます！</p></li><li><h3><a href="./entry-5615.html">資産状況（２０２５年１２月）</a></h3><p class="metadata"><span>公開日 <time datetime="2026-01-01">2026-01-01</time></span> · <span>カテゴリ 資産状況</span> · <span>コメント数 13</span></p><p>あけましておめでとうございます！</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>このページの目次</summary><nav aria-label="このページの目次"><ul><li><a href="#annual">15年間の年次資産スナップショット</a></li><li><a href="#chapters">収録記事</a></li></ul></nav></details></aside>
+<div class="lead prose"><p>2012年から2026年までの年次資産スナップショット一覧と、節目となる年末の資産状況記事を収録したデータアーカイブです。</p></div>
+<nav class="volume-outline" aria-label="収録章と構成"><div><a href="#part-6-1">14年間すべての年末資産状況アーカイブ（2012–2025）</a><ul><li><a href="#entry-391" title="資産状況（２０１２年１２月）">§ 6.1</a></li><li><a href="#entry-845" title="資産状況（２０１３年１２月）">§ 6.2</a></li><li><a href="#entry-1285" title="資産状況（２０１４年１２月）">§ 6.3</a></li><li><a href="#entry-1695" title="資産状況（２０１５年１２月）">§ 6.4</a></li><li><a href="#entry-2100" title="資産状況（２０１６年１２月）">§ 6.5</a></li><li><a href="#entry-2501" title="資産状況（２０１７年１２月）">§ 6.6</a></li><li><a href="#entry-2918" title="資産状況（２０１８年１２月）">§ 6.7</a></li><li><a href="#entry-3338" title="資産状況（２０１９年１２月）">§ 6.8</a></li><li><a href="#entry-3727" title="資産状況（２０２０年１２月）">§ 6.9</a></li><li><a href="#entry-4114" title="資産状況（２０２１年１２月）">§ 6.10</a></li><li><a href="#entry-4485" title="資産状況（２０２２年１２月）">§ 6.11</a></li><li><a href="#entry-4868" title="資産状況（２０２３年１２月）">§ 6.12</a></li><li><a href="#entry-5241" title="資産状況（２０２４年１２月）">§ 6.13</a></li><li><a href="#entry-5615" title="資産状況（２０２５年１２月）">§ 6.14</a></li></ul></div></nav>
+<section class="annual-ledger" id="annual"><h2>15年間の年次資産スナップショット</h2><div class="table-scroll ledger-table"><table class="financial"><thead><tr><th scope="col">年</th><th scope="col">基準月</th><th scope="col">総資産（万円）</th><th scope="col">税引き後（万円）</th><th scope="col">累積リターン</th><th scope="col">年初来収入</th><th scope="col">年初来支出</th><th scope="col">資産前年比</th><th scope="col">元記事リンク</th></tr></thead><tbody><tr><td>2012</td><td>2012-10</td><td>1,050</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-316.html" aria-label="FC2 2012">FC2</a></td></tr><tr><td>2013</td><td>2013-12</td><td>1,908</td><td>—</td><td>43.4%</td><td>—</td><td>—</td><td>81.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-845.html" aria-label="FC2 2013">FC2</a></td></tr><tr><td>2014</td><td>2014-12</td><td>2,541</td><td>—</td><td>59.8%</td><td>—</td><td>—</td><td>33.18%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1285.html" aria-label="FC2 2014">FC2</a></td></tr><tr><td>2015</td><td>2015-12</td><td>2,916</td><td>—</td><td>50.7%</td><td>—</td><td>—</td><td>14.76%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1695.html" aria-label="FC2 2015">FC2</a></td></tr><tr><td>2016</td><td>2016-12</td><td>3,413</td><td>—</td><td>50.3%</td><td>—</td><td>—</td><td>17.04%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2100.html" aria-label="FC2 2016">FC2</a></td></tr><tr><td>2017</td><td>2017-12</td><td>4,255</td><td>—</td><td>65.2%</td><td>—</td><td>—</td><td>24.67%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2501.html" aria-label="FC2 2017">FC2</a></td></tr><tr><td>2018</td><td>2018-12</td><td>4,097</td><td>—</td><td>47.9%</td><td>—</td><td>—</td><td>-3.71%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2918.html" aria-label="FC2 2018">FC2</a></td></tr><tr><td>2019</td><td>2019-12</td><td>4,666</td><td>—</td><td>75.9%</td><td>—</td><td>—</td><td>13.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3338.html" aria-label="FC2 2019">FC2</a></td></tr><tr><td>2020</td><td>2020-12</td><td>4,890</td><td>—</td><td>82.2%</td><td>—</td><td>—</td><td>4.8%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3727.html" aria-label="FC2 2020">FC2</a></td></tr><tr><td>2021</td><td>2021-12</td><td>5,647</td><td>—</td><td>117.1%</td><td>—</td><td>—</td><td>15.48%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4114.html" aria-label="FC2 2021">FC2</a></td></tr><tr><td>2022</td><td>2022-12</td><td>5,484</td><td>—</td><td>105.4%</td><td>—</td><td>—</td><td>-2.89%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4485.html" aria-label="FC2 2022">FC2</a></td></tr><tr><td>2023</td><td>2023-12</td><td>6,396</td><td>5,953</td><td>149.3%</td><td>—</td><td>—</td><td>16.63%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html" aria-label="FC2 2023">FC2</a></td></tr><tr><td>2024</td><td>2024-12</td><td>7,282</td><td>6,754</td><td>194.3%</td><td>—</td><td>—</td><td>13.85%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5241.html" aria-label="FC2 2024">FC2</a></td></tr><tr><td>2025</td><td>2025-12</td><td>8,271</td><td>7,645</td><td>241.6%</td><td>—</td><td>—</td><td>13.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5615.html" aria-label="FC2 2025">FC2</a></td></tr><tr><td>2026</td><td>2026-11</td><td>8,567</td><td>8,002</td><td>257.7%</td><td>293</td><td>287.9</td><td>3.58%</td><td><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5949.html" aria-label="FC2 2026">FC2</a></td></tr></tbody></table></div><p class="note">金額は万円。ダッシュは台帳にデータがない項目です。元記事へのリンクのみ掲載した年もあります。</p></section>
+<section class="thematic-part" id="part-6-1"><h2>14年間すべての年末資産状況アーカイブ（2012–2025）</h2><div class="part-bridge prose"><p>上段の15年間年次サマリー表に続き、2012年から2025年まで14年分すべての年末資産状況記事の全文を収録しています。</p></div>
+<article class="book-section" id="entry-391">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.1</span> · <time datetime="2012-12-28">2012-12-28</time> · 資産状況</p>
+    <h3>資産状況（２０１２年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-391.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>今年もいよいよ終わりです。 今年の最後の資産状況報告です。 さあ、どうなったのか？</p>
+<p>（参考）<a href="https://kimyonggyu.blog.fc2.com/blog-entry-354.html">先月の資産状況</a></p>
+<p>先月に比べて総資産は約１１７万円増。 一気に１，２００万円を超えました。 ボーナスが出て資産が増えたこともありますが、急激な株高と円安でここまできました。</p>
+<p>今年のリスク資産のリターンは１９．７％。累積でも１２．７％。</p>
+<p>上記のとおり本当に今年は充実の結果でした。</p>
+<p>来年の相場がどうなるか分かりませんが、 僕がやることは、収入を確保し、楽しみながら節約する。 そしてリスク資産、無リスク資産にお金を投下することだけ。</p>
+<p>来年も変わらずやっていきます。 目標は１，５００万円超え。</p></div>
+</article>
+<article class="book-section" id="entry-845">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.2</span> · <time datetime="2013-12-27">2013-12-27</time> · 資産状況</p>
+    <h3>資産状況（２０１３年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-845.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>今年の締めは今日にします。 そこで、今年最後の資産状況公開です。</p>
+<p>（参考）<a href="https://kimyonggyu.blog.fc2.com/blog-entry-808.html">先月の資産状況</a></p>
+<p>総資産は１，９０８万円。史上最高額更新。 前月比＋８７万円です。</p>
+<p>リスク資産のリターンは、累積４３．４％、今年３０．０％。</p>
+<p>超早いもので、今年も終わりです。 私生活でも仕事でも、良くも悪くも特に何もありまでしたが、お金に関しては何かありました！</p>
+<p>総資産が６９１万円も増えました。 相場が絶好調で、リスク資産の利益が給与の手取りを超えたほどでした。 こんな１年は２度とないかもしれません。 いい経験させてもらいました。</p>
+<p>来年も強気の相場をする人が多いです。 それを見ていると、何となくそうかなと思ってきます。 予想するのは楽しいので僕もしますが、それによって投資行動を変えることはしません。 ひたすら、機械的に投資していくだけ。 ぶれずに、まっすぐに投資道を歩むだけ。 自分、不器用ですから。</p></div>
+</article>
+<article class="book-section" id="entry-1285">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.3</span> · <time datetime="2014-12-27">2014-12-27</time> · 資産状況</p>
+    <h3>資産状況（２０１４年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1285.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>昨日で２０１４年の会計を締めたので、今年最後の資産状況を公開します。</p>
+<p>（参考）<a href="https://kimyonggyu.blog.fc2.com/blog-entry-1251.html">先月の資産状況</a></p>
+<p>総資産は２，５４１万円。過去最高額更新。 前月比＋８９万円です。</p>
+<p>リスク資産のリターンは、累積５９．８％、今年１６．７％。</p>
+<p>今月はボーナスも入ったので、一気に８９万円資産を積み増して、２，５００万円を超えてきました。 <a href="https://kimyongyu.web.fc2.com/ritaia3p.pdf">早期セミリタイア計画</a>では、２９歳年末時点の目標を１，５８７万円としているので、９５０万円先を行っています。</p>
+<p>ちなみに今年最後の資産状況ということで、資産推移も公開しておきます。</p>
+<p>昨年に引き続き、株価が好調だったので、６３４万円も資産が増えちゃいました。</p>
+<p>先ほども述べたように、当初の目標よりも９５０万円以上上回っており、このままいけば３０代中盤から後半くらいで、セミリタイア？なんて考えも浮かんできます。 また、ちょっと色々揃えようかな？って考えも。</p>
+<p>しかし、こんないい相場が続くはずがありません。 日銀の金融緩和、アメリカの景気好調から来年には日経平均２万円超えなんて声も聞こえてきますが、僕は予想を一切しません。 収入の確保と節約に全力で取り組み、一刻も早く職場から逃げ出すことだけを考えます。</p></div>
+</article>
+<article class="book-section" id="entry-1695">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.4</span> · <time datetime="2015-12-30">2015-12-30</time> · 資産状況</p>
+    <h3>資産状況（２０１５年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1695.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>１２月２８日に締めた今年最後の資産状況を公開します。</p>
+<p>総資産は<strong>２，９１６万円</strong>。<strong>過去最高額更新</strong>。 前月比<strong>＋１９万円</strong>です。</p>
+<p>リスク資産のリターンは、累積<strong>５０．７％</strong>、今年<strong>－１．２％</strong>。</p>
+<p>総資産、初の２，９００万円超えとなりました。</p>
+<p>ただ、今月はボーナスもあり月の収支が＋７０万円以上だっただけに、低調な数字です。 原因は、円高と株安。</p>
+<p>そして今年は、年間リターンも２０１１年以来のマイナス・・・ －１．２％、金額にすると－２９万円。</p>
+<p>しかし、総資産ではしっかり３７２万円増。 投資はマイナスでしたが、収支では過去最高成績でした。</p>
+<p>まあ、こんな年もあります。 来年は、もっとひどくなるかもしれないし・・・</p>
+<p>そして、大事なのは寒い冬の時代でもしっかりと積み立てを続けること。 それがやがて、大輪の花を咲かせます。</p>
+<p>僕の投資のリターンが８００万円弱もあるのは、日経平均が１万円を切っても、ドル円が７０円台になっても淡々と投資を続けたから。</p>
+<p>来年の資産目標は３，４１２万円。 高いハードルですが、収支でプラスを維持して、しっかりと積み立て投資を行うことに集中していきます！</p></div>
+</article>
+<article class="book-section" id="entry-2100">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.5</span> · <time datetime="2016-12-29">2016-12-29</time> · 資産状況</p>
+    <h3>資産状況（２０１６年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2100.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>昨日で、２０１６年の家計締め。 年内最後の資産公開です。</p>
+<p>総資産は<strong>３，４１３万円</strong>。<strong>過去最高額更新</strong> 前月比<strong>＋１８３万円</strong>、前年比<strong>＋５００万円</strong></p>
+<p>リスク資産のリターンは、累積<strong>５０．３％</strong>、今年<strong>３．６％</strong></p>
+<p>ボーナス、株高、円安のトリプルパンチで資産急上昇。 年間リターンは、今年最初で最後のプラス圏内。 グレートな月でした。</p>
+<p>総資産は一気に３，４００万円に達しました。 <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1698.html">２０１６年予算</a>では、目標資産を３，４１２万円にしていたので、ほぼピタリ賞。</p>
+<p>年間では５００万円増という、いい結果を残すことができました。</p>
+<p>今年は、年初から株安が続きましたが、トランプ政権誕生により、まさかの急上昇。 多くの専門家は、見事なまでに予想を外しました。</p>
+<p>改めて感じたのは、株式市場に居続けることの大切さ。</p>
+<p>トランプ政権による今後の経済不安。 さらに１２月は、毎日の残業。</p>
+<p>株が上昇トレンドに乗ったら買えばいいと簡単に言いますが、上記のような状況ではそんなこととてもできなかったでしょう。 僕が株価上昇を享受できたのは、ただ市場に居続けたから。 予想不能＆株価を考える余裕がない生活のときでも、市場に居るだけで、ビックウェーブに乗ることができる。 そしてそのビックウェーブがいつ訪れるかは、専門家でも予想困難。 だったら、いつ何時来ても乗り遅れないように、ただそこにいればいいという話。</p>
+<p>来年もどうなるか分かりませんが、株価がどんな状況になっても粛々と投資を行うことだけに集中したいと思います。</p></div>
+</article>
+<article class="book-section" id="entry-2501">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.6</span> · <time datetime="2017-12-29">2017-12-29</time> · 資産状況</p>
+    <h3>資産状況（２０１７年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2501.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>帰省のため、昨日で２０１７年の家計を〆ました。 今年最後の資産公開です。</p>
+<p>総資産は<strong>４，２５５万円</strong>。<strong>過去最高額更新</strong> 前月比<strong>＋１５６万円</strong>、前年比<strong>＋８２４万円</strong></p>
+<p>リスク資産のリターンは、累積<strong>６５．２％</strong>、今年<strong>１３．８％</strong></p>
+<p>ボーナスが出て収入が多かったこと、株価が堅調だったこともあり、今月は資産を一気に増やすことができました。 前月比では１５６万円増、今年はなんと８２４万円も資産を増やしました。 最近４，０００万円を突破して、ｷﾀ━━━━(ﾟ∀ﾟ)━━━━!!を叫んでましたが、あっという間に４，２００万円超えです。</p>
+<p>今年は、１年を通して相場が好調。 順調に資産を伸ばすことができた本当にいい年になりました。 １年間の総まとめは、年初の決算報告で行う予定なので、こちらもお楽しみに。</p>
+<p>そして、資金的にはもう十分にセミリタイアできます。 と言うか、ぶっちゃけ迷惑かけても年末で辞めときゃよかったと激しく後悔しています（笑）</p>
+<p>まあでも、現実的に残り３ヶ月は仕事をしないといけません。 今後のためにも、３月までの給与と退職金で、資産を伸ばせるだけ伸ばしたいと思います。</p></div>
+</article>
+<article class="book-section" id="entry-2918">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.7</span> · <time datetime="2018-12-31">2018-12-31</time> · 資産状況</p>
+    <h3>資産状況（２０１８年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2918.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>月末なので、資産状況の公開です。</p>
+<p>総資産は<strong>４，０９７万円</strong>。 前月比<strong>－１９１万円</strong>（リスク資産<strong>－１８７万円</strong>、その他<strong>－４万円</strong>）</p>
+<p>リスク資産のリターンは、累積<strong>４７．９％</strong>、今年<strong>－９．８％</strong></p>
+<p>年末なので、今年のまとめもしておきます。</p>
+<p>今年は、総資産が<strong>１５８万円減少</strong>しました。</p>
+<p>内訳は、リスク資産が<strong>－２８２万円</strong>、その他が<strong>＋１２４万円</strong>。 なおリスク資産は３６万円追加投資したにも関わらずなので、３００万円以上の減少になります。</p>
+<p>１２月下旬には一時的に、４，０００万円も割っていたかもしれませんが、４，０００万円キープで終わりました。</p>
+<p>とまあ、株価的には厳し目の年でしたが、リターンは－９．８％。 金額が大きいので減少額は大きいですが、リターンにすると１０％にも満たない数字。 全然普通の年ぐらいの感じ。</p>
+<p>長期的には上昇が見込める株価ですが、年ごとで見れば当然デコボコがあります。</p>
+<p>過去の年リターンは以下の通り。</p>
+<p>０９年 ＋２．７％ １０年 ＋３．９％ １１年 －１０．３％ １２年 ＋１９．７％ １３年 ＋３０．０％ １４年 ＋１６．７％ １５年 －１．２％ １６年 ＋３．６％ １７年 ＋１３．８％ １８年 －９．８％</p>
+<p>かれこれ１０年弱投資を続けているので、目先のリターンに一喜一憂することがいかにバカらしいか、実務レベルで分かってきました。</p>
+<p>米中の貿易問題、消費税増税等、来年の株価も厳しさが予想されていますが、どうなるのでしょうか？ 一種のエンターテイメント要素で楽しみつつ、個人レベルではよほど目標比率から外れない限りは、完全放置の予定です。</p></div>
+</article>
+<article class="book-section" id="entry-3338">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.8</span> · <time datetime="2019-12-31">2019-12-31</time> · 資産状況</p>
+    <h3>資産状況（２０１９年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3338.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>月末なので、資産状況公開です。</p>
+<p>総資産は<strong>４，６６６万円</strong> <strong>過去最高更新！</strong> 前月比<strong>＋６６万円</strong>（リスク資産<strong>＋６１万円</strong>、その他<strong>＋５万円</strong>）</p>
+<p>リスク資産のリターンは、累積<strong>７５．９％</strong>、今年<strong>１６．８％</strong></p>
+<p>先月に引き続き株価が上がって、資産は過去最高に。 バイト給与も入って無リスク資産も増えていますし、順調な資産状況です。</p>
+<p>年末なので、今年のまとめもしておきます。</p>
+<p>今年は、総資産が<strong>５６９万円増加</strong>しました。</p>
+<p>内訳は、リスク資産が<strong>＋４９１万円</strong>、その他が<strong>＋７８万円</strong>。</p>
+<p>昨年はリスク資産のリターンが、－９．８％。 人生初の資産減少となりましたが、一転して今年は大幅増加。</p>
+<p>収支のプラスもありましたが、何しろ世界の株価が好調だったことが大きいです。 配当金を追加投資するだけで、完全放置でしたが５００万円近く増えました。</p>
+<p>ただ今年一番良かった点は、市況によって感情が動かないと確認できたこと。</p>
+<p>昨年は株安、今年は株高で、それによってリスク資産は大きな増減がありました。 しかし、気持ち・行動には全く変化なし。</p>
+<p>資産が大きく下がったからと言って、じゃあ旅行は辞めにしようとかなりません。 一方で上がっていても、ガンガン使ったり、バイトを一切しないこともありません。</p>
+<p>リスク資産額と家計管理は、別で考えることができました。</p>
+<p>２０２０年も株価がどうなるのか？僕には分かりません。 と言うか、予想しないことをモットーにしています。</p>
+<p>どんな状況になっても、振り回されずに収支を適切にコントロールしていくだけ。 気持ちよくお金と付き合い、セミリタイア生活を送っていこうと思います。</p>
+<p>ブログ記事は年内これが最後。</p>
+<p>今年もお読みいただき、ありがとうございました。 良いお年を～。</p></div>
+</article>
+<article class="book-section" id="entry-3727">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.9</span> · <time datetime="2021-01-01">2021-01-01</time> · 資産状況</p>
+    <h3>資産状況（２０２０年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3727.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>あけましておめでとうございます！ 今年もよろしくお願いします。</p>
+<p>新年１発目の記事は、昨年末時点の資産状況のご報告。</p>
+<p>総資産は<strong>４，８９０万円</strong> <strong>過去最高更新！</strong> 前月比<strong>＋９１万円</strong>（リスク資産<strong>＋８６万円</strong>、その他<strong>＋５万円</strong>）</p>
+<p>リスク資産のリターンは、累積<strong>８２．２％</strong>、年間<strong>３．５％</strong></p>
+<p>イギリスや南アフリカの新型コロナの変異種が見つかって、国内外共に状況は悪化の一途ですが・・・ 株価はガン無視したように、１２月も上がりました。</p>
+<p>２ヶ月連続で、総資産が過去最高を更新。 ４，０００万円でセミリタイアを謳ってきましたが、気づけば５，０００万円の準富裕層に近づいています。</p>
+<p>２０２０年の振り返りもしておきましょう。</p>
+<p>年明けから新型コロナの影響で、株価は急落。 一時は２０１９年末に比べて、リスク資産が－３６７万円までいきました。</p>
+<p>その後もコロナは収まりを見せませんが、各国の金融緩和の影響もあってか回復。 さらには、元よりも上昇していきました。</p>
+<p>完全放置でしたが終わってみれば、リスク資産は３．５％、１２１万円増えました。 無リスク資産も１０３万円増えたので、総資産は２２４万円増加という結果です。</p>
+<p>以上の通り、株価の上下が激しい１年で、実体経済と株価がかけ離れており、改めて株価予想の限界を感じました。 一方で、自分の心理状態としては、株価が乱高下しても至って平穏。 インデックス投資の精神が、体と脳に浸透していると、自信を深めることになりました。</p>
+<p>今年も、新型コロナとその対応で、株価が大きく左右されるでしょう。 このまま株高一本調子とは、考えられません。 再び下落に転じる可能性も大いにあり、総資産４，０００万円割れも想定。</p>
+<p>今年も株価は気にせず、収支を適切に管理して、買いたい物を買い、やりたいことをやっていこうと思います。</p></div>
+</article>
+<article class="book-section" id="entry-4114">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.10</span> · <time datetime="2022-01-01">2022-01-01</time> · 資産状況</p>
+    <h3>資産状況（２０２１年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4114.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>あけましておめでとうございます！ 今年もよろしくお願いします。</p>
+<p>新年１発目の記事は、昨年末時点の資産状況のご報告。</p>
+<p>総資産は<strong>５，６４７万円</strong> <strong>過去最高更新</strong> 前月比<strong>＋１１３万円</strong>（リスク資産<strong>＋１３７万円</strong>、その他<strong>－２４万円</strong>）</p>
+<p>リスク資産のリターンは、累積<strong>１１７．１％</strong>、年間<strong>１９．２％</strong></p>
+<p>１１月は１００万円以上資産が減少していましたが、完全に取り戻した格好。 過去最高額を更新しました。</p>
+<p>２０２１年を振り返ると、総資産は<strong>７５７万円</strong>増加。 内訳は、リスク資産<strong>＋６８０万円</strong>、その他<strong>＋７７万円</strong>でした。</p>
+<p>コロナの悲惨な状況とは逆に、株価が好調すぎて個人的にはモヤモヤ感の残る１年でした。 それでも雑音に惑わされず、方針通りに完全放置できました。 心を乱されることもなく、ほとんど投資のことを考えなかった点も良かった。</p>
+<p>今年もリスク資産は放置して、収支を適切に管理していい感じで資産を減らすことを目標とします。</p></div>
+</article>
+<article class="book-section" id="entry-4485">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.11</span> · <time datetime="2023-01-01">2023-01-01</time> · 資産状況</p>
+    <h3>資産状況（２０２２年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4485.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>あけましておめでとうございます！ 今年もよろしくお願いします。</p>
+<p>新年１発目の記事は、昨年末時点の資産状況のご報告。</p>
+<p>総資産は<strong>５，４８４万円</strong> 前月比<strong>－１８４万円</strong>（リスク資産<strong>－１９１万円</strong>、その他<strong>＋７万円</strong>）</p>
+<p>リスク資産のリターンは、累積<strong>１０５．４％</strong>、年間<strong>－５．４％</strong></p>
+<p>株価下落、円高で大幅な資産減少。 一気に５，５００万円を割り込んでのフィニッシュとなりました。</p>
+<p>２０２２年を振り返ると、総資産は<strong>１６４万円減少</strong> 内訳は、リスク資産<strong>－２２８万円</strong>、その他<strong>＋６４万円</strong>でした。</p>
+<p>終わりよければ全てよしではありませんが、いい結果で２０２２年を締めくくり、新年から気持ちのいい報告となりました。 毎年こんな感じなら、何の苦労もいりません。</p>
+<p>２０２２年も資産運用は完全放置。 何もせず、何も考えずに１年を終えました。</p>
+<p>ただ、来年からは新NISAがスタートしますし、今年は今後の方針を考えないといけません。 ぼちぼち戦略を練りつつ、放置の基本方針は変えずにブレずに運用していきます。</p></div>
+</article>
+<article class="book-section" id="entry-4868">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.12</span> · <time datetime="2024-01-01">2024-01-01</time> · 資産状況</p>
+    <h3>資産状況（２０２３年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4868.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>あけましておめでとうございます！ 今年もよろしくお願いします。</p>
+<p>新年１発目の記事は、昨年末時点の資産状況のご報告。</p>
+<p>総資産は<strong>６，３９６万円</strong>（税引き後<strong>５，９５３万円</strong>） <strong>過去最高額更新</strong> 前月比<strong>＋５１万円</strong>（リスク資産<strong>＋５０万円</strong>、その他<strong>＋１万円</strong>）</p>
+<p>リスク資産のリターンは、累積<strong>＋１４９．３％</strong>、今年<strong>＋２１．４％</strong></p>
+<p>円高が進んだので少し下がるかなと思っていましたが、資産は微増。 過去最高額を更新し、税引き後資産も６，０００万円に迫って終了しました。</p>
+<p>２０２３年を振り返ると、総資産は<strong>９１２万円</strong>の上昇。 内訳は、リスク資産<strong>＋８５４万円</strong>、その他<strong>＋５８万円</strong>でした。</p>
+<p>好調な株価に乗って資産が急上昇。 ６月に総資産が６，０００万円を突破、夏から秋は停滞したものの、冬に再び伸びて過去最高を更新しました。</p>
+<p>セミリタイアにとっては、なかなか厳しい１年になってしまいましたが・・・ 株式市場で運用している以上、こういう年もあります。</p>
+<p>今年からは新NISAも始まり、久しぶりに資産の売買します。 とは言え、目標比率からオーバーしている資産（現状では先進国株式）を売って、新NISA枠でeMAXIS Slim バランス（８資産均等型）を買うだけの機械的な作業。 基本的には放置の姿勢を貫きます。</p>
+<p>無リスク資産では、今年からは収入減によって大幅赤字が続くことが濃厚。 それでも、消費行動を大きく変えるつもりはありません。</p>
+<p>緩やかに資産を減らすことを目的に、適切な資産管理に努めます。</p></div>
+</article>
+<article class="book-section" id="entry-5241">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.13</span> · <time datetime="2025-01-01">2025-01-01</time> · 資産状況</p>
+    <h3>資産状況（２０２４年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5241.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>あけましておめでとうございます！ 今年もよろしくお願いします。</p>
+<p>新年１発目の記事は、昨年末時点の資産状況のご報告。</p>
+<p>総資産は<strong>７，２８２万円</strong>（税引き後<strong>６，７５４万円</strong>） <strong>過去最高額更新</strong> 前月比<strong>＋１５７万円</strong>（リスク資産<strong>＋１６７万円</strong>、その他<strong>－１０万円</strong>）</p>
+<p>リスク資産のリターンは、累積<strong>＋１９４．３％</strong>、今年<strong>＋１８．０％</strong></p>
+<p>２０２４年を振り返ると、総資産は<strong>８８６万円</strong>の上昇。 内訳は、リスク資産<strong>＋８７５万円</strong>、その他<strong>＋１１万円</strong>でした。</p>
+<p>日経平均も過去最高額を記録したり、株価は好調に推移。 夏に一時暴落もありましたが、効果は限定的ですぐに回復しました。</p>
+<p>セミリタイア生活にとっては厳しい１年で、使い道に頭を悩ませることも多かった。 反面、資産運用はほったらかしにできたので、運用面では悪い１年ではなかったと思います。</p></div>
+</article>
+<article class="book-section" id="entry-5615">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 6.14</span> · <time datetime="2026-01-01">2026-01-01</time> · 資産状況</p>
+    <h3>資産状況（２０２５年１２月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5615.html">FC2元記事 ↗</a>
+  </header>
+  <div class="prose"><p>あけましておめでとうございます！ 今年もよろしくお願いします。</p>
+<p>新年１発目の記事は、昨年末時点の資産状況のご報告。</p>
+<p>総資産は<strong>８，２７１万円</strong>（税引き後<strong>７，６４５万円</strong>） <strong>過去最高額更新</strong> 前月比<strong>＋９６万円</strong>（リスク資産<strong>＋１００万円</strong>、その他<strong>－４万円</strong>）</p>
+<p>リスク資産のリターンは、累積<strong>＋２４１．６％</strong>、今年<strong>＋１６．１％</strong></p>
+<p>２０２５年を振り返ると、総資産は<strong>９８９万円</strong>の上昇。 内訳は、リスク資産<strong>＋９２１万円</strong>、その他<strong>＋６８万円</strong>でした。</p>
+<p>２０２４年に続き、大幅増となった１年でした。 １，０００万円近いマネーが創出されたことになります。 資産状況を記録していて、苦虫を噛み潰すことが多かったですね。</p>
+<p>ここで問題となってくるのが、完全リタイア時期。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4895.html">完全リタイアの条件</a>として、<strong>２４０万円✕（７５歳－現年齢）の資産を保有</strong>することとしています。</p>
+<p>現在４０歳なので、計算式に当てはめると、８，４００万円。 何気に近づいてきており、近々到達してもおかしくありません。</p>
+<p>さらに、今年４１歳を迎えると、資産８，１６０万円が完全リタイアライン。 これだと既に超えています。</p>
+<p>相場次第ではありますが、今年中に完全リタイア条件と定義している資産を突破することがあり得る（濃厚？）な状況になってきました。</p>
+<p>その際に、機械的に完全リタイアするのか？ あるいは、バイトで楽に稼げているので、そのまま続けるか？</p>
+<p>重大な決断なので、熟慮してまた記事にしたいと思います。</p></div>
+</article></section>
+<aside class="takeaway"><h3>この記録が参考になったら、ぜひ GitHub で ★ Star を</h3><p>本プロジェクトは著者・金村圭介氏のご承諾のもと、完全無料・非商用のオープンソース資料として編纂・維持されています。15年間の一次記録に学びがあれば、ぜひ GitHub リポジトリに Star を付けて応援してください。</p><a href="https://github.com/anneheartrecord/time-is-money-fire">GitHub で Star を付ける ↗</a></aside>
+<nav class="pager" aria-label="全7巻"><a href="./vol-5.html" rel="prev"><small>前の巻</small>← 第5巻</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="この巻の目次"><p class="rail-heading">この巻の目次</p><ul><li><a href="#entry-391" data-section="entry-391">§ 6.1 · 資産状況（２０１２年１２月）</a></li><li><a href="#entry-845" data-section="entry-845">§ 6.2 · 資産状況（２０１３年１２月）</a></li><li><a href="#entry-1285" data-section="entry-1285">§ 6.3 · 資産状況（２０１４年１２月）</a></li><li><a href="#entry-1695" data-section="entry-1695">§ 6.4 · 資産状況（２０１５年１２月）</a></li><li><a href="#entry-2100" data-section="entry-2100">§ 6.5 · 資産状況（２０１６年１２月）</a></li><li><a href="#entry-2501" data-section="entry-2501">§ 6.6 · 資産状況（２０１７年１２月）</a></li><li><a href="#entry-2918" data-section="entry-2918">§ 6.7 · 資産状況（２０１８年１２月）</a></li><li><a href="#entry-3338" data-section="entry-3338">§ 6.8 · 資産状況（２０１９年１２月）</a></li><li><a href="#entry-3727" data-section="entry-3727">§ 6.9 · 資産状況（２０２０年１２月）</a></li><li><a href="#entry-4114" data-section="entry-4114">§ 6.10 · 資産状況（２０２１年１２月）</a></li><li><a href="#entry-4485" data-section="entry-4485">§ 6.11 · 資産状況（２０２２年１２月）</a></li><li><a href="#entry-4868" data-section="entry-4868">§ 6.12 · 資産状況（２０２３年１２月）</a></li><li><a href="#entry-5241" data-section="entry-5241">§ 6.13 · 資産状況（２０２４年１２月）</a></li><li><a href="#entry-5615" data-section="entry-5615">§ 6.14 · 資産状況（２０２５年１２月）</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">原著：金村圭介（キム） / Time is money キムのセミリタイア日記 ・ 非商用オープンソース編集版</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="全7巻目次">
+  <header><h2>全7巻目次</h2><form method="dialog"><button aria-label="閉じる">×</button></form></header>
+  <nav aria-label="全7巻目次"><ul><li><a href="./index.html">表紙・序章</a></li><li><a href="./vol-1.html">第1巻</a></li><li><a href="./vol-2.html">第2巻</a></li><li><a href="./vol-3.html">第3巻</a></li><li><a href="./vol-4.html">第4巻</a></li><li><a href="./vol-5.html">第5巻</a></li><li><a href="./vol-6.html" aria-current="page">付録</a><ul class="spine-parts"><li><a href="#part-6-1">14年間すべての年末資産状況アーカイブ（2012–2025）</a></li></ul></li></ul><a href="./archive.html" class=archive-link>全5,383記事総目録</a></nav><nav class="section-links" aria-label="この巻の目次"><p class="rail-heading">この巻の目次</p><ul><li><a href="#entry-391" data-section="entry-391">§ 6.1 · 資産状況（２０１２年１２月）</a></li><li><a href="#entry-845" data-section="entry-845">§ 6.2 · 資産状況（２０１３年１２月）</a></li><li><a href="#entry-1285" data-section="entry-1285">§ 6.3 · 資産状況（２０１４年１２月）</a></li><li><a href="#entry-1695" data-section="entry-1695">§ 6.4 · 資産状況（２０１５年１２月）</a></li><li><a href="#entry-2100" data-section="entry-2100">§ 6.5 · 資産状況（２０１６年１２月）</a></li><li><a href="#entry-2501" data-section="entry-2501">§ 6.6 · 資産状況（２０１７年１２月）</a></li><li><a href="#entry-2918" data-section="entry-2918">§ 6.7 · 資産状況（２０１８年１２月）</a></li><li><a href="#entry-3338" data-section="entry-3338">§ 6.8 · 資産状況（２０１９年１２月）</a></li><li><a href="#entry-3727" data-section="entry-3727">§ 6.9 · 資産状況（２０２０年１２月）</a></li><li><a href="#entry-4114" data-section="entry-4114">§ 6.10 · 資産状況（２０２１年１２月）</a></li><li><a href="#entry-4485" data-section="entry-4485">§ 6.11 · 資産状況（２０２２年１２月）</a></li><li><a href="#entry-4868" data-section="entry-4868">§ 6.12 · 資産状況（２０２３年１２月）</a></li><li><a href="#entry-5241" data-section="entry-5241">§ 6.13 · 資産状況（２０２４年１２月）</a></li><li><a href="#entry-5615" data-section="entry-5615">§ 6.14 · 資産状況（２０２５年１２月）</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="書籍内検索">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">書籍内検索</label>
+    <input type="search" id="search-input" placeholder="収録章のタイトル・本文を検索…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="閉じる">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"一致する記事がありません。","load_error":"索引を読み込めませんでした。再読み込みしてください。","results":"{count} 件 · {page} / {pages} ページ","badge_in_book":"本書収録","meta_comments":"コメント数"}}</script>
 </body>
 </html>

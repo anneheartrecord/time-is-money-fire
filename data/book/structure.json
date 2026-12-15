@@ -1,0 +1,268 @@
+{
+  "vol-0": {
+    "parts": [
+      {
+        "id": "part-0-1",
+        "title": {
+          "zh": "开篇与原点：2012 年的出发与十一年后的回望",
+          "ja": "原点と基本スタンス：2012年の出発から11年後へ",
+          "en": "Origins & Core Stance: Starting in 2012 and Looking Back"
+        },
+        "bridge_md": {
+          "zh": "2012 年 1 月，作者以普通上班族身份写下开博宣言与投资起点；十一年后，他在半退休第五年重新写下自己的行事准则，构成全书的起点与底色。",
+          "ja": "2012年1月に普通の会社員として記した初回投稿と投資の原点、そして退職5年後に言語化した基本スタンスを収録します。",
+          "en": "The author's 2012 opening diary and investing origin story, paired with the semi-retirement philosophy he articulated eleven years later."
+        },
+        "entry_ids": [1, 4, 2959, 2961, 2962, 4128, 4678]
+      }
+    ]
+  },
+  "vol-1": {
+    "parts": [
+      {
+        "id": "part-1-1",
+        "title": {
+          "zh": "第一章 · 起步期的底牌：防卫资金、砍掉保险与资产配置",
+          "ja": "第1章 · 原資形成の設計図：防衛資金・保険見直し・資産配分",
+          "en": "Chapter 1 · The Early Blueprint: Cash Buffer, Insurance Cuts & Allocation"
+        },
+        "bridge_md": {
+          "zh": "刚起步时没有高薪光环，作者先把钱划成应急生活金、无风险现金与风险资产三块，砍掉单身人士不必要的商业保险，确立长期分散定投框架。",
+          "ja": "高年収ではない会社員が最初に整えたのは、防衛資金の枠組みと不要な保険の削減、そして長期積立の配分ルールでした。",
+          "en": "Before chasing returns, he separated emergency reserves, stripped away unnecessary single-person insurance, and locked in a global index allocation."
+        },
+        "entry_ids": [3, 8, 9, 12, 16, 290, 291, 293, 383, 390, 724, 731]
+      },
+      {
+        "id": "part-1-2",
+        "title": {
+          "zh": "第二章 · 职场防御战：个体户心态、少加班与极简省钱术",
+          "ja": "第2章 · 会社員サバイバル：個人事業主マインドと固定費圧縮",
+          "en": "Chapter 2 · Surviving Corporate Life: Self-Employed Mindset & Frugality"
+        },
+        "bridge_md": {
+          "zh": "在漫长的职场蓄水期里，他用个体户心态看待雇佣关系，刻意减少加班、保住个人时间，同时靠故乡纳税与极简通信方案压低每一分固定开支。",
+          "ja": "雇われの身を個人事業主として捉え直し、残業削減とふるさと納税・通信費見直しで時間を確保しながら貯蓄率を引き上げました。",
+          "en": "Reframing employment as a solo business, he cut overtime, kept low-cost hobbies, and used tax deductions and phone minimalism to maximize savings."
+        },
+        "entry_ids": [836, 837, 1131, 1183, 1278, 1282, 1347, 1495, 1599, 1645, 1681, 1688, 1691, 2481, 2495]
+      },
+      {
+        "id": "part-1-3",
+        "title": {
+          "zh": "第三章 · 逼近临界点：三千万台阶与最后的工薪峰值",
+          "ja": "第3章 · 臨界点への到達：3,000万円突破と最後の給与ピーク",
+          "en": "Chapter 3 · Approaching Escape Velocity: Crossing 30M Yen & Peak Salary"
+        },
+        "bridge_md": {
+          "zh": "从 2016 年底突破 3,230 万日元到 2017 年底站上 4,099 万日元，工薪收入也来到职业生涯峰值，辞职倒计时正式启动。",
+          "ja": "2016年末の3,230万円から2017年末の4,099万円へ到達し、生涯最高の年収を記録した直後に退職へのカウントダウンが始まります。",
+          "en": "Climbing past 32.30M JPY in 2016 to 40.99M JPY in late 2017 alongside his highest corporate paycheck, setting up the final countdown."
+        },
+        "entry_ids": [1913, 1968, 2058, 2067, 2072, 2103, 2220, 2469, 2500]
+      }
+    ]
+  },
+  "vol-2": {
+    "parts": [
+      {
+        "id": "part-2-1",
+        "title": {
+          "zh": "第一章 · 离职精算：社保、退职金与安全边际沙盘",
+          "ja": "第1章 · 退職前の精密試算：税金・社会保険・退職金シミュレーション",
+          "en": "Chapter 1 · Pre-Exit Math: Taxes, Social Insurance & Severance"
+        },
+        "bridge_md": {
+          "zh": "辞职不是一时冲动。离开公司前四个月，他逐项核算退职金、国民年金减免与半退休后的轻工作边界，把所有不确定性写进账本。",
+          "ja": "勢いで辞めるのではなく、退職4ヶ月前から税金・社保・退職金・退職後の労働量を一つずつ試算して安全域を固めました。",
+          "en": "Four months before quitting, he modeled post-exit taxes, pension premiums, severance pay, and light-work boundaries down to the yen."
+        },
+        "entry_ids": [2400, 2432, 2435, 2445, 2452, 2463, 2464, 2472, 2474, 2491]
+      },
+      {
+        "id": "part-2-2",
+        "title": {
+          "zh": "第二章 · 倒计时与告别：带薪假博弈和最后一天班",
+          "ja": "第2章 · 退職カウントダウン：有給攻防と最終出勤日",
+          "en": "Chapter 2 · The Countdown: Paid Leave Negotiations & Final Day"
+        },
+        "bridge_md": {
+          "zh": "2018 年 2 月至 3 月，经过与公司的年休假拉锯战、写下直白的最后告别信，他在 3 月 13 日走出公司大门，正式结束社畜生涯。",
+          "ja": "2018年2月から3月にかけて、有休消化の攻防や最後の職場挨拶を経て、3月13日に会社員生活に終止符を打ちます。",
+          "en": "Through February and March 2018, he negotiated his remaining paid leave, drafted his farewell speech, and walked out on March 13."
+        },
+        "entry_ids": [2512, 2515, 2520, 2529, 2546, 2558, 2568, 2579, 2580, 2582, 2583]
+      },
+      {
+        "id": "part-2-3",
+        "title": {
+          "zh": "第三章 · 人生第一次无所属：4,189 万日元与自由第一月",
+          "ja": "第3章 · 人生初の無所属：総資産4,189万円と自由の最初の1ヶ月",
+          "en": "Chapter 3 · Unaffiliated for the First Time: 41.89M Yen & Month One"
+        },
+        "bridge_md": {
+          "zh": "辞职当月月底，总资产定格在 4,189 万日元。脱离公司庇护后，他迎来了无业第一周的轻松，也立刻面对无业租房审查等现实考验。",
+          "ja": "退職月の月末資産は4,189万円。無職1週間の開放感と、会社の看板を失った直後に直面する賃貸契約の現実を記録しています。",
+          "en": "Closing March 2018 at 41.89M JPY, he savored his first work-free week and immediately confronted apartment rental screening without an employer."
+        },
+        "entry_ids": [2586, 2590, 2596, 2599, 2603, 2609, 2613, 2617, 2621, 2623, 2665, 2689, 2715]
+      }
+    ]
+  },
+  "vol-3": {
+    "parts": [
+      {
+        "id": "part-3-1",
+        "title": {
+          "zh": "第一章 · 消费免疫系统：预算纪律与不靠花钱犒劳自己",
+          "ja": "第1章 · 消費免疫システム：予算規律と「自分へのご褒美」を手放す",
+          "en": "Chapter 1 · Spending Immunity: Budget Discipline & Rejecting Lifestyle Creep"
+        },
+        "bridge_md": {
+          "zh": "高储蓄率从来不是咬牙忍耐，而是建立一套对消费主义免疫的日常算法：每年提前公布预算、不靠花钱安慰工作委屈、把钱花在真正能换回自由的地方。",
+          "ja": "苦しい我慢ではなく、年間予算の事前公開と「仕事のストレスを消費で埋めない」原則によって支出を自然に抑える思考を辿ります。",
+          "en": "Rather than painful deprivation, he built immunity to lifestyle inflation through transparent annual budgets and refusing retail therapy."
+        },
+        "entry_ids": [840, 1274, 1692, 2086, 2895, 2972, 3050, 3999, 4006, 4068, 4092, 5178, 5477, 5601]
+      },
+      {
+        "id": "part-3-2",
+        "title": {
+          "zh": "第二章 · 傻瓜式复利引擎：被动收入、指数定投与翻倍时刻",
+          "ja": "第2章 · 複利エンジン：配当に頼らないインデックス投資と資産倍増",
+          "en": "Chapter 2 · The Compounding Engine: Index Discipline & Doubling Capital"
+        },
+        "bridge_md": {
+          "zh": "不追高股息噱头，不靠聪明才智择时。2021 年 4 月资产达到 5,422 万日元、累计收益突破 +101.0% 时，投资回报正式接管了他的财富增长引擎。",
+          "ja": "高配当やタイミング投資に惑わされず、2021年4月に資産5,422万円・累積リターン＋101.0%を達成して複利の威力を証明します。",
+          "en": "Skipping dividend traps and market timing, his portfolio hit 54.22M JPY in April 2021 (+101.0% cumulative return), letting compounding take over."
+        },
+        "entry_ids": [2488, 2829, 2876, 2913, 3417, 3454, 3854, 4084, 4322, 4530, 5035, 5844, 5866]
+      },
+      {
+        "id": "part-3-3",
+        "title": {
+          "zh": "第三章 · 金钱的边界：房租底线、父母资产与一亿日元迷思",
+          "ja": "第3章 · お金の境界線：住居コスト・親の資産・1億円の神話",
+          "en": "Chapter 3 · Boundaries of Money: Housing, Parents' Wealth & the 100M Yen Myth"
+        },
+        "bridge_md": {
+          "zh": "资产越滚越大之后，真正值得思考的反而是金钱的边界：为什么没必要硬凑一亿日元、如何坦然面对父母辈的资产，以及个人生活何必强求外界认可。",
+          "ja": "なぜ1億円に固執しないのか、親の資産とどう向き合うか、世間的な整合性より自分の心地よさを優先する視点が深まります。",
+          "en": "Why chasing 100 million yen is unnecessary for a single semi-retiree, how to view parents' wealth, and prioritizing inner peace over appearances."
+        },
+        "entry_ids": [3131, 3225, 3443, 3531, 3904, 4295, 4755, 4800, 4913, 5056, 5561]
+      }
+    ]
+  },
+  "vol-4": {
+    "parts": [
+      {
+        "id": "part-4-1",
+        "title": {
+          "zh": "第一章 · 脱下西装之后：孤独感、世俗眼光与消极半退休",
+          "ja": "第1章 · 脱スーツの心理戦：孤独・世間体・消極的セミリタイア",
+          "en": "Chapter 1 · After the Suit Comes Off: Solitude, Social Gaze & Defensive FIRE"
+        },
+        "bridge_md": {
+          "zh": "离开职场后，外部评价与孤独感会以另一种方式找上门。本组文章直面大众对“大叔游手好闲”“不工作太懒散”的质疑，讲清他为何坚持低欲望的消极半退休。",
+          "ja": "退職後に浴びる世間の目や孤独への懸念に対し、なぜ「消極的セミリタイア」こそが自分にとって最適解なのかを率直に語ります。",
+          "en": "Facing criticism about idleness and solitude, Kim explains why low-desire defensive semi-retirement fits his temperament far better than hustle culture."
+        },
+        "entry_ids": [2808, 2796, 2812, 2826, 2830, 3017, 3013, 3243, 3264, 3537, 4187, 4347, 4556, 4600, 4936, 5260, 5682, 5884]
+      },
+      {
+        "id": "part-4-2",
+        "title": {
+          "zh": "第二章 · 轻劳动实验：不背责任的零工与意外上电视",
+          "ja": "第2章 · 軽労働の実験：責任のない単発バイトとテレビ出演",
+          "en": "Chapter 2 · Light-Work Experiments: Zero-Stress Gigs & Going on TV"
+        },
+        "bridge_md": {
+          "zh": "半退休的精髓在于把劳动变成随时可退出的可选项。呼叫中心短期工、活动日结与意外登上电视节目，构成了他离职后最鲜活的社会连接。",
+          "ja": "コールセンター短期バイトやイベント日雇い、さらにはテレビ出演まで、いつでも辞められる軽労働のリアルな手触りを記録します。",
+          "en": "Call-center stints, event day-labor, and even a sudden TV appearance show how optional, low-responsibility work keeps life flexible."
+        },
+        "entry_ids": [2719, 2874, 3188, 3383, 3838, 3856, 4188, 5155, 5366]
+      },
+      {
+        "id": "part-4-3",
+        "title": {
+          "zh": "第三章 · 候鸟式旅居：札幌、仙台、大阪与神户的居住实测",
+          "ja": "第3章 · 多拠点移住記：札幌・仙台・大阪・神戸の暮らし比較",
+          "en": "Chapter 3 · Multi-City Living: Field Notes from Sapporo, Sendai, Osaka & Kobe"
+        },
+        "bridge_md": {
+          "zh": "没有通勤绑定之后，日本列岛的四季与房租物价都成了可以自由选择的变量。他在札幌避暑、去仙台试住、回大阪考察租房并在 2026 年搬进神户。",
+          "ja": "通勤から解放された後、札幌・仙台・大阪・神戸と住まいを移しながら試した家賃・気候・審査のリアルな比較記録です。",
+          "en": "Freed from commuting, he road-tested climate, rent, and apartment screening across Sapporo, Sendai, Osaka, and Kobe."
+        },
+        "entry_ids": [3310, 3884, 3927, 3957, 3991, 3993, 4000, 4009, 4723, 5112, 5136, 5774, 5782, 5802, 5830]
+      }
+    ]
+  },
+  "vol-5": {
+    "parts": [
+      {
+        "id": "part-5-1",
+        "title": {
+          "zh": "第一章 · 归零计划蓝图：75 岁延迟年金与主动赤字预算",
+          "ja": "第1章 · ゼロで死ぬ設計図：75歳年金繰り下げと家計赤字化計画",
+          "en": "Chapter 1 · The Die With Zero Blueprint: Age-75 Pension & Intentional Deficits"
+        },
+        "bridge_md": {
+          "zh": "2022 年起，他的财务命题从如何攒钱彻底变成如何在死前把钱花光：将国民年金延迟至 75 岁领取换取终身 +84% 增幅，倒推出 75 岁前主动制造赤字的消费计划。",
+          "ja": "2022年以降、最大の課題は「貯めること」から「75歳繰り下げ年金と合わせて計画的に資産を使い切ること」へ転換します。",
+          "en": "Starting in 2022, his central challenge flipped from saving money to spending down principal before age 75 alongside an +84% deferred National Pension."
+        },
+        "entry_ids": [4119, 4120, 4132, 4191, 4220, 4278, 4348, 4410, 4493, 4592, 4799, 5067]
+      },
+      {
+        "id": "part-5-2",
+        "title": {
+          "zh": "第二章 · 迈向完全退休：花钱买舒适与资产门槛推演",
+          "ja": "第2章 · 完全リタイアへの助走：快適さへの支出と達成ラインの考察",
+          "en": "Chapter 2 · Toward Full Retirement: Buying Comfort & Threshold Calculations"
+        },
+        "bridge_md": {
+          "zh": "当资产越过 7,000 万至 8,000 万日元，他开始练习花钱买体验与舒适，同时反复追问：完全不再打工之后，生活的节奏与心理落差该如何接住。",
+          "ja": "資産が7,000万〜8,000万円を超える中、快適さにお金を使う練習と、完全リタイア後に働くことをやめることへの内省を重ねます。",
+          "en": "With net worth passing 70–80M JPY, he practiced spending on comfort while probing the psychological trade-offs of stopping paid work completely."
+        },
+        "entry_ids": [4314, 4714, 4895, 4898, 5031, 5051, 5172, 5222, 5371, 5474, 5510, 5556, 5722]
+      },
+      {
+        "id": "part-5-3",
+        "title": {
+          "zh": "第三章 · 2026 年底实况：8,567 万日元与欢迎市场回撤",
+          "ja": "第3章 · 2026年末の現在地：8,567万円と資産減少を喜ぶ境地",
+          "en": "Chapter 3 · Late 2026 Reality: 85.67M Yen & Welcoming Market Dips"
+        },
+        "bridge_md": {
+          "zh": "截至 2026 年 11 月，总资产达 8,567 万日元，单月回撤 222 万日元他反而称之为极好的进展，为十五年半退休实录画下极具反差的现阶段注脚。",
+          "ja": "2026年11月時点で総資産8,567万円。月間222万円の減少を「非常にGOODな展開」と歓迎する、15年目の到達点です。",
+          "en": "By November 2026, with 85.67M JPY in total assets, a 2.22M JPY monthly drawdown felt like welcome progress on his path to spending down."
+        },
+        "entry_ids": [5667, 5948, 5949, 5943]
+      }
+    ]
+  },
+  "vol-6": {
+    "parts": [
+      {
+        "id": "part-6-1",
+        "title": {
+          "zh": "十四年完整年终资产决算原帖（2012–2025）",
+          "ja": "14年間すべての年末資産状況アーカイブ（2012–2025）",
+          "en": "Complete Year-End Asset Reports (2012–2025)"
+        },
+        "bridge_md": {
+          "zh": "上方汇总了 2012 至 2026 年十五个年度的资产快照表；下方完整收录 2012 至 2025 年连续十四个年度的年终资产决算全文，方便读者对照时间线逐年核验复利轨迹。",
+          "ja": "上段の15年間年次サマリー表に続き、2012年から2025年まで14年分すべての年末資産状況記事の全文を収録しています。",
+          "en": "Following the 15-year annual summary ledger above, all fourteen year-end asset reports from 2012 through 2025 document every annual inflection point in full."
+        },
+        "entry_ids": [391, 845, 1285, 1695, 2100, 2501, 2918, 3338, 3727, 4114, 4485, 4868, 5241, 5615]
+      }
+    ]
+  }
+}

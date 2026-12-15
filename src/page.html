@@ -6,17 +6,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>$title</title>
 <script src="$assets/theme.js"></script>
+<link rel="stylesheet" href="$assets/book.css">
 <link rel="stylesheet" href="$assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="$assets/app.js" defer></script>
 </head>
 <body>
 $header
 <div class="reader">
 $sidebar
-<main id="main-content">$content</main>
+<main class="book-sheet" id="main-content">$content</main>
 $toc
 </div>
 $footer
+$overlays
 <script id="reader-config" type="application/json">$config</script>
 </body>
 </html>

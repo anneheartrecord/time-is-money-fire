@@ -5,6 +5,7 @@ import json
 import math
 import posixpath
 import re
+import sys
 import unicodedata
 from pathlib import Path
 from string import Template
@@ -12,17 +13,22 @@ from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "src"
-LANGUAGES = {"zh": ("zh-Hans", "简体中文"), "ja": ("ja", "日本語"), "en": ("en", "English")}
+LANGUAGES = {"zh": ("zh-Hans", "中"), "ja": ("ja", "日"), "en": ("en", "EN")}
 AUTHOR = "金村圭介（キム）"
 FC2 = "https://kimyonggyu.blog.fc2.com/"
-CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+READER_QA = r"(?m)^### (?:作者评论区答疑|著者コメント返信|Author['’]s Comment Replies)[ \t]*$"
+
+
+def strip_reader_qa(text):
+    qa = re.search(READER_QA, text)
+    return (text[:qa.start()] if qa else text).rstrip()
 
 UI_FIELDS = (
     "language_label", "theme", "search", "no_matches", "load_error", "pdf_pending",
     "pdf_pages", "prologue", "volumes", "chapters", "missing", "permission",
     "compiler", "years", "categories", "keyword", "pagination", "results",
     "chart_hint", "chart_coverage", "chart_unit", "milestones", "chart_browse",
-    "ledger_note", "skip", "ytd_income", "ytd_expense", "yoy", "unknown"
+    "ledger_note", "skip", "ytd_income", "ytd_expense", "yoy", "unknown", "close"
 )
 EXTRA_UI = {
     "zh": (
@@ -34,7 +40,7 @@ EXTRA_UI = {
         "曲线覆盖本地账本已收录的月份，缺失月份留空。早期里程碑来自导读。",
         "万日元", "财富里程碑", "按月查看",
         "金额以万日元计。破折号表示账本暂无数据。部分年份只收录了原帖链接。",
-        "跳到正文", "年内收入", "年内支出", "资产同比", "日期未详",
+        "跳到正文", "年内收入", "年内支出", "资产同比", "日期未详", "关闭",
     ),
     "ja": (
         "言語", "配色を切り替え", "書籍内検索", "一致する記事がありません。", "索引を読み込めませんでした。再読み込みしてください。",
@@ -45,7 +51,7 @@ EXTRA_UI = {
         "グラフは台帳に収録された月のデータを表示します。初期の節目は序文に基づきます。",
         "万円", "資産形成の節目", "月別データ",
         "金額は万円。ダッシュは台帳にデータがない項目です。元記事へのリンクのみ掲載した年もあります。",
-        "本文へ移動", "年初来収入", "年初来支出", "資産前年比", "日付不明",
+        "本文へ移動", "年初来収入", "年初来支出", "資産前年比", "日付不明", "閉じる",
     ),
     "en": (
         "Language", "Toggle color theme", "Search the book", "No matching entries.", "The index could not load. Reload to try again.",
@@ -57,9 +63,14 @@ EXTRA_UI = {
         "The lines cover months available in the local ledger. Early milestones come from the prologue.",
         "10,000 JPY", "Wealth Milestones", "Browse by month",
         "Amounts are in 10,000 JPY. A dash indicates missing ledger data. Some years have a source link only.",
-        "Skip to content", "YTD income", "YTD expenses", "YoY change", "Date unknown",
+        "Skip to content", "YTD income", "YTD expenses", "YoY change", "Date unknown", "Close",
     ),
 }
+
+
+def chromium_args():
+    # The macOS workspace sandbox blocks Chromium's multiprocess Mach rendezvous.
+    return ["--single-process", "--disable-gpu"] if sys.platform == "darwin" else []
 
 
 def esc(value):
@@ -250,11 +261,12 @@ def markdown(text, prefix, base="", min_level=2):
 def render_table(headers, rows, css_class=""):
     head = "".join(f'<th scope="col">{header}</th>' for header in headers)
     body = "".join("<tr>" + "".join(f"<td>{cell}</td>" for cell in row) + "</tr>" for row in rows)
-    return f'<div class="table-scroll {css_class}"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+    table_class = ' class="financial"' if css_class else ""
+    return f'<div class="table-scroll {css_class}"><table{table_class}><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
 class Edition:
-    def __init__(self, root, lang, manifest):
+    def __init__(self, root, lang, manifest, structure):
         editorial = read_json(root / "content" / "editorial" / f"{lang}.json")
         self.lang = lang
         self.language = LANGUAGES[lang][0]
@@ -263,25 +275,106 @@ class Edition:
         self.prologue = editorial["prologue_md"]
         self.volumes = editorial["volumes"]
         self.category_map = {} if lang == "ja" else editorial.get("category_map", {})
-        self.chapters = []
+        entries = {}
         missing = 0
-        for source in sorted(manifest, key=lambda chapter: (chapter["volume_id"], chapter["order"])):
+        for source in manifest:
             entry = read_json(root / "content" / lang / "entries" / f"{source['id']}.json", {})
-            body = entry.get("body_md") or ""
+            body = strip_reader_qa(entry.get("body_md") or "")
             category = entry.get("category") or source["category"]
             missing += not bool(body.strip())
-            self.chapters.append(source | {
+            entries[source["id"]] = source | {
                 "title": entry.get("title") or source["title"],
                 "summary": entry.get("summary") or "",
                 "category": self.category_map.get(category, category),
                 "date": canonical_date(entry.get("date") or source["date"]),
                 "url": safe_href(source.get("url") or post_url(source["id"]), FC2),
                 "body_md": body,
-            })
+            }
+        self.parts = {}
+        self.chapters = []
+        used = set()
+        for volume in self.volumes:
+            identifier = volume["id"]
+            parts = self.parts[identifier] = []
+            position = 0
+            for raw_part in structure[identifier]["parts"]:
+                chapters = []
+                for entry_id in raw_part["entry_ids"]:
+                    entry = entries[entry_id]
+                    if entry_id in used or entry["volume_id"] != identifier:
+                        raise ValueError(f"Misplaced or duplicate entry {entry_id} in {identifier}")
+                    used.add(entry_id)
+                    position += 1
+                    chapters.append(entry | {"section": f'§ {identifier.split("-")[-1]}.{position}'})
+                parts.append({
+                    "id": raw_part["id"], "title": raw_part["title"][lang],
+                    "bridge_md": raw_part["bridge_md"][lang], "chapters": chapters,
+                })
+                self.chapters.extend(chapters)
+        if used != entries.keys():
+            raise ValueError(f"Book structure omits entries: {sorted(entries.keys() - used)}")
         print(f"{lang}: {missing}/{len(manifest)} chapters missing text")
 
     def in_volume(self, volume_id):
         return [entry for entry in self.chapters if entry["volume_id"] == volume_id]
+
+
+def takeaway(edition, css_class="takeaway"):
+    ui = edition.ui
+    return (f'<aside class="{css_class}"><h3>{esc(ui["star_card_title"])}</h3>'
+            f'<p>{esc(ui["star_card_body"])}</p>'
+            f'<a href="{esc(edition.book["repo_url"])}">{esc(ui["star_card_cta"])}</a></aside>')
+
+
+def prologue_content(edition, monthly, interactive=False):
+    base, ui = edition.book["source_blog_url"], edition.ui
+    summary, preface = re.split(r"(?m)^---[ \t]*$", edition.prologue, maxsplit=1)
+    summary, _ = markdown(summary, "summary", base, min_level=3)
+    preface, _ = markdown(preface, "preface", base, min_level=3)
+    chart, milestones = wealth_chart(edition, monthly, interactive=interactive)
+    return (f'<section class="exec-summary prose" id="summary">{summary}</section>'
+            f'<section class="editorial-preface prose" id="preface">{preface}</section>'
+            f'<section class="wealth-panorama" id="wealth"><h2>{esc(ui["chart_title"])}</h2>'
+            f'{chart}{milestones}</section>')
+
+
+def volume_intro(edition, volume):
+    intro, _ = markdown(volume["intro_md"], f'{volume["id"]}-intro', edition.book["source_blog_url"], min_level=3)
+    return f'<div class="lead prose">{intro}</div>'
+
+
+def book_section(edition, entry):
+    anchor = f'entry-{entry["id"]}'
+    raw = strip_reader_qa(entry["body_md"])
+    body, _ = markdown(raw, anchor, entry["url"], min_level=4)
+    if not body:
+        body = f'<p class="missing-notice">{esc(edition.ui["missing"])}</p>'
+    date = esc(entry["date"])
+    return f"""
+<article class="book-section" id="{anchor}">
+  <header>
+    <p class="eyebrow"><span class="section-number">{esc(entry["section"])}</span> · <time datetime="{date}">{date}</time> · {esc(entry["category"])}</p>
+    <h3>{esc(entry["title"])}</h3>
+    <a class="original-post" href="{esc(entry["url"])}">{esc(edition.ui["btn_original_post"])}</a>
+  </header>
+  <div class="prose">{body}</div>
+</article>"""
+
+
+def book_parts(edition, volume_id):
+    parts = []
+    for part in edition.parts[volume_id]:
+        anchor = esc(part["id"])
+        bridge, _ = markdown(part["bridge_md"], anchor, edition.book["source_blog_url"], min_level=4)
+        chapters = "".join(book_section(edition, entry) for entry in part["chapters"])
+        parts.append(f'<section class="thematic-part" id="{anchor}"><h2>{esc(part["title"])}</h2>'
+                     f'<div class="part-bridge prose">{bridge}</div>{chapters}</section>')
+    return "".join(parts)
+
+
+def ledger_section(edition, annual):
+    return (f'<section class="annual-ledger" id="annual"><h2>{esc(edition.ui["ledger_title"])}</h2>'
+            f'{annual_table(edition, annual)}</section>')
 
 
 def permission(edition):

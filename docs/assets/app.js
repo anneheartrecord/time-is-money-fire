@@ -8,6 +8,12 @@ function remember(key, value) {
 }
 
 for (const link of document.querySelectorAll("[data-lang]")) {
+  function preserveSection() {
+    link.hash = /^#(?:entry-\d+|part-[\d-]+|top|summary|preface|wealth|annual|permission)$/.test(location.hash)
+      ? location.hash : "";
+  }
+  preserveSection();
+  addEventListener("hashchange", preserveSection);
   link.addEventListener("click", () => remember("reader-language", link.dataset.lang));
 }
 
@@ -30,40 +36,56 @@ systemTheme.addEventListener("change", syncThemeToggle);
 syncThemeToggle();
 
 const topbar = $(".topbar");
-new ResizeObserver(() => {
-  document.documentElement.style.setProperty("--topbar-height", topbar.offsetHeight + "px");
-}).observe(topbar);
+const railLinks = [...document.querySelectorAll("[data-section]")];
+const sections = [...document.querySelectorAll(".book-section")];
+const progress = $(".reading-progress-bar");
+let activeSection;
+let readingFrame;
 
-const desktop = matchMedia("(min-width: 960px)");
-function syncDisclosures() {
-  for (const disclosure of document.querySelectorAll("[data-responsive]")) {
-    disclosure.open = desktop.matches;
+function refreshReading() {
+  readingFrame = undefined;
+  const distance = document.documentElement.scrollHeight - innerHeight;
+  progress.style.transform = `scaleX(${distance > 0 ? Math.min(1, Math.max(0, scrollY / distance)) : 0})`;
+  let current;
+  for (const section of sections) {
+    if (section.getBoundingClientRect().top > topbar.offsetHeight + 40) break;
+    current = section.id;
   }
-}
-desktop.addEventListener("change", syncDisclosures);
-syncDisclosures();
-
-const tocLinks = [...document.querySelectorAll(".toc a")];
-const tocTargets = tocLinks.map((link) => document.getElementById(decodeURIComponent(link.hash.slice(1))));
-let tocFrame;
-function refreshToc() {
-  let current = 0;
-  const margin = desktop.matches ? topbar.offsetHeight + 40 : 72;
-  for (const [index, element] of tocTargets.entries()) {
-    if (element && element.getBoundingClientRect().top <= margin) current = index;
-  }
-  for (const [index, link] of tocLinks.entries()) {
-    if (index === current) link.setAttribute("aria-current", "location");
+  if (current === activeSection) return;
+  activeSection = current;
+  for (const link of railLinks) {
+    const active = link.dataset.section === current;
+    link.classList.toggle("is-active", active);
+    if (active) link.setAttribute("aria-current", "location");
     else link.removeAttribute("aria-current");
   }
+  const rail = $(".toc");
+  const railLink = rail?.querySelector(".is-active");
+  if (railLink && rail.clientHeight) {
+    const frame = rail.getBoundingClientRect();
+    const item = railLink.getBoundingClientRect();
+    if (item.bottom > frame.bottom) rail.scrollTop += item.bottom - frame.bottom;
+    else if (item.top < frame.top) rail.scrollTop -= frame.top - item.top;
+  }
 }
-if (tocLinks.length) {
-  refreshToc();
-  addEventListener("scroll", () => {
-    cancelAnimationFrame(tocFrame);
-    tocFrame = requestAnimationFrame(refreshToc);
-  }, { passive: true });
+
+function scheduleReading() {
+  readingFrame ??= requestAnimationFrame(refreshReading);
 }
+new ResizeObserver(scheduleReading).observe($("#main-content"));
+addEventListener("scroll", scheduleReading, { passive: true });
+addEventListener("resize", scheduleReading);
+scheduleReading();
+
+const drawer = $("#mobile-drawer");
+const drawerTrigger = $("#toc-trigger");
+drawerTrigger.addEventListener("click", () => drawer.showModal());
+drawer.addEventListener("click", (event) => {
+  if (event.target === drawer || event.target.closest("a")) drawer.close();
+});
+matchMedia("(min-width: 960px)").addEventListener("change", (event) => {
+  if (event.matches && drawer.open) drawer.close();
+});
 
 const indexRequests = new Map();
 function loadIndex(key) {
@@ -105,7 +127,6 @@ const searchResults = $("#search-results");
 let searchVersion = 0;
 function showSearch(show) {
   searchResults.hidden = !show;
-  searchInput.setAttribute("aria-expanded", String(show));
 }
 async function updateSearch() {
   const version = ++searchVersion;
@@ -147,36 +168,36 @@ async function updateSearch() {
   }
   showSearch(true);
 }
+function openSearch() {
+  if (drawer.open) drawer.close();
+  if (!search.open) search.showModal();
+  searchInput.focus();
+}
+
+$("#search-trigger").addEventListener("click", openSearch);
+document.addEventListener("keydown", (event) => {
+  if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+    event.preventDefault();
+    openSearch();
+  }
+});
 searchInput.addEventListener("input", updateSearch);
-searchInput.addEventListener("focus", () => {
-  if (searchInput.value) updateSearch();
+search.addEventListener("click", (event) => {
+  if (event.target === search || event.target.closest("#search-results a")) search.close();
 });
 search.addEventListener("keydown", (event) => {
   if (event.key === "Escape") {
-    ++searchVersion;
-    searchInput.focus();
-    showSearch(false);
+    event.preventDefault();
+    search.close();
+    return;
   }
   const firstResult = searchResults.querySelector("a");
-  if (event.target === searchInput && !searchResults.hidden && firstResult) {
-    if (event.key === "ArrowDown") {
-      event.preventDefault();
-      firstResult.focus();
-    }
-    if (event.key === "Enter") firstResult.click();
+  if (event.target !== searchInput || searchResults.hidden || !firstResult) return;
+  if (event.key === "ArrowDown") {
+    event.preventDefault();
+    firstResult.focus();
   }
-});
-search.addEventListener("focusout", (event) => {
-  if (!search.contains(event.relatedTarget)) {
-    ++searchVersion;
-    showSearch(false);
-  }
-});
-document.addEventListener("click", (event) => {
-  if (!search.contains(event.target)) {
-    ++searchVersion;
-    showSearch(false);
-  }
+  if (event.key === "Enter") firstResult.click();
 });
 
 async function setupArchive() {
@@ -221,7 +242,7 @@ async function setupArchive() {
         item.dataset.entryId = id;
         item.dataset.year = date.slice(0, 4);
         item.dataset.category = group;
-        const href = volume ? `./entry-${id}.html` : `${config.fc2}blog-entry-${id}.html`;
+        const href = volume ? `./${volume}.html#entry-${id}` : `${config.fc2}blog-entry-${id}.html`;
         item.append(element("a", title, href));
         const details = element("p");
         details.className = "metadata";

@@ -6,43 +6,1076 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Life After Leaving: Light Gigs, Low Desires &amp; Multi-City Living</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">Skip to content</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">Contents</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">Home &amp; Prologue</a><a href="./archive.html">Full 5,383-Post Index</a><a href="./index.html#pdf">Download PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">Search the book</label>
-      <input type="search" id="search-input" placeholder="Search curated chapters &amp; text…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="Search the book" title="Search the book">⌘K</button>
+      <a href="../pdf/time-is-money-en.pdf" title="PDF Edition">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star" title="★ Star">★ Star</a>
+      <nav class="languages" aria-label="Language"><a href="../zh/vol-4.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中</a><a href="../ja/vol-4.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="./vol-4.html" lang="en" hreflang="en" data-lang="en" aria-current="page">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="Language"><a href="../zh/vol-4.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">简体中文</a><a href="../ja/vol-4.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="./vol-4.html" lang="en" hreflang="en" data-lang="en" aria-current="page">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>Book Contents</summary><nav aria-label="Book Contents"><ul><li><a href="./vol-0.html">Prologue · Introduction &amp; 15-Year Wealth Panorama</a></li><li><a href="./vol-1.html">Volume I · Awakening &amp; Asceticism: Salaried Capital Accumulation</a></li><li><a href="./vol-2.html">Volume II · The Tipping Point: Walking Away at Age 33</a></li><li><a href="./vol-3.html">Volume III · Money Philosophy &amp; The Compounding Engine</a></li><li><a href="./vol-4.html" aria-current="page">Volume IV · Life After Leaving: Light Gigs, Low Desires &amp; Multi-City Living</a></li><li><a href="./vol-5.html">Volume V · The Second Half: Die With Zero &amp; The Courage to Spend</a></li><li><a href="./vol-6.html">Appendix · 15-Year Primary Financial Ledger Archive</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">Book Contents</p><nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html" aria-current="page">Volume IV</a><ul class="spine-parts"><li><a href="#part-4-1">Chapter 1 · After the Suit Comes Off: Solitude, Social Gaze &amp; Defensive FIRE</a></li><li><a href="#part-4-2">Chapter 2 · Light-Work Experiments: Zero-Stress Gigs &amp; Going on TV</a></li><li><a href="#part-4-3">Chapter 3 · Multi-City Living: Field Notes from Sapporo, Sendai, Osaka &amp; Kobe</a></li></ul></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">Volume IV · 2018–2026</p>
   <h1>Life After Leaving: Light Gigs, Low Desires &amp; Multi-City Living</h1>
 </header>
-<div class="prose volume-intro"><p>Semi-retirement in practice: election exit polls, call centers, film-extra gigs, relocating across Sapporo, Sendai, Osaka, and Kobe, and candid Q&amp;As with readers on loneliness and social expectations.</p></div>
+<div class="lead prose"><p>Semi-retirement in practice: election exit polls, call centers, film-extra gigs, relocating across Sapporo, Sendai, Osaka, and Kobe, and candid Q&amp;As with readers on loneliness and social expectations.</p></div>
+<nav class="volume-outline" aria-label="Chapters &amp; Sections"><div><a href="#part-4-1">Chapter 1 · After the Suit Comes Off: Solitude, Social Gaze &amp; Defensive FIRE</a><ul><li><a href="#entry-2808" title="Q&amp;A for September 20–30, 2018">§ 4.1</a></li><li><a href="#entry-2796" title="Finding Fun in Pointless Little Things">§ 4.2</a></li><li><a href="#entry-2812" title="Why I Have a Hard Time Taking Other People&#x27;s Advice">§ 4.3</a></li><li><a href="#entry-2826" title="Is It Embarrassing for a Grown Man to Spend His Time Having Fun?">§ 4.4</a></li><li><a href="#entry-2830" title="I&#x27;d Be Honored If You Saw That Even a Loser Like Me Can Have a Pretty Good Life">§ 4.5</a></li><li><a href="#entry-3017" title="Why I Get Along So Well With My Parents After Semi-Retirement">§ 4.6</a></li><li><a href="#entry-3013" title="One Year Into Semi-Retirement, Here&#x27;s How I Feel">§ 4.7</a></li><li><a href="#entry-3243" title="Is my lonely, lazy life in semi-retirement doing me any harm?">§ 4.8</a></li><li><a href="#entry-3264" title="I Work, I Quit, I Work a Little, and Somehow It’s All Wrong…">§ 4.9</a></li><li><a href="#entry-3537" title="Why We Talk Past Each Other About Semi-Retirement">§ 4.10</a></li><li><a href="#entry-4187" title="Hybrid Happiness">§ 4.11</a></li><li><a href="#entry-4347" title="Q&amp;A: What Do I Think About FIRE With Just a Few Million Yen?">§ 4.12</a></li><li><a href="#entry-4556" title="Five Years of Semi-Retirement: How I Feel Now">§ 4.13</a></li><li><a href="#entry-4600" title="Why Proactive Semi-Retirement Is Hard">§ 4.14</a></li><li><a href="#entry-4936" title="No alternative to semi-retirement as a last resort">§ 4.15</a></li><li><a href="#entry-5260" title="I Don’t Think I’ve Gotten Across What I Mean by Passive Semi-Retirement">§ 4.16</a></li><li><a href="#entry-5682" title="Eight Years of Semi-Retirement: How I&#x27;m Feeling Now">§ 4.17</a></li><li><a href="#entry-5884" title="What Happens When You Have No Friends?">§ 4.18</a></li></ul></div><div><a href="#part-4-2">Chapter 2 · Light-Work Experiments: Zero-Stress Gigs &amp; Going on TV</a><ul><li><a href="#entry-2719" title="I Went to a Staffing Agency&#x27;s Orientation and Registration Session">§ 4.19</a></li><li><a href="#entry-2874" title="I Took a Part-Time Gig Testing a Mobile Game">§ 4.20</a></li><li><a href="#entry-3188" title="The Hourly Pay for Day Labor Is Actually Pretty Fair">§ 4.21</a></li><li><a href="#entry-3383" title="Call Center Part-Time Job Update ⑤: The Grind Begins… and What Happened with the Girl I Added on LINE">§ 4.22</a></li><li><a href="#entry-3838" title="I&#x27;m Appearing on TV Tonight">§ 4.23</a></li><li><a href="#entry-3856" title="Working at Lake Akan Over Golden Week 2021, from Day 2 Evening to Day 5 Noon">§ 4.24</a></li><li><a href="#entry-4188" title="What I Get Out of a Part-Time Gig Besides Money">§ 4.25</a></li><li><a href="#entry-5155" title="Maybe It&#x27;s Time to Give Up Part-Time Work Too">§ 4.26</a></li><li><a href="#entry-5366" title="I&#x27;m Back in Osaka">§ 4.27</a></li></ul></div><div><a href="#part-4-3">Chapter 3 · Multi-City Living: Field Notes from Sapporo, Sendai, Osaka &amp; Kobe</a><ul><li><a href="#entry-3310" title="I Made a Moving Plan for the Rest of My Life">§ 4.28</a></li><li><a href="#entry-3884" title="Three Years in Sapporo Are Up. Is Moving Every Three Years Best?">§ 4.29</a></li><li><a href="#entry-3927" title="What’s It Like Living With a Three-Piece Unit Bath?">§ 4.30</a></li><li><a href="#entry-3957" title="Where Is the Most Comfortable Place to Live, Climate-Wise?">§ 4.31</a></li><li><a href="#entry-3991" title="Leaving Hokkaido, Part 2">§ 4.32</a></li><li><a href="#entry-3993" title="I&#x27;ve Started My New Life in Sendai">§ 4.33</a></li><li><a href="#entry-4000" title="My Gripes About Sendai">§ 4.34</a></li><li><a href="#entry-4009" title="The Rent in Osaka Is Just Too High">§ 4.35</a></li><li><a href="#entry-4723" title="One Thing Eastern Japan Clearly Does Better Than Western Japan">§ 4.36</a></li><li><a href="#entry-5112" title="Life in Osaka Begins ①">§ 4.37</a></li><li><a href="#entry-5136" title="Exploring Osaka, Part 3">§ 4.38</a></li><li><a href="#entry-5774" title="Apartment Hunting for My Move to Kobe, Part ②">§ 4.39</a></li><li><a href="#entry-5782" title="The Verdict on My Kobe Apartment Application">§ 4.40</a></li><li><a href="#entry-5802" title="For Semi-Retirement, I&#x27;d Pick Osaka">§ 4.41</a></li><li><a href="#entry-5830" title="Life in Kobe Begins">§ 4.42</a></li></ul></div></nav>
 
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">Chapters</h2><ol class="chapter-list"><li><h3><a href="./entry-2808.html">Q&amp;A for September 20–30, 2018</a></h3><p class="metadata"><span>Published <time datetime="2018-10-04">2018-10-04</time></span> · <span>Category Reader Q&amp;A</span> · <span>Comments 34</span></p><p>I answer five reader questions about how I spend my week, how I took sick leave, gifts from readers, marriage and children, and full retirement.</p></li><li><h3><a href="./entry-2796.html">Finding Fun in Pointless Little Things</a></h3><p class="metadata"><span>Published <time datetime="2018-10-06">2018-10-06</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 60</span></p><p>A reader called my semi-retired life pointless. I can spend a couple of hours writing up a court hearing and have such a good time that I&#x27;d happily go on living like this.</p></li><li><h3><a href="./entry-2812.html">Why I Have a Hard Time Taking Other People&#x27;s Advice</a></h3><p class="metadata"><span>Published <time datetime="2018-10-13">2018-10-13</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 28</span></p><p>Before I left my job, a lot of people told me to use up every day of paid leave. It made sense on paper, but how many of us would be that firm if it meant leaving our coworkers with the extra work?</p></li><li><h3><a href="./entry-2826.html">Is It Embarrassing for a Grown Man to Spend His Time Having Fun?</a></h3><p class="metadata"><span>Published <time datetime="2018-10-20">2018-10-20</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 33</span></p><p>Since I semi-retired, I&#x27;ve had six days off a week and traveled quite a bit in seven months. I think getting to my age with no room for fun is what ought to make someone stop and think.</p></li><li><h3><a href="./entry-2830.html">I&#x27;d Be Honored If You Saw That Even a Loser Like Me Can Have a Pretty Good Life</a></h3><p class="metadata"><span>Published <time datetime="2018-10-23">2018-10-23</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 30</span></p><p>The insults on my blog haven&#x27;t let up, but I really do enjoy life a lot more in semi-retirement than I did at work. If I can get by and have a good time, maybe that will give someone who&#x27;s struggling a little confidence.</p></li><li><h3><a href="./entry-3243.html">Is my lonely, lazy life in semi-retirement doing me any harm?</a></h3><p class="metadata"><span>Published <time datetime="2019-10-04">2019-10-04</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 33</span></p><p>After a year and a half of semi-retirement, my conversation skills and thinking seem much the same. My bigger worry is that without the everyday feedback I got at work, my views could drift further out of touch.</p></li><li><h3><a href="./entry-3264.html">I Work, I Quit, I Work a Little, and Somehow It’s All Wrong…</a></h3><p class="metadata"><span>Published <time datetime="2019-10-24">2019-10-24</time></span> · <span>Category Work &amp; Career</span> · <span>Comments 30</span></p><p>People criticized me when I worked full-time, when I quit, and when I started working about once a week. If I’m going to hear it either way, I may as well go at my own pace.</p></li><li><h3><a href="./entry-3383.html">Call Center Part-Time Job Update ⑤: The Grind Begins… and What Happened with the Girl I Added on LINE</a></h3><p class="metadata"><span>Published <time datetime="2020-02-12">2020-02-12</time></span> · <span>Category Side Gigs</span> · <span>Comments 27</span></p><p>I used to spend half an hour of a 9-hour shift actually making calls. Now it’s at least 7 hours. I also have an update on the girl who asked for my LINE.</p></li><li><h3><a href="./entry-3838.html">Last-Minute Announcement: I&#x27;m Going on TV Tonight</a></h3><p class="metadata"><span>Published <time datetime="2021-04-14">2021-04-14</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 27</span></p><p>I&#x27;ll be joining ABEMA Prime remotely at around 9:30 tonight for a 20- to 25-minute segment on early retirement.</p></li><li><h3><a href="./entry-3927.html">What’s It Like Living With a Three-Piece Unit Bath?</a></h3><p class="metadata"><span>Published <time datetime="2021-07-05">2021-07-05</time></span> · <span>Category Sendai Living</span> · <span>Comments 25</span></p><p>I’m going to Sendai early next week to view apartments. One place has the rent, location, and view I want, but I’m hesitating over having the tub, toilet, and sink all in one room.</p></li><li><h3><a href="./entry-3957.html">Where Is the Most Comfortable Place to Live, Climate-Wise?</a></h3><p class="metadata"><span>Published <time datetime="2021-08-05">2021-08-05</time></span> · <span>Category Sapporo Living</span> · <span>Comments 21</span></p><p>After more than two straight weeks of highs of at least 30°C in Sapporo, I compare the climate on Hokkaido’s Pacific coast, around Tokyo, and in Sendai, where I’m moving next.</p></li><li><h3><a href="./entry-3991.html">Leaving Hokkaido, Part 2</a></h3><p class="metadata"><span>Published <time datetime="2021-09-06">2021-09-06</time></span> · <span>Category Sapporo Living</span> · <span>Comments 18</span></p><p>In my last days in Sapporo, I walked along my old jogging route and went back for my favorite soup curry. After three years and three months in the city, I watched Hokkaido disappear from the ferry.</p></li><li><h3><a href="./entry-4000.html">My Gripes About Sendai</a></h3><p class="metadata"><span>Published <time datetime="2021-09-16">2021-09-16</time></span> · <span>Category Sendai Living</span> · <span>Comments 21</span></p><p>Ten days after moving to Sendai, I&#x27;ve found the eight-slice bread I like and three things to gripe about. There&#x27;s no TV Tokyo affiliate, recycling paper is a pain, and it feels like everyone is named Satō.</p></li><li><h3><a href="./entry-4009.html">The Rent in Osaka Is Just Too High</a></h3><p class="metadata"><span>Published <time datetime="2021-09-24">2021-09-24</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 31</span></p><p>I planned to move to Osaka in 2024, then discovered how many cheaper apartments lack room for a two-burner stove or a washer. I still want to move, but I need to rethink what I&#x27;ll pay and where I&#x27;ll live.</p></li><li><h3><a href="./entry-4347.html">Q&amp;A: What Do I Think About FIRE With Just a Few Million Yen?</a></h3><p class="metadata"><span>Published <time datetime="2022-08-17">2022-08-17</time></span> · <span>Category Reader Q&amp;A</span> · <span>Comments 26</span></p><p>People can call it FIRE if they want, even if they only have a few million yen. What I wonder is how secure that way of life is and whether they can sustain the level of frugality it demands.</p></li><li><h3><a href="./entry-4936.html">No alternative to semi-retirement as a last resort</a></h3><p class="metadata"><span>Published <time datetime="2024-03-08">2024-03-08</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 30</span></p><p>I asked readers what someone who can&#x27;t handle a regular job could do instead of semi-retiring. No workable suggestion came up, so I still think semi-retirement is the best I can do for myself and the people around me.</p></li><li><h3><a href="./entry-5136.html">Exploring Osaka, Part 3</a></h3><p class="metadata"><span>Published <time datetime="2024-09-17">2024-09-17</time></span> · <span>Category Osaka Living</span> · <span>Comments 16</span></p><p>I haven’t lived in Osaka for a month yet, and this is already my third outing report. This time I visited Grand Green Osaka and Namba, then tried an okonomiyaki place in Kyobashi.</p></li><li><h3><a href="./entry-5260.html">I Don’t Think I’ve Gotten Across What I Mean by Passive Semi-Retirement</a></h3><p class="metadata"><span>Published <time datetime="2025-01-19">2025-01-19</time></span> · <span>Category Semi-Retirement</span> · <span>Comments 32</span></p><p>A reader saw what I get up to in Osaka and thought quitting my job just to eat out was a waste. I quit to get away from work stress for good.</p></li><li><h3><a href="./entry-5366.html">I&#x27;m Back in Osaka</a></h3><p class="metadata"><span>Published <time datetime="2025-05-01">2025-05-01</time></span> · <span>Category Side Gigs</span> · <span>Comments 21</span></p><p>I returned to Osaka yesterday after a stint working at a resort. I&#x27;m focused on getting my daily life back on track.</p></li><li><h3><a href="./entry-5774.html">Apartment Hunting for My Move to Kobe, Part ②</a></h3><p class="metadata"><span>Published <time datetime="2026-06-12">2026-06-12</time></span> · <span>Category Kobe Living</span> · <span>Comments 20</span></p><p>After the viewings, only my 7th choice was still in the running, and it felt overpriced. I put in an application anyway so I could move to Kobe as planned.</p></li><li><h3><a href="./entry-5782.html">The Verdict on My Kobe Apartment Application</a></h3><p class="metadata"><span>Published <time datetime="2026-06-20">2026-06-20</time></span> · <span>Category Kobe Living</span> · <span>Comments 25</span></p><p>The landlord turned down my application for a Kobe apartment I was already ambivalent about. With my Osaka lease nearing its end, I plan to look in Kobe at least once more.</p></li><li><h3><a href="./entry-5802.html">For Semi-Retirement, I&#x27;d Pick Osaka</a></h3><p class="metadata"><span>Published <time datetime="2026-07-09">2026-07-09</time></span> · <span>Category Osaka Living</span> · <span>Comments 16</span></p><p>After two years in Osaka, what stands out is how easy it is to find part-time work and things to do while still paying manageable rent near the city center.</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>On This Page</summary><nav aria-label="On This Page"><ul><li><a href="#chapters">Chapters</a></li></ul></nav></details></aside>
+<section class="thematic-part" id="part-4-1"><h2>Chapter 1 · After the Suit Comes Off: Solitude, Social Gaze &amp; Defensive FIRE</h2><div class="part-bridge prose"><p>Facing criticism about idleness and solitude, Kim explains why low-desire defensive semi-retirement fits his temperament far better than hustle culture.</p></div>
+<article class="book-section" id="entry-2808">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.1</span> · <time datetime="2018-10-04">2018-10-04</time> · Reader Q&amp;A</p>
+    <h3>Q&amp;A for September 20–30, 2018</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2808.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;ve had five questions come in, so it&#x27;s time to answer them. Thanks for continuing to send in so many questions.</p>
+<blockquote><p>September 20, Hokuto</p>
+<p>I&#x27;m curious how you spend a typical week. What&#x27;s your schedule like?</p>
+<p>Original post: <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2791.html">Mizuna Is Delicious</a></p></blockquote>
+<p>My basic routine is to rotate through my hobbies depending on my mood and what I have planned that day. There&#x27;s blogging, browsing the internet, TV, the gym, jogging, exploring Sapporo, going to the library, reading, and so on.</p>
+<p>As an example, here&#x27;s how I spent the last week of September.</p>
+<p>Sunday, September 23 Morning: Did the chores and looked things up online. Afternoon: Went to the library, worked on the blog, and browsed the web. Evening: Took it easy watching a special on great moments in sports.</p>
+<p>Monday, September 24, public holiday Morning: Lifted weights at the gym. Afternoon: Planned a trip, started watching videos toward evening, then fidgeted around under the covers. Evening: <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2655.html">A woman I used to work with and once had dinner with</a> sent me a message on LINE along the lines of “How are you?” We kept messaging back and forth until bedtime.</p>
+<p>Tuesday, September 25 Morning: Jogged and read. Afternoon: <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2798.html">Had lunch and a chat with snufkin</a> at McDonald&#x27;s in Susukino, then went shopping. Evening: Watched TV, wrote for the blog, and so on.</p>
+<p>Wednesday, September 26 Morning: Lifted weights at the gym. Afternoon: Wrote for the blog at home, then watched videos toward evening and fidgeted around under the covers. Evening: Read and flipped through the news channels after Hiroshima clinched the title.</p>
+<p>Thursday, September 27 Morning: Went a little farther afield to buy cheap groceries at a supermarket and a greengrocer&#x27;s. Afternoon into evening: The staffing agency called out of the blue. Someone had canceled, and they wanted me to fill in. The pay was good, so I agreed, and someone from the agency drove me to Asahikawa. The job was setting up an event venue. I carried a few things and barely did anything else. It took roughly 14:00 to 21:00 including travel. The shift was two hours, with about 30 minutes of actual work. I was out about 2,000 yen in transportation and got 15,000 yen in pay!</p>
+<p>Friday, September 28 Morning: Went to court to observe a trial. Afternoon: Lifted weights at the gym and wrote about the court visit for the blog. Evening: Wrote for the blog and read.</p>
+<p>Saturday, September 29 Morning: Lifted weights at the gym. Afternoon: Watched soccer at Sapporo Dome and took a nap. Evening: Wrote for the blog and so on.</p>
+<blockquote><p>September 21, Passing By</p>
+<p>I&#x27;d really like to know how you went about taking sick leave and what the benefits and drawbacks were. If you don&#x27;t mind, could you tell us in more detail?</p>
+<p>Original post: <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2766.html">Money Is a Lifelong Benefactor</a></p></blockquote>
+<p>I developed adjustment disorder from stress at work and went on leave for about a month and a half. For the illness and what was going on at the time, see the following posts.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1916.html">What Is Adjustment Disorder? ①</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1917.html">What Is Adjustment Disorder? ②</a></p>
+<p class="subhead"><strong>How I went on sick leave</strong></p>
+<p>I transferred to a new department in April, and the work there pushed me to the brink. I started seeing a psychiatrist in June. I was doing a little better, but in September someone on my team was suddenly transferred. I took on their work in October and found myself under even more pressure. I realized I&#x27;d had all I could take. In the second half of October, I asked my psychiatrist for a medical certificate and gave it to my boss. I went on leave for the rest of October and all of November.</p>
+<p class="subhead"><strong>Benefits</strong></p>
+<ul><li>I got away from the stress of work and started feeling like myself again.</li></ul>
+<ul><li>I spent my days doing things I enjoyed, like lifting weights and observing trials, and studying bookkeeping. It was a fulfilling time.</li></ul>
+<ul><li>Because I used the sick leave program, I got my full salary and bonus while I was off, though I didn&#x27;t get a commuting allowance.</li></ul>
+<ul><li>I got to try out what semi-retirement would feel like.</li></ul>
+<ul><li>My workload was lighter when I returned.</li></ul>
+<ul><li>They saw that I couldn&#x27;t handle that particular job, and after a year they transferred me to a department with a lighter workload.</li></ul>
+<ul><li>I could use my history of sick leave as a pass to ask for less demanding departments in later transfers too.</li></ul>
+<p class="subhead"><strong>Drawbacks</strong></p>
+<ul><li>I felt terrible leaving my work to the people around me.</li></ul>
+<ul><li>It was awkward going back.</li></ul>
+<ul><li>My promotion was delayed considerably.</li></ul>
+<ul><li>It&#x27;s been awkward whenever I&#x27;ve had to tell a new boss about my sick leave.</li></ul>
+<p>Having taken sick leave for mental health reasons can be deeply awkward. The benefit of getting out of a painful situation outweighed that by a long way.</p>
+<p>Luckily I went on leave early, so once I got away from the job that was causing the stress, I felt like myself again very quickly. But it scares me to think what would have happened if I&#x27;d kept working like that... I might have become seriously ill and still felt awful long after stepping away from work, forcing me to take a much longer leave. In the worst case, I might not have survived.</p>
+<p>Once a mental illness gets severe, stepping away from the stress alone won&#x27;t make it go away. That&#x27;s what I find really frightening.</p>
+<p>Of course, it&#x27;s important to be able to bear difficult situations and get through them. You can&#x27;t run away from everything, and overcoming hard things can help you grow.</p>
+<p>At the same time, I hope people will understand how frightening mental illness can be.</p>
+<blockquote><p>September 24, Anonymous</p>
+<p>Are people really sending you these things? Could you be staging it yourself? I&#x27;d like to see some proof they were sent to you.</p>
+<p>Original post: <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2790.html">I Got Another Gift from My Amazon Wish List, Again</a></p></blockquote>
+<p>I take offense at being suspected of staging it, so I&#x27;ll post the slip that came with the parcel as requested. My motto is to write honestly on this blog, and I swear here that I don&#x27;t tell stupid lies like that.</p>
+<blockquote><p>September 29, Anonymous</p>
+<p>Leaving aside the cost of getting married, have you never wanted a child of your own?</p>
+<p>Original post: <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2795.html">Things to Watch Out for When Making a Semi-Retirement Plan</a></p></blockquote>
+<p>The way I see it, both my reasoning and my conclusion are exactly the other way around.</p>
+<p>There&#x27;s a 99.9% chance nobody would ever marry me or have kids with me, but I&#x27;m going to write this as if I&#x27;m the one doing the choosing. Sorry.</p>
+<p>Getting married is practically risk-free in my eyes, and I&#x27;d be open to it. I don&#x27;t want children.</p>
+<p>I have over 40 million yen in assets now, but my monthly income is under 100,000 yen. Most people probably earn more than I do, so in this case I don&#x27;t see any financial risk in marriage.</p>
+<p>Once married, we&#x27;d both put money from our incomes toward living expenses. Those expenses would probably be lower than living on my own. Even if we separated, I wouldn&#x27;t have to pay my spouse. Spousal living expenses during separation are calculated using current income, regardless of assets saved before the marriage, so I&#x27;d actually be on the receiving end. And once we divorced, of course, that would be the end of it.</p>
+<p>Financially speaking, I see nothing but upside. So if a cute woman seemed willing to marry me and I thought living together would be reasonably stress-free, I&#x27;d marry her without hesitation.</p>
+<p>With children, the situation changes. I don&#x27;t like kids to begin with. They&#x27;re noisy and demanding. They cost money to raise, and even after a divorce they&#x27;re still your children, so the responsibility follows you for life. To me that&#x27;s all burden, and I absolutely don&#x27;t want children.</p>
+<p>Honestly, though, I do have a fantasy about getting a bunch of women pregnant and then acting as if I know nothing about it.</p>
+<p>I found the book below very helpful on marriage and money.</p>
+<p><br></p>
+<blockquote><p>September 30, Anonymous</p>
+<p>Since you hate work, what about full retirement?</p>
+<p>Original post: <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2795.html">Things to Watch Out for When Making a Semi-Retirement Plan</a></p></blockquote>
+<p>It&#x27;s true that even day work is a drag, so full retirement would be ideal. But I have no intention of working full-time for another year or two and then retiring fully.</p>
+<p>Let me use arsenic as an analogy for work stress.</p>
+<p>When you hear “arsenic,” you think of a deadly poison, but it&#x27;s found in trace amounts in nature and in food. Taking in that little has no effect on your health. It&#x27;s when you consume a large amount of arsenic that you run into health problems.</p>
+<p>To me, work stress feels like that.</p>
+<p>Right now I&#x27;m doing day jobs a little less than once a week. That amount of work doesn&#x27;t affect me much mentally. But I&#x27;ve learned from experience that increasing my hours, especially to full-time, takes a serious toll on me. And full-time work would mean ongoing responsibilities as well as longer hours, which would make it hard in another way.</p>
+<p>Both work stress and arsenic are fine in small amounts. Go past a certain dose and things get bad all at once.</p>
+<p>That&#x27;s why I don&#x27;t want to earn all the money in one go, even if that would make full retirement possible.</p></div>
+</article>
+<article class="book-section" id="entry-2796">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.2</span> · <time datetime="2018-10-06">2018-10-06</time> · Semi-Retirement</p>
+    <h3>Finding Fun in Pointless Little Things</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2796.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I recently posted <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2794.html">a September 23, 2018, update on how I&#x27;m dealing with abusive comments</a>. Here&#x27;s part of a comment I got on it from Former Civil Servant.</p>
+<blockquote><p>Why do you get so much criticism? You probably think people just don&#x27;t understand semi-retirement, but that&#x27;s not it. I understand how you ended up semi-retiring. It&#x27;s the way you live now that is so utterly pointless. That&#x27;s why it gets on my nerves and makes me want to criticize you.</p></blockquote>
+<p>Of course it gets under my skin when someone dismisses as pointless a life I genuinely enjoy. At the same time, I feel a little proud of it.</p>
+<p>I think getting a kick out of things other people find pointless takes taste, curiosity, ability, skill, sensitivity, and a bit of culture.</p>
+<p>For example, around the time I started junior high, I lost all interest in anime. I love dramas with real actors, but I can&#x27;t get into two-dimensional animation. Plenty of adults like anime these days, and to be honest, I used to look down on them a little. “How can anyone like something so childish and pointless...”</p>
+<p>But compared with the kid in elementary school who enjoyed anime, I&#x27;m definitely down one hobby. I called it pointless and looked down on people who liked it, when the sorry one was me for losing the ability to enjoy it. I just don&#x27;t have the sensitivity to get anything out of it.</p>
+<p>My semi-retirement is the kind where I go watch a court hearing and then hole up at home and spend about two hours plugging away at a write-up of what I saw. As you pointed out, it&#x27;s pointless stuff, so I get criticized for it and hardly anyone envies me.</p>
+<p>Most people would get bored of this life in three days. I&#x27;ve been at it for half a year now. I&#x27;m having so much fun that I&#x27;m dead serious about wanting to live this way forever.</p>
+<p>Sure, it&#x27;s a shame when something I think is wonderful doesn&#x27;t resonate with many people. But the wider the gap, the more I can look at it as evidence that I&#x27;m pretty good at making my own fun out of nothing.</p>
+<p>My semi-retirement is going to be pretty pointless and decidedly un-Instagrammable, but if you&#x27;re interested, feel free to keep reading.</p></div>
+</article>
+<article class="book-section" id="entry-2812">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.3</span> · <time datetime="2018-10-13">2018-10-13</time> · Semi-Retirement</p>
+    <h3>Why I Have a Hard Time Taking Other People&#x27;s Advice</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2812.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Before I left my job, I wrote this blog post.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2472.html">What Should I Do With My Paid Leave?</a></p>
+<p>I wrote that if I used up all my paid leave, I&#x27;d effectively start semi-retirement about six weeks early, but I&#x27;d probably take somewhere between one and three weeks. A lot of people replied, &quot;Take every last day.&quot;</p>
+<p>Paid leave is your right. You&#x27;re leaving anyway, so who cares? Stand your ground. That sort of thing. All perfectly reasonable points.</p>
+<p>But here&#x27;s what I thought at the time. If it were really you, could you hold your ground like that?</p>
+<p>Nobody at work had treated me terribly. I got along fairly well with the people around me. The work was hard on me, but I wasn&#x27;t so ill that I couldn&#x27;t work. Obviously, if I took my leave early, everyone else would have to pick up the slack with one person gone. Of course my boss and coworkers would want me to stay as long as I could. Even people retiring at the standard retirement age hardly ever take all their leave at the end.</p>
+<p>In those circumstances, how many people could say, &quot;I&#x27;ll be using all my paid leave,&quot; and then, if anyone pushed back, insist, &quot;It&#x27;s my right&quot;? I doubt everyone who gave me that advice could say it quite so cleanly.</p>
+<p>That&#x27;s why I have a hard time taking other people&#x27;s advice to heart...</p>
+<p>For some reason, when it&#x27;s someone else&#x27;s life, people get incredibly coolheaded and deliver the most unyielding, logically airtight advice.</p>
+<ul><li>Quit that exploitative company right now.</li><li>Skip every after-work drinking party.</li><li>Take all your paid leave no matter what anyone says.</li><li>Don&#x27;t work overtime. Go home the second your shift ends.</li></ul>
+<p>Well, sure. They&#x27;re right, but... Could you actually do it?</p>
+<p>Aren&#x27;t you telling other people how things ought to be while giving yourself a pass? Have you ever actually done the same thing in that situation?</p>
+<p>In real life, at least, I&#x27;ve rarely seen anyone push their own position that hard. One way or another, most people make compromises, find a way to live with them, and get along as best they can. That&#x27;s life as I see it.</p>
+<p>Especially online, I don&#x27;t think you should swallow needlessly hard-line advice whole. I&#x27;ve probably written a few extreme things myself, and that&#x27;s something I ought to reflect on.</p></div>
+</article>
+<article class="book-section" id="entry-2826">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.4</span> · <time datetime="2018-10-20">2018-10-20</time> · Semi-Retirement</p>
+    <h3>Is It Embarrassing for a Grown Man to Spend His Time Having Fun?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2826.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Ever since I semi-retired, I&#x27;ve been having a blast.</p>
+<p>I have six days off a week to do whatever I like, and I&#x27;ve been getting out and exploring Sapporo. I&#x27;ve also traveled to Sapporo, Tokuyama, Hagi, Seoul, Osaka, Nagoya, Otaru, and Urakawa in these seven months. And as I&#x27;ve been tweeting nonstop, I&#x27;m now enjoying a trip to Tokyo.</p>
+<p>A 33-year-old man, barely working and having fun all the time. Some people might frown and say, “A grown man spending all his time playing around? How embarrassing.”</p>
+<p>Honestly, I don&#x27;t know what they&#x27;re talking about or how they come to think that way. What kind of reasoning gets you to the conclusion that it&#x27;s embarrassing?</p>
+<p>I&#x27;ve come to the exact opposite conclusion. I think it&#x27;s embarrassing for a grown man to be unable to have fun.</p>
+<p>When you&#x27;re a man of a certain age, you&#x27;ve been out in the working world for quite some time.</p>
+<p>You&#x27;ve had time to save money. You&#x27;ve had chances to build relationships. You&#x27;ve probably had plenty of experiences you&#x27;ve learned from. You&#x27;ve probably figured out what you&#x27;re good and bad at, what you like to do, and what suits your tastes. You&#x27;ve also had time to ask yourself what you value.</p>
+<p>With all that to draw on, you&#x27;ve had plenty of chances to try things and figure out how to live a better life.</p>
+<p>And yet if you&#x27;re still dragging yourself to work today, if your whole life is about gritting your teeth, if there&#x27;s no room for play… That&#x27;s a sign you&#x27;ve neglected to think seriously about your life and do something about it.</p>
+<p>If you&#x27;re a man of a certain age and you aren&#x27;t having any fun, that&#x27;s the result of having lived lazily. That&#x27;s embarrassing.</p></div>
+</article>
+<article class="book-section" id="entry-2830">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.5</span> · <time datetime="2018-10-23">2018-10-23</time> · Semi-Retirement</p>
+    <h3>I&#x27;d Be Honored If You Saw That Even a Loser Like Me Can Have a Pretty Good Life</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2830.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>As I wrote in my recent post <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2817.html">“On Replying to Comments”</a>, I&#x27;ve stopped responding to comments that strike me as malicious, but there&#x27;s no sign of things dying down, haha. If anything, I think it&#x27;s gotten worse.</p>
+<p>I get noticeably more aggressive comments than other semi-retirement bloggers, and my blog has gotten pretty ugly. I think that&#x27;s down to my own shortcomings.</p>
+<p>The blog is dull, full of contradictions, and a mess of bad logic. My life after semi-retirement is pretty lame and doesn&#x27;t look like any fun at all. I&#x27;m bad at work, have no friends, have never even been on a date with a woman, and don&#x27;t have much charm as a person. And when people give me advice about any of it, I&#x27;m too stubborn to listen.</p>
+<p>Part of me wants to say, did you have to go that far? ... But I see why someone would call me a worthless loser. It stings, but I have to admit it.</p>
+<p>People aren&#x27;t quite that harsh in real life, but they often tell me, “You should have done it like this.” I often come away thinking people just don&#x27;t get what I&#x27;m doing ...</p>
+<p>Sadly, it looks like there&#x27;s no getting around the fact that I&#x27;m a worthless loser. I doubt many people would disagree.</p>
+<p>But let me say one thing, in all honesty. Since semi-retiring, I&#x27;ve enjoyed my days far more than I ever did when I was working, at the very least.</p>
+<p>Maybe on some level I really am putting on a brave face or trying to justify myself, as people have pointed out. Even allowing for all that, there&#x27;s no question that semi-retirement has made my life a whole lot better.</p>
+<p>To anyone who&#x27;s struggling because things aren&#x27;t going their way:</p>
+<p>Even a worthless loser like me can have a pretty good time, by my own standards. If that guy can do it, doesn&#x27;t it make you feel like you could, too?</p>
+<p>I don&#x27;t know whether semi-retirement is the way for you to enjoy life. The approach depends on your abilities, how you think, and what kind of person you are. You have to work it out for yourself. But doesn&#x27;t looking at me make the bar feel a little lower?</p>
+<p>It&#x27;s a bit removed from what I originally set out to do with the blog, but I&#x27;d feel honored if you got something out of reading it this way, too.</p></div>
+</article>
+<article class="book-section" id="entry-3017">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.6</span> · <time datetime="2019-03-06">2019-03-06</time> · Semi-Retirement</p>
+    <h3>Why I Get Along So Well With My Parents After Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3017.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I came home last Saturday and have been staying with my parents. Honestly, I feel really at ease here. I don&#x27;t spend much time holed up in my room watching TV or using the computer. I chat with my parents in the living room or go shopping with them.</p>
+<p>They haven&#x27;t nagged me or fussed over me. They treat me much the same way they did when I was still working. Things felt a little awkward at times right after I semi-retired, but we get along really well now.</p>
+<p>I&#x27;ve had a think about why that is.</p>
+<p><strong>■ My parents don&#x27;t put much stock in work</strong></p>
+<p>I lucked out here. Neither of my parents is the work, work, work type. Dad retired at 60, Mom left work at 50, and they both look like they&#x27;re enjoying life these days. They go for walks together and spend time on their own hobbies. They don&#x27;t seem to think they&#x27;d have been better off staying at work. So they never lecture me about how I ought to have a job.</p>
+<p><strong>■ They never expected much from me to begin with</strong></p>
+<p>I&#x27;ve always been the good-for-nothing son who did whatever he felt like, so my parents never had particularly high expectations. Going to university in Yokohama was normal enough. Then, for some inexplicable reason, I suddenly moved to Fukuoka for work. So quitting and going into semi-retirement was just one more baffling thing I&#x27;d done. They probably thought something like, “If that&#x27;s what he wants to do, what are you gonna do?”</p>
+<p><strong>■ I&#x27;d already told them I wanted to semi-retire</strong></p>
+<p>I didn&#x27;t spring the news that I was quitting on them out of nowhere. Whenever I came home, I&#x27;d tell them how bad I was at my job, how I&#x27;d taken leave because I was struggling, and how I wanted to semi-retire someday. So they weren&#x27;t particularly surprised. When I told them on LINE that I was quitting, we went back and forth about three times before they said, “Well, just make sure you enjoy yourself.” It was as simple as that.</p>
+<p><strong>■ I explained why they didn&#x27;t need to worry much about money</strong></p>
+<p>No matter how much your child hates work, most parents are going to worry about how he&#x27;ll support himself if he&#x27;s barely working in his early thirties. I told my parents how much I had in assets and where my income would come from, and explained why I&#x27;d be fine on that front. They know I&#x27;m pretty meticulous, so they don&#x27;t seem too worried about my finances.</p>
+<p class="subhead"><strong>■ I&#x27;m a surprisingly dutiful son</strong></p>
+<p>Believe it or not, I do look after my parents in my own way. They aren&#x27;t great with the internet, so I set up their low-cost SIM cards and handle the tech support. If there&#x27;s something they can&#x27;t figure out, I write instructions for them. I even handle online auctions on their behalf. They ask me about auctions two or three times a week in particular, and I take care of them right away. Even I think I&#x27;m pretty devoted.</p>
+<p>I&#x27;ve been lucky with the kind of people my parents are. I also think we get along so well now because I told them early on that I wanted to semi-retire and helped them see there was little to worry about financially.</p>
+<p>Of course, they aren&#x27;t cheering me on with both hands in the air, and I&#x27;m sure there&#x27;s plenty they feel let down or disappointed about. I hope to keep doing what I can for them and to carry on with a semi-retirement my family can understand.</p></div>
+</article>
+<article class="book-section" id="entry-3013">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.7</span> · <time datetime="2019-03-12">2019-03-12</time> · Semi-Retirement</p>
+    <h3>One Year Into Semi-Retirement, Here&#x27;s How I Feel</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3013.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Today is March 12. Exactly 1 year ago, I started using up my paid leave, and my semi-retirement began in all but name. It&#x27;s a day I&#x27;ll never forget.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2583.html">My Last Day at Work Is Over. Semi-Retirement Begins</a></p>
+<p>It&#x27;s been 1 year since then. I thought I&#x27;d write down how I honestly feel right now.</p>
+<p>What I feel most is how happy I am to be in a position to control my work stress.</p>
+<p>The thing I hated most about my 10 years at work was the stress you sink into like a swamp, with no way out in sight.</p>
+<p>When some big issue is hanging over you, the anxiety spills into your time off until you can&#x27;t get anything else done. Time alone won&#x27;t necessarily solve it. It&#x27;s like being trapped in an antlion pit with no end in sight. Even when you&#x27;re out of it, you have no idea when it&#x27;ll hit you again. There&#x27;s always some fear in the back of your mind.</p>
+<p>Now that I can pick my own day gigs, I can shut out the stress from jobs that look like trouble altogether.</p>
+<p>Most of the stress I feel is just “Ugh, what a drag,” from the night before until the shift is over. At worst, something unexpected happens or someone chews me out while I&#x27;m on the job, and I get a little flustered. Either way, it&#x27;s over in 1.5 days. It can&#x27;t turn into that pit again.</p>
+<p>That absolute peace of mind is incredibly valuable to me.</p>
+<p>A year into semi-retirement, my life has settled down, for better or worse. The sense of accomplishment from semi-retiring, the excitement of moving to Sapporo, the feeling of superiority over corporate drones: all of that has faded bit by bit.</p>
+<p>But the feeling of “Man, it&#x27;s great not having to work” has barely faded at all. I think it about 10 times a day, mostly when I wake up, when I&#x27;m about to go to sleep, or when I&#x27;m taking it easy at the sports club. That frame of mind makes ordinary life about 50% better.</p>
+<p>So when I rank the two, a stress-free daily routine wins hands down over having both stress and entertainment.</p>
+<p>Whatever else happens, the most important thing is to get yourself into a position where you&#x27;re absolutely secure. Once you&#x27;ve done that, there&#x27;ll be plenty of fun to be had.</p>
+<p>Here I am, 1 year into semi-retirement, still savoring how happy I am and feeling absolutely no urge to work out of boredom.</p></div>
+</article>
+<article class="book-section" id="entry-3243">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.8</span> · <time datetime="2019-10-04">2019-10-04</time> · Semi-Retirement</p>
+    <h3>Is my lonely, lazy life in semi-retirement doing me any harm?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3243.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Since semi-retiring, I&#x27;ve been living a lonelier, lazier life than when I was working.</p>
+<p>The only face-to-face conversations I have are a few words here and there at the gym or a part-time job. Other than that, I talk to my girlfriend on the phone about once a week and occasionally meet someone through the blog. It&#x27;s pretty common to go a whole day without speaking to anyone.</p>
+<p>My sleep schedule hasn&#x27;t flipped and I exercise regularly, but my life has plainly gotten lazier. I use my brain a lot less and almost never have to think about anything difficult. Sometimes I stay under the covers for ages in the morning, or spend the day zoning out and browsing the internet for no reason.</p>
+<p>After a year and a half of living this lonely, lazy life, has it done me any harm? Are there any signs that it&#x27;s starting to? I can only go by what I&#x27;ve noticed about myself, but I thought I&#x27;d give it some thought.</p>
+<p>The first worry is losing my ability to carry a conversation and get along with people. But I don&#x27;t feel like that&#x27;s happened.</p>
+<p>Maybe I started out at rock bottom and had nowhere left to fall. When I occasionally get the chance to talk to somebody, I do just fine. I don&#x27;t feel like I communicate any worse than I used to.</p>
+<p>Next is cognitive function. You&#x27;d think a lonely, lazy life would make your brain deteriorate and turn you stupid. But I&#x27;m still in my mid-30s, and so far I haven&#x27;t noticed much change.</p>
+<p>I might be a little worse at concentrating. I haven&#x27;t forgotten important things, found myself unable to recall something, or had trouble understanding things.</p>
+<p>I do get the feeling that it could go badly if I kept this up forever. I&#x27;d like to make a point of using my brain when I can, even just a little: writing the blog, reading books, thinking about how to save money, studying Korean.</p>
+<p>Those first 2 things don&#x27;t worry me all that much. What worries me most is getting out of touch.</p>
+<p>For example, when I was working, I sometimes read the room and stayed late to keep everyone else company, held off on taking paid leave, or went drinking with coworkers when I didn&#x27;t feel like it. I was freer with my choices than most, but even I had moments when I thought, “I&#x27;d better go along with this one.” I could understand how other people in the same position felt.</p>
+<p>Since semi-retiring, I haven&#x27;t had a single occasion like that. I start forgetting what it was like and thinking, “Just leave when your own work is done. If someone says something, you can push back.” My thinking starts to skew. It skewed when I was working, too, but having to deal with situations where it was actually hard to leave, or seeing or hearing about people in the same position, helped me correct it. If you say something too extreme, people around you start avoiding you, which also gives you a chance to rethink. It&#x27;s harder to get that correction now.</p>
+<p>Losing my ability to understand why people stay late just because everybody else does would be harmless enough. But I think it&#x27;s dangerous if my thinking gets skewed, never gets corrected, and hardens until I&#x27;m badly out of touch. Online I can say whatever I want, cut out opposing views, and connect with people who think the same way, which amplifies it. And if I get a little weird, it doesn&#x27;t interfere with my day-to-day life.</p>
+<p>At the far end of that drift are people with extreme views, like far-right internet types, and people who intimidate other drivers on the road. A year and a half won&#x27;t take me that far, but 20 or 30 years in this environment seems like plenty of time to turn into someone a bit off.</p>
+<p>As I said, there are times when I notice my thinking getting skewed. I feel I need to remember that I&#x27;m in an environment where that can happen, pay attention to how people around me think, and correct my own course when I need to.</p></div>
+</article>
+<article class="book-section" id="entry-3264">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.9</span> · <time datetime="2019-10-24">2019-10-24</time> · Work &amp; Career</p>
+    <h3>I Work, I Quit, I Work a Little, and Somehow It’s All Wrong…</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3264.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>When I was still employed and couldn&#x27;t do my job at all well, I got this criticism.</p>
+<blockquote><p>Hurry up and quit. What the hell do you mean, “I managed to wrestle another paycheck out of them this month”? You coward.</p></blockquote>
+<p>Then I quit and became unemployed, and I got this.</p>
+<blockquote><p>Even your parents must be thinking Kim was the one who turned out a failure. At this rate, society has no use for you. Get a damn job already.</p></blockquote>
+<p>After that, I started working about once a week and got this.</p>
+<blockquote><p>Bit late to say it now, but maybe you should&#x27;ve kept your job. Wry laugh. You&#x27;ve got all those assets, and you&#x27;re working again less than six months after quitting? Why not have fun a bit longer before going back to work?</p></blockquote>
+<p>When I can&#x27;t manage a full-time job, I&#x27;m stealing a paycheck. When I resign and stop stealing a paycheck, society has no use for me. When I do what little I can to be of some use to society, I&#x27;m an idiot for working for such a low hourly wage.</p>
+<p>So what am I supposed to do???</p>
+<p>People often say, “There&#x27;s no point in trying to please everyone. It won&#x27;t make you happy.” They make it sound like pleasing everyone is easy… But even if I do what people say, I get criticized anyway. Looks like I can&#x27;t even manage to be a people-pleaser.</p>
+<p>I guess if you&#x27;re a good-for-nothing who can&#x27;t do his job, then whatever you do is wrong.</p>
+<p>I&#x27;m going to do things my way and say what I feel like saying!</p></div>
+</article>
+<article class="book-section" id="entry-3537">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.10</span> · <time datetime="2020-07-15">2020-07-15</time> · Semi-Retirement</p>
+    <h3>Why We Talk Past Each Other About Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3537.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I wrote before about meeting up with some old friends on a trip home. It felt like we weren&#x27;t quite connecting and couldn&#x27;t really understand one another.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3433.html">Seeing old friends I&#x27;d drifted away from for the first time in five years</a></p>
+<p>Looking back now, I wonder if our approaches to a better life are just 180 degrees apart.</p>
+<p>As we caught up on what we&#x27;d been doing, they asked me things like “Is that fun?” and “What&#x27;s your goal, anyway?”</p>
+<p>When I heard about their jobs and raising kids, I thought, “Wow... that sounds rough...” So most of my questions were more like “Doesn&#x27;t that wear you out?” and “Isn&#x27;t that hard on you?”</p>
+<p>We ask those sorts of questions because our strategies are fundamentally different. My old friends focus on attack, and I focus on defense.</p>
+<p>We have the same ultimate goal of living a better life. My old friends line up in a formation that lets them score goals, meaning do things they enjoy, and they&#x27;re ready to concede a few, meaning go through some hard times. I shore up my defense as tightly as I can and put preventing goals first.</p>
+<p>I figure that if I never concede, I can never lose, and one way or another I&#x27;ll manage to score a goal or two. Looking back at my past results, nothing good ever comes of the defense falling apart. So I keep the defense tight, build up play, and switch to attack when there&#x27;s no chance of conceding.</p>
+<p>Our basic tactics are that different. To get a conversation off the ground in that situation, we need to make our positions clear. “You play for goals. I play defense.” Without doing that, we hardly get anywhere.</p>
+<p>You could ask whether it&#x27;s really worth talking about this so seriously. Still, when we&#x27;ve both made time for each other, talking past each other isn&#x27;t much fun.</p>
+<p>The next time I get the chance, I&#x27;d like to explain my basic tactics to people who go about life differently.</p></div>
+</article>
+<article class="book-section" id="entry-4187">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.11</span> · <time datetime="2022-03-14">2022-03-14</time> · Semi-Retirement</p>
+    <h3>Hybrid Happiness</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4187.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I feel happy more often since I semi-retired.</p>
+<p>Most of the happiness I get from semi-retirement is the kind that <strong>seeps in slowly</strong>, though.</p>
+<p>For example, I can sleep as late as I like in the morning. I can work up a sweat at the gym in the middle of a weekday, then come out refreshed after a bath or a sauna. On nights when I used to dread work the next day, I drift off without a worry.</p>
+<p>“Ah, it really is good to have no job to go to,” I think to myself. It&#x27;s a happiness I feel gradually spreading through my whole body.</p>
+<p>Then there&#x27;s the kind of happiness that <strong>hits you all at once</strong>.</p>
+<p>That might come more easily to salarymen than to people in semi-retirement.</p>
+<p>I didn&#x27;t get to experience it much myself... But when a job you&#x27;ve really struggled with goes well, you think, “Yes!”</p>
+<p>It shoots to the top in an instant, with a bang. That&#x27;s the kind of happiness that hits all at once.</p>
+<p>The slow kind and the sudden kind. Looking back at my life, I clearly get more of the slow kind. I get some of the sudden kind when I&#x27;m watching sports and things like that, but it&#x27;s a little scarce.</p>
+<p>How much happiness I get matters, of course. I think the balance between those two kinds matters, too. I&#x27;d like to aim for a <strong>hybrid happiness</strong> that gives me both.</p>
+<p>The slow kind is semi-retirement&#x27;s specialty, so I&#x27;ve got that covered. What I need to figure out is how to get more of the kind that hits all at once.</p>
+<p>For that, I think I need more things I can really throw myself into. Give something everything you&#x27;ve got and, if it works out, the happiness comes in a rush.</p>
+<p>For now, I want to study for the Labor and Social Security Attorney (Sharoushi) exam this summer and keep putting in the work on my strength training.</p></div>
+</article>
+<article class="book-section" id="entry-4347">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.12</span> · <time datetime="2022-08-17">2022-08-17</time> · Reader Q&amp;A</p>
+    <h3>Q&amp;A: What Do I Think About FIRE With Just a Few Million Yen?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4347.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I received this question.</p>
+<blockquote><p>What do you think about the recent trend of FIRE with very little money, say a few million yen? Personally, I&#x27;d want around 30 million yen even to semi-retire. In reality, it&#x27;s pretty hard to build up 30 million yen, so do people just reach a point where they can&#x27;t stand it anymore and quit? When I see people touting low-asset FIRE tweeting near-daily about how wonderful the FIRE life is, it feels like they&#x27;re desperately trying to convince themselves. Even if it all falls apart, they&#x27;re already living at a public assistance level, so part of me thinks it might not matter. But as long as they&#x27;re capable of working, I don&#x27;t think they&#x27;ll be able to rely on public assistance. I&#x27;m curious to see what happens to them.</p></blockquote>
+<p>As for FIRE with only a few million yen, neither FIRE nor semi-retirement has a clear definition, so if someone calls it FIRE, it&#x27;s FIRE. Telling them, “That&#x27;s not FIRE,” is pedantic. Who cares about the label?</p>
+<p>Yasuaki Yamasaki of DeNA has a putaway pitch that looks like a forkball or a sinker. He calls it a two-seamer, so it&#x27;s a two-seamer. If I faced him as a batter, though, I&#x27;d be picturing the movement of a forkball or a sinker.</p>
+<p>Same idea here. I won&#x27;t argue if people say they&#x27;ve achieved FIRE. In my head, I think of them as part-time workers, agency temps, people out of work, or freelancers.</p>
+<p>And if they&#x27;re living off part-time jobs, I have the same ordinary reaction as most people: What are they going to do down the road?</p>
+<p>As I wrote in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3642.html">“What I Think About When I See Older People”</a>, enjoying the present matters. But I figure I should assume my capacity for enjoyment will stay the same and make sure I set aside a fair share of my resources for the second half of life.</p>
+<p>I also wonder how stable it is in the first place.</p>
+<p>Say someone has worked a regular job since graduating from high school or college and has 5 million yen in assets at age 30. Judging by the years worked and the money saved, they&#x27;re probably no die-hard penny-pincher, and they probably don&#x27;t have a long track record of getting by on very little. There&#x27;s still a lot we don&#x27;t know about how much frugality they can take. Can they really keep living that way for the long haul?</p>
+<p>I don&#x27;t know what led the people in the comment to quit or what their state of mind was. That&#x27;s how I see it from where I sit.</p></div>
+</article>
+<article class="book-section" id="entry-4556">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.13</span> · <time datetime="2023-03-12">2023-03-12</time> · Semi-Retirement</p>
+    <h3>Five Years of Semi-Retirement: How I Feel Now</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4556.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p class="subhead"><strong>March 12</strong></p>
+<p>It&#x27;s the day I reached semi-retirement, a date I&#x27;ll never forget. Today marks five years.</p>
+<p>Every year on this date, I write down how I&#x27;m feeling as a way to check in with myself.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-3013.html">One Year of Semi-Retirement: How I Felt Then</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3414.html">Two Years of Semi-Retirement: How I Felt Then</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3801.html">Three Years of Semi-Retirement: How I Felt Then</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4185.html">Four Years of Semi-Retirement: How I Felt Then</a></p>
+<p>At the five-year mark, what I feel is that I&#x27;ve <strong>maintained the status quo</strong>.</p>
+<p>Maintaining the status quo might not sound like such a good thing. But I&#x27;ve come to realize that keeping semi-retirement going is pretty hard, and you might even call it progress.</p>
+<p>Last year people started talking about “graduating from FIRE.” Apparently some people were giving it up for emotional or financial reasons. Once you&#x27;ve been living the FIRE or semi-retirement life for months or years, it seems pretty common to find yourself with too much time, see your budget start to go off track, and begin to have doubts.</p>
+<p>But I&#x27;ve lived this way for five years and it hasn&#x27;t felt wrong. I guess I&#x27;m suited to semi-retirement, and I think my financial plan was realistic.</p>
+<p>And being the sort of person who&#x27;s comfortable without a job and having some money put away weren&#x27;t the only things that got me through. Here&#x27;s what happened over the past five years.</p>
+<ul><li>Year 1: Moved to Sapporo.</li><li>Year 2: Got a girlfriend.</li><li>Year 3: Made a plan to run a budget deficit and increased my spending.</li><li>Year 4: Moved to Sendai.</li><li>Year 5: Passed the Labor and Social Security Attorney (Sharoushi) exam.</li></ul>
+<p>I&#x27;ve found things to make happen in my own way, trying to change and improve my life. If I&#x27;d stayed in Fukuoka and kept living exactly as before, I doubt I&#x27;d have managed to maintain the status quo.</p>
+<p>In year six, I&#x27;m still aiming for that big achievement of keeping things going. I&#x27;ll keep making things happen in my life, alongside being comfortable without a job and having some money to live on.</p></div>
+</article>
+<article class="book-section" id="entry-4600">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.14</span> · <time datetime="2023-04-24">2023-04-24</time> · Semi-Retirement</p>
+    <h3>Why Proactive Semi-Retirement Is Hard</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4600.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The other day I wrote <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4598.html">about reactive semi-retirement</a>. This time I&#x27;ll talk about the other end of the spectrum, proactive semi-retirement.</p>
+<p>By proactive semi-retirement, I mean choosing to semi-retire because you want a more enjoyable life, even though your current job isn&#x27;t all that bad. Reactive semi-retirement starts from a different place. You&#x27;re trying to get away from a job you hate with every fiber of your being.</p>
+<p>I think people take a dim view of semi-retirement because they equate it with the proactive kind, and they see that as difficult to pull off. Plenty of people have tried it in the past and found it didn&#x27;t work out, so it&#x27;s natural for people to be skeptical. They do have a point.</p>
+<p>So why is proactive semi-retirement so hard?</p>
+<p>I think it&#x27;s because if you don&#x27;t hate your job all that much, you can have a perfectly enjoyable life as a salaryman.</p>
+<p>Work takes up a big chunk of your life, but you still get a fair amount of free time. Finish work around 6 in the evening and you&#x27;ve got about 6 hours until bedtime. That&#x27;s plenty of time for a movie or a game. You can eat out with someone, hit the gym, go shopping, or catch a live show.</p>
+<p>You get 2 days off a week, so you have a decent stretch of time to do what you like. Golden Week, Obon, and New Year can each mean about a week off, long enough to go abroad. Then there&#x27;s paid leave, which can give you plenty of time for your hobbies.</p>
+<p>If you have all that free time and still can&#x27;t find enough to enjoy, maybe the responsibility lies with you. If you lack the knack for enjoying yourself, the curiosity, sensitivity, or drive to go do things, well, how much good will extra free time do you once the job is gone? You might even have less fun because you&#x27;ve got less money to spend.</p>
+<p>That said, there are things that are hard to do while working a regular job. You might want to spend several months doing something, or live somewhere you like.</p>
+<p>But you can&#x27;t bank enjoyment the way you can bank money.</p>
+<p>Say you spend half a year traveling around the world. However much fun you have, when the trip is over you&#x27;ll need to find something else to do. Just reminiscing about how great the trip was won&#x27;t keep you entertained for the next year.</p>
+<p>There are surprisingly few things you can only do if you semi-retire. Even when there are, a lot of them can be done in about a year.</p>
+<p>If proactive semi-retirement is only worth it when you can keep finding things to enjoy, that&#x27;s a pretty high bar.</p></div>
+</article>
+<article class="book-section" id="entry-4936">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.15</span> · <time datetime="2024-03-08">2024-03-08</time> · Semi-Retirement</p>
+    <h3>No alternative to semi-retirement as a last resort</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4936.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4933.html">a recent post</a>, I asked readers for alternatives to semi-retirement as a last resort.</p>
+<p>I asked if there was a better option than semi-retirement for people who feel they just can&#x27;t handle a regular job. I didn&#x27;t get any useful suggestions.</p>
+<p>So my conclusion is that there&#x27;s no alternative to semi-retirement as a last resort.</p>
+<p>If people who can&#x27;t do their jobs shouldn&#x27;t semi-retire, what are they supposed to do? People are happy to criticize, but they never suggest anything concrete. That&#x27;s irresponsible.</p>
+<p>If someone at your workplace couldn&#x27;t do their job, that would be a pain for you, right? They don&#x27;t understand what you&#x27;ve told them. They go ahead without really knowing what they&#x27;re doing, and of course things go wrong. You and everyone else end up cleaning up the mess.</p>
+<p>Coworkers and customers all get inconvenienced. The person doing it is painfully aware they&#x27;re causing trouble and feels awful, too. Nobody&#x27;s happy.</p>
+<p>After failing over and over like this, I came to see semi-retirement as a realistic, dependable option. Actually, it&#x27;s the only option I have. It&#x27;s the least bad way forward for me and for the people around me.</p>
+<p>Income redistribution helps keep me afloat, so I can take a few snide remarks. But is it fair to tell me semi-retirement as a last resort is wrong when you can&#x27;t offer an alternative?</p></div>
+</article>
+<article class="book-section" id="entry-5260">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.16</span> · <time datetime="2025-01-19">2025-01-19</time> · Semi-Retirement</p>
+    <h3>I Don’t Think I’ve Gotten Across What I Mean by Passive Semi-Retirement</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5260.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I got this criticism on <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5258.html">Exploring Osaka ⑬</a>, where I wrote about everyday life after moving to Osaka.</p>
+<blockquote><p>You went to all the trouble of quitting your job and moving, and all you do is go around eating? Your life has no point.</p></blockquote>
+<p>It hit me that people still don&#x27;t understand what I mean by passive semi-retirement. My efforts to spread the word clearly haven&#x27;t been enough.</p>
+<p>It&#x27;s true that my semi-retired life isn&#x27;t especially appealing. I know myself that it&#x27;s a long way from anything exciting. If my blog posts came across as me bragging about how fulfilling my life is, I&#x27;m sorry.</p>
+<p>What I&#x27;m doing is passive semi-retirement.</p>
+<p>I quit a job where I was scraping along at rock bottom. My aim was to remove the risk of work stressing me out, completely and for good. It&#x27;s about as passive a reason to semi-retire as you can get.</p>
+<p>I hardly went out of my way to quit. Quitting was the only way I could see to get off the bottom. It&#x27;s true that my life afterward hasn&#x27;t been exciting. I still achieved what I set out to do.</p>
+<p>If you told me I&#x27;d gone to the trouble of quitting and ended up more stressed than when I held a job, I&#x27;d accept that as a criticism of passive semi-retirement. But how appealing my life looks has nothing to do with it. As criticism of passive semi-retirement, that misses the point.</p>
+<p>It&#x27;s like heckling a high school from a remote island for getting thrashed by Osaka Toin in its first appearance at the spring Koshien tournament, after qualifying through the 21st Century Selection. Sure, winning would be great. Their main goal was to get out on the field at Koshien and play their hearts out. Do they really have to beat Osaka Toin, too?</p>
+<p>If you&#x27;re someone who can hold down a regular job, this probably sounds pointless and trivial. I&#x27;d be happy if you understood that the bar for passive semi-retirement is much, much lower.</p></div>
+</article>
+<article class="book-section" id="entry-5682">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.17</span> · <time datetime="2026-03-12">2026-03-12</time> · Semi-Retirement</p>
+    <h3>Eight Years of Semi-Retirement: How I&#x27;m Feeling Now</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5682.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p class="subhead"><strong>March 12</strong></p>
+<p>The date I achieved semi-retirement. I won&#x27;t forget it. Today marks 8 years.</p>
+<p>Every year on this day I write down how I feel, as a way of checking in at the same point each year.</p>
+<p>What I&#x27;ve accomplished in 8 years is figuring out, once and for all, how I want to spend my semi-retirement.</p>
+<p>You might call it the Kanamura method.</p>
+<p>Relocation is what my semi-retirement revolves around. Every 2 to 4 years, I move somewhere new in Japan. I visit the sights, eat the local food, and get to know the local culture. That keeps semi-retirement fresh when it could so easily get stuck in a rut.</p>
+<p>Day to day, I pack my schedule as much as I can. Right now I try to fill it with mystery shopping (MS) and part-time gigs. On top of that, I go to the gym, read, and explore the city, leaving as little time as possible to sit around doing nothing. That keeps me from drifting through the days and finding there was nothing much in them. I try to rack up just as much experience as I did when I was working full-time.</p>
+<p>With money, I make a point of earning it and spending it. That&#x27;s all within the bounds of semi-retirement and only as far as I can go without feeling stressed. When I earn more, though, I spend more too. I&#x27;ve consciously eased up on my penny-pinching these past few years. It&#x27;s turned into a good cycle where I&#x27;m willing to spend what I earn above budget. My investments are what give me the footing to do that.</p>
+<p>Now that I&#x27;ve got the Kanamura method, I don&#x27;t need personal finance books anymore, and I&#x27;m sure enough of myself to let negative opinions wash over me.</p>
+<p>If I stick with this, I know roughly the sort of life I can have. I can see a future 10 or 20 years out pretty clearly, and it looks decent.</p>
+<p>Of course there&#x27;ll be small adjustments to make, but after 8 years of trial and error, I&#x27;ve got a way of living that I can stick with.</p></div>
+</article>
+<article class="book-section" id="entry-5884">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.18</span> · <time datetime="2026-09-28">2026-09-28</time> · Daily Diary</p>
+    <h3>What Happens When You Have No Friends?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5884.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I say this all the time: I don&#x27;t have any friends.</p>
+<p>For a little while I thought blogging had widened my social circle a bit. Even those connections have pretty much disappeared.</p>
+<p>It comes down to how likable I am, what my personality is like, and how poorly I socialize. I suppose I&#x27;ve brought it on myself.</p>
+<p><strong>What happens when your ties to other people are this thin?</strong></p>
+<p>For better or worse, hardly anything catches you by surprise.</p>
+<p>When I read novels and the like, all sorts of things happen because of the connections between people.</p>
+<p>They have new experiences, hear about things, pick up hobbies, find work through someone or get introduced to more people.</p>
+<p>Nothing moves along behind closed doors in a circle like that for me. All I hear about, whether it&#x27;s information or work, is what&#x27;s already available to the general public.</p>
+<p>That has an upside. Nobody shows up trying to rope me into an MLM, a religious group, or some dodgy investment. I don&#x27;t have to worry about getting scammed or wasting time and effort.</p>
+<p>But it also means I get far fewer opportunities. I have to admit it cuts down the possibilities by a lot.</p>
+<p>Unless I get out there and do something myself, good things are unlikely to fall into my lap. Every year I make a <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5612.html">list of 100 things to do this year</a>. I guess that&#x27;s my ceiling. Beyond that, nothing much is going to happen.</p>
+<p>I need to keep the downside of having no friends in mind and realize that unless I take more initiative than most people, I&#x27;ll end up with nothing going on at all.</p></div>
+</article></section><section class="thematic-part" id="part-4-2"><h2>Chapter 2 · Light-Work Experiments: Zero-Stress Gigs &amp; Going on TV</h2><div class="part-bridge prose"><p>Call-center stints, event day-labor, and even a sudden TV appearance show how optional, low-responsibility work keeps life flexible.</p></div>
+<article class="book-section" id="entry-2719">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.19</span> · <time datetime="2018-07-18">2018-07-18</time> · Side Gigs</p>
+    <h3>I Went to a Staffing Agency&#x27;s Orientation and Registration Session</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2719.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>The other day I did a one-day gig dismantling an event venue.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-2713.html">My thoughts on that one-day gig</a></p>
+<p>I could pick a day that suited me, and nobody scary yelled at me, so it wasn&#x27;t too bad... Still, it tied me up for a long time and there was a chance of getting hurt. I wouldn&#x27;t call it a good job.</p>
+<p>So I went looking for my next gig. This time I was signing up with a staffing agency that handles one-day assignments.</p>
+<p>I applied through a job listings site and got an email about the orientation and registration session. There was an opening the next morning, so I booked it and went along.</p>
+<p>It was held in a room in a building with a mix of tenants. Here&#x27;s who showed up.</p>
+<ul><li>A guy in his mid-forties with light brown dyed hair</li><li>A group of three slightly flashy guys who looked like college students</li><li>A group of three women around 40</li></ul>
+<p>First we watched an orientation DVD, then filled out the registration form, and finally had an interview.</p>
+<p>The DVD went through the whole process: registration, what to watch out for on the job, and how to apply for, complete, and request payment for an assignment through their website.</p>
+<p>They offered both one-off assignments and regular, ongoing work. I was obviously there for the one-offs, but the DVD said they were only open to the following people.</p>
+<ol><li>People aged 60 or over</li><li>Students who aren&#x27;t covered by employment insurance</li><li>People who earn at least 5 million yen a year from their regular work</li><li>People supported by a spouse or other family member with whom they share a household budget, where annual household income is at least 5 million yen</li></ol>
+<p>To be honest, I don&#x27;t meet the requirements. But my parents make at least 5 million yen between them, and they give me their shareholder perks, so in a sense I do get some support from home. It&#x27;s a bit of a stretch, but I decided to count myself under number 4 and register.</p>
+<p>Here&#x27;s how an assignment works. You apply through their website by the day before, and the agency coordinates things and contacts you once the job is confirmed. On the day, you go straight to the client&#x27;s site, do what the person in charge tells you, and get them to sign off at the end. There seems to be quite a range of work, from office tasks to manual labor.</p>
+<p>You can choose daily or monthly pay. With daily pay, there&#x27;s a transfer fee if you don&#x27;t use one of the designated banks, so I went with monthly pay.</p>
+<p>After the DVD, we filled in the registration form. Along with your name, address, contact details, emergency contact, and bank account, you had to tick off the points to be aware of and select which of the above conditions you met for one-off work.</p>
+<p>Once we&#x27;d filled it out, they called our names in order for the interview. My interviewer was a plump woman who looked about my age.</p>
+<p>I tensed up a bit when I heard “interview,” but she checked the paperwork for omissions, copied my ID, and was done in about five minutes. They didn&#x27;t ask for a résumé or press me on whether I qualified for one-off work.</p>
+<p>All told, it took just under an hour. After that it was basically, “Go ahead and apply on the website.”</p>
+<p>As soon as I got home, I searched for jobs on the site. There were several assignments a day.</p>
+<p>I started by looking at the first half of next week. Moving jobs, sorting, trash collection, and making boxed lunches (including night shifts) all came up. I&#x27;d been hoping to try some office data entry, but there was nothing that convenient.</p>
+<p>I liked the look of sorting or making boxed lunches, but some jobs were too far away, and others had such short hours that I wouldn&#x27;t earn much. So I applied for trash collection at 7,000 yen a day.</p>
+<p>Will I actually get the job? And if I do, will I be able to handle it?</p>
+<p>I&#x27;ll report back.</p></div>
+</article>
+<article class="book-section" id="entry-2874">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.20</span> · <time datetime="2018-11-28">2018-11-28</time> · Side Gigs</p>
+    <h3>I Took a Part-Time Gig Testing a Mobile Game</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2874.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I took a mobile game testing gig through a temp agency I am registered with, so here is how it went.</p>
+<p>I have not played games in over 10 years, and I had never touched a mobile game. I do like games well enough, though. Getting paid to play a game sounded pretty good to me. Then again, it was a job, so I had my doubts that it would be all that easy.</p>
+<p class="subhead"><strong>■ The basics</strong></p>
+<p>The hours were 10:00 to 18:00. The hourly rate was 1,050 yen. With a one-hour break, that came to 1,050 yen × 7 hours of actual work = 7,350 yen for the day.</p>
+<p class="subhead"><strong>■ Who was there</strong></p>
+<p>When I got to the meeting point, there were three people besides me.</p>
+<p>One was a fair-skinned man in his fifties or so, lanky and wearing glasses. The other two were a man and a woman in their twenties who looked like they were into geek culture. Maybe they were a couple?</p>
+<p>Those were just the other first-timers from my temp agency. At the site there were tons of people: some who had done the job before, some from other temp agencies, and others who looked like they had been hired by the company for a set period. I think there were about 200 of us.</p>
+<p>The ratio of men to women was eight to two. Most were in their twenties or thirties. A lot of them looked like serious gaming nerds. I had a feeling we would not have much to talk about.</p>
+<p class="subhead"><strong>■ How the day went</strong></p>
+<p>At 10:00 we were shown into a conference room and spent about 30 minutes getting briefed on the facilities and the rules.</p>
+<p>After the briefing we went onto the work floor. There were computers, piles of smartphones, and hundreds of people playing games and occasionally talking things over.</p>
+<p>I was shown to my seat, and someone sitting nearby handed me a phone.</p>
+<p>From the instructions, I gathered that the job was to check whether the game behaved as it should under a particular set of conditions. It looked like everyone had their own assignment.</p>
+<p>It was my first time, so they told me to play a bit first to get used to it. I gave it a go, but the game was fairly complicated, and I could not get my head around the whole thing that quickly. Never having played a mobile game before probably did not help.</p>
+<p>After I had played for 30 to 40 minutes, the team lead came over. The conditions I needed to test would hardly come up on cue in normal play, so I had to fiddle with the settings. He showed me how as he went through it on the screen.</p>
+<p>“Press this button.” “Huh… what’s this? Oh, right.” “Then you do this, and this.” “Okay, carry on from there and try setting it up.” “If there’s anything you don’t understand, just call me over.”</p>
+<p>I tried to set it up by copying what he had done. I could not get the conditions I was after. I could only remember about half of what he had told me anyway.</p>
+<p>The team lead was talking to someone else, and I could not find a moment to ask. It was also a little embarrassing to ask when I understood so little.</p>
+<p>By the time we broke for lunch at 13:30, I had not completed a single check.</p>
+<p>Over lunch, I regretted going in thinking the job would be easy. The gaming nerds around me were eating lunch and playing games on their own phones. It hit me that this was a place for people who know and love games, and here I was, a total beginner in over my head.</p>
+<p>I could barely understand what I had been told, so of course I could not remember it. I still had an assignment to do and no idea how to do it. I was at a loss. All the bitter memories of the job I had struggled with until March came flooding back.</p>
+<p>Honestly, I started wanting to just walk out and disappear. I hated myself for thinking this would be easy and signing up for one more day.</p>
+<p>I figured I could ask again, still fail to get it, and make them lose patience with me. Then I would get nothing finished and someone would say, “Huh? What have you been doing this whole time?” I would just have to say, “I’m really sorry,” apologize as earnestly as I could, and somehow get through it. Then I would cancel that other day. The one small mercy was that it was a day gig. That was how I felt going into the afternoon.</p>
+<p>I tried again after the break and still got nowhere. I worked up the nerve to ask the team lead about the part I could not get working.</p>
+<p>“Huh? Oh, I see. That won’t work.” “Let’s see, in that case…” “Give me a second…” “Ah, no, that won’t do it…” “Oh, could you use this one, then do this and this?” “I should have done it like this from the start.” “Now try going through it in order.”</p>
+<p>Apparently the team lead had gotten the settings wrong the first time, so it could never have worked that way. I followed the new instructions, got the conditions I needed, and finally started the actual job.</p>
+<p>Once I got going, it moved along pretty quickly. I honestly was not sure how thorough the checks had to be in a few places, but I found no bugs, so I called it good.</p>
+<p>I asked about one thing I got stuck on, did what seemed about right, and finished my assignment. The actual testing took about two and a half hours.</p>
+<p>Then the older guy next to me showed me how to fill in the test log. It was an Excel file, and I only needed him to tell me what wording to use, but he patiently went through everything, right down to how to copy and paste. Of course, I let him finish and nodded along. Once I filled in the log, my original assignment was done. I had about an hour to spare.</p>
+<p>I asked the team lead what to do next. He said, “Try poking around in some of the other parts and getting used to them.” I took that to mean, “You don’t have to do anything. Just kill time until the end of the shift.” Some people are bad at that. It happens to be a specialty of mine. I still did not understand the game well enough to enjoy it, so I pretended to fiddle with it and zoned out for the last hour until my shift ended.</p>
+<p class="subhead"><strong>■ What I thought of it</strong></p>
+<p>I got quite a fright partway through, but looking back, it was a decent gig.</p>
+<p>Time goes quickly when you get absorbed in the work. It felt like the fastest shift of all the gigs I have done so far. That scores pretty high with me.</p>
+<p>Once I found my footing, the workload was modest, and I did nothing for the last hour. Maybe it is a nerd thing, but everyone was focused on their own work and left everyone else to it. That is another plus once you get your part done.</p>
+<p>Over 7,000 yen for a day like that is a pretty sweet deal.</p>
+<p>I do not know whether I will get picked, but I have applied for one more day and would like to see it through.</p>
+<p>The team lead walked me through a lot this time, though, and next time they might treat me as someone who already knows the job. I expect they will just hand me my assignment and say, “Here you go.” I am pretty nervous about whether I can get through it.</p>
+<p>If I make it through next time, I will call it a good gig and put in for more shifts whenever they are recruiting. If it goes badly, I will apologize profusely, muddle through to the end somehow, and never go back again.</p></div>
+</article>
+<article class="book-section" id="entry-3188">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.21</span> · <time datetime="2019-08-15">2019-08-15</time> · Side Gigs</p>
+    <h3>The Hourly Pay for Day Labor Is Actually Pretty Fair</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3188.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I think I was around high school age when I started hearing people talk about the growing divide between the haves and have-nots.</p>
+<p>Day labor sat at the very bottom of that picture. I imagined the work was hard, the hourly pay was low, and you were basically being exploited. I decided to study reasonably hard so I wouldn&#x27;t end up there.</p>
+<p>Who would&#x27;ve guessed that 15 years later I&#x27;d be the one doing day labor? Ha.</p>
+<p>Once I actually tried it, though, I realized I&#x27;d completely misunderstood the exploitation part. The hourly wage for day labor is about as fair as it gets.</p>
+<p>Sure, for the same amount of time on the job, I get 1/3 of the pay. Factor in the difficulty, freedom, responsibility, and everything else, and the price is right.</p>
+<p>Responsibility in particular is so different that it seems strange to call both things work.</p>
+<p>At a regular job, you take responsibility for whatever&#x27;s assigned to you. Even if you can&#x27;t do it well, you still have to see it through to some kind of resolution. There are working hours, but they tell you the earliest time you can leave. They don&#x27;t mean you can head home when the clock hits that hour even if the work isn&#x27;t done.</p>
+<p>With day labor, working hours mean exactly what they say. You just do as much as you can until that time. If the job isn&#x27;t finished, someone else will handle it. You don&#x27;t have to give it another thought.</p>
+<p>A worksite job might run into overtime occasionally, but even then it&#x27;s only about an hour. There&#x27;s no chance of being told to come back tomorrow against your will.</p>
+<p>You get to be this irresponsible, the job is broken down into simple tasks, and you can pick the work you want on the days you want to work. Of course it pays 1/3 as much.</p>
+<p>Obviously, there are people who have to settle for day labor against their wishes. They may have been affected by the hiring ice age, exploitative employers, workplace bullying, or any number of other problems. People with the ability and the drive need support.</p>
+<p>For someone like me, short on both ability and drive, day labor is a valuable piece of social infrastructure.</p>
+<p>As I wrote in an earlier blog post, <a href="https://kimyonggyu.blog.fc2.com/blog-entry-2986.html">Surely Banning Temporary Day Labor Is Going Too Far…</a>, I&#x27;d like to see it spared from excessive regulation.</p></div>
+</article>
+<article class="book-section" id="entry-3383">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.22</span> · <time datetime="2020-02-12">2020-02-12</time> · Side Gigs</p>
+    <h3>Call Center Part-Time Job Update ⑤: The Grind Begins… and What Happened with the Girl I Added on LINE</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3383.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>A few things have changed at my regular part-time job at the call center, so here&#x27;s an update.</p>
+<p>In previous posts I said we spent less than half the shift making calls and that the job was ridiculously easy. Then it got even cushier. At its peak, we were told, “We&#x27;re really running low on names, so today you&#x27;ll only be making calls in the last hour.”</p>
+<p>It wasn&#x27;t even a full hour. Actual time on the phone was about 30 minutes. I was on shift for 9 hours and on standby for 8 and a half. Apart from announcements and “training,” which was really just small talk, nobody minded if we spent the time chatting.</p>
+<p>The other day I hit it off with the older woman next to me when we found out we both liked high school baseball. We spent at least 3 hours swapping memories of Koshien.</p>
+<p>I guess even the company we&#x27;d been sent to thought things had gone too far. The manager said, “Sorry you&#x27;ve had to spend so long on standby. We have some room in the schedule, so if you&#x27;re rostered on but want a day off or a later start, please tell us. We can work it out.” And so began a very gentle attempt to cut staffing. Of course, nobody was about to give up a perk like that. Everyone showed up as scheduled and kept on chatting.</p>
+<p>Then came yesterday, Tuesday. I went in thinking, “Right, another day of talking until 7 p.m.! Wonder who&#x27;ll be sitting next to me?” Then the manager announced, “We&#x27;re really sorry we&#x27;ve kept you on standby so long. A new list has come in, and we can start making calls today.” We made calls from morning to night. There were breaks and a little time to chat, but at least 7 of the 9 hours were spent calling.</p>
+<p>I&#x27;d sunk so low that I thought 30 minutes of calls followed by standby was normal. To me this was brutal. The day crawled by. By the time I finished, my throat and head hurt. I felt wiped out.</p>
+<p>I caught myself thinking, with a breathtaking lack of perspective, “Making me work 7 whole hours out of 9? What kind of sweatshop is this?” I&#x27;ve got badly out of touch with ordinary working life over the past month. I&#x27;ll spend my last month in rehab, getting used to a normal shift again. It&#x27;s still pretty easy, really.</p>
+<p>Now for the other thing. What&#x27;s happened with the girl who asked for my LINE.</p>
+<p>Of the 3 shifts since then, we didn&#x27;t overlap for 2. On the other one we were seated far apart, so we barely said hello. She had a nice cozy chat with the young guy next to her. We haven&#x27;t exchanged a single LINE message.</p>
+<p>Just in case anybody gets the wrong idea, let me say this.</p>
+<p>I&#x27;m 34. She&#x27;s 18 and turns 19 in March. That was news to me, too. It came up in conversation with the manager. I have a girlfriend, and I don&#x27;t think of her that way at all.</p>
+<ul><li>I definitely haven&#x27;t been hoping she&#x27;d message me on LINE or checking her profile picture every so often.</li><li>She has a favorite song set on her LINE profile. I definitely didn&#x27;t look it up just because I hadn&#x27;t heard it.</li><li>I definitely don&#x27;t check whether she&#x27;s working as soon as I get in, or feel disappointed when she&#x27;s not there.</li><li>When she is working, I definitely don&#x27;t get deflated if she isn&#x27;t sitting next to me.</li><li>I definitely haven&#x27;t wondered whether I should go talk to her because we exchanged LINE details, even though we&#x27;re sitting far apart, and then wondered whether she&#x27;d find it annoying if I came on too strong.</li><li>I definitely haven&#x27;t been sneaking glances because I&#x27;m curious about her.</li><li>I definitely don&#x27;t get jealous when she has a friendly chat with another guy.</li></ul>
+<p>Just wanted to put that on the record in case there was any doubt.</p></div>
+</article>
+<article class="book-section" id="entry-3838">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.23</span> · <time datetime="2021-04-14">2021-04-14</time> · Semi-Retirement</p>
+    <h3>I&#x27;m Appearing on TV Tonight</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3838.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m updating the blog earlier than usual because my TV appearance tonight came together at the last minute.</p>
+<p>AbemaTV has a show at 9 p.m. called <a href="https://abema.tv/channels/abema-news/slots/EUPCbfzGLBapGP">ABEMA Prime: A News Show That&#x27;s Changing (#AbePura)</a>. Apparently they&#x27;re doing a segment on early retirement. I&#x27;m due to join remotely at around 9:30 for about 20 to 25 minutes.</p>
+<p>I told them I wasn&#x27;t keen on showing my face. They readily agreed to adjust the angle of the computer screen so my face wouldn&#x27;t be on camera.</p>
+<p>I&#x27;ve had a bit of practice from <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3790.html">going on the radio in February</a>. But this time it&#x27;s a TV show I actually know.</p>
+<p>On the radio, the running order and questions pretty much followed the script they&#x27;d sent in advance. Apparently this show moves right along and people improvise as they go. There&#x27;s a briefing later, but what will it be like once we&#x27;re on air? I have no idea.</p>
+<p>My one consolation is today&#x27;s host. Some of the possible hosts would really intimidate me, but today&#x27;s is Kana Nakada, a former Nogizaka member and professional mahjong player. Looking at the rest of the lineup, it shouldn&#x27;t be too rough today, right?</p>
+<p>I&#x27;m nervous, but writing this blog has given me plenty of time to think through the issues around semi-retirement in my own way. Whatever they ask will probably touch on one of those things, and then I just have to put my thoughts into words.</p>
+<p>I may never get another chance like this. I want to tell people about semi-retirement and come away with a good memory too.</p>
+<p>AbemaTV is online, so you can watch from anywhere in Japan. It sounds like past episodes are available too, so feel free to take a look.</p></div>
+</article>
+<article class="book-section" id="entry-3856">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.24</span> · <time datetime="2021-05-03">2021-05-03</time> · Side Gigs</p>
+    <h3>Working at Lake Akan Over Golden Week 2021, from Day 2 Evening to Day 5 Noon</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3856.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;m still on my resort gig at Lake Akan Hot Springs. Picking up from <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3852.html">my last post about the job</a>, this one covers the evening of day 2 through noon on day 5.</p>
+<p>The work is mostly going fine. At first I didn&#x27;t know which way the futons went when I put them away or what order to put the sheets on. After doing it over and over, I&#x27;m gradually getting the hang of it.</p>
+<p>My partner said, “You&#x27;re really getting used to it. I think you pick things up quickly. The college kid who came in March was still struggling right up to the end.” Of course, I&#x27;m still nowhere near fast, but apparently I pass muster for a 1-week gig.</p>
+<p>Between shifts, I go out for walks. It snowed the other day, and Mount Oakan looked beautiful with a fresh coat of snow.</p>
+<p>There were deer just out and about, and I went to see the marimo algae balls and kokanee salmon that Lake Akan is known for.</p>
+<p>The staff cafeteria is as good as ever. Gyoza, curry, and zangi, Hokkaido-style fried chicken.</p>
+<p>It isn&#x27;t a local specialty, but I also went to the Chinese place my partner recommended and had stir-fried noodles with a thick sauce.</p>
+<p>I&#x27;d like to say this resort gig has been nothing but a good time! But... Three problems have cropped up.</p>
+<p><strong>① The college kid on the gig keeps taking charge</strong></p>
+<p>I usually work in a pair with a regular employee, but for scheduling reasons I got paired with someone else. He was a college guy who was also here for a Golden Week gig.</p>
+<p>Each pair seems to do things a bit differently. When I started doing it the usual way, he said, “Oh, let&#x27;s do it like this.” I said “Sure” and went along with him, and maybe that was when I let him get the upper hand. “Don&#x27;t you think this way is better?” “Sorry, could you put that in the bag first?” He was calling the shots the whole time.</p>
+<p>It&#x27;s a little sad when even someone more than 12 years younger than you looks down on you...</p>
+<p class="subhead"><strong>② There&#x27;s a lot of filling in elsewhere</strong></p>
+<p>I&#x27;d been told beforehand that I&#x27;d mainly be putting away and laying out futons. The plan was to help out in the dining hall in the mornings, too.</p>
+<p>In practice, they need us to pitch in for a good chunk of the evening as well. When you&#x27;re filling in for whoever&#x27;s short-handed, the job is different every time. It&#x27;s hard to get into a rhythm.</p>
+<p>Then there&#x27;s the job of sorting what comes back on the dish carts. You separate leftovers, chopstick sleeves, hand-towel wrappers, and the rest to make things easier for whoever&#x27;s washing up. While scraping leftovers, this odd question popped into my head: “Wait. I&#x27;ve got 50 million yen. Why on earth am I doing this?” And then I got ketchup all over my slacks. Just awful.</p>
+<p class="subhead"><strong>③ It&#x27;s getting pretty exhausting</strong></p>
+<p>The futons are especially physical work, and around day 4 I started feeling it. I lift weights and jog normally, but stamina on the job is a different thing altogether. I&#x27;m moving differently from how I usually do, so my muscles are sore and my back has started to hurt. Six straight days of work are rough on this semi-retired old body...</p>
+<p>My schedule was already packed with gigs and travel before I came here, so the fatigue may just be adding up. I&#x27;ve started to feel under the weather, too. No fever, but I&#x27;ve got a sore throat, my body feels heavy, and I&#x27;ve got a bit of a headache. If this were a one-day gig, I&#x27;d want to take the day off.</p>
+<p>I&#x27;ve done a lot of complaining, but there&#x27;s only a day and a half left. I&#x27;ll grit my teeth and get through it, so I can look back and say it was a good experience overall.</p></div>
+</article>
+<article class="book-section" id="entry-4188">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.25</span> · <time datetime="2022-03-15">2022-03-15</time> · Side Gigs</p>
+    <h3>What I Get Out of a Part-Time Gig Besides Money</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4188.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I wrote recently about landing a day gig in Sendai.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-4170.html">Can I pick up shifts whenever I want? I might have found a really good temp agency</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4177.html">I tried a new day gig</a></p>
+<p>I had written up my first two days on the job. Now I have a better picture of how it works.</p>
+<p>Here is how things went for the rest of March. The same job needed more people, so I applied for three days and got just one. I applied for two other jobs and struck out on both. I put in for one shift with different hours at the same job, a daytime shift, and got it.</p>
+<p>Maybe I am too far down the pecking order as a new hire? I cannot quite pick up any shift I like. But there are openings almost every day, and they put out calls for extra help from time to time. It looks like I can fit work around my schedule pretty well.</p>
+<p>Yesterday was my third shift, and I got the same assignment as on my first. After a few goes, I got completely used to it and could do the work with no trouble at all.</p>
+<p>I was looking forward to the boxed meal, and lunch was generous too.</p>
+<p>One drawback is all the break time, but I can put it to good use if I bring my study book for the Labor and Social Security Attorney (Sharoushi) exam.</p>
+<p>I can make about 7,000 yen on a day shift and about 5,000 yen on a night shift. This turned out to be a pretty good gig.</p>
+<p>And once I had a good gig, I found there were benefits besides the money.</p>
+<p>The benefits people tend to mention are having some social contact, keeping yourself from shutting yourself in or going senile, and getting a bit of exercise, I suppose. I am hardly the shut-in type, and between studying and going to the gym, I worry little about dulling my brain or sitting around too much. I do not feel those particular benefits all that much.</p>
+<p>What I felt was a little pressure to make better use of my time.</p>
+<p>I can pick up shifts pretty freely and make 7,000 yen in a day doing something dead simple. That is close to the 8,700 yen I spent on <a href="https://kimyonggyu.blog.fc2.com/blog-entry-4175.html">my recent trip to Matsushima</a>. With a deal like that, if I am going to loaf around at home, I might as well work a shift and put the money toward a trip or buy something with it.</p>
+<p>I am pretty relaxed about it, but whenever I do something, there is a question at the back of my mind. Is this worth giving up a shift for? I ended up semi-retiring largely because I could no longer keep going at my job. It was less a choice I made entirely on my own, so this way of looking at my time feels new to me.</p>
+<p>Turns out a good part-time gig can have its benefits beyond the money.</p></div>
+</article>
+<article class="book-section" id="entry-5155">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.26</span> · <time datetime="2024-10-07">2024-10-07</time> · Side Gigs</p>
+    <h3>Maybe It&#x27;s Time to Give Up Part-Time Work Too</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5155.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>About a year ago, I started getting turned down a lot when I applied for day gigs.</p>
+<p>When I lived in Sapporo, I was practically a regular at a call center that ran weekend shifts. I could get a shift if I wanted one. After I moved to Sendai, there were plenty of COVID-related openings, so I never went short of work there either.</p>
+<p>Once the pandemic was over, I started getting rejected more often. If a job runs on several days and I apply for the one day that suits me, it seems a lot harder to get picked. Right now I&#x27;m on a run of four rejections.</p>
+<p>Even when I do get picked, I often hear nothing until right before the job starts. Maybe they&#x27;re keeping me in reserve until the last minute. I was ignored once when I tried to transfer my registration from Sendai to Osaka, and I was left hanging for ages when I did resort work too.</p>
+<p>With things going this way, I sometimes wonder if it&#x27;s about time to call it a day...</p>
+<p>As of my <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5150.html">latest asset update</a>, my after-tax net worth is about 65 million yen. Even if my income from work falls to zero, I&#x27;ve got other income, and over the medium to long term I can expect some investment gains too. And I&#x27;m a penny-pincher through and through. I&#x27;ll spare you the detailed calculations. I probably won&#x27;t have to worry about money for the rest of my life.</p>
+<p>Even so, I kept working gigs because I had time on my hands and figured I&#x27;d be leaving money on the table if I turned down the chance to earn it... But lately I&#x27;ve started wondering what I&#x27;m doing, still applying when they clearly don&#x27;t need me.</p>
+<p>There&#x27;s rarely any good in sticking around somewhere you&#x27;re not needed.</p>
+<p>I have to keep my schedule open until I hear whether I&#x27;ve got the job, and if I&#x27;m turned down I don&#x27;t earn a single yen. Getting rejected over and over hardly leaves me in a good mood either. The staffing agency might even be fed up with me. “Here he is applying again. What a nuisance.”</p>
+<p>I can&#x27;t quite bring myself to quit cold turkey right now. Part-time work is an efficient way to make money, and there are jobs I like, such as the occasional short work trip.</p>
+<p>But while I consider giving it up altogether, I also need to get used to being turned down so I don&#x27;t get discouraged or start fretting every time.</p></div>
+</article>
+<article class="book-section" id="entry-5366">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.27</span> · <time datetime="2025-05-01">2025-05-01</time> · Side Gigs</p>
+    <h3>I&#x27;m Back in Osaka</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5366.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;d gone away to work at a resort, but for various reasons I came back to Osaka yesterday.</p>
+<p>I&#x27;ll keep the details of what happened private. I hope you&#x27;ll understand.</p>
+<p>I&#x27;ll get my life back on track and make a fresh start today.</p></div>
+</article></section><section class="thematic-part" id="part-4-3"><h2>Chapter 3 · Multi-City Living: Field Notes from Sapporo, Sendai, Osaka &amp; Kobe</h2><div class="part-bridge prose"><p>Freed from commuting, he road-tested climate, rent, and apartment screening across Sapporo, Sendai, Osaka, and Kobe.</p></div>
+<article class="book-section" id="entry-3310">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.28</span> · <time datetime="2019-12-06">2019-12-06</time> · Semi-Retirement</p>
+    <h3>I Made a Moving Plan for the Rest of My Life</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3310.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;ve said it a few times already, but moving to Sapporo was absolutely the right call.</p>
+<p>There&#x27;s planning the move, visiting to see what it&#x27;s like, signing a lease, moving in, getting set up, exploring the city, and eventually feeling at home. Each stage is exciting in a way I don&#x27;t get to experience anywhere else. I can get that whole package for 200,000 to 300,000 yen. I&#x27;m sure moving from place to place will be a big part of my life in semi-retirement.</p>
+<p>I usually have my eye on the next place to move to, but this time I thought I&#x27;d make a really long-term moving plan, right up to the day I die.</p>
+<p class="subhead"><strong>■Ages 33 to 36 (3.5 years) — Sapporo</strong></p>
+<p>I&#x27;d dreamed of moving to Sapporo for years. I got here at 33, and I want to stay for just under 2 more years, making 3.5 years in Sapporo altogether. I&#x27;ll hit the 3 full years I originally had in mind in June the year after next, but I do want to spend the summer in Hokkaido. I plan to move on around October, before it gets cold.</p>
+<p>I&#x27;ve got to get around to all the places I want to see in Hokkaido in the time I&#x27;ve got left. Shiretoko, Noboribetsu, and Lake Mashu are a must!</p>
+<p class="subhead"><strong>■Ages 37 to 39 (3 years) — Sendai</strong></p>
+<p>After Sapporo comes Sendai, the City of Trees. It&#x27;s a beautiful city and the climate looks easy to live with. Going straight from Sapporo to western Japan would probably make for a rough summer, so I think a stop somewhere around Sendai would be the best way to ease into it.</p>
+<p>I want to travel around Tohoku now that it&#x27;s caught my interest and go out with my girlfriend too. It&#x27;s a somewhat smaller city, but I&#x27;m looking to build a life there that feels genuinely full.</p>
+<p class="subhead"><strong>■Ages 40 to 43 (4 years) — Osaka</strong></p>
+<p>Originally I thought Osaka would come right after Sapporo, but I&#x27;d like to time the move for Expo 2025 Osaka.</p>
+<p>There&#x27;s the Expo, and then there&#x27;s the integrated resort. I&#x27;d love to be there to feel the moment Osaka changes and comes to life.</p>
+<p>Rent in Osaka is reasonable, jobs are plentiful, and hourly wages are high, so I should be able to earn fairly efficiently. That might speed up full retirement, too.</p>
+<p>Kansai Airport is a mecca for low-cost airlines, so I&#x27;d like to travel abroad quite a bit. Within Japan, it&#x27;s easy to get to Hokuriku, San&#x27;in, and Shikoku, parts of the country I haven&#x27;t spent much time in. I&#x27;d like to visit them.</p>
+<p>I&#x27;m giving Osaka 4 years. It&#x27;s such a huge city that I think I&#x27;ll still have plenty to enjoy after that long.</p>
+<p class="subhead"><strong>■Ages 44 to 46 (3 years) — Naha</strong></p>
+<p>I definitely want to live in Okinawa at least once in my life.</p>
+<p>The sea is beautiful even in Naha itself, and I want to spend 3 years getting a taste of life in the subtropics. I&#x27;ll also use that time to make it out to islands like Miyako and Ishigaki, where the sea is even more beautiful.</p>
+<p>I&#x27;d like to take my time getting to know Okinawa&#x27;s distinct culture, too.</p>
+<p>It&#x27;s close to Taiwan, Hong Kong, and Southeast Asia, so I&#x27;d like to keep traveling abroad after Osaka.</p>
+<p><strong>■Ages 47 to 50 (4 years) — Tachikawa, Tokyo</strong></p>
+<p>I lived in Yokohama for 4 years as a student, so the Tokyo metropolitan area isn&#x27;t that high on my list. Still, Tokyo is a city that really comes into its own in semi-retirement. The variety of work more than makes up for the high rent. Whenever I look at Tokyo job listings, I&#x27;m incredibly envious of how far ahead it is in both hourly wages and the number of openings.</p>
+<p>I&#x27;m hoping to reach full retirement by 50, so I&#x27;ll work efficiently in those 4 years and bring my semi-retirement to a close.</p>
+<p>I&#x27;m still thinking about exactly where to live, but Tachikawa is my first choice for now. It&#x27;s a big city, so this one&#x27;s a 4-year stay.</p>
+<p class="subhead"><strong>■Ages 51 to 53 (3 years) — Hiroshima</strong></p>
+<p>By then I&#x27;ll have lived in Hokkaido, Tohoku, Kanto, Tokai, Kansai, and Kyushu. That leaves Chugoku and Shikoku. It&#x27;s got to be Hiroshima, right?</p>
+<p>I used to think Hiroshima was a bit rough and didn&#x27;t have a great impression of it. Then I visited, found all those rivers and a pretty attractive city, and changed my mind. I&#x27;d love to live there at least once!</p>
+<p class="subhead"><strong>■Ages 54 to 57 (4 years) — Kobe or Kyoto</strong></p>
+<p>This will be my 2nd time in Kansai. Kanto and Kansai have such huge markets that I think each is worth living in twice over the course of all these moves.</p>
+<p>Since I&#x27;ll have lived in Osaka already, maybe Kobe should be next? Or Kyoto could be good, too.</p>
+<p><strong>■Ages 58 to 60 (3 years) — Somewhere like Niigata, Matsuyama, Nagano, Kumamoto, Kagoshima, Shizuoka, or Kanazawa</strong></p>
+<p>Apart from Naha, I&#x27;ll have been making the rounds of the big cities so far. I&#x27;d also like to try living somewhere in Hokuriku or Shikoku at least once.</p>
+<p>That&#x27;s still 20 years away, though. With the population shrinking, who knows how lively these cities will be by then? Living alone in a town that&#x27;s seen better days doesn&#x27;t sound all that appealing.</p>
+<p>I&#x27;ll see how things look at the time and pick a lively city I haven&#x27;t lived in before.</p>
+<p><strong>■Ages 61 to 64 (4 years) — Kanto (Chiba or Saitama)</strong></p>
+<p>Then it&#x27;s back to Kanto for the 3rd time. Somewhere around Chiba or Saitama sounds good. I&#x27;ve never lived in either.</p>
+<p class="subhead"><strong>■Age 65 onward — Nagoya, Mie, or Fukuoka</strong></p>
+<p>By that point I might be wondering how many healthy years I&#x27;ve got left, and it could be time to stop moving around. I think I&#x27;ll find somewhere to settle down.</p>
+<p>If I want relatives nearby and a convenient place to live on my own, Nagoya is probably at the top of the list. Or I could go back to Mie toward the end.</p>
+<p>Then again, I could take the wildcard option, go back to my beloved Fukuoka, and spend my last days alone there.</p>
+<p>That&#x27;s my very long-term moving plan as it stands.</p>
+<p>Sapporo → Sendai → Osaka → Naha → Tokyo → Hiroshima → Kobe → Niigata? → Chiba? → Nagoya?</p>
+<p>I&#x27;d live in 10 cities after semi-retirement. They&#x27;re all basically urban, but I&#x27;ve tried to alternate the really big ones with smaller ones.</p>
+<p>Of course, there&#x27;s no knowing what lies ahead. Luckily, I&#x27;m not tied down, so I&#x27;ll change things as I feel like it. I think there&#x27;s something to be said for letting life take its course a little.</p>
+<p>To enjoy this kind of life, I need a little money, good health, and enough curiosity to keep going. I&#x27;d like to do what I can to keep moving from place to place as the main thing in my life until I&#x27;m 65!</p></div>
+</article>
+<article class="book-section" id="entry-3884">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.29</span> · <time datetime="2021-05-30">2021-05-30</time> · Sapporo Living</p>
+    <h3>Three Years in Sapporo Are Up. Is Moving Every Three Years Best?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3884.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I arrived in Sapporo on May 31, 2018. Today is May 30, 2021, so that&#x27;s a full three years.</p>
+<p>In those three years, with Sapporo as my base, I got to experience Hokkaido&#x27;s scenery, its food, its seasons, and plenty more. I&#x27;d have missed out on all of it if I&#x27;d stayed in Fukuoka. I far prefer moving somewhere to just visiting, so I&#x27;m sure moving around Japan will remain a big part of my semi-retirement.</p>
+<p>In the <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3310.html">long-term life plan</a> I drew up a while back, I pictured living in 10 cities over 30-plus years of semi-retirement. The idea was to spend 3–4 years in each city.</p>
+<p>But after actually spending three years in Sapporo, I do find myself wondering: <strong>Could I move every two years instead?</strong></p>
+<p>From past experience I thought it took three years to get to know a city. In semi-retirement, though, I&#x27;ve got time and headspace to spare, so I get out more. And honestly, after 1–2 years I more or less stopped getting to know the city any better.</p>
+<p>I also have more money to play with than I&#x27;d originally planned. If moving somewhere new is the thing I enjoy most in life, why not do it more often? It used to be Niigata or Matsuyama or Shizuoka. Now it could be Niigata and Matsuyama and Shizuoka. That sounds like fun.</p>
+<p>Still, part of me is glad I stayed three years.</p>
+<p>For one thing, even if Sapporo&#x27;s shelf life is two years, Hokkaido&#x27;s is longer.</p>
+<p>Three years felt like a good pace for taking in Hokkaido. I enjoy trips more when I space them out a little, as opposed to going somewhere all the time. Each season also has its own sights, so you can&#x27;t see everything in one go.</p>
+<p>If part of the pleasure of moving is getting to know a whole region as well as the city itself, then maybe three years really is better than two.</p>
+<p>The other thing is that life got more comfortable in year three.</p>
+<p>That was mainly down to part-time work. I&#x27;d figured out which jobs were easy, and by then I had enough experience to get first dibs on shifts. It felt like sowing in the first year, getting a little harvest in the second, and bringing in the big crop in the third. After going to the trouble of sowing, moving on at two years before you&#x27;ve had much of a harvest feels a bit early.</p>
+<p>So I can see why the first 1–2 years are the most fun, and I can also see the upside of staying three.</p>
+<p>Still, maybe it only took me three years to get to know a big region and reap what I&#x27;d sown because I was taking it a bit too easy.</p>
+<p>I might pick up the pace a little in Sendai and see whether moving every two years could work for me.</p></div>
+</article>
+<article class="book-section" id="entry-3927">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.30</span> · <time datetime="2021-07-05">2021-07-05</time> · Sendai Living</p>
+    <h3>What’s It Like Living With a Three-Piece Unit Bath?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3927.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>Early next week I’m going to <a href="https://kimyonggyu.blog.fc2.com/blog-entry-3867.html">view apartments and put in an application in Sendai</a>. Before that, I plan to book the viewings this week, so right now I’m putting some effort into narrowing down the listings.</p>
+<p>One place caught my eye. It has the best location and the best view out the window of anything I’m looking at. The rent is cheap, at 40,000 yen or less. The storage and layout are fine too.</p>
+<p>There’s just one drawback. It has a three-piece unit bath, with the tub, toilet, and sink all in the same room.</p>
+<p>I lived in an apartment like that at university and don’t have especially fond memories of it. The shower curtain grew mold, the toilet paper got damp from the steam...</p>
+<p>Since then, I’ve always chosen places with a separate bath and toilet. This time my budget is 45,000 yen, or about 50,000 yen if I really have to, so I figured a unit bath was out of the question.</p>
+<p>But like I said, apart from that it looks like a good apartment. And I’m starting to think, maybe I could live with it after all?</p>
+<p>For starters, the gym is close, only 500 meters away, so I could wash up there. When I shower at home, I can do pretty much everything inside the tub if I’m careful. I’d skip the curtain because it’s a pain to keep clean. I only take showers at home even when the bath and toilet are separate, so it’s less of a change than it sounds.</p>
+<p>If it goes well, the unit bath won’t be much of an inconvenience. The location, view, and rent are such big pluses that, taken together, they make me hopeful I could have a lovely time living in Sendai.</p>
+<p>That said...</p>
+<p>The gym has a regular closing day, so I’d definitely be showering at home once a week. Even with only 500 meters to go, I can’t be bothered to go out in the middle of summer or winter, and I’m not going if it’s raining. If I’m watching a game on TV, I might not make it before the gym closes at 10 p.m., and it closes earlier on Saturdays and Sundays. One way or another, I’ll probably use the shower at home a fair bit.</p>
+<p>And what kind of life is it to have 55 million yen and still be hunched over taking these little trickle showers?</p>
+<p>I’m going to live there for about 3 years, so if I wind up thinking, “Ah... I really got this one wrong...” the rest of my time there might be less than great.</p>
+<p>Hmm. It’s a tough call, especially since I haven’t found the perfect place so far.</p>
+<p>For now, I think it has potential, so I’ll keep it on the list and go take a look. In the meantime, I’ll try to picture a little more concretely what living with a unit bath would be like.</p></div>
+</article>
+<article class="book-section" id="entry-3957">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.31</span> · <time datetime="2021-08-05">2021-08-05</time> · Sapporo Living</p>
+    <h3>Where Is the Most Comfortable Place to Live, Climate-Wise?</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3957.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s hot. No wonder. Even Sapporo has had more than two weeks straight of highs of at least 30°C, apparently a record we haven&#x27;t seen in about 100 years.</p>
+<p>Sapporo used to make up for its winters with its lovely summers. When it gets this hot, though, the summer doesn&#x27;t make up for the winter at all. All I&#x27;m left with is a city with a punishing climate.</p>
+<p>So where is the most comfortable place to live, climate-wise?</p>
+<p>First, I&#x27;m ruling out all of western Japan. The lingering summer heat is too fierce, and the odds of a typhoon are high.</p>
+<p>That leaves me with three possibilities.</p>
+<p><strong>① Hokkaido&#x27;s Pacific coast (Kushiro, Tomakomai, and Muroran)</strong></p>
+<p>Living in Sapporo, I envy the cities on Hokkaido&#x27;s Pacific side.</p>
+<p>Take Kushiro. More people are realizing that Hokkaido gets plenty hot too, but Kushiro is an exception. In its entire recorded history, it&#x27;s only had about 10 days that reached 30°C or higher.</p>
+<p>Tomakomai and Muroran are also on the Pacific side. They get a little warmer, but still rarely reach 30°C. They&#x27;re clearly cooler than Sapporo. They seem closer to what people picture when they think of summer in Hokkaido.</p>
+<p>Being on the Pacific side also means they don&#x27;t get all that much snow. It does settle and stay on the ground, but for a shorter period, so they seem easier places to live than Sapporo.</p>
+<p>It still gets bitterly cold, of course, but I&#x27;d take −5°C over 35°C any day.</p>
+<p>The downside, apparently, is all the fog and cloudy days. It&#x27;s an unusual climate even by Japanese standards, and I can see it suiting some people.</p>
+<p class="subhead"><strong>② Tokyo (Yokohama and Chiba)</strong></p>
+<p>For all sorts of things, people end up saying Tokyo is the best after all. I wonder if that applies to its climate too.</p>
+<p>The late-summer heat isn&#x27;t as bad as in western Japan, and it doesn&#x27;t get as cold or snowy as Tohoku or Hokkaido.</p>
+<p>Everywhere in Japan has some rough weather these days. Tokyo strikes a good balance and may be the easiest place to put up with.</p>
+<p class="subhead"><strong>③ Sendai</strong></p>
+<p>Sendai is where I&#x27;m moving next, and I think its climate has a lot going for it.</p>
+<p>It hardly snows, and overall it seems to run about 3°C cooler than Tokyo. Fifteen years ago, Tokyo might have won out in the end. Factor in global warming and Sendai could come out on top.</p>
+<p>Even within Tohoku, the Sea of Japan side and the inland areas get a lot of snow. The cold gets more severe north of Miyagi.</p>
+<p>I&#x27;d like to live there and see for myself.</p>
+<p>Those are my three possibilities, from ① to ③.</p>
+<p>Hokkaido, the Greater Tokyo area, and Sendai are places I&#x27;ve either lived in or plan to live in. I might be looking at things a little narrowly. It&#x27;s summer, too, so my dislike of the heat is probably pulling my thinking in one direction.</p>
+<p>I don&#x27;t intend to decide where to live on climate alone. You more or less get used to wherever you are. Still, I find it interesting and want to pay attention to local climates when I travel.</p></div>
+</article>
+<article class="book-section" id="entry-3991">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.32</span> · <time datetime="2021-09-06">2021-09-06</time> · Sapporo Living</p>
+    <h3>Leaving Hokkaido, Part 2</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3991.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>On Saturday, September 4, I woke up at the Super Hotel in Sapporo again. The breakfast buffet had changed since the day before. The soup curry stayed put, though, which was great.</p>
+<p>After breakfast I took a morning bath and settled down to read.</p>
+<p><br></p>
+<p>This is the novel I was reading. The story drew me in, and I finished it over the two days since yesterday. I&#x27;d been away from books for ages while studying for the Labor and Social Security Attorney (Sharoushi) exam. I want to read a lot more from here on.</p>
+<p>A little after noon I decided to go for a walk. I went from Susukino to the Toyohira River and walked along the riverbank. This area used to be my jogging route. The greenery was beautiful, and it felt good to sense the river flowing by. I thought this would be my last time, so I took in every step.</p>
+<p>Next I stopped by a shrine to pray for a rewarding life in Sendai.</p>
+<p>I went through Nakajima Park and back to Susukino. It&#x27;s hard to believe a park with so much nature is only one stop from Susukino. I loved the Hōheikan, too. It was incredibly photogenic.</p>
+<p>I was finally getting hungry, so just before 3 p.m. I went for my last bowl of miso ramen. I went to Yukikaze, a famous shop where I&#x27;d seen long lines on my way home from my call-center job. I ordered the standard miso ramen, but it was pretty deluxe, with two slices of chashu and even a seasoned boiled egg. The rich broth clung to the noodles. They make exactly the miso ramen my taste buds want.</p>
+<p>I went back to the hotel, had a bath, watched some TV, and went to bed. Sunday, September 5, my last day in Sapporo, had finally arrived.</p>
+<p>Breakfast was the hotel buffet. Cabbage rolls and mapo tofu made for quite a spread.</p>
+<p>I left the hotel just at the 10 a.m. checkout deadline, but the bus to Tomakomai, where I&#x27;d catch the ferry, didn&#x27;t leave until 4 p.m. I had plenty of time.</p>
+<p>I bought a book for 980 yen at BOOKOFF, partly so I&#x27;d have something to read on the ferry. Being able to spend that much without agonizing over it feels like progress.</p>
+<p><br></p>
+<p>I spent the time walking around places I&#x27;d loved, including Odori Park and Hokkaido University, and sitting down here and there to read.</p>
+<p>Early in the afternoon I went for my last supper. I&#x27;d made a rule of never going to the same place twice, but I broke it on my last day. I had soup curry at Okushiba Shoten, where I&#x27;d liked it best. The shrimp broth had real depth, and the hamburger steak was ridiculously good. It was every bit as exciting the second time as the first.</p>
+<p>After lunch I went to Rokkatei, also for the second time. I had a Marusei ice cream sandwich in the eat-in area. I can&#x27;t get enough of that delicate sweetness.</p>
+<p>By then it was nearly 4 p.m. My last goodbye was to Sapporo Station. Whenever I was having a hard time, I thought about the life I&#x27;d have in Sapporo and kept working toward semi-retirement. That long-awaited life finally began. I found a way to make semi-retirement work for me and grew confident I could keep it up. And now I was about to move on to the next stage. Those three years and three months in Sapporo are etched into my memory. I&#x27;ll never forget them.</p>
+<p>I took the bus from Sapporo Station to Tomakomai Port. There I boarded the Taiheiyo Ferry.</p>
+<p>We left right on time at 7 p.m. The northern land receded little by little. I kept watching it. And when it disappeared from view completely, my life in Hokkaido was over.</p></div>
+</article>
+<article class="book-section" id="entry-3993">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.33</span> · <time datetime="2021-09-07">2021-09-07</time> · Sendai Living</p>
+    <h3>I&#x27;ve Started My New Life in Sendai</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3993.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>On Sunday, September 5, I left Hokkaido, where I&#x27;d lived for 3 years and 3 months. The next morning I ate cup noodles on the ferry while looking out at the sea.</p>
+<p>At last, Sendai Port came into view.</p>
+<p>From the port, I took a bus and then a JR train to Sendai Station. It was cloudy.</p>
+<p>For some reason, I had motsunabe, an offal hot pot, for lunch. Man, that was good.</p>
+<p>Normally I&#x27;d go sightseeing from here, but Sendai is where I&#x27;m going to live. It was cloudy, my bags were heavy, and there was no rush. I went into a coffee shop and kept reading the novel I&#x27;d bought the day before.</p>
+<p>I checked in at a capsule hotel at 3 p.m. I dropped off my bags and went to the real estate agent&#x27;s office. I picked up the whole set of documents, including the contract, and they showed me how to use the electronic lock. The new place has a keypad lock with no physical key. It&#x27;s my first time using one, so I&#x27;m a little uneasy. But being able to go jogging without carrying anything seems like a pretty big plus.</p>
+<p>After a short rest at the hotel, I headed out for dinner. It had cleared up, so first I went to see the night view from a high-rise called SS30. There&#x27;s an illuminated broadcasting tower, which belongs to a TV station. With high-rises all around, it really does feel like one of Japan&#x27;s major cities. Semi-retirement still comes first, but I haven&#x27;t given up on the dream of living in a tower apartment with a view like this!</p>
+<p>I went for beef tongue for dinner. It doesn&#x27;t feel like I&#x27;ve come to Sendai until I&#x27;ve had some. I went to a place called Tanya Zenjiro and tried the shinchu tongue, the cut from the very center. It&#x27;s apparently one of the rarer cuts of beef tongue, and the set meal was about 2,700 yen. That&#x27;s about twice the price of the regular one, but I wanted to get off to a good start and give myself a free pass to celebrate the move. The regular tongue is already thick, juicy and delicious. This was even more tender and juicy. All you good kids saving up for semi-retirement should keep away, but if you&#x27;ve already made it, or you aren&#x27;t aiming for semi-retirement, do give it a try.</p>
+<p>After dinner I went back to the hotel, took a bath, used the sauna, and went to bed.</p>
+<p>Now it&#x27;s September 7. Moving day.</p>
+<p>For breakfast I wolfed down the 330-yen morning soba special at Soba no Kanda.</p>
+<p>Sendai was bright and sunny, and the greenery was beautiful.</p>
+<p>The move started around 11 a.m. They put the big furniture in place and took away the trash. It was done in just 30 minutes.</p>
+<p>After a bit of tidying, I went to the ward office to take care of the paperwork and bought the things I needed at a home improvement store. Then I went home and started getting things back to the way I&#x27;d had them in Sapporo.</p>
+<p>I opened the boxes, put things where they belonged, and sorted out the cables. Electricity, gas and water were all working. The TV even picked up BS satellite channels, and the washing machine worked too. By around 3:30 p.m., things were more or less back to normal, and the place was ready to live in.</p>
+<p>The room is six tatami mats in size, but there&#x27;s more storage and more kitchen space than before. I don&#x27;t have to dry laundry inside the room, either. That leaves the living area a lot less cluttered.</p>
+<p>The biggest issue right now is the internet. This is home turf for the Rakuten Eagles, and I&#x27;m fairly close to downtown, so I&#x27;d hoped Rakuten Mobile would be lightning fast... I&#x27;m in the coverage area, but unfortunately I only get about 1.5 Mbps. That&#x27;s nowhere near good enough to use comfortably, so I&#x27;ll have to look into something else.</p>
+<p>Anyway, I&#x27;ve managed to get my life in Sendai started without a hitch. I&#x27;ll take care of the little things like changing my address and make the most of Sendai while I&#x27;m at it.</p></div>
+</article>
+<article class="book-section" id="entry-4000">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.34</span> · <time datetime="2021-09-16">2021-09-16</time> · Sendai Living</p>
+    <h3>My Gripes About Sendai</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4000.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>It&#x27;s been ten days since I moved to Sendai, and I&#x27;ve already talked about what&#x27;s great here.</p>
+<p>Another thing I&#x27;m happy about is that you can buy sandwich bread sliced into eight pieces just about anywhere. In western Japan, six-slice loaves are the norm. You can get eight slices, but the cheap brands don&#x27;t necessarily come that way. I prefer eight slices, but in Fukuoka I grudgingly bought six. Since Hokkaido is in eastern Japan, I figured I&#x27;d find eight there, but for some reason it follows western Japan when it comes to bread. In Sendai, even the cheap loaves come in eight slices. It&#x27;s great.</p>
+<p>Of course, it isn&#x27;t all good. Reporting only the good stuff would offend my journalistic principles, so I&#x27;d better list my gripes too.</p>
+<p class="subhead"><strong>① No TV Tokyo</strong></p>
+<p>For TV, you&#x27;ve got two NHK channels and five commercial broadcasters: Fuji TV, Nippon TV, TV Asahi, TBS, and TV Tokyo. The commercial networks have local affiliates around the country that slot in a few programs of their own.</p>
+<p>Miyagi, though, has no TV Tokyo affiliate. If I&#x27;m going to lose one station, that&#x27;s the one that does the least damage, so in practice I don&#x27;t miss that much.</p>
+<p>But how do you just leave it out? In the countryside, fine. But Sendai is one of the biggest cities in Japan, and it&#x27;s missing a whole channel... It&#x27;s pretty disappointing. Can it even call itself a proper city?</p>
+<p>Some TV Tokyo shows do make it onto the air. For some reason the Fuji affiliate shows <em>Moya Moya Summers</em> on Sundays at noon. <em>Can Tetsurō Degawa Recharge Here?</em> runs on the TV Asahi affiliate at noon on Saturdays.</p>
+<p>Could someone set up a TV Tokyo affiliate already?</p>
+<p class="subhead"><strong>② Getting rid of paper waste is a pain</strong></p>
+<p>The rules for taking out the trash vary enormously from one municipality to the next. In Fukuoka you put it out at night and they pick it up late at night. It was a wonderful system for keeping the streets looking good, too.</p>
+<p>One thing Sendai does well is that you can put burnable and nonburnable trash in the same household trash bag. Nonburnables only get collected once or twice a month in places that separate them, and it feels wasteful to use a whole bag for a little bit of trash, so they tend to pile up. I&#x27;m glad I can put them out together.</p>
+<p>But I have a big complaint about paper waste. It&#x27;s normal to separate paper from household trash. Sendai does that too, but you have to bundle it up or put it in a paper bag. The designated trash bags and clear or semitransparent bags won&#x27;t do. You can&#x27;t tie up little scraps of paper, and paper bags aren&#x27;t just lying around when you need one. I went to a 100-yen shop and found two paper bags for 100 yen. Buying those just to put paper out seems ridiculous.</p>
+<p>I imagine people who aren&#x27;t too particular just throw it in the household trash. I&#x27;m a stickler, so I don&#x27;t want to do that.</p>
+<p>I get a lot of paper, what with all the shareholder paperwork and such. This is a matter of life and death. Can&#x27;t we do something about it?</p>
+<p class="subhead"><strong>③ Too many Satōs</strong></p>
+<p>One thing I thought when I got to Sendai was, &quot;There sure are a lot of Satōs here.&quot;</p>
+<p>Satō is Japan&#x27;s number one surname, granted. But the distribution varies quite a bit by region. Look at the <a href="https://office-morioka.com/myoji/kenbetsu.html">surname rankings by prefecture</a> and you&#x27;ll see plenty of western prefectures where it doesn&#x27;t even make the top five. I don&#x27;t remember ever sharing a class with a Satō from elementary school through high school. There certainly wouldn&#x27;t have been two in one class.</p>
+<p>Still, if Satō beats Tanaka and Takahashi for first place, I&#x27;d always figured there must be quite a few of them in eastern Japan. Apparently Tōhoku is Satō central. I&#x27;ve only lived here ten days and I can already feel it.</p>
+<p>Two trainers at the gym are named Satō. I watched the evening news and they introduced two Satōs in a row. The place is overflowing with Satōs. Apparently it&#x27;s the top surname in Hokkaido too, but I didn&#x27;t get the impression it was anywhere near this common there. There are so many it&#x27;s starting to get on my nerves.</p>
+<p>Incidentally, the top surname in Mie is Itō, which goes back to the Fujiwara clan of Ise. I want to meet an Itō.</p>
+<p>I&#x27;ve got a real gift for finding fault, so I&#x27;ve already come up with three things. This doesn&#x27;t bode well...</p>
+<p>Still, having things to gripe about is part of the fun of relocating. I hope I get to experience a bit of everything.</p></div>
+</article>
+<article class="book-section" id="entry-4009">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.35</span> · <time datetime="2021-09-24">2021-09-24</time> · Semi-Retirement</p>
+    <h3>The Rent in Osaka Is Just Too High</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4009.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;ve made the move to Sendai, so Osaka is next. Osaka is hosting the World Expo in 2025, and there&#x27;s a lot of redevelopment going on in preparation. It seems like the perfect timing, so I&#x27;m planning to live in Sendai for three years and relocate in 2024.</p>
+<p>It&#x27;s early yet, but I&#x27;d like to go scout things out next year, so I&#x27;ve been looking at listings pretty seriously and trying to find promising neighborhoods. And I&#x27;ve hit a wall: rent in Osaka is way too high.</p>
+<p>I&#x27;d been planning to move there for some time, so I&#x27;d had a look now and then. Even fairly close to the city center, there are plenty of places in the 30,000- to 40,000-yen ranges. I thought I could pull off city living as long as I was prepared for a small place and an all-in-one bathroom.</p>
+<p>But I&#x27;d underestimated Osaka. It&#x27;s a big city. There&#x27;s a reason the cheap apartments are cheap.</p>
+<p>First, there are an awful lot of kitchens where you can&#x27;t put in a gas stove. All you get is one lousy built-in electric burner. My apartment in college was like that. I couldn&#x27;t even get water to boil properly, so I used a portable gas stove. There was only room for one burner and I had to swap the gas canisters all the time. It was rough. I had noticed that problem before, though.</p>
+<p>Then recently it hit me: “Wait, is there nowhere to put a washing machine?” When I looked for places in Fukuoka, Sapporo, and Sendai, I took it for granted that there would be a washer space, so I never paid attention. In Osaka, though, it seems quite normal for a place in the 40,000-yen range to lack one. The listings don&#x27;t say much about how you&#x27;re supposed to do laundry, either. Is there a coin laundry in the common area? Do you have to use a laundromat in the neighborhood?</p>
+<p>My college apartment didn&#x27;t have a washer space either. There was a residents-only washing machine, but it cost 200 yen a load. Getting the coins was a pain, and sometimes I forgot to keep any on hand and couldn&#x27;t do my laundry. Sometimes it was in use, or someone had finished a load and left it sitting there so I couldn&#x27;t use it. And it cost money.</p>
+<p>If I look within about four kilometers of the city center and filter for places with room for a two-burner stove and an indoor washing machine, the list gets pretty short. Add a building no more than 30 years old, a reasonably tidy neighborhood, and a gym and jogging route nearby, and there&#x27;s practically nothing left.</p>
+<p>There are plenty of places at 30,000 or 40,000 yen, so at first glance Osaka&#x27;s rent doesn&#x27;t look that high… It feels like landlords are keeping the rent at the same level by cutting the quality. It&#x27;s like what you see with food all the time: the price stays the same while the amount in the package quietly shrinks. That&#x27;s effectively a price hike, and the effective rent in Osaka is far higher than in Fukuoka, Sapporo, or Sendai. I definitely won&#x27;t be able to get the same comfort I&#x27;ve enjoyed up to now.</p>
+<p>Even so, I have no intention of giving up on moving to Osaka.</p>
+<p>Do I accept a big drop in living conditions and trust I&#x27;ll get used to it? Do I work more part-time shifts and keep the same standard? Do I look a little farther out in the suburbs?</p>
+<p>I want to go back to square one and keep weighing it up.</p></div>
+</article>
+<article class="book-section" id="entry-4723">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.36</span> · <time datetime="2023-08-19">2023-08-19</time> · Sendai Living</p>
+    <h3>One Thing Eastern Japan Clearly Does Better Than Western Japan</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-4723.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In my 38 years I&#x27;ve lived in 5 cities, from Hokkaido in the north to Kyushu in the south.</p>
+<p>They&#x27;re different places, but it&#x27;s all Japan, so the differences aren&#x27;t that huge. Everywhere has its pros and cons. You can&#x27;t really say any one place is the best.</p>
+<p>There is, however, one thing eastern Japan clearly does better than western Japan.</p>
+<p>They don&#x27;t sell 8-slice loaves of sandwich bread in western Japan…</p>
+<p>To be precise, you can find them. There&#x27;s just a vastly smaller selection. There might be 1 or 2 kinds of 8-slice loaves, and the absolute cheapest bread I buy sometimes only comes in 6 slices.</p>
+<p>Apparently the argument from the thick-slice crowd is that you can taste the wheat more. In the lousy bread we buy for under 100 yen, there&#x27;s no lovely wheat flavor to speak of. What you&#x27;re tasting is the margarine, egg, or jam, and 8 slices to a loaf gives you just the right thickness. Cheap bread is exactly the kind that should come in 8 slices, and the only thing they sell is 6… Are they idiots?</p>
+<p>And with a 6-slice loaf I can never figure out how to make it last. Do I eat 1 slice a meal or 2? If a loaf costs 100 yen and I eat 2 slices at a time, that&#x27;s 33 yen a meal, which feels like a waste. But 1 slice isn&#x27;t enough, and the bread won&#x27;t last long enough for me to get through the loaf that way. With an 8-slice loaf, 2 slices for 25 yen a meal is just right for both my wallet and my appetite.</p>
+<p>When I started living alone in Yokohama, sandwich bread for breakfast became a habit. I only ever bought 8-slice loaves.</p>
+<p>Then I moved to Fukuoka, and none of the cheapest bread under 100 yen came in 8 slices. An 8-slice loaf would cost around 170 yen, and I couldn&#x27;t bring myself to pay that. I had to buy 6-slice loaves and alternate between 1-slice days and 2-slice days.</p>
+<p>Moving to Sapporo, I thought I&#x27;d finally find 8-slice bread, but… For some reason the local bread follows western Japanese customs, so 6 slices is the norm. It really makes no sense.</p>
+<p>Then I moved to Sendai, and after more than 10 years I&#x27;m finally back to enjoying life with 8-slice loaves. It&#x27;s seriously the best!</p>
+<p>On my scouting trip to Osaka in March I checked the bread aisle at a supermarket. Sure enough, the cheapest bread didn&#x27;t come in 8 slices. They even had loaves cut into 5 and 4 slices, and apparently 5 is the norm. Unbelievable.</p>
+<p>It looks like my happy mornings in Sendai may be about to revert to my Fukuoka and Sapporo days.</p></div>
+</article>
+<article class="book-section" id="entry-5112">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.37</span> · <time datetime="2024-08-25">2024-08-25</time> · Osaka Living</p>
+    <h3>Life in Osaka Begins ①</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5112.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I moved my stuff in today, August 25, and my life in Osaka has begun. I&#x27;ll write about how it went in 2 posts.</p>
+<p>I&#x27;d booked a cheap moving plan and wouldn&#x27;t know the time until the last minute, so I decided to spend the night in Osaka beforehand. The day before, August 24, I left my family&#x27;s place, where I&#x27;d been staying temporarily, and headed for Osaka shortly before noon. I was getting more and more excited now that it was finally happening.</p>
+<p>I stayed in Nishinari the night before, as usual. Maybe it was because it was a Saturday during summer vacation, but the cheapest room I could find with air conditioning cost 3,000 yen. The room and the rest of the place were pretty clean, though. They even had a water dispenser. The facilities were good.</p>
+<p>For a late lunch I went to Nabeya, a place in Nishinari that serves individual hot pots. I ordered the beef hot pot in an iron pan, and it came with far more meat spread across it than I&#x27;d imagined.</p>
+<p>Just as it came to a boil, the lady working there came by and poured in the sukiyaki sauce. “Mix it up and help yourself,” she told me. I dipped the sweet and salty beef, bean sprouts, and onions in egg and ate them with white rice. Bliss.</p>
+<p>It tasted fantastic, and even with all that beef, it was just 1,150 yen at Nishinari prices. Add the required drink at 250 yen, a small rice at 200 yen, and an egg at 70 yen, and it came to just 1,670 yen.</p>
+<p>It was one of the most satisfying meals I&#x27;ve had in Osaka.</p>
+<p>Once I&#x27;d eaten my fill, I went back to the hotel for a bit. Between sleeping in capsule hotels and staying with my family, it had been a while since I&#x27;d got myself off, so I took the opportunity.</p>
+<p>On the train in I&#x27;d watched the final episode of Tokyo Swindlers, which everybody&#x27;s talking about right now. The character Koji Yamamoto plays works for a big real estate company and closes a major deal, though he ends up getting conned. There&#x27;s a scene where he has sex with the company president&#x27;s secretary, who&#x27;s also his affair partner. It turned me on, so I used it for inspiration.</p>
+<p>Feeling refreshed, I went to pick up the key for the next day&#x27;s move. I stopped by the apartment to have a look and drop off some extra luggage.</p>
+<p>That&#x27;s when I got a shock… Some of the wallpaper in the room was unbelievably tacky. As you can see in the photo, it&#x27;s a weird shade of green.</p>
+<p>When I&#x27;d viewed the apartment a month and a half earlier, the last tenant had only just moved out, and they were still cleaning. The wallpaper then was a white and gray pattern that I thought was a bit odd, but everything else was good, so I could live with it. They must have put up new wallpaper after that. Of course, nobody checked with me.</p>
+<p>This sort of thing seems to happen a lot with rentals in my experience. Why go to the trouble of doing that? Plain white would have been fine… If I&#x27;d known it would be this color, I might not even have signed the lease.</p>
+<p>The saving grace is that with the way my TV and desk are laid out, I&#x27;ll normally have my back to the tacky wallpaper. The apartment is also in Rakuten Mobile&#x27;s 5G coverage area, and the signal is good. I&#x27;d checked it when I viewed the place, and it was even faster this time. Ridiculously fast.</p>
+<p>I swallowed my frustration as best I could and went back to the hotel. For dinner I picked up some prepared food at Super Tamade, Osaka&#x27;s discount supermarket, and ate it while I watched soccer. I haven&#x27;t heard much good about the place, but the food tasted fine to me.</p>
+<p>After the match, I went out at 9 p.m. for a walk around Shinsekai, where Tsutenkaku Tower is. Once I&#x27;m living here, I probably won&#x27;t go to the busy nightlife areas much, so I figured I&#x27;d take the chance. It&#x27;s one of Osaka&#x27;s biggest tourist spots, and it was a Saturday night, but it wasn&#x27;t so packed that you couldn&#x27;t walk. A lot of places still had seats, which was a bit of a relief.</p>
+<p>After the walk I went back to the hotel and took a bath. At my usual place in Nishinari the bath mat stinks to high heaven. Here it was just soaking wet and didn&#x27;t smell. That&#x27;s what you get at a fancy 3,000-yen hotel.</p>
+<p>Well, tomorrow is finally moving day. I climbed into bed buzzing with excitement.</p></div>
+</article>
+<article class="book-section" id="entry-5136">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.38</span> · <time datetime="2024-09-17">2024-09-17</time> · Osaka Living</p>
+    <h3>Exploring Osaka, Part 3</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5136.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;ve lived here for less than a month, and this is already my third outing report. I know I should save some of the fun for later, but I can&#x27;t help wanting to get out and explore…</p>
+<p class="subhead"><strong>■ Grand Green Osaka</strong></p>
+<p>Just under half of <strong>Grand Green Osaka</strong>, which I wrote about in <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5032.html">Osaka Is Something Else</a>, opened on September 6.</p>
+<p>It&#x27;s connected to Osaka Station by a pedestrian walkway, so it&#x27;s very easy to get to.</p>
+<p>The main attraction, <strong>Umekita Park</strong>, is one of the world&#x27;s largest urban parks directly connected to a major railway terminal. A green space this big amid the towers of Umeda makes for a cityscape Osaka can show off to the world.</p>
+<p>The lawns were open when the park first opened. Maybe they got trampled because there were too many people? The central lawn was off-limits. The natural grass I could walk on, though, was soft underfoot and felt great.</p>
+<p>Apparently this used to be a freight station. Redevelopment has made it look thoroughly modern. There&#x27;s no trace of Osaka&#x27;s usual jumble here.</p>
+<p>Since I was out anyway, I wanted to get something good to eat. Grand Green is on the north side of Osaka Station, so I went over to the south side to the Hanshin Department Store.</p>
+<p>First up was <strong>Hanshin&#x27;s famous ikayaki</strong>, a squid pancake. The sauce goes well with the chewy flour batter. There&#x27;s a decent amount of squid in it, and it&#x27;s flavorful. At 187 yen, the price is fair too.</p>
+<p>Then I tried <strong>Umeda Mixed Juice</strong>, in front of the Hanshin Railway ticket gates on the second basement floor. You pay 200 yen and they pour you a cup at the juice stand. There&#x27;s a bright citrus tang alongside the mellow sweetness of banana and peach. The ice gives it a bit of a crunch. This was excellent. For now, it&#x27;s my No. 1 thing to eat or drink in Osaka!</p>
+<p class="subhead"><strong>■ Namba</strong></p>
+<p>The area around Osaka and Umeda stations is known as Kita, while <strong>Namba and Shinsaibashi</strong> are known as <strong>Minami</strong>. Kita has a polished feel. Minami feels more like Osaka to me.</p>
+<p>I&#x27;ve mostly been sticking to Kita because it&#x27;s near home, but if I&#x27;ve come all the way to Osaka, I have to get to know Namba too.</p>
+<p>There&#x27;s been especially heavy development around Osaka Station in recent years, so I&#x27;m less likely to get lost in Namba. The underground shopping area is smaller too, which makes it relatively easy to find your way around.</p>
+<p>I started at a shopping mall called <strong>Namba Parks</strong>. Its outdoor Parks Garden runs from the second through the ninth floors, so you can climb the stairs surrounded by greenery. The greenery looks lovely from the top.</p>
+<p>Next was <strong>Sennichimae Doguyasuji Shopping Street</strong>. It&#x27;s lined with stores selling tableware and cooking equipment. Looking at all the tableware is fun, and the prices are reasonable enough that I&#x27;d come here to do my regular shopping. This being Osaka, the takoyaki makers stood out too.</p>
+<p>A short walk away is <strong>Kuromon Market</strong>. Food is the main draw here, with lots of stalls selling things like tuna and meat skewers you can eat as you walk. There are plenty of visitors from overseas, and I saw some of those rice bowls aimed at inbound tourists. I thought it might be a good spot for lunch next time.</p>
+<p>Finally, I headed for <strong>Dotonbori</strong>, probably Osaka&#x27;s No. 1 tourist spot. It doesn&#x27;t feel like you&#x27;ve arrived until you&#x27;ve seen that Glico sign. I took a proper walk along the Dotonbori River too. It really makes me feel like I&#x27;m in Osaka, so I&#x27;m sure I&#x27;ll come back many times.</p>
+<p>I&#x27;d been to the places I visited this time on earlier sightseeing and scouting trips, but back then I had no idea where they fit into Namba as a whole. I&#x27;ve made a bit of progress since then and can see where they are in relation to each other. I like the feeling of those dots connecting.</p>
+<p>There&#x27;s so much I want to eat in this area that I&#x27;d like to come at least once a month.</p>
+<p class="subhead"><strong>■ Okonomiyaki</strong></p>
+<p>I had a mystery shopping assignment in Kyobashi, so I went to nearby <strong>Okonomiyaki Hana</strong>.</p>
+<p>I ordered the basic pork-and-egg okonomiyaki for 750 yen. In true Kansai fashion, you can add rice and miso soup at lunch for another 200 yen, but they weren&#x27;t offering that on the day I went.</p>
+<p>The cabbage is finely chopped, and the batter tastes distinctly of egg. The sweet okonomiyaki sauce is delicious. It made me realize how good Osaka is at okonomiyaki.</p>
+<p>Nearly half the places on my list are okonomiyaki or takoyaki shops. While I&#x27;m living in Kansai, I&#x27;m going to pack away as much as I can.</p>
+<p>Since I was in the area, I also walked around the nearby <strong>Fujita Residence Site Park</strong>. Fujita was apparently one of Osaka&#x27;s most prominent wealthy men, and there&#x27;s a huge garden here in the middle of the city. Parts of it feel like a little forest. It&#x27;s soothing. It&#x27;s along the Okawa River, where I go jogging anyway, so I&#x27;ll work it into my route.</p></div>
+</article>
+<article class="book-section" id="entry-5774">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.39</span> · <time datetime="2026-06-12">2026-06-12</time> · Kobe Living</p>
+    <h3>Apartment Hunting for My Move to Kobe, Part ②</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5774.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I went to view apartments for my move to Kobe. Some had already been taken and others didn’t meet my requirements, so the only one left was my 7th choice.</p>
+<p>The effective rent is 62,000 yen a month, but with a kitchen that tiny and the other shortcomings, I can’t see it being worth the money.</p>
+<p>I came up with 4 options.</p>
+<ul><li><strong>A. Reluctantly take this apartment and go through with the move to Kobe.</strong></li></ul>
+<ul><li><strong>B. Look in a different part of Kobe, such as Rokkōmichi.</strong></li></ul>
+<ul><li><strong>C. Put off moving to Kobe for ten-odd years and move to Kyoto this time.</strong></li></ul>
+<ul><li><strong>D. Start over in about half a year and look in Kobe again. If nothing comes up, give up on the Kobe move and stay in Osaka.</strong></li></ul>
+<p>The first ones I ruled out were B and C.</p>
+<p>As for C, switching at the last minute to Kyoto, which wasn’t in the plan, just isn’t realistic. I haven’t even settled on a neighborhood. Nothing good is going to come of looking in a panic.</p>
+<p>As for B, I can already get to Kobe from Osaka. If I’m going out of my way to move there, I really want to be in the center.</p>
+<p>That leaves A and D.</p>
+<p>I ended up choosing <strong>A. Reluctantly take this apartment and go through with the move to Kobe</strong>.</p>
+<p>Call it pride in my life of moving around Japan.</p>
+<p>There’s no guarantee a good place will come on the market if I wait half a year. The options could easily be even worse.</p>
+<p>Even if I did find a place and move to Kobe then, a year and a half there would feel too short. Spending 2 years in Kobe would put my moving plans half a year behind schedule. That would make it less likely I’ll manage to live all over Japan, so I’d rather avoid it.</p>
+<p>What matters more than anything is living in Kobe, even with some compromises, and getting one step closer to living all across the country.</p>
+<p>It’s poor value, but it’s perfectly livable. Anywhere can feel like home once you get used to it. I’ll figure something out.</p>
+<p>The location is excellent. I couldn’t ask for a better base for exploring Kobe.</p>
+<p>I decided to overlook the amenities and put in an application for the lease.</p>
+<p>There had been an issue with the broker’s fee. But they’d shown me the apartment, and the fee came down to about 50%, so I stayed with the same agency.</p>
+<p>The upfront costs, including prepaid rent, look like they’ll come to a little under 250,000 yen.</p>
+<p>For now, I applied as a part-time worker. They said the guarantor company might ask for a bank balance certificate during screening.</p>
+<p>Screening takes about 3 to 10 days. I think it’ll be fine. All I can do now is wait for the result.</p>
+<p>It wasn’t a great deal, and I felt pretty deflated walking out of the real estate agency. Of all the rentals I’ve taken, this is the one I feel least satisfied with. But as I walked around Kobe, I started feeling hopeful.</p>
+<p>The apartment is so well located that the stretch of Kobe waterfront I’m walking through right now will be my jogging route.</p>
+<p>When I look back in 10 years, I’m sure this will be a good memory.</p>
+<p>I’m picturing my life in Kobe, now almost within reach.</p></div>
+</article>
+<article class="book-section" id="entry-5782">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.40</span> · <time datetime="2026-06-20">2026-06-20</time> · Kobe Living</p>
+    <h3>The Verdict on My Kobe Apartment Application</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5782.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I wasn&#x27;t thrilled with the apartment itself, but I applied for it because I wanted to go through with the move to Kobe.</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-5773.html">Viewing Places for My Move to Kobe ①</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-5774.html">Viewing Places for My Move to Kobe ②</a></p>
+<p>The screening result came back. <strong>I got rejected...</strong></p>
+<p>Seriously!?</p>
+<p>I was told the landlord said no.</p>
+<p>I&#x27;m guessing they weren&#x27;t too keen on someone without a steady job...</p>
+<p>A 41-year-old day laborer on 900,000 yen a year. Moving from Osaka to Kobe for no particular reason. It&#x27;s an apartment downtown, and the landlord could probably fill it just by waiting a little. I completely understand why they wouldn&#x27;t want to let some suspicious character in.</p>
+<p>The agent might not have been great either.</p>
+<p>Agents I&#x27;d dealt with before knew the neighborhoods and properties well. They&#x27;d warn me in advance if being unemployed made a place a long shot and steer me clear of it. So I figured that once I got as far as applying, I&#x27;d get through the screening.</p>
+<p>It didn&#x27;t work that way this time. We applied without any advance information or checks and got turned down by a landlord who wouldn&#x27;t take someone without a regular job.</p>
+<p>On top of that, it took eight days from applying to getting the rejection. If the answer was no, couldn&#x27;t they have told me a little sooner...?</p>
+<p>Still, it&#x27;s partly on me for failing to ask the agent whether the landlord would accept an unemployed tenant.</p>
+<p>I&#x27;ve learned my lesson, and now I have to find somewhere else. I&#x27;ll go back for another consultation.</p>
+<p>The deadline to say whether I was renewing came around, so I&#x27;ve already told the landlord in Osaka that I&#x27;m moving out. At this rate, I&#x27;ll end up homeless.</p>
+<p>I&#x27;m still set on moving to Kobe, even if it takes a bigger compromise.</p>
+<p>I do have limits on what I&#x27;ll take, though. It&#x27;s easy enough to get to Kobe from Osaka, so my cutoff for what I&#x27;ll accept is a little stricter than it would be for a move to another city.</p>
+<p>I have just under two months left in this apartment. I&#x27;ve told the landlord that I won&#x27;t renew, but I doubt they&#x27;ve started looking for the next tenant yet. It&#x27;s an individual landlord, so if things get desperate and I go back begging, I think we can work something out.</p>
+<p>For now, I&#x27;ll go for at least one more consultation and round of viewings to see if I can make the move to Kobe happen. If that falls through, I&#x27;ll beg my current landlord to let me renew. They might see I&#x27;m in a bind and ask for more rent or something, but I&#x27;ll have to live with it.</p>
+<p>In the absolute worst case, if Kobe falls through and I can&#x27;t renew my current lease either... I&#x27;ll have to take refuge at my parents&#x27; place for a while.</p></div>
+</article>
+<article class="book-section" id="entry-5802">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.41</span> · <time datetime="2026-07-09">2026-07-09</time> · Osaka Living</p>
+    <h3>For Semi-Retirement, I&#x27;d Pick Osaka</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5802.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>I&#x27;ve got less than a month left in Osaka, so I thought I&#x27;d start writing a few posts looking back on my time here.</p>
+<p>The main thing I want to say is this: if you&#x27;re going into semi-retirement, what city could be better?</p>
+<p>Three big factors after semi-retirement are <strong>part-time work</strong>, <strong>entertainment</strong>, and <strong>rent</strong>. Osaka has a remarkably good balance of the three.</p>
+<p>For part-time work, I&#x27;m only registered with one staffing agency. Even so, there&#x27;s plenty of work. I can skip regular shifts and turn down tedious jobs and still make close to the 1.08 million yen I need for semi-retirement. Some jobs send me out of town, and I&#x27;ve gotten to do some interesting gigs as well.</p>
+<p>On top of the part-time jobs, my mystery shopping, or MS, assignments shot up. I consistently do at least 20 a month.</p>
+<p>I happen to do part-time work and mystery shopping, but I think it&#x27;s fairly easy to find a source of income that suits you.</p>
+<p>There&#x27;s no shortage of things to do, either.</p>
+<p>The city is dotted with busy districts like Umeda, Namba, Shinsaibashi, Tennōji, and Kyōbashi. There are mountains of places to shop, eat, and drink. There are lots of sights and events, too. You can just head out to a game or a concert on a whim.</p>
+<p>Being able to get to Kyoto or Kobe easily is another big plus. The fare is around 400 yen each way. It takes less than an hour.</p>
+<p>Even with all those jobs and things to do, rents are still fairly reasonable.</p>
+<p>I live relatively close to the city center. Unless it&#x27;s the height of summer or raining, cycling to Umeda or Namba is easy. JR Osaka Loop Line and Osaka Metro stations are nearby, too. Even so, my rent is 54,000 yen. If you&#x27;re willing to settle for a smaller place or fewer amenities, there are places nearby in the 40,000-yen range.</p>
+<p>Sure, it&#x27;s more expensive than Fukuoka or Sapporo, but the difference is only about 10,000 yen. Given the amount of work and entertainment on offer, it&#x27;s more than worth it.</p>
+<p>What would a comparable location cost in Tokyo? Along the Yamanote Line, over 100,000 yen wouldn&#x27;t be surprising. If you want a place in the 50,000-yen range, you&#x27;d have to live a long way from the city center.</p>
+<p>No doubt Tokyo has more jobs and entertainment. To take advantage of them, you&#x27;d have to pay high rent. And Osaka is plenty if the idea is to earn 1.08 million yen for semi-retirement in the first place.</p>
+<p>To keep rent down, you&#x27;d end up too far from the center. That cuts the benefit of all those jobs and things to do in half. So isn&#x27;t central Osaka the better deal?</p>
+<p>There may be a case that Nagoya beats them all. But there&#x27;s no question Osaka is an excellent city for semi-retirement.</p>
+<p class="subhead"><strong>For semi-retirement, I&#x27;d pick Osaka</strong></p>
+<p>I&#x27;ve had a genuinely good two years here. In a way it&#x27;s been so comfortable, so much like easy mode, that I&#x27;m a little worried about how I&#x27;ll get on the next time I relocate.</p></div>
+</article>
+<article class="book-section" id="entry-5830">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 4.42</span> · <time datetime="2026-08-05">2026-08-05</time> · Kobe Living</p>
+    <h3>Life in Kobe Begins</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-5830.html">FC2 Original ↗</a>
+  </header>
+  <div class="prose"><p>In yesterday&#x27;s post I wrote that the movers had emptied my apartment in Osaka and that I&#x27;d set off myself. The Hanshin train crossed the Yodo River and reached Amagasaki Station, bringing my time in Osaka to a close.</p>
+<p>The train carried on to Kobe. When I got to the apartment, the movers were already there. My stuff was stacked in front of the door.</p>
+<p>They started bringing it in right away. They put the big pieces of furniture where I&#x27;d asked and set the cardboard boxes down wherever there was room. It took all of about 15 minutes.</p>
+<p>It wasn&#x27;t even 3 p.m. yet. I decided to leave everything where it was and get the paperwork out of the way first. Off I went to the Chuo Ward Office.</p>
+<p>Riding my bike through Kobe still felt like a dream.</p>
+<p>First I registered my move and had the address on my My Number card updated. That meant I could get on with the rest of the paperwork.</p>
+<p>Then I signed up for National Health Insurance, and that was it.</p>
+<p>Back home, I started unpacking. In about two hours I had things back to the way they were.</p>
+<p>I&#x27;ve got electricity and running water, the internet&#x27;s connected, and the TV works. It&#x27;s a livable place now, anyway.</p>
+<p>I went out for dinner. I picked Shikoro, a Chinese restaurant in front of Motomachi Station. They do set meals even at night.</p>
+<p>There was a good variety: eight-treasure stir-fry, shrimp tempura, and char siu. The soup and pickled mustard stem were good too. Kobe has plenty of Chinese food even outside Nankinmachi, its Chinatown. This place is also known for its takeaway pork buns, which I&#x27;d like to try next time.</p>
+<p>After dinner I did some shopping and rode my bike down to the harbor. Being able to see this view whenever I like is why I moved to Kobe.</p>
+<p>With my My Number card updated, I even squeezed in signing up for the gym on my first day. I just had a bath and a sauna there that day, then went home.</p>
+<p>Once I&#x27;d finished everything, I got into bed before midnight, but... Was I still buzzing from the move? Was it the light coming through where the curtains didn&#x27;t quite fit? Was it just the unfamiliar room? I couldn&#x27;t sleep at all. In the end, I only dozed a little around dawn.</p>
+<p>I&#x27;d stocked up the day before, so I was back to cooking for myself starting with breakfast. I&#x27;d hooked up the washing machine properly, and it ran just fine. Everyday life was back.</p>
+<p>Reaching semi-retirement in Fukuoka was chapter 1. Chapter 2 was Sapporo, chapter 3 Sendai, and chapter 4 Osaka. Chapter 5 of my semi-retirement, Kobe, has begun.</p></div>
+</article></section>
+<aside class="takeaway"><h3>Found this chronicle valuable? Give it a ★ Star on GitHub</h3><p>Compiled with explicit permission from Keisuke Kanamura as a completely free, non-commercial open-source edition. If this 15-year primary financial log helped your own planning, starring the repository helps more readers discover it.</p><a href="https://github.com/anneheartrecord/time-is-money-fire">Star on GitHub ↗</a></aside>
+<nav class="pager" aria-label="The Seven Volumes"><a href="./vol-3.html" rel="prev"><small>Previous Volume</small>← Volume III</a><a href="./vol-5.html" rel="next"><small>Next Volume</small>Volume V →</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-2808" data-section="entry-2808">§ 4.1 · Q&amp;A for September 20–30, 2018</a></li><li><a href="#entry-2796" data-section="entry-2796">§ 4.2 · Finding Fun in Pointless Little Things</a></li><li><a href="#entry-2812" data-section="entry-2812">§ 4.3 · Why I Have a Hard Time Taking Other People&#x27;s Advice</a></li><li><a href="#entry-2826" data-section="entry-2826">§ 4.4 · Is It Embarrassing for a Grown Man to Spend His Time Having Fun?</a></li><li><a href="#entry-2830" data-section="entry-2830">§ 4.5 · I&#x27;d Be Honored If You Saw That Even a Loser Like Me Can Have a Pretty Good Life</a></li><li><a href="#entry-3017" data-section="entry-3017">§ 4.6 · Why I Get Along So Well With My Parents After Semi-Retirement</a></li><li><a href="#entry-3013" data-section="entry-3013">§ 4.7 · One Year Into Semi-Retirement, Here&#x27;s How I Feel</a></li><li><a href="#entry-3243" data-section="entry-3243">§ 4.8 · Is my lonely, lazy life in semi-retirement doing me any harm?</a></li><li><a href="#entry-3264" data-section="entry-3264">§ 4.9 · I Work, I Quit, I Work a Little, and Somehow It’s All Wrong…</a></li><li><a href="#entry-3537" data-section="entry-3537">§ 4.10 · Why We Talk Past Each Other About Semi-Retirement</a></li><li><a href="#entry-4187" data-section="entry-4187">§ 4.11 · Hybrid Happiness</a></li><li><a href="#entry-4347" data-section="entry-4347">§ 4.12 · Q&amp;A: What Do I Think About FIRE With Just a Few Million Yen?</a></li><li><a href="#entry-4556" data-section="entry-4556">§ 4.13 · Five Years of Semi-Retirement: How I Feel Now</a></li><li><a href="#entry-4600" data-section="entry-4600">§ 4.14 · Why Proactive Semi-Retirement Is Hard</a></li><li><a href="#entry-4936" data-section="entry-4936">§ 4.15 · No alternative to semi-retirement as a last resort</a></li><li><a href="#entry-5260" data-section="entry-5260">§ 4.16 · I Don’t Think I’ve Gotten Across What I Mean by Passive Semi-Retirement</a></li><li><a href="#entry-5682" data-section="entry-5682">§ 4.17 · Eight Years of Semi-Retirement: How I&#x27;m Feeling Now</a></li><li><a href="#entry-5884" data-section="entry-5884">§ 4.18 · What Happens When You Have No Friends?</a></li><li><a href="#entry-2719" data-section="entry-2719">§ 4.19 · I Went to a Staffing Agency&#x27;s Orientation and Registration Session</a></li><li><a href="#entry-2874" data-section="entry-2874">§ 4.20 · I Took a Part-Time Gig Testing a Mobile Game</a></li><li><a href="#entry-3188" data-section="entry-3188">§ 4.21 · The Hourly Pay for Day Labor Is Actually Pretty Fair</a></li><li><a href="#entry-3383" data-section="entry-3383">§ 4.22 · Call Center Part-Time Job Update ⑤: The Grind Begins… and What Happened with the Girl I Added on LINE</a></li><li><a href="#entry-3838" data-section="entry-3838">§ 4.23 · I&#x27;m Appearing on TV Tonight</a></li><li><a href="#entry-3856" data-section="entry-3856">§ 4.24 · Working at Lake Akan Over Golden Week 2021, from Day 2 Evening to Day 5 Noon</a></li><li><a href="#entry-4188" data-section="entry-4188">§ 4.25 · What I Get Out of a Part-Time Gig Besides Money</a></li><li><a href="#entry-5155" data-section="entry-5155">§ 4.26 · Maybe It&#x27;s Time to Give Up Part-Time Work Too</a></li><li><a href="#entry-5366" data-section="entry-5366">§ 4.27 · I&#x27;m Back in Osaka</a></li><li><a href="#entry-3310" data-section="entry-3310">§ 4.28 · I Made a Moving Plan for the Rest of My Life</a></li><li><a href="#entry-3884" data-section="entry-3884">§ 4.29 · Three Years in Sapporo Are Up. Is Moving Every Three Years Best?</a></li><li><a href="#entry-3927" data-section="entry-3927">§ 4.30 · What’s It Like Living With a Three-Piece Unit Bath?</a></li><li><a href="#entry-3957" data-section="entry-3957">§ 4.31 · Where Is the Most Comfortable Place to Live, Climate-Wise?</a></li><li><a href="#entry-3991" data-section="entry-3991">§ 4.32 · Leaving Hokkaido, Part 2</a></li><li><a href="#entry-3993" data-section="entry-3993">§ 4.33 · I&#x27;ve Started My New Life in Sendai</a></li><li><a href="#entry-4000" data-section="entry-4000">§ 4.34 · My Gripes About Sendai</a></li><li><a href="#entry-4009" data-section="entry-4009">§ 4.35 · The Rent in Osaka Is Just Too High</a></li><li><a href="#entry-4723" data-section="entry-4723">§ 4.36 · One Thing Eastern Japan Clearly Does Better Than Western Japan</a></li><li><a href="#entry-5112" data-section="entry-5112">§ 4.37 · Life in Osaka Begins ①</a></li><li><a href="#entry-5136" data-section="entry-5136">§ 4.38 · Exploring Osaka, Part 3</a></li><li><a href="#entry-5774" data-section="entry-5774">§ 4.39 · Apartment Hunting for My Move to Kobe, Part ②</a></li><li><a href="#entry-5782" data-section="entry-5782">§ 4.40 · The Verdict on My Kobe Apartment Application</a></li><li><a href="#entry-5802" data-section="entry-5802">§ 4.41 · For Semi-Retirement, I&#x27;d Pick Osaka</a></li><li><a href="#entry-5830" data-section="entry-5830">§ 4.42 · Life in Kobe Begins</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">Original Author: Keisuke Kanamura (Kim) · Source: Time is money キムのセミリタイア日記 · Non-Commercial Open-Source Edition</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="Book Contents">
+  <header><h2>Book Contents</h2><form method="dialog"><button aria-label="Close">×</button></form></header>
+  <nav aria-label="Book Contents"><ul><li><a href="./index.html">Cover &amp; Prologue</a></li><li><a href="./vol-1.html">Volume I</a></li><li><a href="./vol-2.html">Volume II</a></li><li><a href="./vol-3.html">Volume III</a></li><li><a href="./vol-4.html" aria-current="page">Volume IV</a><ul class="spine-parts"><li><a href="#part-4-1">Chapter 1 · After the Suit Comes Off: Solitude, Social Gaze &amp; Defensive FIRE</a></li><li><a href="#part-4-2">Chapter 2 · Light-Work Experiments: Zero-Stress Gigs &amp; Going on TV</a></li><li><a href="#part-4-3">Chapter 3 · Multi-City Living: Field Notes from Sapporo, Sendai, Osaka &amp; Kobe</a></li></ul></li><li><a href="./vol-5.html">Volume V</a></li><li><a href="./vol-6.html">Appendix</a></li></ul><a href="./archive.html" class=archive-link>Full 5,383-Post Index</a></nav><nav class="section-links" aria-label="In This Volume"><p class="rail-heading">In This Volume</p><ul><li><a href="#entry-2808" data-section="entry-2808">§ 4.1 · Q&amp;A for September 20–30, 2018</a></li><li><a href="#entry-2796" data-section="entry-2796">§ 4.2 · Finding Fun in Pointless Little Things</a></li><li><a href="#entry-2812" data-section="entry-2812">§ 4.3 · Why I Have a Hard Time Taking Other People&#x27;s Advice</a></li><li><a href="#entry-2826" data-section="entry-2826">§ 4.4 · Is It Embarrassing for a Grown Man to Spend His Time Having Fun?</a></li><li><a href="#entry-2830" data-section="entry-2830">§ 4.5 · I&#x27;d Be Honored If You Saw That Even a Loser Like Me Can Have a Pretty Good Life</a></li><li><a href="#entry-3017" data-section="entry-3017">§ 4.6 · Why I Get Along So Well With My Parents After Semi-Retirement</a></li><li><a href="#entry-3013" data-section="entry-3013">§ 4.7 · One Year Into Semi-Retirement, Here&#x27;s How I Feel</a></li><li><a href="#entry-3243" data-section="entry-3243">§ 4.8 · Is my lonely, lazy life in semi-retirement doing me any harm?</a></li><li><a href="#entry-3264" data-section="entry-3264">§ 4.9 · I Work, I Quit, I Work a Little, and Somehow It’s All Wrong…</a></li><li><a href="#entry-3537" data-section="entry-3537">§ 4.10 · Why We Talk Past Each Other About Semi-Retirement</a></li><li><a href="#entry-4187" data-section="entry-4187">§ 4.11 · Hybrid Happiness</a></li><li><a href="#entry-4347" data-section="entry-4347">§ 4.12 · Q&amp;A: What Do I Think About FIRE With Just a Few Million Yen?</a></li><li><a href="#entry-4556" data-section="entry-4556">§ 4.13 · Five Years of Semi-Retirement: How I Feel Now</a></li><li><a href="#entry-4600" data-section="entry-4600">§ 4.14 · Why Proactive Semi-Retirement Is Hard</a></li><li><a href="#entry-4936" data-section="entry-4936">§ 4.15 · No alternative to semi-retirement as a last resort</a></li><li><a href="#entry-5260" data-section="entry-5260">§ 4.16 · I Don’t Think I’ve Gotten Across What I Mean by Passive Semi-Retirement</a></li><li><a href="#entry-5682" data-section="entry-5682">§ 4.17 · Eight Years of Semi-Retirement: How I&#x27;m Feeling Now</a></li><li><a href="#entry-5884" data-section="entry-5884">§ 4.18 · What Happens When You Have No Friends?</a></li><li><a href="#entry-2719" data-section="entry-2719">§ 4.19 · I Went to a Staffing Agency&#x27;s Orientation and Registration Session</a></li><li><a href="#entry-2874" data-section="entry-2874">§ 4.20 · I Took a Part-Time Gig Testing a Mobile Game</a></li><li><a href="#entry-3188" data-section="entry-3188">§ 4.21 · The Hourly Pay for Day Labor Is Actually Pretty Fair</a></li><li><a href="#entry-3383" data-section="entry-3383">§ 4.22 · Call Center Part-Time Job Update ⑤: The Grind Begins… and What Happened with the Girl I Added on LINE</a></li><li><a href="#entry-3838" data-section="entry-3838">§ 4.23 · I&#x27;m Appearing on TV Tonight</a></li><li><a href="#entry-3856" data-section="entry-3856">§ 4.24 · Working at Lake Akan Over Golden Week 2021, from Day 2 Evening to Day 5 Noon</a></li><li><a href="#entry-4188" data-section="entry-4188">§ 4.25 · What I Get Out of a Part-Time Gig Besides Money</a></li><li><a href="#entry-5155" data-section="entry-5155">§ 4.26 · Maybe It&#x27;s Time to Give Up Part-Time Work Too</a></li><li><a href="#entry-5366" data-section="entry-5366">§ 4.27 · I&#x27;m Back in Osaka</a></li><li><a href="#entry-3310" data-section="entry-3310">§ 4.28 · I Made a Moving Plan for the Rest of My Life</a></li><li><a href="#entry-3884" data-section="entry-3884">§ 4.29 · Three Years in Sapporo Are Up. Is Moving Every Three Years Best?</a></li><li><a href="#entry-3927" data-section="entry-3927">§ 4.30 · What’s It Like Living With a Three-Piece Unit Bath?</a></li><li><a href="#entry-3957" data-section="entry-3957">§ 4.31 · Where Is the Most Comfortable Place to Live, Climate-Wise?</a></li><li><a href="#entry-3991" data-section="entry-3991">§ 4.32 · Leaving Hokkaido, Part 2</a></li><li><a href="#entry-3993" data-section="entry-3993">§ 4.33 · I&#x27;ve Started My New Life in Sendai</a></li><li><a href="#entry-4000" data-section="entry-4000">§ 4.34 · My Gripes About Sendai</a></li><li><a href="#entry-4009" data-section="entry-4009">§ 4.35 · The Rent in Osaka Is Just Too High</a></li><li><a href="#entry-4723" data-section="entry-4723">§ 4.36 · One Thing Eastern Japan Clearly Does Better Than Western Japan</a></li><li><a href="#entry-5112" data-section="entry-5112">§ 4.37 · Life in Osaka Begins ①</a></li><li><a href="#entry-5136" data-section="entry-5136">§ 4.38 · Exploring Osaka, Part 3</a></li><li><a href="#entry-5774" data-section="entry-5774">§ 4.39 · Apartment Hunting for My Move to Kobe, Part ②</a></li><li><a href="#entry-5782" data-section="entry-5782">§ 4.40 · The Verdict on My Kobe Apartment Application</a></li><li><a href="#entry-5802" data-section="entry-5802">§ 4.41 · For Semi-Retirement, I&#x27;d Pick Osaka</a></li><li><a href="#entry-5830" data-section="entry-5830">§ 4.42 · Life in Kobe Begins</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="Search the book">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">Search the book</label>
+    <input type="search" id="search-input" placeholder="Search chapters &amp; text…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="Close">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"No matching entries.","load_error":"The index could not load. Reload to try again.","results":"{count} posts · Page {page} of {pages}","badge_in_book":"In Book","meta_comments":"Comments"}}</script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 
 日本博主 **金村圭介（キム / Kim）** 从 2012 年 1 月还是普通上班族时写下第一篇博客，到 2018 年 3 月以 33 岁之龄带着 4,189 万日元辞职实现半退休，再到 2026 年 12 月资产滚雪球至 8,567 万日元并开始规划“归零人生（Die With Zero）”，十五年、整整 180 个月零断更，写下了 5,383 篇真实记录。
 
-本项目经原作者金村圭介先生明确授权，从全站 5,383 篇一手档案中严选出 **106 篇高密度核心文章** ，并从 179 个月度财务账本中抽取完整时间序列，编译为 **简体中文、日文原典、英文** 三语对照的开源电子书与在线阅读网站。
+本项目经原作者金村圭介先生明确授权，从全站 5,383 篇一手档案中严选出 **200 篇高密度核心文章** ，并从 179 个月度财务账本中抽取完整时间序列，编译为 **简体中文、日文原典、英文** 三语对照的开源电子书与在线阅读网站。
 
 - **在线阅读网站（支持中/日/英即时切换）**：https://anneheartrecord.github.io/time-is-money-fire/
 
@@ -59,14 +59,12 @@
 # 运行全部离线单元测试（35 项）
 python3 -m unittest scripts/test_step1.py scripts/test_site_build.py
 
-# 校验 106 篇中/日/英翻译数字一致性与中文标点规范
+# 校验 200 篇中/日/英翻译数字一致性与中文标点规范
 python3 scripts/normalize_zh.py
 python3 scripts/verify_translations.py
 
-# 构建静态三语网站与三语印刷级 PDF
-python3 scripts/build_site.py
+# 用 Playwright 自带的 Chromium 生成三语 PDF 并刷新静态网站
 python3 scripts/build_pdfs.py
-python3 scripts/build_site.py
 
 # 运行本地子路径无头浏览器与 PDF 书签验收
 python3 scripts/verify_site_and_pdfs.py

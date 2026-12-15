@@ -1,6 +1,9 @@
-"""Build print-ready HTML and optionally render PDFs using local Chrome."""
+"""Build print-ready HTML and render offline PDFs with Playwright's Chromium."""
 
 import argparse
+import re
+import shutil
+import subprocess
 from pathlib import Path
 
 if __package__:
@@ -8,90 +11,106 @@ if __package__:
 else:
     import reader_content as rc
 
+KAMI_FONTS = Path.home() / ".gemini/config/skills/kami/assets/fonts"
+
+
+def toc_link(identifier, label):
+    return (f'<a href="#{identifier}"><span>{rc.esc(label)}</span>'
+            f'<span class="toc-leader" aria-hidden="true"></span><span class="toc-page"></span></a>')
+
 
 def print_toc(edition):
-    items = []
+    volumes = []
     for volume in edition.volumes:
         identifier = volume["id"]
-        chapters = "".join(
-            f'<li><a href="#entry-{entry["id"]}">{rc.esc(entry["title"])}</a></li>'
-            for entry in edition.in_volume(identifier)
-        )
-        items.append(f'<li><a href="#{identifier}">{rc.esc(volume["number"])} · '
-                     f'{rc.esc(volume["title"])}</a><ul>{chapters}</ul></li>')
-    return "".join(items)
+        parts = []
+        for part in edition.parts[identifier]:
+            chapters = "".join(
+                f'<li>{toc_link(f'entry-{entry["id"]}', f'{entry["section"]} · {entry["title"]}')}</li>'
+                for entry in part["chapters"]
+            )
+            parts.append(f'<li>{toc_link(part["id"], part["title"])}<ul>{chapters}</ul></li>')
+        heading = toc_link(identifier, f'{volume["number"]} · {volume["title"]}')
+        volumes.append(f'<li>{heading}<ul>{"".join(parts)}</ul></li>')
+    return "".join(volumes)
 
 
-def print_chapter(edition, entry):
-    esc, ui = rc.esc, edition.ui
-    anchor = f'entry-{entry["id"]}'
-    body, _ = rc.markdown(entry["body_md"], anchor, entry["url"], min_level=4)
-    if not body:
-        body = f'<p class="missing-notice">{esc(ui["missing"])}</p>'
-    return f"""
-<article class="chapter" id="{anchor}">
-  <header>
-    <h3>{esc(entry["title"])}</h3>
-    <p class="chapter-meta"><time datetime="{esc(entry["date"])}">{esc(entry["date"])}</time> · {esc(entry["category"])}<br>
-      <a class="source-url" href="{esc(entry["url"])}">{esc(entry["url"])}</a>
-    </p>
-  </header>
-  {body}
-</article>"""
-
-
-def print_volume(edition, volume, chart, milestones, annual):
-    esc, ui = rc.esc, edition.ui
+def print_volume(edition, volume, monthly, annual):
+    esc = rc.esc
     identifier = volume["id"]
-    intro, _ = rc.markdown(volume["intro_md"], f"{identifier}-intro", edition.book["source_blog_url"], min_level=3)
-    special = ""
-    if identifier == "vol-0":
-        prologue, _ = rc.markdown(edition.prologue, "print-prologue", edition.book["source_blog_url"], min_level=3)
-        special = (f'<section><h3>{esc(ui["prologue"])}</h3>{prologue}</section>'
-                   f'<section><h3>{esc(ui["chart_title"])}</h3>{chart}{milestones}</section>')
-    elif identifier == "vol-6":
-        special = f'<section><h3>{esc(ui["ledger_title"])}</h3>{rc.annual_table(edition, annual)}</section>'
-    chapters = "".join(print_chapter(edition, entry) for entry in edition.in_volume(identifier))
+    opening = rc.prologue_content(edition, monthly) if identifier == "vol-0" else ""
+    ledger = rc.ledger_section(edition, annual) if identifier == "vol-6" else ""
     return f"""
 <section class="volume" id="{identifier}">
-  <header class="volume-divider">
-    <p class="kicker">{esc(volume["number"])} · {esc(volume["period"])}</p>
-    <h2>{esc(volume["title"])}</h2>
+  <header class="volume-header">
+    <p class="eyebrow">{esc(volume["number"])} · {esc(volume["period"])}</p>
+    <h1>{esc(volume["title"])}</h1>
   </header>
-  {intro}{special}{chapters}
+  {opening}{rc.volume_intro(edition, volume)}{ledger}{rc.book_parts(edition, identifier)}
 </section>"""
+
+
+def print_styles():
+    local_fonts = "\n".join(
+        '@font-face {font-family: "TsangerJinKai02"; '
+        f'src: url("{(KAMI_FONTS / f"TsangerJinKai02-W0{weight // 100}.ttf").as_uri()}") format("truetype"); '
+        f'font-weight: {weight}; font-display: swap;}}'
+        for weight in (400, 500)
+    )
+    styles = [(rc.SRC / name).read_text(encoding="utf-8") for name in ("book.css", "print.css")]
+    return "\n".join([local_fonts, *styles])
 
 
 def build_html(root, build_dir):
     raw = rc.read_json(root / "data" / "raw" / "index.json", [])
     monthly, annual = rc.ledger_data(root, raw)
     manifest = rc.read_json(root / "data" / "book" / "manifest.json")
-    styles = (rc.SRC / "print.css").read_text(encoding="utf-8")
+    structure = rc.read_json(root / "data" / "book" / "structure.json")
+    styles = print_styles()
     print_files = {}
     esc = rc.esc
     for lang in rc.LANGUAGES:
-        edition = rc.Edition(root, lang, manifest)
+        edition = rc.Edition(root, lang, manifest, structure)
         book, ui = edition.book, edition.ui
-        chart, milestones = rc.wealth_chart(edition, monthly)
-        volumes = "".join(print_volume(edition, volume, chart, milestones, annual) for volume in edition.volumes)
+        volumes = "".join(print_volume(edition, volume, monthly, annual) for volume in edition.volumes)
         body = f"""
-<header class="cover">
-  <p class="kicker">2012–2026</p>
-  <h1>{esc(book["title"])}</h1>
-  <p class="subtitle">{esc(book["subtitle"])}</p>
-  <p>{esc(book["tagline"])}</p>
-  <p class="author">{rc.AUTHOR} · {esc(book["author_name"]) if lang == "en" else "Time is Money"}</p>
+<header class="cover book-cover">
+  <div>
+    <p class="cover-eyebrow">2012–2026 · {rc.AUTHOR}</p>
+    <h1>{esc(book["title"])}</h1>
+    <p class="subtitle">{esc(book["subtitle"])}</p>
+    <p class="tagline">{esc(book["tagline"])}</p>
+  </div>
+  <p class="cover-meta">{rc.AUTHOR} · 2012–2026 · {esc(book["compiler_name"])}</p>
 </header>
-<section class="colophon"><h2>{esc(ui["permission"])}</h2>{rc.permission(edition)}</section>
+<section class="colophon">
+  <h2>{esc(ui["permission"])}</h2>
+  <div class="callout prose">{rc.permission(edition)}</div>
+  {rc.takeaway(edition, "callout")}
+</section>
 <nav class="print-toc" aria-label="{esc(ui["sidebar_title"])}">
   <h2>{esc(ui["sidebar_title"])}</h2><ul>{print_toc(edition)}</ul>
 </nav>
-{volumes}"""
+{volumes}
+<div class="back-matter">{rc.takeaway(edition, "takeaway callout")}</div>"""
         path = build_dir / f"book-print-{lang}.html"
-        rc.write_text(path, rc.template("print.html", language=edition.language, title=esc(book["title"]), styles=styles, body=body))
+        rc.write_text(path, rc.template(
+            "print.html", language=edition.language, title=esc(book["title"]), author=esc(book["author_name"]),
+            description=esc(book["subtitle"]), styles=styles, body=body,
+        ))
         print_files[lang] = path
         print(f"Wrote {path}")
     return print_files
+
+
+def toc_page_numbers(pdf, pdfinfo):
+    result = subprocess.run([pdfinfo, "-dests", "-"], input=pdf, capture_output=True, check=True)
+    destinations = re.findall(
+        r'^\s*(\d+)\s+\[.*?\] "(vol-[\d-]+|part-[\d-]+|entry-\d+)"',
+        result.stdout.decode("utf-8"), re.MULTILINE,
+    )
+    return {identifier: page for page, identifier in destinations}
+
 
 
 def render_pdfs(print_files, docs_dir):
@@ -99,25 +118,31 @@ def render_pdfs(print_files, docs_dir):
 
     pdf_dir = docs_dir / "pdf"
     pdf_dir.mkdir(parents=True, exist_ok=True)
-    header = ('<div style="width:100%;padding:0 18mm;font:8px Georgia;color:#57646b">'
-              'Time is Money</div>')
-    footer = ('<div style="width:100%;text-align:center;font:8px Georgia;color:#57646b">'
-              '<span class="pageNumber"></span> / <span class="totalPages"></span></div>')
+    pdfinfo = shutil.which("pdfinfo")
+    options = {"prefer_css_page_size": True, "print_background": True, "outline": True, "tagged": True}
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(executable_path=rc.CHROME, headless=True)
+        browser = playwright.chromium.launch(args=rc.chromium_args())
         try:
             page = browser.new_page()
-            page.route("http*://**", lambda route: route.abort())
+            page.route(re.compile(r"^https?://"), lambda route: route.abort())
             for lang, html_path in print_files.items():
                 page.goto(html_path.resolve().as_uri(), wait_until="load")
                 page.evaluate("document.fonts.ready")
+                if lang == "zh":
+                    loaded = page.evaluate("""() => [400, 500].every(weight =>
+                        [...document.fonts].some(font => font.family === "TsangerJinKai02" &&
+                            font.weight === String(weight) && font.status === "loaded"))""")
+                    if not loaded:
+                        raise RuntimeError(f"Could not load both Kami font weights from {KAMI_FONTS}")
+                if pdfinfo:
+                    numbers = toc_page_numbers(page.pdf(**options), pdfinfo)
+                    page.evaluate("""numbers => {
+                        for (const link of document.querySelectorAll(".print-toc a")) {
+                            link.querySelector(".toc-page").textContent = numbers[link.hash.slice(1)] || "";
+                        }
+                    }""", numbers)
                 destination = pdf_dir / rc.pdf_filename(lang)
-                page.pdf(
-                    path=destination, format="A4", print_background=True, display_header_footer=True,
-                    header_template=header, footer_template=footer,
-                    margin={"top": "20mm", "bottom": "20mm", "left": "18mm", "right": "18mm"},
-                    outline=True, tagged=True,
-                )
+                page.pdf(path=destination, **options)
                 print(f"Wrote {destination}")
         finally:
             browser.close()
@@ -125,7 +150,7 @@ def render_pdfs(print_files, docs_dir):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--html-only", action="store_true", help="Skip Playwright and Chrome")
+    parser.add_argument("--html-only", action="store_true", help="Skip Playwright and PDF rendering")
     parser.add_argument("--root", type=Path, default=rc.ROOT, help="Project data root")
     parser.add_argument("--build-dir", type=Path)
     parser.add_argument("--docs-dir", type=Path)

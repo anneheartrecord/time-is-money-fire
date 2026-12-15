@@ -6,43 +6,798 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>觉醒与苦行：普通上班族的原始积累</title>
 <script src="../assets/theme.js"></script>
+<link rel="stylesheet" href="../assets/book.css">
 <link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.3.1/index.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-sc@5.3.1/400.css">
 <script src="../assets/app.js" defer></script>
 </head>
 <body>
 
 <a class="skip-link" href="#main-content">跳到正文</a>
+<div class="reading-progress-bar" aria-hidden="true"></div>
 <header class="topbar">
   <div class="topbar-inner">
+    <button class="mobile-toc-button" id="toc-trigger" type="button" aria-haspopup="dialog" aria-controls="mobile-drawer">目录</button>
     <a href="./index.html" class="brand">Time is Money</a>
-    <nav class="topnav"><a href="./index.html">首页与序卷</a><a href="./archive.html">全站 5,383 篇总目录</a><a href="./index.html#pdf">下载 PDF</a></nav>
-    <div class="search" id="book-search">
-      <label class="sr-only" for="search-input">书内搜索</label>
-      <input type="search" id="search-input" placeholder="搜索书内章节标题与正文…"
-        autocomplete="off" aria-controls="search-results" aria-expanded="false">
-      <div class="search-results" id="search-results" hidden></div>
+    <div class="topnav">
+      <button class="pill" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="book-search"
+        aria-keyshortcuts="Meta+K Control+K" aria-label="书内搜索" title="书内搜索">⌘K</button>
+      <a href="../pdf/time-is-money-zh.pdf" title="下载 PDF">PDF</a>
+      <a href="https://github.com/anneheartrecord/time-is-money-fire" class="pill nav-star" aria-label="★ Star 仓库" title="★ Star 仓库">★ Star</a>
+      <nav class="languages" aria-label="语言"><a href="./vol-1.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh" aria-current="page">中</a><a href="../ja/vol-1.html" lang="ja" hreflang="ja" data-lang="ja">日</a><a href="../en/vol-1.html" lang="en" hreflang="en" data-lang="en">EN</a></nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" title="切换主题" aria-pressed="false">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
+      </button>
     </div>
-    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换主题" title="切换主题" aria-pressed="false">
-      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15a8 8 0 0 1-11-11A8.5 8.5 0 1 0 20 15Z"/></svg>
-    </button>
-    <nav class="languages" aria-label="语言"><a href="./vol-1.html" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh" aria-current="page">简体中文</a><a href="../ja/vol-1.html" lang="ja" hreflang="ja" data-lang="ja">日本語</a><a href="../en/vol-1.html" lang="en" hreflang="en" data-lang="en">English</a></nav>
   </div>
 </header>
 <div class="reader">
-<aside class="sidebar"><details data-responsive><summary>全书七卷目录</summary><nav aria-label="全书七卷目录"><ul><li><a href="./vol-0.html">序卷 · 导读与十五年财富全景图</a></li><li><a href="./vol-1.html" aria-current="page">第一卷 · 觉醒与苦行：普通上班族的原始积累</a></li><li><a href="./vol-2.html">第二卷 · 临界点与纵身一跃：33 岁的半退休决断</a></li><li><a href="./vol-3.html">第三卷 · 金钱哲学与复利引擎：从人力储蓄到资本驱动</a></li><li><a href="./vol-4.html">第四卷 · 半退休后的真实日常：轻劳动、低欲望与多城游牧</a></li><li><a href="./vol-5.html">第五卷 · 下半场新命题：Die With Zero 与把钱花完的勇气</a></li><li><a href="./vol-6.html">附录卷 · 十五年原始财务档案汇编</a></li></ul></nav></details></aside>
-<main id="main-content">
-<header class="page-heading">
+<aside class="sidebar"><p class="rail-heading">全书七卷目录</p><nav aria-label="全书七卷目录"><ul><li><a href="./index.html">封面与序卷</a></li><li><a href="./vol-1.html" aria-current="page">第一卷</a><ul class="spine-parts"><li><a href="#part-1-1">第一章 · 起步期的底牌：防卫资金、砍掉保险与资产配置</a></li><li><a href="#part-1-2">第二章 · 职场防御战：个体户心态、少加班与极简省钱术</a></li><li><a href="#part-1-3">第三章 · 逼近临界点：三千万台阶与最后的工薪峰值</a></li></ul></li><li><a href="./vol-2.html">第二卷</a></li><li><a href="./vol-3.html">第三卷</a></li><li><a href="./vol-4.html">第四卷</a></li><li><a href="./vol-5.html">第五卷</a></li><li><a href="./vol-6.html">附录</a></li></ul><a href="./archive.html" class=archive-link>全站 5,383 篇总目录</a></nav></aside>
+<main class="book-sheet" id="main-content">
+<header class="volume-header" id="top">
   <p class="eyebrow">第一卷 · 2012–2017</p>
   <h1>觉醒与苦行：普通上班族的原始积累</h1>
 </header>
-<div class="prose volume-intro"><p>这一卷记录了金村先生在职期间长达六年的蓄水期。面对日复一日的职场消耗与社劳士资格考试的挫败，他没有选择报复性消费来麻醉自己，而是通过极简居住、自炊与斩断非必要保险，把工薪储蓄率推到极限。工作第八年时，他用大约 2,600 万日元工资结余加上 900 万日元投资收益，将总资产推上 3,569 万日元台阶，第一次真正触摸到自由的边缘。</p></div>
+<div class="lead prose"><p>这一卷记录了金村先生在职期间长达六年的蓄水期。面对日复一日的职场消耗与社劳士资格考试的挫败，他没有选择报复性消费来麻醉自己，而是通过极简居住、自炊与斩断非必要保险，把工薪储蓄率推到极限。工作第八年时，他用大约 2,600 万日元工资结余加上 900 万日元投资收益，将总资产推上 3,569 万日元台阶，第一次真正触摸到自由的边缘。</p></div>
+<nav class="volume-outline" aria-label="本卷主题与篇章"><div><a href="#part-1-1">第一章 · 起步期的底牌：防卫资金、砍掉保险与资产配置</a><ul><li><a href="#entry-3" title="应急生活金和无风险现金资产">§ 1.1</a></li><li><a href="#entry-8" title="长期全球分散投资就这么没吸引力吗？">§ 1.2</a></li><li><a href="#entry-9" title="单身的人为什么要买保险呢？">§ 1.3</a></li><li><a href="#entry-12" title="我的资产配置是怎么变的">§ 1.4</a></li><li><a href="#entry-16" title="我觉得独居男生最能省钱的地方是吃饭和酒局">§ 1.5</a></li><li><a href="#entry-290" title="我这个不成器的上班族，怎么用4年半攒下1000 万日元：收入篇">§ 1.6</a></li><li><a href="#entry-291" title="我这个没出息的上班族，怎么在 4 年半里攒下 1000 万日元（支出篇）">§ 1.7</a></li><li><a href="#entry-293" title="我这个没出息的上班族，怎么在4年半里攒到1000 万日元（投资篇）">§ 1.8</a></li><li><a href="#entry-383" title="今年要做的 50 件事：2012 年完成的第 15 到第 26 项">§ 1.9</a></li><li><a href="#entry-390" title="这一年辛苦了……我自己！">§ 1.10</a></li><li><a href="#entry-724" title="普通人想早点半退休，少不了一个条件">§ 1.11</a></li><li><a href="#entry-731" title="制定提前半退休计划（投资回报率 2%）">§ 1.12</a></li></ul></div><div><a href="#part-1-2">第二章 · 职场防御战：个体户心态、少加班与极简省钱术</a><ul><li><a href="#entry-836" title="我们个个都是个体户">§ 1.13</a></li><li><a href="#entry-837" title="工资（2013 年 12 月）">§ 1.14</a></li><li><a href="#entry-1131" title="有些事比挣加班费更重要">§ 1.15</a></li><li><a href="#entry-1183" title="管资产，金额比百分比重要">§ 1.16</a></li><li><a href="#entry-1278" title="怎么买到便宜的青春 18 车票">§ 1.17</a></li><li><a href="#entry-1282" title="我在2014年怎么用故乡纳税">§ 1.18</a></li><li><a href="#entry-1347" title="只要不用上班，很多事我都能忍">§ 1.19</a></li><li><a href="#entry-1495" title="总有人问我，不上班你干什么啊……">§ 1.20</a></li><li><a href="#entry-1599" title="很多人压根不想省钱，我偏要省！">§ 1.21</a></li><li><a href="#entry-1645" title="有能免费打发时间的爱好，日子就好过多了">§ 1.22</a></li><li><a href="#entry-1681" title="压力大就会乱花钱吗？">§ 1.23</a></li><li><a href="#entry-1688" title="我把工作时间砍掉了不少">§ 1.24</a></li><li><a href="#entry-1691" title="我 2015 年的年收入出炉了！">§ 1.25</a></li><li><a href="#entry-2481" title="你们哪用得着智能手机啊！">§ 1.26</a></li><li><a href="#entry-2495" title="上班时，我想尽量少出手">§ 1.27</a></li></ul></div><div><a href="#part-1-3">第三章 · 逼近临界点：三千万台阶与最后的工薪峰值</a><ul><li><a href="#entry-1913" title="说实话，现在就半退休大概也撑得住">§ 1.28</a></li><li><a href="#entry-1968" title="才知道，原来便宜的 SIM 卡也能打电话！">§ 1.29</a></li><li><a href="#entry-2058" title="自由的时间是无价的，我一定要把它挣到手">§ 1.30</a></li><li><a href="#entry-2067" title="今年要做的 100 件事完成了多少？2016 年 11 月">§ 1.31</a></li><li><a href="#entry-2072" title="2016 年 11 月资产决算">§ 1.32</a></li><li><a href="#entry-2103" title="2016 年要做的 100 件事：完成情况">§ 1.33</a></li><li><a href="#entry-2220" title="写给上班才2周就想辞职的你们（怎么在公司待下去）">§ 1.34</a></li><li><a href="#entry-2469" title="2017 年 11 月资产决算">§ 1.35</a></li><li><a href="#entry-2500" title="2017 年收入">§ 1.36</a></li></ul></div></nav>
 
-<section class="content-section" aria-labelledby="chapters">
-  <h2 id="chapters">章节</h2><ol class="chapter-list"><li><h3><a href="./entry-3.html">应急生活金和无风险现金资产</a></h3><p class="metadata"><span>发布日期 <time datetime="2012-01-16">2012-01-16</time></span> · <span>分类 资产管理</span> · <span>原帖评论 0</span></p><p>我把钱分成应急生活金、无风险现金资产和风险资产三部分。应急金留出约半年的生活费，工资和奖金里能稳定拿出的钱用来定投，剩下的先存起来。</p></li><li><h3><a href="./entry-9.html">单身的人为什么要买保险呢？</a></h3><p class="metadata"><span>发布日期 <time datetime="2012-01-23">2012-01-23</time></span> · <span>分类 金钱观</span> · <span>原帖评论 0</span></p><p>刚工作时，我看身边的人都买了寿险，自己也差点跟着买。学过理财才发现，有公共医保和一点存款，我其实用不着再买商业医疗险。</p></li><li><h3><a href="./entry-12.html">我的资产配置是怎么变的</a></h3><p class="metadata"><span>发布日期 <time datetime="2012-01-27">2012-01-27</time></span> · <span>分类 投资</span> · <span>原帖评论 0</span></p><p>现在的目标配置已经稳定了大约 1 年。回头看刚开始投资的那 1 年半，我先后调整了日本债券、大宗商品和新兴市场债券的占比。</p></li><li><h3><a href="./entry-383.html">今年要做的 50 件事：2012 年完成的第 15 到第 26 项</a></h3><p class="metadata"><span>发布日期 <time datetime="2012-12-22">2012-12-22</time></span> · <span>分类 年度目标</span> · <span>原帖评论 0</span></p><p>今年的 50 项清单中，又有 12 项可以打勾了。大多是要坚持一整年的事。</p></li><li><h3><a href="./entry-390.html">这一年辛苦了……我自己！</a></h3><p class="metadata"><span>发布日期 <time datetime="2012-12-28">2012-12-28</time></span> · <span>分类 工作与职场</span> · <span>原帖评论 0</span></p><p>今天是今年最后一个工作日。为了 40 岁能半退休，明年我的目标还是一样，能每天去上班就够了。</p></li><li><h3><a href="./entry-836.html">我们个个都是个体户</a></h3><p class="metadata"><span>发布日期 <time datetime="2013-12-19">2013-12-19</time></span> · <span>分类 工作与职场</span> · <span>原帖评论 0</span></p><p>在我看来，上班族就像一个个独立的个体户。大家一起做事，说到底也是为了各自的利益。</p></li><li><h3><a href="./entry-837.html">工资（2013 年 12 月）</a></h3><p class="metadata"><span>发布日期 <time datetime="2013-12-20">2013-12-20</time></span> · <span>分类 工薪收入</span> · <span>原帖评论 0</span></p><p>这个月到手 239,775 日元，全年到手 3,774,141 日元。我也盘点了这一年的工作，给明年带新人的自己定了个及格线。</p></li><li><h3><a href="./entry-1278.html">怎么买到便宜的青春 18 车票</a></h3><p class="metadata"><span>发布日期 <time datetime="2014-12-24">2014-12-24</time></span> · <span>分类 极简节约</span> · <span>原帖评论 0</span></p><p>过年回老家，我先在拍卖网站卖掉用不上的 2 次乘车额度，再买整张青春 18 车票。</p></li><li><h3><a href="./entry-1282.html">我在2014年怎么用故乡纳税</a></h3><p class="metadata"><span>发布日期 <time datetime="2014-12-29">2014-12-29</time></span> · <span>分类 极简节约</span> · <span>原帖评论 0</span></p><p>今年省钱最多的一招，是第一次用上故乡纳税。我捐了3 万日元，拿到了购物卡、大米和肉，也想好了明年怎么挑。</p></li><li><h3><a href="./entry-1688.html">我把工作时间砍掉了不少</a></h3><p class="metadata"><span>发布日期 <time datetime="2015-12-24">2015-12-24</time></span> · <span>分类 工作与职场</span> · <span>原帖评论 0</span></p><p>今年我少加了 77 小时的班，还多休了 4.5 天带薪假，加起来少干了约 14 天。我也记下了自己是怎么做到的。</p></li><li><h3><a href="./entry-1691.html">我 2015 年的年收入出炉了！</a></h3><p class="metadata"><span>发布日期 <time datetime="2015-12-25">2015-12-25</time></span> · <span>分类 工薪收入</span> · <span>原帖评论 0</span></p><p>2015 年我的年收入是 5,327,349 日元，比上一年多了 450,298 日元。离半退休还有 7 年，我得试试新东西，让自由时间比工资更值钱。</p></li><li><h3><a href="./entry-2067.html">今年要做的 100 件事完成了多少？2016 年 11 月</a></h3><p class="metadata"><span>发布日期 <time datetime="2016-11-29">2016-11-29</time></span> · <span>分类 年度目标</span> · <span>原帖评论 0</span></p><p>11 月完成了 3 项年度目标：新增至少 5 个友情链接、Twitter 粉丝达到 600 人、去市民泳池游泳。现在还有 31 项目标。</p></li><li><h3><a href="./entry-2072.html">资产状况：2016 年 11 月</a></h3><p class="metadata"><span>发布日期 <time datetime="2016-11-30">2016-11-30</time></span> · <span>分类 资产状况</span> · <span>原帖评论 0</span></p><p>总资产较上月增加 141 万日元，以 3,230 万日元刷新纪录。离能安心半退休的目标，我大概才走了一半。</p></li><li><h3><a href="./entry-2103.html">2016 年要做的 100 件事：完成情况</a></h3><p class="metadata"><span>发布日期 <time datetime="2016-12-31">2016-12-31</time></span> · <span>分类 年度目标</span> · <span>原帖评论 0</span></p><p>年初列的 100 个目标，全年完成了 39 个。回头看，有些事只要再主动一点，本来也能做到。</p></li><li><h3><a href="./entry-2469.html">资产状况（2017 年 11 月）</a></h3><p class="metadata"><span>发布日期 <time datetime="2017-11-30">2017-11-30</time></span> · <span>分类 资产状况</span> · <span>原帖评论 0</span></p><p>11 月底，我的总资产创下 4,099 万日元的新高。离职前，我想攒到 4,200 万日元。</p></li><li><h3><a href="./entry-2481.html">你们哪用得着智能手机啊！</a></h3><p class="metadata"><span>发布日期 <time datetime="2017-12-13">2017-12-13</time></span> · <span>分类 极简节约</span> · <span>原帖评论 0</span></p><p>电车上用智能手机的人，大多在打游戏或聊 LINE。我自己也还没把手机用到值回票价，接下来想试着把更多电脑上的事挪到手机上。</p></li><li><h3><a href="./entry-2495.html">上班时，我想尽量少出手</a></h3><p class="metadata"><span>发布日期 <time datetime="2017-12-26">2017-12-26</time></span> · <span>分类 工作与职场</span> · <span>原帖评论 0</span></p><p>我接电话大概有一半会出错，于是想出了一个保住自己的办法。少接电话，少管闲事，熬到半退休。</p></li><li><h3><a href="./entry-2500.html">2017 年收入</a></h3><p class="metadata"><span>发布日期 <time datetime="2017-12-27">2017-12-27</time></span> · <span>分类 工薪收入</span> · <span>原帖评论 0</span></p><p>今年的年收入是 5760301 日元，比去年多了 299043 日元。我明年 3 月就要半退休，这大概会是我这辈子的收入峰值。</p></li></ol>
-</section></main>
-<aside class="toc"><details data-responsive><summary>本页目录</summary><nav aria-label="本页目录"><ul><li><a href="#chapters">章节</a></li></ul></nav></details></aside>
+<section class="thematic-part" id="part-1-1"><h2>第一章 · 起步期的底牌：防卫资金、砍掉保险与资产配置</h2><div class="part-bridge prose"><p>刚起步时没有高薪光环，作者先把钱划成应急生活金、无风险现金与风险资产三块，砍掉单身人士不必要的商业保险，确立长期分散定投框架。</p></div>
+<article class="book-section" id="entry-3">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.1</span> · <time datetime="2012-01-16">2012-01-16</time> · 资产管理</p>
+    <h3>应急生活金和无风险现金资产</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-3.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>翻看做指数投资的人写的博客，大家都说应急生活金很重要。 我也这么想。我现在好歹还有份工作，可工作能力不怎么样，好几次都想过要不干了。以后可能失业，也可能换工作，说不准还会生病。手里有笔应急生活金，碰上这些事能安心一点，行情跌了也能少些压力，继续投下去。我很认同这笔钱的重要性。</p>
+<p>我把资产分成应急生活金、无风险现金资产和风险资产 3 类来管。 我是这么划分的：</p>
+<ul><li>应急生活金：没有本金亏损的风险，马上就能拿到现金。比如现金、活期存款等。</li></ul>
+<ul><li>无风险现金资产：没有本金亏损的风险，几天内就能拿到现金。比如 MRF、MMF、定期存款、国债等。</li></ul>
+<ul><li>风险资产：有本金亏损风险的产品。比如投资基金、ETF、股票、债券等。</li></ul>
+<p>应急生活金是几十分钟就能变成现金的资产，利息我不在意。活期存款对我来说就跟钱包或存钱罐差不多。 无风险现金资产是在保住本金的前提下，争取稍微高一点的收益。现在我把这部分钱存进了网上银行的定期存款。 风险资产这边，我会留意资产配置，用指数基金和 ETF 做长期的全球分散投资。</p>
+<p>具体怎么分呢？我在应急生活金里留出大约半年的生活费，再算出每月工资和奖金里肯定能拿出来的金额，用这笔钱定投。余下的钱就放到无风险现金资产里。要是这部分钱攒得比预想的多，我也会拿一些去买风险资产。</p>
+<p>我按这个办法管好这 3 类资产，提醒自己别在风险资产上押太多，也别投得畏手畏脚。</p></div>
+</article>
+<article class="book-section" id="entry-8">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.2</span> · <time datetime="2012-01-22">2012-01-22</time> · 投资</p>
+    <h3>长期全球分散投资就这么没吸引力吗？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-8.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我平时不会主动跟身边的人说自己在投资，也没刻意瞒着。大概就是聊到那个份上，我才会提一嘴。</p>
+<p>真聊起来，我倒是想好好讲讲长期全球分散投资的好处。可很少有机会细说，往往刚聊几句，话题就转开了。我想，多半是我自己不太会聊天。</p>
+<p>不过，夏天倒有一次机会，说不定能好好讲讲长期全球分散投资的好处。 有个同事知道我在投资，就来问我怎么投。 我一想，这可是个推广这套投资方法的机会，就把内藤忍的<a href="https://www.amazon.co.jp/%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AF%E6%A0%AA%E3%82%92%E8%B2%B7%E3%81%86%E3%81%AA-%E6%97%A5%E7%B5%8C%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E5%86%85%E8%97%A4-%E5%BF%8D/dp/4532260442">《新手别买股票！》</a>和山崎元的<a href="https://www.amazon.co.jp/s/ref=nb_sb_ss_i_0_3?__mk_ja_JP=%83J%83%5E%83J%83i&amp;url=search-alias%3Dstripbooks&amp;field-keywords=%92%B4%8A%C8%92P%82%A8%8B%E0%82%CC%89%5E%97p%8Fp&amp;sprefix=%92%B4%8A%C8%92P%2Cstripbooks%2C241">《超简单的理财术》</a>借给了他。</p>
+<p>过了几天，我满怀期待地问同事读后感，结果他好像没怎么被打动。 原来他问我之前就对外汇交易感兴趣，书也买了，早就打定主意要做外汇，来问我只是想听个参考。 他说现在还在做模拟交易，等再熟悉一点就正式下场。 顺带一提，他说模拟交易已经赚了几万日元。</p>
+<p>外汇交易是典型的零和游戏，算上手续费就是负和，实在不该拿它当理财的主力。更别说一个才翻过一点书的新手，贸贸然闯进去，就跟光着身子在草原上走一样。四周全是食肉野兽，转眼就得被吃掉。</p>
+<p>那位同事工作能力甩我这个拖后腿的几条街，平时没少教我，也常帮我解围。我也不好当面泼冷水，就说：“风险还挺大的。回头怎么样，再跟我说说。”</p>
+<p>前几天，我又问他：“最近外汇做得怎么样？”</p>
+<p>他说：“刚开始赚了差不多 10 万日元，后来汇率往反方向走，又亏了差不多 20 万日元……我觉得买进卖出太频繁也不行，最近就很少做了。一开始觉得挺简单，真往反方向走就难了。亏得越多，越舍不得卖。算是交了笔学费吧。”</p>
+<p>我又一次觉得，就算工作再出色，外行也不该轻易碰外汇。 一上来就选高风险的投法，哪怕开头靠新手运气赚了一点，很快也会亏钱，然后退出市场。书上写的典型投资失败案例，就是这样。</p>
+<p>我现在还是想跟他讲讲长期全球分散投资的好处，可就算再费力推介，他现在大概也听不进去。 对投资感兴趣的人，是不是都想着一把赚大的，所以觉得踏踏实实做长期全球分散投资没什么意思？</p></div>
+</article>
+<article class="book-section" id="entry-9">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.3</span> · <time datetime="2012-01-23">2012-01-23</time> · 金钱观</p>
+    <h3>单身的人为什么要买保险呢？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-9.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我一直想多懂点跟钱有关的事，所以早就开始挑些看着有意思的资格考试来学。现在已经拿到了理财规划师 FP 3 级和 2 级资格。</p>
+<p>我觉得，跟钱有关的知识，光是不懂就会让人吃不少亏。别的事大概也一样。</p>
+<p>稀里糊涂地听别人推荐，跟着买了寿险、医疗险，就是个典型。我自己没学之前，对寿险也是无知得有点丢人。定期寿险、终身寿险、两全保险有什么区别，我一点也不知道。准确地说，我连名字都没听过。</p>
+<p>记得上班第一年，我发现单位的前辈几乎都买了寿险，顿时慌得不行。我当时想：“我连寿险怎么回事都不知道，身边的人却都懂，还知道怎么管风险。我也太没见过世面了吧。大家真厉害，就我被甩在后头。”</p>
+<p>于是我随手上网查了一下。有人说，刚上班的人用不着太高的身故保额，够办葬礼就行，不过还是该买份医疗险防着生病。我觉得有道理，就想着要不要找个保险咨询柜台问问。</p>
+<p>结果嫌麻烦，一直没去，这事也就搁下了。</p>
+<p>现在想想，幸好当时没去。</p>
+<p>看病花的钱，我觉得有公共医保就够了。医疗费真高起来，还有高额疗养费制度。再说，很多商业医疗险要住院才赔，可现在平均住院天数越来越短了。</p>
+<p>就算病了，公共医保也能报销不少，住院一般也不用住那么久，还有伤病津贴可以领。手里只要有点存款，就不用太为钱发愁。</p>
+<p>在这种情况下，还特地去买一份平均算下来会亏钱的医疗险，我觉得实在太浪费了。</p>
+<p>当时我要是真去了保险咨询柜台，对方多半不会跟我细讲高额疗养费制度，只会先来一句：“您要是生病了，可得花这么多钱呢。”等我慌了，再说：“每个月只交这么点保费，一辈子的医疗费就有保障了。”我大概就会以为自己听懂了，然后把保险买下来。真庆幸没去。</p>
+<p>有时候还有漂亮的保险推销员来单位。我想，也有人跟人家聊熟了，就买了自己根本用不着的保险吧。</p>
+<p>刚入职时，我觉得大家都懂保险，真厉害。现在想想，多半是我的错觉。大家大概也只是听别人推荐，或者心里一慌，稀里糊涂买了份保险，就一直交了下去。</p>
+<p>因为没弄懂而吃亏的事，实在太多了。把该懂的弄懂，少在钱上吃点亏，提前退休这条路或许也会宽一些。</p></div>
+</article>
+<article class="book-section" id="entry-12">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.4</span> · <time datetime="2012-01-27">2012-01-27</time> · 投资</p>
+    <h3>我的资产配置是怎么变的</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-12.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>这是我现在的目标资产配置。</p>
+<ul><li>日本股票 25％</li></ul>
+<ul><li>日本债券 15％</li></ul>
+<ul><li>发达市场股票 27％</li></ul>
+<ul><li>新兴市场股票 13％</li></ul>
+<ul><li>海外债券 10％，其中发达市场债券 10％</li></ul>
+<ul><li>其他 10％，其中日本房地产 5％、海外房地产 5％</li></ul>
+<p>这套配置已经稳定了大约 1 年。刚开始投资的那 1 年半，我倒是改过好几次。</p>
+<p>最开始，我照搬了内藤忍在<a href="https://www.amazon.co.jp/%E5%88%9D%E5%BF%83%E8%80%85%E3%81%AF%E6%A0%AA%E3%82%92%E8%B2%B7%E3%81%86%E3%81%AA-%E6%97%A5%E7%B5%8C%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E5%86%85%E8%97%A4-%E5%BF%8D/dp/4532260442">《新手别买股票！》</a>里介绍的配置。</p>
+<ul><li>日本股票 20％</li></ul>
+<ul><li>日本债券 20％</li></ul>
+<ul><li>发达市场股票 20％</li></ul>
+<ul><li>新兴市场股票 10％</li></ul>
+<ul><li>海外债券 10％，其中发达市场债券 7％、新兴市场债券 3％</li></ul>
+<ul><li>其他 20％，其中日本房地产 5％、海外房地产 5％、大宗商品 10％</li></ul>
+<p>照这个配了一阵子，我开始怀疑日本债券的占比是不是太高了。 除了拿去投资的钱，我还有应急储备金和保本的无风险现金资产，放在银行活期和定期存款里。粗略来看，这些也可以归到日本债券一类。除此之外，厚生年金也有相当一部分投在日本债券上。 这么一算，风险资产以外的钱有很大一部分都相当于投在日本债券里。我才 20 多岁，身体健康，又有工作，应该承受得起一定的风险。于是我把日本债券的占比挪了 5 个百分点给没有汇率风险的日本股票。</p>
+<p>接下来，我渐渐对大宗商品这个资产类别也有了疑问。 当时我持有一只叫<a href="https://www.sbisec.co.jp/ETGate/?_ControlID=WPLETfiR001Control&amp;_PageID=WPLETfiR001Ilst10&amp;goBack_PageID=WPLETfiR001Ilst10&amp;_DataStoreID=DSWPLETfiR001Control&amp;getFlg=on&amp;_ActionID=getDetailFundInfo&amp;search_name=&amp;sec_id=&amp;ref_from=21&amp;ref_to=40&amp;et_category=%83%52%83%82%83%66%83%42%83%65%83%42&amp;sort_key=01&amp;sort_kbn=1&amp;sec_profile_name_01=&amp;sec_profile_value_01=&amp;s_rflg=1&amp;fund_sec_code=245311078&amp;index=2">损保日本兴亚 DBLCI 大宗商品 6</a>的基金，最大的问题就是费用太高。申购费是 1.05％，管理费是 1.1025％。 后来书看多了，我也慢慢觉得，大宗商品和股票、债券不一样，既不产生股息，也不产生利息，价格单纯由供求决定，恐怕不适合放在积累资产的核心位置。 当然，从分散配置的角度看，拿一点也未尝不可。但我才 20 多岁，还在攒资产，没必要这么早就上大宗商品这种偏门配置。加上前面说的费用实在太高，我就把它从组合里剔除了。 腾出来的 10％，按 2 比 1 投给发达市场股票和新兴市场股票。</p>
+<p>后来，我对新兴市场债券也起了疑心。 一开始，新兴市场的高利息对我很有吸引力。我觉得虽然有汇率风险，预期收益还是会比日本债券和发达市场债券高。 可按经济学里常见的购买力平价思路，高利率货币对应的通胀率也高，汇率容易走弱。我渐渐认同了不少人的看法，新兴市场债券和日本债券的预期收益其实差不多。 这么一想，新兴市场的汇率风险太大，预期收益又不足以补偿，我就决定不投了。 我也一度想把发达市场债券一起去掉，只留日本债券。不过最后还是觉得资产配得广一点更合我心意，于是把新兴市场债券的份额转给了发达市场债券。</p>
+<p>就这样，我有了开头那套目标配置。 当然，这事还远没到盖棺定论的时候。还有不少东西值得琢磨，真想起来没个完，但琢磨本身也挺有意思。 以后说不定还会改，不过每次改，我都得有一套自己说得通的理由。</p></div>
+</article>
+<article class="book-section" id="entry-16">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.5</span> · <time datetime="2012-02-01">2012-02-01</time> · 极简节约</p>
+    <h3>我觉得独居男生最能省钱的地方是吃饭和酒局</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-16.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>常听人说，省钱要从固定开销下手。我倒觉得，伙食费和酒局的开销占了相当大一块。</p>
+<p>固定开销里，大头应该是房租。先看看我和身边的人在这上面差多少。</p>
+<p>在福冈，4 万日元出头就能租到还过得去的房子。我的公寓月租42000日元，房龄7年，走到车站10分钟。这个价钱租的是带阁楼的1K户型，一间6叠大的房间，另有厨房。我问了问同样独居的同事，发现不少人住的是月租五万五千日元上下的公寓。房间稍大些，离车站也更近，很多还有自动门禁。按55000日元算，一个月比我多花13000日元，一年就差156000日元。</p>
+<p>但我觉得，差得更多的是伙食费和酒局开销。也拿我和身边的人比比看。 我一个月的伙食费大概是8000日元。 别人要花多少呢？具体数字我也不知道，不过我想，不吃早饭、中午出去吃、晚上也在外面吃或买个便当的人，应该不少。这样一天怎么也要花上1000日元吧。 就往少了算，一天1000日元，一个月也要3 万日元，比我多22000日元。</p>
+<p>酒局也是个容易拉开差距的地方吧。我本来就不太爱喝酒，平均一个月去1次，花3000到5000日元。 大家平时花多少呢？就算一周只去1次，一次4000日元，一个月也是16000日元，又差出大约12000日元。</p>
+<p>伙食和酒局两项加起来，我比这个普通开销的例子每月少花34000日元，一年就是408000日元。比房租的差距大多了。</p>
+<p>在外面吃，确实能省下做家务的时间，多花些心思在工作或爱好上。参加酒局或许也能解解压，和人搞好关系。 可一年下来，实打实能差出40多万日元。在这两项上稍微留点心，不就能省下不少钱吗？</p></div>
+</article>
+<article class="book-section" id="entry-290">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.6</span> · <time datetime="2012-10-07">2012-10-07</time> · 金钱观</p>
+    <h3>我这个不成器的上班族，怎么用4年半攒下1000 万日元：收入篇</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-290.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-283.html">前几天那篇文章</a>里也提过，我9月底的总资产已经超过了1000 万日元。 参加工作4年半攒下1000 万日元，算是离40岁半退休的目标又近了1步。</p>
+<p>为庆祝总资产达到1000 万日元，从今天起，我想连写3晚，聊聊我怎么用4年半攒下1000 万日元。 第1晚写收入，第2晚写支出，第3晚写投资。</p>
+<p>今天是第1晚，先写收入。</p>
+<p>能攒下1000 万日元，其中1个原因是，我虽然干得稀烂，却总算把工作做了下去。</p>
+<p>像我这样沟通能力、理解力，还有记住工作内容的记性都差得出奇的人，要想继续干下去，得对付的是人事部，客户倒在其次。</p>
+<p>我被调到总部时就完全跟不上。 说实话，我动过辞职的念头，辞呈都交了。后来跟上司和人事部据理力争，争取到少分点活，1年后也调了岗，总算找到了个能稍微安心待着的地方，硬是留了下来。</p>
+<p>有本事、有干劲的人，努力工作、升职拿高薪，是积累资产的捷径。</p>
+<p>可我们这种没本事的人，一步走错就可能把身心都折腾垮，最后只能辞职。</p>
+<p>所以对我来说，得挑个自己能待得下去的岗位。</p>
+<p>只要去上班，起码有一份工资拿。 真要跳槽，人家可就要按我的实际能力给我开价了。还是按现在这个样子干活，工资肯定会降。</p>
+<p>手里已经有的好处别轻易丢掉，该跟上司和人事部争的时候就好好争。</p>
+<p>我想，正是因为总算做到了这一点，我这个连普通上班族的水平都够不上的人，才能拿着一份普普通通的收入，攒下1000 万日元。</p></div>
+</article>
+<article class="book-section" id="entry-291">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.7</span> · <time datetime="2012-10-08">2012-10-08</time> · 金钱观</p>
+    <h3>我这个没出息的上班族，怎么在 4 年半里攒下 1000 万日元（支出篇）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-291.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>总资产达到 1000 万日元的系列，今晚写第 2 篇，聊聊支出。</p>
+<p>我能攒下 1000 万日元，最大的原因就是把省钱这件事做得够彻底。</p>
+<p>省钱这件事，我最看重 3 点：</p>
+<p>① 力所能及的事，尽量自己做</p>
+<p>② 钱的事再麻烦，也尽量自己想明白</p>
+<p>③ 买之前想想到底需不需要</p>
+<p>我想一条一条说说。</p>
+<p>① 力所能及的事，尽量自己做</p>
+<p>我看看身边，总觉得大家太爱花钱请别人做些自己顺手就能做的事了。</p>
+<ul><li>明明稍微有点时间就能自己做饭，却老是下馆子或者买现成的菜。</li></ul>
+<ul><li>明明带个水壶或塑料瓶装点茶就行，非要出门再买。</li></ul>
+<ul><li>骑车能到的地方，也要坐电车或公交。</li></ul>
+<ul><li>自己洗洗熨熨就行，却要送去洗衣店。</li></ul>
+<p>这点事自己做起来很简单，交给别人却要花一大笔钱，实在犯不着。</p>
+<p>② 钱的事再麻烦，也尽量自己想明白</p>
+<p>有些东西规则太复杂，看不太懂，就容易觉得先跟着大家做总归比较保险。</p>
+<ul><li>没弄明白就买了人寿保险。</li></ul>
+<ul><li>别人推荐什么手机套餐，就选什么。</li></ul>
+<ul><li>出去旅行也不好好查，挑了贵的交通工具和酒店。</li></ul>
+<ul><li>没搞懂就买了热门但手续费很高的基金。</li></ul>
+<p>先花点功夫把事情弄懂，再考虑要不要买，就会发现挺多东西其实用不着。 我自己也差一点就买了一份没必要的医疗保险。</p>
+<p>③ 买之前想想到底需不需要</p>
+<p>看看周围，也有些人纯粹是习惯了掏钱，或者为了面子花钱。</p>
+<ul><li>随手买一堆没必要的饮料和零食。</li></ul>
+<ul><li>明明没多想去，也要到酒局上露个脸。</li></ul>
+<ul><li>买什么都挑名牌。</li></ul>
+<p>花得真开心当然没问题，但有些钱一看就是随手花掉的，或者只是为了撑面子。</p>
+<p>我觉得，省钱先从上面这 3 条做起。</p>
+<p>我把第 ① 到第 ③ 条都落实了，又多做了一点。我记账、做预算、核算实际收支，用这些办法管住支出，再想下一步怎么省。 我到手月薪也就 22 至 23 万日元，是很普通的收入，能这么早攒到 1000 万日元，我觉得靠的就是这些。</p>
+<p>不过也别忘了自己的爱好，眼下的日子也得过得开心。 省到一定程度以后，可以试着花更少的钱得到同样的满足，或者用同样的钱让自己更开心。 要是最后连省钱本身都成了爱好，跟钱打交道也会变得挺有意思。</p></div>
+</article>
+<article class="book-section" id="entry-293">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.8</span> · <time datetime="2012-10-09">2012-10-09</time> · 金钱观</p>
+    <h3>我这个没出息的上班族，怎么在4年半里攒到1000 万日元（投资篇）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-293.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>攒到1000 万日元，庆祝的第3晚，我想写写投资。</p>
+<p>先说一下，截至9月底，投资赚了约10 万日元，收益率是1.2%。攒到1000 万日元，直接靠的并不是这笔收益。</p>
+<p>不过，开始投资以后，我确实比以前更爱琢磨钱的事了。</p>
+<p>开始留意投资基金的费用以后，我也会留心平时的开支。 我会查各种跟钱有关的资料，花钱时也尽量挑性价比高的。</p>
+<p>我也好奇别人是怎么做的，逛他们的博客时，常能看到些省钱的门道。 最近经常做的神秘顾客兼职，也是我从博客上知道的。</p>
+<p>开始投资，让我学会了留意自己的收入和开支。 我觉得自己之所以能这么早攒到1000 万日元，原因就在这儿。</p>
+<p>眼下，投资对我的总资产还没什么直接贡献。但以后要想让资产继续增长，投资就少不了。接下来，我还是会按部就班地定投。</p></div>
+</article>
+<article class="book-section" id="entry-383">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.9</span> · <time datetime="2012-12-22">2012-12-22</time> · 年度目标</p>
+    <h3>今年要做的 50 件事：2012 年完成的第 15 到第 26 项</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-383.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>来汇报一下<a href="https://kimyonggyu.blog.fc2.com/blog-entry-7.html">今年要做的 50 件事</a>里已经完成的项目。 清单里有不少事得坚持一整年。 其实今年还剩 10 天左右，不过就先算完成吧。</p>
+<p class="subhead"><strong>1．继续上班。完成的第 15 项。</strong></p>
+<p class="subhead"><strong>3．保持办公桌整洁。完成的第 16 项。</strong></p>
+<p class="subhead"><strong>5．坚持打扫房间。完成的第 17 项。</strong></p>
+<p class="subhead"><strong>9．多学几道菜。完成的第 18 项。</strong></p>
+<p class="subhead"><strong>15．不生病。完成的第 19 项。</strong></p>
+<p class="subhead"><strong>16．和亲戚保持良好关系。完成的第 20 项。</strong></p>
+<p class="subhead"><strong>23．继续学韩语。完成的第 21 项。</strong></p>
+<p class="subhead"><strong>33．读《日本经济新闻》。完成的第 22 项。</strong></p>
+<p class="subhead"><strong>37．按自己的资产管理方针，踏踏实实地继续投资。完成的第 23 项。</strong></p>
+<p class="subhead"><strong>42．继续去健身房。完成的第 24 项。</strong></p>
+<p class="subhead"><strong>44．每周至少跑 4 次步。完成的第 25 项。</strong></p>
+<p class="subhead"><strong>45．每月至少骑车在市区转 1 次。完成的第 26 项。</strong></p>
+<p>今年是我第一次列这种目标清单。我觉得写下来以后，多少更有动力去完成了。 接下来，我要把剩下的目标做完，再着手列明年的清单。 年初打算汇报剩余目标的完成情况，做个回顾，再公开 2013 年版。</p></div>
+</article>
+<article class="book-section" id="entry-390">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.10</span> · <time datetime="2012-12-28">2012-12-28</time> · 工作与职场</p>
+    <h3>这一年辛苦了……我自己！</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-390.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今天是今年最后一个工作日。 又撑过了一整年，真是太好了。</p>
+<p>回头想想，4 月调岗之前那段日子是真难熬。 去年 4 月调岗后，我完全跟不上工作，身边的人对我都无语了，我自己也一点干劲都没了…… 那段日子真是跌到了谷底。</p>
+<p>一般才干 1 年不会调岗，我硬着头皮开口，才请他们给我换了个岗位。 新岗位的活简单了些，我总算勉强跟得上。 当然，我还是那个不成器的上班族，只不过现在这点不成器，还在大家预料之中。</p>
+<p>今年上班的目标就一个，人到单位。 明年也一样，照常去上班。能做到这点，我就知足了。</p>
+<p>要想 40 岁半退休，我还得保住现在这份工作。 明年我这个废柴上班族还想继续赖在这儿。</p>
+<p>过年我要好好犒劳一下辛苦了一整年的自己。</p></div>
+</article>
+<article class="book-section" id="entry-724">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.11</span> · <time datetime="2013-09-25">2013-09-25</time> · 提前半退休</p>
+    <h3>普通人想早点半退休，少不了一个条件</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-724.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>普通人想早点半退休，少不了一个条件。 那就是 <strong>没朋友，或者朋友很少</strong> 。</p>
+<p>我的朋友就相当少。 学生时代的朋友大概有 5 个。福冈这边一个朋友也没有，休息日基本都是一个人过。 大概可以说，人生的一大乐趣，我没怎么体会过。</p>
+<p>可单说早点半退休，再没有比这更有利的条件了。</p>
+<p>上班以后，动不动就有人喊：“走，喝酒去！” 我跟公司以外的人出去喝酒，一年能有 1 次就不错了。</p>
+<p>也经常听人说：“这周我要去参加婚礼。” 我一次都没去过。</p>
+<p>要是这些场合都勤快地去，一年几十万日元转眼就飞了。 热不热衷交朋友，能让退休的日子前后差上好几年。</p>
+<p>我也想有几个价值观合得来的朋友，最好还有人能跟我一起朝半退休努力。 可跟大多数人聊天没什么意思，浪费时间，钱也全打了水漂。 搞不好人家还会拉你去打高尔夫、玩水肺潜水，净是些无聊的爱好。</p>
+<p>对想早点半退休的人来说，跟那些来往起来很费钱的人打交道，绝对是件坏事，千万别凑过去。 这点我以后可得格外留神。</p></div>
+</article>
+<article class="book-section" id="entry-731">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.12</span> · <time datetime="2013-09-29">2013-09-29</time> · 提前半退休</p>
+    <h3>制定提前半退休计划（投资回报率 2%）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-731.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>为了在 40 岁实现提前半退休，我正在做一份资金计划，好让自己对这件事有个更具体的概念。</p>
+<p>之前改来改去，手上只有一份 <a href="https://kimyongyu.web.fc2.com/ritaia3p.pdf">提前半退休计划（投资回报率 3%・基本方案）</a>。 不过投资收益会随行情变动，最好还是按不同的回报率多做几份计划。</p>
+<p>所以我又做了一个行情更差时用的 <a href="https://kimyongyu.web.fc2.com/ritaia2.pdf">提前半退休计划（投资回报率 2%）</a>。</p>
+<p>跟 3% 版相比，改动如下：</p>
+<ul><li>投资回报率从 <strong>3% 降到 2%</strong> 。</li></ul>
+<ul><li>半退休期间的兼职收入从 <strong>每月 4 万日元增到 4.5 万日元</strong> 。</li></ul>
+<ul><li>支出方面，在职期间从 <strong>130 万日元降到 120 万日元</strong> ，半退休期间从 <strong>145 万日元降到 140 万日元</strong> ，完全退休期间从 <strong>160 万日元降到 155 万日元</strong> 。这三项都要再算上之后的物价上涨。</li></ul>
+<ul><li>完全退休期间的资产回报率从 <strong>0.5% 降到 0.4%</strong> 。</li></ul>
+<ul><li><strong>取消养老金每年 0.3% 的涨幅</strong> 。</li></ul>
+<p>我假设的环境相当严苛，投资回报率只有 2%，物价每年涨 0.5%，养老金涨幅是 0%。 不过，只要再少花一点，半退休后再稍微加把劲，40 岁半退休还是办得到的。</p>
+<p>顺便说一句，消费税看起来明年要涨到 8%，后年再涨到 10%。我把这些都算进去了，通胀率还是按每年 0.5% 来算。 反正房租不收消费税，有的商家应该也会维持含税价不变。也会有物价不涨甚至下跌的年份，我自己应该还能再省点，所以嘛…… 是不是想得太美了？</p>
+<p>在投资回报率 2% 的版本里，我估计在职期间每年支出 120 万日元。照今年的开销速度，全年还不到 110 万日元。</p>
+<p>而且半退休后，我也不会只靠打零工挣钱。 我一直在想办法多找几种收入来源，比如做神秘顾客、用积分网站、做联盟营销。2013 年，也就是平成 25 年，1 月到 8 月，就有了 48,174 日元的副业收入。</p>
+<p>我当然盼着投资能有 3% 或 4% 的回报，同时也会努力做到只有 2% 时，照样能从容半退休。 为此，我打算继续在自己能掌控的地方下功夫，保住工资收入，多找几条挣钱的路，再把开销压一压。</p></div>
+</article></section><section class="thematic-part" id="part-1-2"><h2>第二章 · 职场防御战：个体户心态、少加班与极简省钱术</h2><div class="part-bridge prose"><p>在漫长的职场蓄水期里，他用个体户心态看待雇佣关系，刻意减少加班、保住个人时间，同时靠故乡纳税与极简通信方案压低每一分固定开支。</p></div>
+<article class="book-section" id="entry-836">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.13</span> · <time datetime="2013-12-19">2013-12-19</time> · 工作与职场</p>
+    <h3>我们个个都是个体户</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-836.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>上班族就该全体员工齐心出力，为公司的利益卖命？ 才不是。 我们每个人都是独立的个体户。</p>
+<p>的确，在公司里，同一个组或科室的人经常要合力做一件事。 可那是因为几个人搭把手，比一个人干更有效率，也更能赚钱。 说到底，大家努力是为了多给自己挣点好处，哪是为了公司。</p>
+<p>明着这么想的人可能不多，可大家下意识都是这么做的。 说白了，同事怎么样，关我什么事？</p>
+<ul><li>自己能升职，多拿点工资就行。</li></ul>
+<ul><li>自己能轻轻松松把钱挣了就行。</li></ul>
+<p>所以你去请教，人家多少会客客气气地答你，可真有人遇到困难，几乎没人会主动帮上一把。 看着是挺难的，可跟我又没关系……大家心里都这么想。</p>
+<p>这个人也好，那个人也好，做事不过是为了让自己的利益最大化。 别人说的话，尤其是酒桌上说的，别当真，更别指望人家。 真碰上难熬的时候，他们就不声不响地消失了。 这也没办法。 毕竟大家都是个体户，跟他们没关系啊。</p>
+<p>到头来能靠的只有自己和家人。 在公司，终归得一个人撑下去。</p></div>
+</article>
+<article class="book-section" id="entry-837">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.14</span> · <time datetime="2013-12-20">2013-12-20</time> · 工薪收入</p>
+    <h3>工资（2013 年 12 月）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-837.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>又到了每月例行晒工资的时候。</p>
+<p>这个月退了所得税，上个月也加了足足 16 小时的班，所以工资比平时多了不少。 到手 239,775 日元。</p>
+<p>这是今年最后一笔工资，全年到手收入也就定了，一共 3,774,141 日元。 比去年多了 198,594 日元。</p>
+<p>遗憾的是没能升职，不过靠例行加薪和多加的班，收入还是涨了。 以我这个废柴上班族的水平，已经很不错了。 说实话，就算有人说我白拿工资，也一点不奇怪。</p>
+<p>回想这一年的工作，年初那阵业务挺忙，我也有过难熬的时候。放到外面说，估计别人会觉得那点忙根本不算什么…… 不过总的来说，没出过什么大乱子，身体和精神状态都还行，工作也算干得顺当。</p>
+<p>明年 4 月就是我在现在这个单位的第 3 年了，看样子还会让我带新人。 我对带新人一点信心都没有，到时候可能加班更多，压力也越攒越大。 不过再怎么不济，只要能去上班，在桌前坐着，再下班回家，就算及格。 慢慢来吧。</p></div>
+</article>
+<article class="book-section" id="entry-1131">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.15</span> · <time datetime="2014-08-19">2014-08-19</time> · 金钱观</p>
+    <h3>有些事比挣加班费更重要</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1131.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今年以来，我每个月至少都加班10小时，这个月到现在只加了2小时。</p>
+<p>大概有这么几个原因。</p>
+<ul><li>手头没什么大难题，工作都在按部就班地往前走。</li></ul>
+<ul><li>在这个部门干到第3年，越来越多的事可以照着以前的经验，三两下就处理掉。</li></ul>
+<ul><li>我负责带的搭档本来就很能干，现在做熟了，来问我的次数也少了。</li></ul>
+<ul><li>运气不错，没出什么岔子。</li></ul>
+<p>我现在不用加班，活儿仔仔细细地做，基本到傍晚也都能做完。 说实话，挺宽裕的。</p>
+<p>不过，加班少了，加班费也就少了。</p>
+<p>我的预算是按以后每月工资24.5 万日元算的。要是一点班也不加，大概只能拿到22 万日元。 每个月得加10个多小时，才能达到预算。</p>
+<p>以前每个月加班10到25小时，说实话，我不记得自己有多累，身心都还过得去。 按现在的工作内容，这点加班应该也不影响正常生活。 没活儿不能硬留下来加班，不过多接几样工作，加班自然就有了。 适度加班也没多难熬，还能早点半退休，想想好像也不错。</p>
+<p>可这就违背了我博客名 Time is Money 的意思。 真有加班费拿，时薪也不过2000多日元。 想来想去，自己的时间还是不能2000日元左右就卖掉。 早点回家，把时间花在更值的事上才好。</p>
+<p>准点下班，其实也在考验我怎么用自己的时间。 加班的话，反正有加班费，也用不着细想自己在做什么。 可加班费都不要了，准点回家却只是磨磨蹭蹭地混时间，那就太糟糕了。 痛痛快快玩一场，或者学习、运动都行，总得做点比加班费更值的事，不然就没意义了。</p>
+<p>从某种意义上说，这种有余裕的时候最要紧。 事事都追求有意义也挺累的，我就想把这段时间过得充实一点。</p></div>
+</article>
+<article class="book-section" id="entry-1183">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.16</span> · <time datetime="2014-10-05">2014-10-05</time> · 金钱观</p>
+    <h3>管资产，金额比百分比重要</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1183.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>请看下面这张表。</p>
+<p>这是我今年的总资产变化。 资产状况每个月都公开过，这里就不多说了。</p>
+<p>我想聊的是，做资产管理表时，该把哪些数字放进去。 我最看重、也一直坚持盯着的，是具体金额。百分比排在后面。</p>
+<p>表里列了增长金额，没列增长率。 原因很简单，比起涨了百分之几，我更想知道到底多了多少钱。</p>
+<p>比如，A 原来有 10 万日元，后来变成 11 万日元，增长率是 10％。 B 原来有 100 万日元，后来变成 105 万日元，增长率是 5％。 光看增长率，A 好像更厉害。可真正多攒到钱的是 B，资产多了 5 万日元。</p>
+<p>目标达成率一眼就能看懂，所以我也顺手放进了表里。真正要紧的是离目标还差多少钱。 说白了，就是还要攒多少才能达标。</p>
+<p>这个想法是我考大学时形成的。 参加大学入学中心考试的模拟考试，成绩一出来，很多人先看偏差值。 可真正要紧的是考了多少分。</p>
+<p>就算知道要考上目标大学，偏差值还得再提 5，也不知道具体该从哪儿下手。 可要是知道中心考试还差 50 分，就能安排复习了。 比如英语阅读丢分多，集中练一练，争取多拿 20 分。 生物和伦理还没怎么复习，就下功夫把这两门各提高 15 分。 加起来就能多拿 50 分。</p>
+<p>想提前半退休也一样，要紧的是到什么时候攒够多少钱。 盯着和目标不一样的数字，目标只会越来越模糊。 什么百分比，跟这事没什么关系。 所以，多了多少钱、还差多少钱，一定要明明白白地摆出来。</p>
+<p>就盯住金额，看个明白！！</p></div>
+</article>
+<article class="book-section" id="entry-1278">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.17</span> · <time datetime="2014-12-24">2014-12-24</time> · 极简节约</p>
+    <h3>怎么买到便宜的青春 18 车票</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1278.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>元旦假期我要回老家。 老家离福冈挺远，大多数人应该会坐新干线或者飞机。 不过我们这种爱省钱的人，当然要买 <strong>青春 18 车票</strong> 。</p>
+<p>给不熟悉的朋友简单介绍一下。 从平成 26 年 12 月 10 日到平成 27 年 1 月 10 日，凭这张票可以任选 5 天不限次数乘坐 JR 普通列车。 可以一个人用，两个人一起用就扣掉 2 天的额度。 消费税上调后涨了价，一张 11850 日元。</p>
+<p>和上一年一样，我去程会在半路住一晚，所以一共要用 3 次。 以前我都是直接到 JR 绿色窗口买票，然后把剩下的额度卖给票券店。</p>
+<p>去年我动了点脑筋，在雅虎拍卖上花 8430 日元买到剩 3 次的票。 比起原价买来再转卖，这样省了 1870 日元。 可以参考<a href="https://kimyonggyu.blog.fc2.com/blog-entry-834.html">去年那篇写青春 18 车票的文章</a>。</p>
+<p>今年我又往前走了一步。 我还没买票，就先在乐天拍卖上挂出青春 18 车票的 2 次额度。 我要在年底用，所以条件是买家用掉 2 次，并在约定的某日之前把票还给我。 有人拍下后，我再去买票寄过去。</p>
+<p>青春 18 车票的交易挺活跃，来看的人不少，最后这 2 次额度以 4700 日元成交。</p>
+<p>11850 日元的购票款减去拍卖实际到账的 4478 日元，等于 7372 日元。 也就是说，我花 7232 日元拿到了 3 次额度。 比上次省了 1058 日元。 算上消费税已经上调，就更划算了。</p>
+<p>还有个意外之喜。 票寄回来一看，对方只用了 1 次。</p>
+<p>熟悉青春 18 车票的人可能会说我还是太亏，但对我来说，这已经是很大的进步。 以后我还要继续挖空心思找省钱的办法。 大家有好点子也尽管分享！</p></div>
+</article>
+<article class="book-section" id="entry-1282">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.18</span> · <time datetime="2014-12-29">2014-12-29</time> · 极简节约</p>
+    <h3>我在2014年怎么用故乡纳税</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1282.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今年省钱最多的一招，就是开始用 <strong>故乡纳税</strong> 。 我是头一回用，自觉用得还挺划算，就来盘点一下。</p>
+<p>自己报税是有些麻烦。各地拿特产吸引人捐款，争来争去，我也觉得有点偏离初衷。不过这制度确实划算，有一定收入的人就放开了用吧！</p>
+<p class="subhead"><strong>制度怎么运作</strong></p>
+<p>故乡纳税虽然叫纳税，实际是给地方政府捐款。 很多地方政府收到捐款后，会回赠当地特产之类的东西。</p>
+<p>捐款超过2,000日元的部分，报税时可以通过所得税退税和居民税抵扣拿回来。 说白了，花2,000日元就能拿到各地的特产。</p>
+<p>当然，自己出2,000日元也有个前提。可抵扣的捐款有上限，取决于年收入和家庭构成等因素，超出的部分抵不了税。</p>
+<p class="subhead"><strong>捐款金额</strong></p>
+<p>30,000日元</p>
+<p>自付2,000日元能捐多少，因年收入、家庭构成等情况而异。 文末的参考网站里放了计算工具。</p>
+<p class="subhead"><strong>捐给了哪些地方</strong></p>
+<p>① <a href="https://www.city.omachi.nagano.jp/00002000/00002100/00002107_2_3.html">长野县大町市</a>　捐5,000日元，拿到面值2,000日元的QUO购物卡。</p>
+<p>② <a href="https://www.town.mutsuzawa.chiba.jp/chousei/soshiki/zaisei/furusatonouzei.html">千叶县长生郡睦泽町</a>　捐10,000日元，拿到15公斤大米。</p>
+<p>③ <a href="https://www.town.aya.miyazaki.jp/ayatown/i_living/tax/furusatonouzei_top.html">宫崎县东诸县郡绫町</a>　捐10,000日元，拿到2,550克猪肉。</p>
+<p>具体有这些：</p>
+<ul><li>炸猪排用里脊肉，100克×3片</li></ul>
+<ul><li>烧烤用五花肉，550克</li></ul>
+<ul><li>姜烧用后腿肉，550克</li></ul>
+<ul><li>涮锅用后腿肉，550克</li></ul>
+<ul><li>切碎的前肩肉，600克</li></ul>
+<p>合计2550克。</p>
+<p>④ <a href="https://www.urahoro.jp/furusatonozei/seido.html">北海道十胜郡浦幌町</a>　捐5,000日元，拿到成吉思汗烤肉等。</p>
+<p>具体有这些：</p>
+<ul><li>成吉思汗烤羊肉，500克</li></ul>
+<ul><li>成吉思汗烤猪肉，500克</li></ul>
+<ul><li>味噌调味内脏，400克</li></ul>
+<ul><li>烟熏香肠，5根</li></ul>
+<ul><li>未烟熏香肠，5根</li></ul>
+<p class="subhead"><strong>2015年的打算</strong></p>
+<p>这次选的地方都很划算，我挺满意。 不过大米有个更划算的，有地方捐1 万日元能拿20公斤，可惜申请已经截止了。 碰上热门特产，动作还是得快一点。</p>
+<p>明年我也打算跟今年一样，把性价比追到底。 听说还能提高捐款抵扣上限，省掉自己报税的手续，那就更有吸引力了。</p>
+<p>具体等看到明年的特产再决定，①③④打算继续用。 大米已经囤了一些，我还在想要不要再弄点。</p>
+<p>我现在看上了<a href="https://www.city.izumisano.lg.jp/kakuka/koushitsu/seisaku/menu/furusato/">大阪府泉佐野市</a>。 大概因为挨着关西机场，捐1 万日元就能拿到廉航乐桃航空的5000点积分。 我明年打算去那霸，正好能坐乐桃，感觉不错。</p>
+<p class="subhead"><strong>参考网站</strong></p>
+<p><a href="https://www.furusato-tax.jp/">故乡纳税门户网站 Furusato Choice</a></p>
+<p><a href="https://www.furusato-nouzei.jp/guide/simulator.html">税额抵扣计算器</a></p>
+<p><a href="https://diamond.jp/category/z-furusatonouzei-info">故乡纳税优惠情报站</a></p></div>
+</article>
+<article class="book-section" id="entry-1347">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.19</span> · <time datetime="2015-02-26">2015-02-26</time> · 提前半退休</p>
+    <h3>只要不用上班，很多事我都能忍</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1347.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>年初以来，工作一直还算轻松。 最近却开始难熬了。</p>
+<p>活儿越来越多，麻烦事接二连三，我自己也一再出错…… 前几天休带薪假，满脑子还是工作，玩也没玩痛快。</p>
+<p>最近我常看下面这个博客，在里面翻到一篇文章。 <a href="https://blog.livedoor.jp/kk_moveabroad/archives/1019938776.html">KK 的海外移居：《上班和坐牢也没差多少》</a></p>
+<blockquote><p>每天一早，大家同一时间到公司，同一时间吃午饭，一直干到深夜，累得东倒西歪才回家。 第二天早上起来，又来一遍。 这跟坐牢也没差了吧（笑）。 一点自由都没有。 入职典礼那天，就跟被判了40年有期徒刑一样。</p></blockquote>
+<p>我完全同意。</p>
+<p>周末和法定节假日还能休息，自由是比坐牢多一点。 可上班的压力明显比坐牢大。 尤其是对我这种死认真、心思敏感、干活又不行的上班族来说，工作简直就是坐牢。 在这种地方待下去，身心迟早都要垮掉。</p>
+<p>我的压力和烦恼，99.9%都来自工作。 平时过日子，大多数事我都能自己做主，哪来那么多压力。 不想干就不干。</p>
+<p>所以，只要不用上班，很多事我觉得自己都能忍。</p>
+<p>往极端了说，有个能遮风挡雨的暖和地方、一日3餐，再有电视和网络，我就够了。 剩下只要还有时间，身体也健康，总能想办法过得开心。</p>
+<p>我看重什么，自己心里再清楚不过了。 我就是想要自由。</p>
+<p>所以该干什么也再清楚不过。 辞掉这份拴住我的工作。 当然，毫无准备就辞职，迟早只会过得更难。 得先攒钱，等到有把握彻底过上自由日子，再辞。</p>
+<p>这么一想就明白了，冤枉钱连1日元也不能花。 真想早点出狱！</p></div>
+</article>
+<article class="book-section" id="entry-1495">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.20</span> · <time datetime="2015-07-10">2015-07-10</time> · 提前半退休</p>
+    <h3>总有人问我，不上班你干什么啊……</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1495.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>我一说自己的目标是半退休，经常有人问： “可你不上班干什么啊？”</p>
+<p>我也不想聊太深，就随口答一句： “嗯，搞搞爱好什么的呗。”</p>
+<p>不过我心里真正想问的是：“不上班，你就那么闲吗？”</p>
+<p>仔细听听大家怎么说，再留心看看，我发现大家其实也没那么喜欢上班。 长假一结束，光是来上班就够难受的。手头有件棘手的事，也会忍不住叫苦。 当然，看到他们聚餐喝酒时聊工作聊得热火朝天，我想工作里也有他们喜欢的部分吧……</p>
+<p>他们可能没我那么讨厌上班，但对很多人来说，上班大概就是有点烦，或者相当烦吧？ 觉得工作充实、为工作自豪，甚至把工作当成人生寄托的，应该是少数。</p>
+<p>可大家还是会问：“不上班你干什么啊？” 人生真有那么多空闲，非得拿自己讨厌的事来填吗？ 要真是这样，恕我直言，这日子过得也太没劲了吧？</p>
+<p>假如我真能半退休，我有 2 万％ 的把握，绝不会在那之后说： “唉，辞了工作才发现这么闲，早知道还不如继续上班。”</p>
+<p>早上慢悠悠睡个够，起来吃饭。 接着可以慢跑、练力量、去法院旁听、看书、上网、看电视，比如《宫根屋》，还能做饭、骑车…… 我想做的事堆成山了。 我打算每隔 2～3 年就在日本换个地方住。到了新城市，光是为了摸熟这座城，我就想去好多地方逛逛。</p>
+<p>所以啊，我哪有空去上班。 我可绝不想把日子过得那么没劲，还得靠讨厌的工作来打发时间。</p></div>
+</article>
+<article class="book-section" id="entry-1599">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.21</span> · <time datetime="2015-10-07">2015-10-07</time> · 极简节约</p>
+    <h3>很多人压根不想省钱，我偏要省！</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1599.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>各位来看博客的省钱达人，月花销不超过10 万日元，对咱们来说很平常吧？ 不就是日常操作吗？</p>
+<p>一个月有10 万日元，就能一天好好吃上3顿饭，玩点小爱好，住个还过得去的公寓，还能出国旅行。 看看我的博客，大家应该就明白了。</p>
+<p>除此之外，我现在还在一个人苦哈哈地努力找女朋友。</p>
+<p>也就是说，一月10 万日元，一年120 万日元，足够咱们过得有滋有味。</p>
+<p>可对很多人来说，省着过日子好像实在受不了。 前不久还听一个同事说，他和朋友一行3个人去了法国，总共花了30 万日元。</p>
+<p>大家可不愿意学我，吃19日元一份的乌冬面，方圆10公里都骑自行车，旅行只坐廉航，手机只用便宜的 SIM 卡……</p>
+<p>他们想和朋友吃顿1000日元的午饭，哪怕只有2公里也想坐公交或打车，出去玩就痛痛快快地花钱，手机也懒得挑，直接用大运营商的套餐。 他们不想过那种天天为几块钱盘算的日子。</p>
+<p>大多数人这样花也能过下去，说明日本的工资水平高到不用在钱上费太多心思。</p>
+<p>那要是省起钱来呢？？？ 厉害的事就来了。 直接起飞。 油门踩到底。</p>
+<p>讨厌上班的话，提前退休也完全可以实现。 想买什么，大多买得起。 碰上什么麻烦，也能花钱解决。</p>
+<p>咱们居然摸到了省钱这么厉害的一招。 靠省钱，至少在钱这件事上，咱们能把大多数人远远甩在后面。</p>
+<p class="subhead"><strong>正因为大家都不做，咱们才要做！</strong></p></div>
+</article>
+<article class="book-section" id="entry-1645">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.22</span> · <time datetime="2015-11-17">2015-11-17</time> · 极简节约</p>
+    <h3>有能免费打发时间的爱好，日子就好过多了</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1645.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>周日我会去附近的综合公园慢跑。 平时跑完就直接回家，前几天我顺路去棒球场看了看。</p>
+<p>有一群上班族在打软式棒球。 晒着暖洋洋的太阳，放空脑袋看会儿球，也挺不错。 我看了大概30分钟。</p>
+<p>这座球场也经常有学生打比赛。 看球当然免费，以后跑完步时不时过来看一眼也不错。 说不定还能多一个爱好。</p>
+<p>有空闲时间很难得，可光是闲着，人就容易干出些没谱的事。</p>
+<p>无聊是乱花钱的原因之一。 时间多得没处使，就容易去赌两把，或者买些没用的东西。</p>
+<p>所以，有能免费玩得开心的爱好，真挺管用。 一头扎进去，就不用花那些冤枉钱了。</p>
+<p>比如，我平时就爱做这几件事：</p>
+<ul><li>看电视</li></ul>
+<ul><li>写博客</li></ul>
+<ul><li>慢跑</li></ul>
+<ul><li>逛图书馆</li></ul>
+<p>以后说不定还能加上看业余棒球比赛。</p>
+<p>往后也想多找几样免费的爱好，把每样都玩得更有意思一点。</p></div>
+</article>
+<article class="book-section" id="entry-1681">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.23</span> · <time datetime="2015-12-19">2015-12-19</time> · 金钱观</p>
+    <h3>压力大就会乱花钱吗？</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1681.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>以前我看过一档电视节目，讲的是欠下多笔债务的人。</p>
+<p>节目里那位女性因为工作压力大，开始成堆地买衣服和包，也就一再借钱。 听说她当时被安排带新人之类的，活儿不熟，干得很吃力。</p>
+<p>为了还 A 公司的钱，她去 B 公司借。为了还 B 公司的钱，又去 C 公司借。 债就这样像滚雪球一样越滚越大。</p>
+<p>后来她找了律师，着手办理个人破产。节目跟拍了这件事怎么一步步走向解决。</p>
+<p>节目拍得好像有这么一点小由头，谁都有可能欠一屁股债。可我压根就理解不了，为什么压力大会让人乱花钱。</p>
+<p>我也曾被工作压力折腾到精神状态很差，根本没那个精力去挥霍。 “唉，那件事眼看就要到截止日期了，怎么办？我又不知道该怎么做，问了也没听明白……”脑子里一直转着这些念头，我什么都提不起劲，那阵子整个人都动弹不得。</p>
+<p>当然，我也没力气琢磨怎么省钱，是有些钱花得冤枉，可离挥霍还差得远。 就算想挥霍，我也做不到。</p>
+<p>压力真大到受不了的时候，哪还有力气到处花钱？ 能大手大脚地花钱，说明多少还有点精神。</p>
+<p>拿压力说事听着挺像回事，可我怎么看，都是想买什么就拼命买，干了这种蠢事，再赖到压力头上。 压力都被冤枉了。</p>
+<p>这件事里，到底谁占了便宜？ 想买的东西买了个够，开心也开心过了，最后债不用还，一点事儿都没有。 好处都让申请破产的本人占了。</p>
+<p>很多人欠下多笔债务，是自己犯了错。 钱的问题，自己努力挣钱还上就行。 所以我觉得根本用不着救济，还没全还清，就绝不能放过。</p></div>
+</article>
+<article class="book-section" id="entry-1688">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.24</span> · <time datetime="2015-12-24">2015-12-24</time> · 工作与职场</p>
+    <h3>我把工作时间砍掉了不少</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1688.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今天上完班，今年就只剩 2 个工作日了。 这一年总算又撑下来了＾＾</p>
+<p>接下来也没别的安排，我就来盘点一下今年加了多少班、休了多少天带薪假。</p>
+<p>加班 160 小时，比去年少 77 小时。 带薪假休了 20 天，比去年多 4.5 天。</p>
+<p>按 1 天工作 8 小时算，77 小时 ÷ 8 小时＝约 9.6 天。 再加上多休的带薪假，工作时间一共少了约 14 天。</p>
+<p>这成绩太好了。 我这个不成器的上班族一直觉得，多干活就是输。这回算是干出成绩了。</p>
+<p>说说我是怎么想的，又是怎么把工时减下来的。</p>
+<p>前提是，活儿得干到刚过及格线。 我心理素质差，要是没及格，放假也休息不踏实。 所以我还是会努力，怎么着也得过线。 只要过了及格线，升下一级就没问题，大大方方的就行。</p>
+<p>在这个基础上，我是这么做的：</p>
+<ul><li><strong>定好全年要休多少天带薪假。</strong></li></ul>
+<ul><li><strong>每月初先定休假日期，再排工作。</strong></li></ul>
+<ul><li><strong>有人想在我打算休假的那天安排事情，原则上就回一句“那天我有别的事……”</strong></li></ul>
+<ul><li><strong>分内工作以外的事，没人来找我就绝不插手。</strong></li></ul>
+<ul><li><strong>遇到有人问“这活儿谁来做？”，就闭嘴。总有人受不了沉默，会把活儿接过去。</strong></li></ul>
+<ul><li><strong>不给后辈提建议。估计听我这个不成器的上班族指点，他们只会觉得烦。</strong></li></ul>
+<ul><li><strong>别硬装好人。让人觉得找你帮忙有点难开口，刚刚好。</strong></li></ul>
+<p>我把该做的最低限度做到，别给别人添太大的麻烦，剩下的就多为自己考虑。 被人讨厌也没关系。</p>
+<p>反正是个不成器的上班族。 那就更不能当一个任人使唤的不成器上班族。</p>
+<p>明年很可能要换部门，带薪假多半没今年这么好请，但我怎么也要守住 15 天！</p></div>
+</article>
+<article class="book-section" id="entry-1691">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.25</span> · <time datetime="2015-12-25">2015-12-25</time> · 工薪收入</p>
+    <h3>我 2015 年的年收入出炉了！</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1691.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>难熬的 2015 年，只剩最后 1 天班了。 今年上班时间少了，也没出什么大岔子，总算又熬过了一年。</p>
+<p>前几天拿到源泉征收票，上面写着我的年收入是 <strong>5,327,349 日元</strong> 。 比去年 <strong>多了 450,298 日元</strong> 。</p>
+<p>原以为也就 500 万日元，结果超出一大截！</p>
+<p>从参加工作到现在，收入是这么涨的：</p>
+<ul><li>08 年，应届毕业入职：2,701,583 日元</li></ul>
+<ul><li>09 年：3,834,946 日元</li></ul>
+<ul><li>10 年：4,005,933 日元</li></ul>
+<ul><li>11 年：4,231,237 日元</li></ul>
+<ul><li>12 年：4,254,280 日元</li></ul>
+<ul><li>13 年：4,516,531 日元</li></ul>
+<ul><li>14 年：4,877,051 日元</li></ul>
+<ul><li>15 年：5,327,349 日元</li></ul>
+<p>涨得还挺稳。 我升职比别人慢了一大截，主要还是靠每年的例行加薪。 今年基本工资也上调了。</p>
+<p>要是能继续赖在单位，就算一辈子当个普通员工，年收入大概也能到 700～800 万日元。 可我不想为区区 800 万日元就被人驯服了。</p>
+<p>我觉得半退休的日子比这更值钱。不过，要是辞了职才发现，还是拿份像样的工资继续上班比较好……那我可真够傻的。</p>
+<p>顺利的话，离半退休还有 7 年。 我得去试试新东西，让自己觉得自由时间比工资更值钱！</p></div>
+</article>
+<article class="book-section" id="entry-2481">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.26</span> · <time datetime="2017-12-13">2017-12-13</time> · 极简节约</p>
+    <h3>你们哪用得着智能手机啊！</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2481.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>坐电车时环顾四周，一半以上的人都在摆弄智能手机。 偷偷瞄一眼，基本都在打游戏或用 LINE。 剩下的在看新闻，或者刷些像 Instagram 的东西。</p>
+<p>每次看到这场面，我都会想。 你们哪用得着智能手机啊！</p>
+<p>在大运营商那里办智能手机套餐，一个月差不多要 7,000 日元。 每月花 7,000 日元，就为了打游戏和用 LINE，怎么想都不划算。</p>
+<p>我的感觉是，大多数人是因为手里有智能手机才做这些事，真有事非得用手机做的人倒没那么多。 游戏大概就是随手打发时间，LINE 上看起来也没谁非要秒回，用邮件就够了。</p>
+<p>手里明明有这么方便的东西，却还在用纸质记事本，各种东西都打印出来带在身上。 用手机里的电子钱包付款的人，我也几乎没见过。 这么好的东西，算是白买了。</p>
+<p>现在大多数人都用上了智能手机，尤其是年轻人，可我觉得真能把它用到值回票价的，只占一小部分。 大概还不如换成功能机。</p>
+<p>我也没资格说别人。 虽说用的是便宜的 SIM 卡，可手机本身花了 35,000 日元。</p>
+<p>我把各种资料存进 Evernote，也会利用零碎时间在 Twitter 等地方找些有用的信息。 日历和记账软件，我觉得自己也用得还行。</p>
+<p>和功能机相比，多花的那点钱应该能值回来…… 可离真正用好它还远得很。</p>
+<p>听说聪明人早就把电脑上大半的事搬到手机上做了。</p>
+<p>我呢，还没学会把智能手机当小电脑使。 写博客、办各种手续、写神秘顾客调查报告之类的，弄来弄去还是得开电脑。</p>
+<p>要是能用手机在零碎时间把这些干完，应该能省下不少时间。 回到家就能做点别的，或者干脆歇一歇。</p>
+<p>接下来的功课就是把事情搬到手机上。 现在用电脑做的事，我想一件件试试看能不能在手机上完成，好省些时间。</p>
+<p>这么一来，智能手机就能多值好几倍了。</p></div>
+</article>
+<article class="book-section" id="entry-2495">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.27</span> · <time datetime="2017-12-26">2017-12-26</time> · 工作与职场</p>
+    <h3>上班时，我想尽量少出手</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2495.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>最近进入业务旺季，活儿越来越多了。 我想尽快把手头的活儿干完，所以电话响了也不怎么主动接。</p>
+<p>单位里也有人跟我一样，稍微忙一点就不想接电话。 也有人再忙都抢着接，接了还会客客气气地处理。</p>
+<p>前几天，那位经常接电话的同事接了一通电话，对方理解错了，闹出一点麻烦。 那位同事一直在忙着善后，看着挺辛苦。</p>
+<p>那位同事工作能力很强，接电话也很周到，处理得几乎无可挑剔。 接 100 通电话，大概有 95 通都能处理好吧。</p>
+<p>我就不一样了，经常说错话，动不动就慌。接 100 通，大概只有 50 通能处理得当。 照这样下去，我只会不停犯错，自己也越来越难受。</p>
+<p>有一个办法能一下子解决这个问题。 不接电话就行了。</p>
+<p>别人接 100 通电话，大概会搞砸 5 通。 搞砸了有时就会惹来麻烦。 我只接 8 通，所以只会搞砸 4 通。 这个例子确实有点极端，不过这就是我的生存之道。</p>
+<p>站在公司的角度，当然应该肯定那个成功处理了 95 通电话的人。 可我的目标就是少犯错。 事情办成了我也没多高兴，搞砸了却会特别难受。 放弃多少成功的机会我都无所谓，我只想少搞砸几次。</p>
+<p>为了少犯错，我就尽量减少出手的次数。</p>
+<p>可能惹麻烦的客户，我尽量不接待。 多余的事，我绝对不插手。 不给别人提建议，除了闲聊，能不开口就不开口。</p>
+<p>工作上被动一点，工作之外主动一点，就这么撑到半退休。</p></div>
+</article></section><section class="thematic-part" id="part-1-3"><h2>第三章 · 逼近临界点：三千万台阶与最后的工薪峰值</h2><div class="part-bridge prose"><p>从 2016 年底突破 3,230 万日元到 2017 年底站上 4,099 万日元，工薪收入也来到职业生涯峰值，辞职倒计时正式启动。</p></div>
+<article class="book-section" id="entry-1913">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.28</span> · <time datetime="2016-07-12">2016-07-12</time> · 提前半退休</p>
+    <h3>说实话，现在就半退休大概也撑得住</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1913.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>工作还是糟透了，焦虑和压力一点没少。 每天一走近公司，脑子里刚冒出一句“啊……还是到了”，心里一下子就难受起来。</p>
+<p>不过，到6月底，我的资产是2831 万日元。 已经攒了不少，但离目标连一半都还没到。 要是现在辞职，过上每周只工作1到2天的半退休生活，钱迟早会花光。 再怎么比现在省，大概到60岁前后也就……</p>
+<p>可说实话，我现在辞职大概也没事。 因为有 <strong>父母的遗产</strong> 。</p>
+<p>我家有59岁的父亲、57岁的母亲、31岁的我，还有27岁的妹妹。 其实，我们家还算有钱。</p>
+<p>老家那块地在爷爷名下。听说爸妈结婚时，爷爷给他们盖了房子。 所以他们既不用交房租，也不用还房贷。</p>
+<p>我爸在一家制造企业上班。我妈大约5年前辞职，在那之前是家小医院的护士。 家里一年应该有1000 万日元左右的收入。 住房不花钱，日子也过得挺省。我和妹妹从幼儿园到大学上的全是公立学校，教育上没花什么大钱。 我爸有投股票，光股息就有几百万日元，所以家里的资产应该已经过亿了。 估计有2亿日元左右吧。 光靠股息应该就够他们生活了，往后的工资、养老金这些收入，看样子还能让家底再厚一点。</p>
+<p>我现在半退休的话，钱大概30年后会花光。 那时候，我爸快90岁了。 差不多也到那个时候了……</p>
+<p>家里少说也有2亿日元，我能分到的遗产就是5000 万日元。 这笔钱足够我过完下半辈子。 把遗产算进去，我还真能现在就半退休。</p>
+<p>不过，谁也说不准人什么时候走，他们最后也可能痛痛快快地把钱花掉。 说真的，留着2亿日元去死，那才叫傻。 最重要的是，我也觉得自己还没差劲到要指着父母的遗产来安排半退休。</p>
+<p>眼下我打算想办法继续干下去，靠自己实现半退休的愿望。 但我还是想给自己留一点心理上的余地，知道就算现在辞职，也总能想办法活下去。</p></div>
+</article>
+<article class="book-section" id="entry-1968">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.29</span> · <time datetime="2016-08-29">2016-08-29</time> · 极简节约</p>
+    <h3>才知道，原来便宜的 SIM 卡也能打电话！</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-1968.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>之前我在博客写过一篇<a href="https://kimyonggyu.blog.fc2.com/blog-entry-1053.html">《试用乐天电话》</a>。 从那以后，我一直在随身带的另一部翻盖手机上用乐天电话。 这么一来，通话费就省了一半。</p>
+<p>因为我那张便宜的 SIM 卡只包流量，打不了电话。 换成带语音功能的卡又要多花钱…… 所以我一直带着两部手机，翻盖机专门用来打电话。 说来说去，电话还是得打，我原以为这已经是最好的办法了。</p>
+<p>可原来，不带语音功能的便宜 SIM 卡也能打电话。 而且还便宜。</p>
+<p>网络电话想必大家都听过。 我也知道有这么回事，可我一直以为，得用支持语音通话的 SIM 卡才能打。 没想到，照样能用。</p>
+<p>最近为了换手机，我查了一堆资料，这才知道。 哎，弄错了还以为自己懂，真可怕啊。 以前就能这么用吗？</p>
+<p>网络电话应用有好几款，我选了注册费和月费都免的 <a href="https://ip-phone-smart.jp/smart/smartalk/">SMARTalk</a>。</p>
+<p>填了邮箱，再按收到的邮件完成注册，马上就分到了一个 050 开头的号码。 通话记录、语音留言、存号码，跟普通电话都一样。</p>
+<p>往翻盖机上打电话，或是用翻盖机打进来，都没问题。 一开始，应用没打开就会自动转到语音信箱。改了设置之后，手机休眠时也能正常接电话。 这下没问题了！</p>
+<p>顺带一提，通话费是每 30 秒 8 日元。 乐天电话每 30 秒要 10 日元，这个还更便宜。</p>
+<p>要说缺点，无非是没有普通电话线路那么稳。 还有，110 和 119 打不了。差不多就这些吧？</p>
+<p>各种需要登记电话号码的地方，填 050 的号码应该也行。 会不会有些地方不认呢？</p>
+<p>我的 au 翻盖机现在只花 3 日元就能用，到明年 3 月就满 2 年了。 再往后，恐怕很难继续只花 3 日元。 在那之前，我打算慢慢把各处登记的号码换成 050。要是用得顺，就只用 050 这个号。</p></div>
+</article>
+<article class="book-section" id="entry-2058">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.30</span> · <time datetime="2016-11-16">2016-11-16</time> · 提前半退休</p>
+    <h3>自由的时间是无价的，我一定要把它挣到手</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2058.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>昨天我请了一天带薪假，过得特别充实。</p>
+<p>平时不到 8 点我就得出门，昨天却赖在被窝里，刷刷手机，迷瞪到平时出门的点。 起来以后，边看录好的节目，边慢悠悠地吃了顿迟来的早饭。</p>
+<p>洗了衣服，做了点简单的家务，我就去了市民游泳池。 中途歇了几次，游完 1 公里，再泡泡按摩浴池、蒸蒸桑拿。 工作日人少，简直太舒服了。</p>
+<p>买完东西回家，我一边看午间新闻，一边吃午饭。 下午就看看书、写写博客、上上网，怎么松快怎么来。 最近我正在一本接一本地读东野圭吾。</p>
+<p>到了傍晚，我看了会儿视频，在被窝里窸窸窣窣地折腾了一阵，然后睡了个午觉。 大家都在忙着干活的时候，自己躲在被窝里折腾，舒坦好几倍！</p>
+<p>晚饭是姜烧猪肉。 我边吃边看足球。 这场球是真好看。</p>
+<p>最后看了新垣结衣演的《逃避虽可耻但有用》，然后睡觉。 她也太可爱了。</p>
+<p>这一天过得真充实。 跟上班的时间比，简直一个天上一个地下。</p>
+<p>没有人逼自己做任何事，时间完全由自己支配，这才叫无价。 给我几个亿日元也比不上。</p>
+<p>前几天我读了下面这本书。</p>
+<p>书里谈到怎么用钱，有这么一段。</p>
+<blockquote><p>怎样才能把钱当作工具，用得聪明又开心？我给自己定了一条规矩。 那就是全有或全无的原则。要么 100，要么 0。要么全给，要么一点不给。碰上真正好的东西，就痛痛快快地花一大笔。其他东西就能省则省。</p></blockquote>
+<p>书里举了个例子。作者出口先生平时吃饭很便宜，但每个月会去 1 次米其林指南收录的那种名店。</p>
+<p>我也打算照着全有或全无的思路来，好让自己遇到真正重要的东西时，能毫不犹豫地花个痛快。 我当然是要把钱用来提前半退休，换回自由的时间。</p>
+<p>我绝不会为了排解工作压力乱花钱。 那么干，只会离半退休越来越远。 这笔钱我要一分不剩地存起来，当作半退休资金。</p>
+<p>我不想像很多人那样，边抱怨边一直干下去。 不过他们嘴上这么说，心里大概还是喜欢那样过吧……</p>
+<p>要是能过上昨天那种好日子，我愿意把能做的都做了。 就为了那份无价的幸福！</p></div>
+</article>
+<article class="book-section" id="entry-2067">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.31</span> · <time datetime="2016-11-29">2016-11-29</time> · 年度目标</p>
+    <h3>今年要做的 100 件事完成了多少？2016 年 11 月</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2067.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>照例在月末前一天汇报一下今年要做的 100 件事。从上次汇报到 11 月 29 日，我完成了下面几项。</p>
+<p class="subhead"><strong>47．新增至少 5 个友情链接</strong></p>
+<p>回过神来，已经多了至少 5 个。说实话，我都不太记得是什么时候加上的。</p>
+<p>有人觉得我的博客有意思，还主动来找我交换链接，我特别高兴。以后也想多跟有意思的博客合作。</p>
+<p class="subhead"><strong>48．Twitter 粉丝突破 600 人</strong></p>
+<p>下半年涨得有点慢，总算到了 600 人，之后也勉强维持在 600 人以上。</p>
+<p>Twitter 和博客，我大概是这么用的：</p>
+<ul><li>Twitter 上想到什么就发什么，也不多想。</li></ul>
+<ul><li>博客上会先理一理，再发出来。</li></ul>
+<p>我在 Twitter 上写的东西大概一点都不连贯，纯粹是瞎写。可就算写得乱七八糟，能有个地方把心里的话直接倒出来，对我来说也挺难得。</p>
+<p>愿意的话，欢迎关注我，陪我说说闲话。只要不在上班，我对自己的回复速度还是很有信心的。</p>
+<p class="subhead"><strong>64．去游泳池</strong></p>
+<p>好久没去市民泳池了，这次去才发现那地方真不错。就算是休息日，人也没多到游不开。</p>
+<p>慢慢游着，感觉平时攒下的压力都被水冲走了。</p>
+<p>游完 2 组 500 米，就去泡泡按摩池，蒸蒸桑拿，舒舒服服待一会儿。</p>
+<p>看来又多了一个喜欢去的地方。</p>
+<p class="subhead"><strong>小结</strong></p>
+<p>这个月完成了 <strong>3 项</strong> 。</p>
+<p>交换友情链接、攒 Twitter 粉丝，这些平时一点点做的事终于有了结果，能把目标勾掉，挺高兴的。</p>
+<p>今年只剩最后 1 个月了。还有不少年度目标，得撑住这最后一段，争取好好收个尾。</p>
+<p>目前剩下的是下面这 <strong>31 项</strong> 。</p></div>
+</article>
+<article class="book-section" id="entry-2072">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.32</span> · <time datetime="2016-11-30">2016-11-30</time> · 资产状况</p>
+    <h3>2016 年 11 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2072.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>又到月底，来公开一下资产状况。</p>
+<p>总资产是 <strong>3,230 万日元</strong> 。 <strong>历史新高</strong> 比上月增加 <strong>141 万日元</strong> 。</p>
+<p>风险资产的回报率，累计 <strong>45.1％</strong> ，今年 <strong>－0.7％</strong> 。</p>
+<p>没想到特朗普掀起一阵旋风，股价上涨，日元贬值，两件事赶到一块儿了。 总资产也跟着大涨，突破了 3,200 万日元。 12 月还有奖金，感觉今年有望突破 3,300 万日元。</p>
+<p>想想还真是，自己居然有 3,200 万日元了。 就算现在辞职，感觉也能撑到 60 岁左右。 要是还有副业收入、投资收益什么的，就能撑得更久。 说实话，我有点动摇了。</p>
+<p>不过，要安心半退休，这点钱还不够。 离目标大概才走了一半。</p>
+<p>为了退休以后过得宽裕、开心，下个月就当从零开始，继续把该做的事做到底。</p></div>
+</article>
+<article class="book-section" id="entry-2103">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.33</span> · <time datetime="2016-12-31">2016-12-31</time> · 年度目标</p>
+    <h3>2016 年要做的 100 件事：完成情况</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2103.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>2016 年初，我列了今年要做的 100 件事。结果出来了，跟大家汇报一下。</p>
+<p>先看看 12 月完成的目标：</p>
+<p><strong>1．继续上班</strong> → 总算撑着上了一整年班。</p>
+<p><strong>2．主业年收入保持在 520 万日元以上</strong> → 456 万日元。</p>
+<p><strong>28．总资产突破 3412 万日元</strong> → 3413 万日元。</p>
+<p><strong>29．收入突破 497 万日元</strong> → 533 万日元。</p>
+<p><strong>34．全年投资至少 180 万日元，其中 NISA 额度为 120 万日元</strong> → 投了 194 万日元。</p>
+<p><strong>35．用满故乡纳税额度</strong> → 捐了 7.5 万日元。</p>
+<p><strong>41．做至少 3 次家庭财务咨询</strong> → 完成 3 次。</p>
+<p><strong>67．一年内感冒不超过 1 次</strong> → 一次像样的感冒也没得。</p>
+<p>以上共完成 8 项。</p>
+<p>全年结果如下。</p>
+<p>全年一共完成了 <strong>39 项</strong> 。</p>
+<p>尤其是人际关系那一块，要是那位在金融业上班的女生答应我，那一栏本来能一口气拿下好多项…… 还有些事，我要是再主动一点，其实也能做到。 这些都留着明年改吧。</p>
+<p>自己想做的事、觉得有意思的事，就趁着有兴致，大胆去试。 明年也别忘了这点，继续对什么都好奇。</p>
+<p>对了，2017 年版会在明年年初公开。</p></div>
+</article>
+<article class="book-section" id="entry-2220">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.34</span> · <time datetime="2017-04-15">2017-04-15</time> · 工作与职场</p>
+    <h3>写给上班才2周就想辞职的你们（怎么在公司待下去）</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2220.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>昨天我们测了一下，你们是不是真的不擅长上班。 这篇写给在自测里勾了5到6项，却还想在公司待下去的人。</p>
+<p>我好歹也是在职场混了9年的前辈，就讲讲自己的经验，希望多少能帮上忙。</p>
+<p class="subhead"><strong>■先把活儿交上去</strong></p>
+<p>我们都是底下干活的人，基本上是上司说怎么做，我们就怎么做。 可偏偏自己干活不灵光，常常听不懂上司在说什么。 去问也问不到点子上，想知道的还是问不出来。</p>
+<p>这时候最糟的是不知道怎么办，就愣在原地。 事情一点进展也没有，时间却一直在过，人只会越来越焦虑、紧张、着急，最后觉得一点希望也没有。</p>
+<p>我觉得该记住的一点是，先交上去，让这活儿暂时离开自己的手。 能拿60分就交，哪怕只能拿30分，也交。 做得那么烂，当然过不了关。 不过被打回来时，对方应该多少会告诉你，具体哪儿做错了。 照着改也未必就能全都做对，但怎么也比光去问一句，得到的指点更具体。</p>
+<p>为了拿到这种具体的反馈，记得先把活儿交上去。</p>
+<p class="subhead"><strong>■别轻易接活儿</strong></p>
+<p>上班的时候，每个人都有自己的分工。 不过新活儿一来，碰上说不清该谁做的时候，气氛就有点微妙。</p>
+<p>这时候千万别一个顺嘴就接了。 低着头，别出声就行。 总会有人受不了这阵沉默，站出来说：“我来做吧。”</p>
+<p>主动接过1回，大家就会觉得这活儿找你准能办，以后什么都往你这儿塞。 难做、责任又重的活儿也会越来越多。 搞不好还会被调到精英扎堆的部门，或是什么风光的部门。 本来不用做的工作，就这么多了起来。</p>
+<p>反正干活不行的人本来就不招人喜欢，再让人嫌一点也没什么。 分工之外的活儿，千万别随口答应。</p>
+<p class="subhead"><strong>■先道歉再说</strong></p>
+<p>我上班时说得最多的一句话就是“对不起”。 从开始上班算起，我大概都说过100万遍了。</p>
+<p>我们这种干活不行的上班族，最擅长的就是接连出错。 文件错字漏字一堆，说错话，做事没条理，解释也解释不清。 这些都是家常便饭，有时还会被身边的人揪着追问。</p>
+<p>大多数时候，我也觉得是自己做错了，偶尔会觉得明明是别人不对…… 可我还是先说一句“对不起”，把歉道了再说。 这下就算全成了我的错，我也无所谓。</p>
+<p>你一解释或者反驳，对方就会顶回来，轻易不肯让步。 对自己有信心的人就是这么多。 这种争论麻烦得要命，还特别耗人。 而且到头来往往是我输。</p>
+<p>所以还不如赶紧道歉，把事情了结。 你都举白旗了，还非要接着穷追猛打的人，倒也没那么多。 先道个歉，大部分事情也就被原谅了。</p>
+<p>上面说的就是3个具体做法。 我主要就是把这3招搭着用，勉勉强强在单位待了9年。</p>
+<p>我想的是，先用这3招应付着，一点点习惯，心里也就没那么累了。</p>
+<p>要习惯的还有自己。 干得一塌糊涂的自己，有错的自己，不怎么体面的自己，都得慢慢习惯。</p>
+<p>就这么想办法把日子过下去吧。</p>
+<p>不过，我还有1句忠告。 真到了撑不住的时候，逃开也很重要。 辞职当然可以，也可以先休职。 我也得过适应障碍，中间休了一阵，才这么干了9年。 想看看我那段适应障碍的经历，可以读这几篇。</p>
+<p><a href="https://kimyonggyu.blog.fc2.com/blog-entry-1916.html">什么是适应障碍？①</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1917.html">什么是适应障碍？②</a> <a href="https://kimyonggyu.blog.fc2.com/blog-entry-1918.html">什么是适应障碍？③</a></p>
+<p>最后再说一句。 我们要是一直当个不成器的上班族，在公司里缩手缩脚，那也太可惜了。 只要不用上班，人生有的是好玩的事。 一起朝半退休努力吧！</p></div>
+</article>
+<article class="book-section" id="entry-2469">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.35</span> · <time datetime="2017-11-30">2017-11-30</time> · 资产状况</p>
+    <h3>2017 年 11 月资产决算</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2469.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>今天是 11 月的最后一天，一转眼，今年只剩 1 个月了。 照例公开一下我的资产状况。</p>
+<p>总资产是 <strong>4,099 万日元</strong> 。 <strong>刷新历史最高纪录！</strong> 比上月 <strong>增加 48 万日元</strong> 。</p>
+<p>风险资产累计回报 <strong>62.9%</strong> ，今年的回报是 <strong>11.5%</strong> 。</p>
+<p>股价来来回回，回报率基本没变。 好在收支有结余，资产还是稳稳地攒了起来。</p>
+<p>总资产眼看就要到 4,100 万日元了。 说实话，我已经可以半退休了。 早知道就该定在年底离职，哪怕给别人添点麻烦……</p>
+<p>单看钱，半退休的目标差不多已经达成了。 剩下的就是别被这份工作折腾死。</p>
+<p>接下来能攒多少就攒多少，好让半退休后的日子过得宽裕一点，也尽量少干点活！</p>
+<p>离职前的目标是 <strong>4,200 万日元</strong> 。</p></div>
+</article>
+<article class="book-section" id="entry-2500">
+  <header>
+    <p class="eyebrow"><span class="section-number">§ 1.36</span> · <time datetime="2017-12-27">2017-12-27</time> · 工薪收入</p>
+    <h3>2017 年收入</h3>
+    <a class="original-post" href="https://kimyonggyu.blog.fc2.com/blog-entry-2500.html">FC2 原帖 ↗</a>
+  </header>
+  <div class="prose"><p>昨天拿到了工资的源泉扣缴凭证，今年的年收入终于确定了。</p>
+<p>年收入 <strong>5760301 日元</strong></p>
+<p>比去年 <strong>多 299043 日元</strong></p>
+<p>除了例行加薪，岁末年初加班也多，最后涨了将近 30 万日元，结果挺不错。 对我这个 32 岁、世界级的废柴上班族来说，已经相当拿得出手了吧。</p>
+<p>回头看看参加工作以来的变化。</p>
+<ul><li><strong>2008 年，4 月起：2701583 日元</strong></li></ul>
+<ul><li><strong>2009 年：3834946 日元，增加 1133363 日元</strong></li></ul>
+<ul><li><strong>2010 年：4005933 日元，增加 170987 日元</strong></li></ul>
+<ul><li><strong>2011 年：4231237 日元，增加 225304 日元</strong></li></ul>
+<ul><li><strong>2012 年：4254280 日元，增加 23043 日元</strong></li></ul>
+<ul><li><strong>2013 年：4516531 日元，增加 262251 日元</strong></li></ul>
+<ul><li><strong>2014 年：4877051 日元，增加 360520 日元</strong></li></ul>
+<ul><li><strong>2015 年：5327349 日元，增加 450298 日元</strong></li></ul>
+<ul><li><strong>2016 年：5461258 日元，增加 133909 日元</strong></li></ul>
+<p>每年都稳稳往上涨。 我一毕业就进了公司，能力一点没长进，甚至因为越来越没干劲，活儿还干得更差了。倒是论资排辈的好处，我一点没少享受。</p>
+<p>明年 3 月我就要半退休了，576 万日元大概就是我这辈子的最高年收入。</p>
+<p>说起来，原则上我就该把它留在最高点。</p>
+<p>现在是缺人手的年代。 我基本都会住在大城市，活儿应该多少有些。 稍微干一会儿就能拿到 1 万日元之类的报酬，说不定我一看就心动，想一周多去干几次。</p>
+<p>可我就是因为讨厌上班讨厌得要命，才辞掉这份条件还不错的工作。 要是回头又为了挣点小钱去上班，那就本末倒置了。</p>
+<p>从明年起，我要把低收入和免税当成自己的勋章。</p>
+<p class="subhead"><strong>上班就输了！</strong></p></div>
+</article></section>
+<aside class="takeaway"><h3>觉得这本实录有收获？欢迎点亮一颗 ★ Star</h3><p>本项目经原作者金村圭介先生授权，以完全免费、非商用的形式开源编译并持续维护。如果这套跨越十五年的真实账本对你有所启发，欢迎前往 GitHub 原仓库点亮一颗 Star，让更多中文与英文读者看到这份稀缺的一手记录。</p><a href="https://github.com/anneheartrecord/time-is-money-fire">前往 GitHub 点 Star ↗</a></aside>
+<nav class="pager" aria-label="全书七卷"><a href="./index.html" rel="prev"><small>上一卷</small>← 封面与序卷</a><a href="./vol-2.html" rel="next"><small>下一卷</small>第二卷 →</a></nav></main>
+<aside class="toc"><nav class="section-links" aria-label="本卷篇章"><p class="rail-heading">本卷篇章</p><ul><li><a href="#entry-3" data-section="entry-3">§ 1.1 · 应急生活金和无风险现金资产</a></li><li><a href="#entry-8" data-section="entry-8">§ 1.2 · 长期全球分散投资就这么没吸引力吗？</a></li><li><a href="#entry-9" data-section="entry-9">§ 1.3 · 单身的人为什么要买保险呢？</a></li><li><a href="#entry-12" data-section="entry-12">§ 1.4 · 我的资产配置是怎么变的</a></li><li><a href="#entry-16" data-section="entry-16">§ 1.5 · 我觉得独居男生最能省钱的地方是吃饭和酒局</a></li><li><a href="#entry-290" data-section="entry-290">§ 1.6 · 我这个不成器的上班族，怎么用4年半攒下1000 万日元：收入篇</a></li><li><a href="#entry-291" data-section="entry-291">§ 1.7 · 我这个没出息的上班族，怎么在 4 年半里攒下 1000 万日元（支出篇）</a></li><li><a href="#entry-293" data-section="entry-293">§ 1.8 · 我这个没出息的上班族，怎么在4年半里攒到1000 万日元（投资篇）</a></li><li><a href="#entry-383" data-section="entry-383">§ 1.9 · 今年要做的 50 件事：2012 年完成的第 15 到第 26 项</a></li><li><a href="#entry-390" data-section="entry-390">§ 1.10 · 这一年辛苦了……我自己！</a></li><li><a href="#entry-724" data-section="entry-724">§ 1.11 · 普通人想早点半退休，少不了一个条件</a></li><li><a href="#entry-731" data-section="entry-731">§ 1.12 · 制定提前半退休计划（投资回报率 2%）</a></li><li><a href="#entry-836" data-section="entry-836">§ 1.13 · 我们个个都是个体户</a></li><li><a href="#entry-837" data-section="entry-837">§ 1.14 · 工资（2013 年 12 月）</a></li><li><a href="#entry-1131" data-section="entry-1131">§ 1.15 · 有些事比挣加班费更重要</a></li><li><a href="#entry-1183" data-section="entry-1183">§ 1.16 · 管资产，金额比百分比重要</a></li><li><a href="#entry-1278" data-section="entry-1278">§ 1.17 · 怎么买到便宜的青春 18 车票</a></li><li><a href="#entry-1282" data-section="entry-1282">§ 1.18 · 我在2014年怎么用故乡纳税</a></li><li><a href="#entry-1347" data-section="entry-1347">§ 1.19 · 只要不用上班，很多事我都能忍</a></li><li><a href="#entry-1495" data-section="entry-1495">§ 1.20 · 总有人问我，不上班你干什么啊……</a></li><li><a href="#entry-1599" data-section="entry-1599">§ 1.21 · 很多人压根不想省钱，我偏要省！</a></li><li><a href="#entry-1645" data-section="entry-1645">§ 1.22 · 有能免费打发时间的爱好，日子就好过多了</a></li><li><a href="#entry-1681" data-section="entry-1681">§ 1.23 · 压力大就会乱花钱吗？</a></li><li><a href="#entry-1688" data-section="entry-1688">§ 1.24 · 我把工作时间砍掉了不少</a></li><li><a href="#entry-1691" data-section="entry-1691">§ 1.25 · 我 2015 年的年收入出炉了！</a></li><li><a href="#entry-2481" data-section="entry-2481">§ 1.26 · 你们哪用得着智能手机啊！</a></li><li><a href="#entry-2495" data-section="entry-2495">§ 1.27 · 上班时，我想尽量少出手</a></li><li><a href="#entry-1913" data-section="entry-1913">§ 1.28 · 说实话，现在就半退休大概也撑得住</a></li><li><a href="#entry-1968" data-section="entry-1968">§ 1.29 · 才知道，原来便宜的 SIM 卡也能打电话！</a></li><li><a href="#entry-2058" data-section="entry-2058">§ 1.30 · 自由的时间是无价的，我一定要把它挣到手</a></li><li><a href="#entry-2067" data-section="entry-2067">§ 1.31 · 今年要做的 100 件事完成了多少？2016 年 11 月</a></li><li><a href="#entry-2072" data-section="entry-2072">§ 1.32 · 2016 年 11 月资产决算</a></li><li><a href="#entry-2103" data-section="entry-2103">§ 1.33 · 2016 年要做的 100 件事：完成情况</a></li><li><a href="#entry-2220" data-section="entry-2220">§ 1.34 · 写给上班才2周就想辞职的你们（怎么在公司待下去）</a></li><li><a href="#entry-2469" data-section="entry-2469">§ 1.35 · 2017 年 11 月资产决算</a></li><li><a href="#entry-2500" data-section="entry-2500">§ 1.36 · 2017 年收入</a></li></ul></nav></aside>
 </div>
 <footer class="site-footer">原作者：金村圭介（キム） · 原博客：Time is money キムのセミリタイア日記 · 本项目为非商用开源学习编译</footer>
+
+<dialog class="mobile-drawer" id="mobile-drawer" aria-label="全书七卷目录">
+  <header><h2>全书七卷目录</h2><form method="dialog"><button aria-label="关闭">×</button></form></header>
+  <nav aria-label="全书七卷目录"><ul><li><a href="./index.html">封面与序卷</a></li><li><a href="./vol-1.html" aria-current="page">第一卷</a><ul class="spine-parts"><li><a href="#part-1-1">第一章 · 起步期的底牌：防卫资金、砍掉保险与资产配置</a></li><li><a href="#part-1-2">第二章 · 职场防御战：个体户心态、少加班与极简省钱术</a></li><li><a href="#part-1-3">第三章 · 逼近临界点：三千万台阶与最后的工薪峰值</a></li></ul></li><li><a href="./vol-2.html">第二卷</a></li><li><a href="./vol-3.html">第三卷</a></li><li><a href="./vol-4.html">第四卷</a></li><li><a href="./vol-5.html">第五卷</a></li><li><a href="./vol-6.html">附录</a></li></ul><a href="./archive.html" class=archive-link>全站 5,383 篇总目录</a></nav><nav class="section-links" aria-label="本卷篇章"><p class="rail-heading">本卷篇章</p><ul><li><a href="#entry-3" data-section="entry-3">§ 1.1 · 应急生活金和无风险现金资产</a></li><li><a href="#entry-8" data-section="entry-8">§ 1.2 · 长期全球分散投资就这么没吸引力吗？</a></li><li><a href="#entry-9" data-section="entry-9">§ 1.3 · 单身的人为什么要买保险呢？</a></li><li><a href="#entry-12" data-section="entry-12">§ 1.4 · 我的资产配置是怎么变的</a></li><li><a href="#entry-16" data-section="entry-16">§ 1.5 · 我觉得独居男生最能省钱的地方是吃饭和酒局</a></li><li><a href="#entry-290" data-section="entry-290">§ 1.6 · 我这个不成器的上班族，怎么用4年半攒下1000 万日元：收入篇</a></li><li><a href="#entry-291" data-section="entry-291">§ 1.7 · 我这个没出息的上班族，怎么在 4 年半里攒下 1000 万日元（支出篇）</a></li><li><a href="#entry-293" data-section="entry-293">§ 1.8 · 我这个没出息的上班族，怎么在4年半里攒到1000 万日元（投资篇）</a></li><li><a href="#entry-383" data-section="entry-383">§ 1.9 · 今年要做的 50 件事：2012 年完成的第 15 到第 26 项</a></li><li><a href="#entry-390" data-section="entry-390">§ 1.10 · 这一年辛苦了……我自己！</a></li><li><a href="#entry-724" data-section="entry-724">§ 1.11 · 普通人想早点半退休，少不了一个条件</a></li><li><a href="#entry-731" data-section="entry-731">§ 1.12 · 制定提前半退休计划（投资回报率 2%）</a></li><li><a href="#entry-836" data-section="entry-836">§ 1.13 · 我们个个都是个体户</a></li><li><a href="#entry-837" data-section="entry-837">§ 1.14 · 工资（2013 年 12 月）</a></li><li><a href="#entry-1131" data-section="entry-1131">§ 1.15 · 有些事比挣加班费更重要</a></li><li><a href="#entry-1183" data-section="entry-1183">§ 1.16 · 管资产，金额比百分比重要</a></li><li><a href="#entry-1278" data-section="entry-1278">§ 1.17 · 怎么买到便宜的青春 18 车票</a></li><li><a href="#entry-1282" data-section="entry-1282">§ 1.18 · 我在2014年怎么用故乡纳税</a></li><li><a href="#entry-1347" data-section="entry-1347">§ 1.19 · 只要不用上班，很多事我都能忍</a></li><li><a href="#entry-1495" data-section="entry-1495">§ 1.20 · 总有人问我，不上班你干什么啊……</a></li><li><a href="#entry-1599" data-section="entry-1599">§ 1.21 · 很多人压根不想省钱，我偏要省！</a></li><li><a href="#entry-1645" data-section="entry-1645">§ 1.22 · 有能免费打发时间的爱好，日子就好过多了</a></li><li><a href="#entry-1681" data-section="entry-1681">§ 1.23 · 压力大就会乱花钱吗？</a></li><li><a href="#entry-1688" data-section="entry-1688">§ 1.24 · 我把工作时间砍掉了不少</a></li><li><a href="#entry-1691" data-section="entry-1691">§ 1.25 · 我 2015 年的年收入出炉了！</a></li><li><a href="#entry-2481" data-section="entry-2481">§ 1.26 · 你们哪用得着智能手机啊！</a></li><li><a href="#entry-2495" data-section="entry-2495">§ 1.27 · 上班时，我想尽量少出手</a></li><li><a href="#entry-1913" data-section="entry-1913">§ 1.28 · 说实话，现在就半退休大概也撑得住</a></li><li><a href="#entry-1968" data-section="entry-1968">§ 1.29 · 才知道，原来便宜的 SIM 卡也能打电话！</a></li><li><a href="#entry-2058" data-section="entry-2058">§ 1.30 · 自由的时间是无价的，我一定要把它挣到手</a></li><li><a href="#entry-2067" data-section="entry-2067">§ 1.31 · 今年要做的 100 件事完成了多少？2016 年 11 月</a></li><li><a href="#entry-2072" data-section="entry-2072">§ 1.32 · 2016 年 11 月资产决算</a></li><li><a href="#entry-2103" data-section="entry-2103">§ 1.33 · 2016 年要做的 100 件事：完成情况</a></li><li><a href="#entry-2220" data-section="entry-2220">§ 1.34 · 写给上班才2周就想辞职的你们（怎么在公司待下去）</a></li><li><a href="#entry-2469" data-section="entry-2469">§ 1.35 · 2017 年 11 月资产决算</a></li><li><a href="#entry-2500" data-section="entry-2500">§ 1.36 · 2017 年收入</a></li></ul></nav>
+</dialog>
+<dialog class="search-dialog" id="book-search" aria-label="书内搜索">
+  <div class="search-field">
+    <label class="sr-only" for="search-input">书内搜索</label>
+    <input type="search" id="search-input" placeholder="搜索全书章节、标题或正文…"
+      autocomplete="off" aria-controls="search-results" autofocus>
+    <form method="dialog"><button aria-label="关闭">×</button></form>
+  </div>
+  <div class="search-results" id="search-results" hidden></div>
+</dialog>
 <script id="reader-config" type="application/json">{"search":"./search-index","archive":"../assets/archive-index","fc2":"https://kimyonggyu.blog.fc2.com/","ui":{"no_matches":"没有找到匹配的条目。","load_error":"索引加载失败，请刷新后重试。","results":"共 {count} 篇 · 第 {page} / {pages} 页","badge_in_book":"本书收录","meta_comments":"原帖评论"}}</script>
 </body>
 </html>
